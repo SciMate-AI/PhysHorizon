@@ -1097,3 +1097,14 @@ re-exported. Contest proof/refutation/rejection/replay archives were regenerated
 The design check passed for 75 rebuildable bundles and 429 local links. Logs
 are local under .physhorizon/open-source. No public repository creation, push,
 Pages deployment or package-index upload occurred.
+
+### 11.5 Public source publication
+
+The public source repository is https://github.com/SciMate-AI/PhysHorizon,
+with main as its default branch. The initial source commit is
+33896a259fbadf23e9d8bc7e6e996d1bbc1b4051. Runtime, formal semantics and JSON
+interfaces remain unchanged. Python CI uses Ubuntu 22.04 for the 3.9/3.12/3.13
+matrix because Ubuntu 26.04 lacks the required Python 3.9 setup artifact;
+fail-fast is disabled so each version retains its own result. GitHub Pages
+is configured to use the documentation workflow. Package-index upload remains
+pending and is independent of source publication.
