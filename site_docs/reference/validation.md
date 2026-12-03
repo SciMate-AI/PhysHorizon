@@ -87,7 +87,7 @@ See the [release process](releases.md) for publication steps and
 
 ## Bilingual documentation
 
-The site has 15 English/Chinese page pairs, with English at the original URLs
+The site has 19 English/Chinese page pairs, with English at the original URLs
 and Simplified Chinese under `/zh/`. The source repository has paired READMEs
 and contribution guides. Generated-page checks verify the canonical
 `SciMate-AI/PhysHorizon` label, page-specific language links, translated
@@ -96,6 +96,21 @@ Translation coverage and identical fenced code are checked before deployment.
 
 Use `python tools/check_translations.py` after `mkdocs build --strict` to check
 these properties. `python tools/check_tutorials.py --require-lean` executes
-all eight English/Chinese tutorial blocks with actual-backend assertions.
+all twelve English/Chinese tutorial blocks with actual-backend assertions.
 This documentation update does not change the runtime, formal source,
 0.19.0 release artifacts or release tag.
+
+## Worked physics examples and project brief
+
+The particle/center-of-mass and free-fall examples have versioned runnable
+sources. The tutorial checker compares their code with those files, executes
+them outside the checkout working directory, and checks actual guarantees,
+replay, and the guarantee-pass / strict-budget-fail distinction. Code-design
+excerpts are compared with the actual Lean declarations.
+
+The [nine-page Chinese brief](../assets/PhysHorizon-zh.pdf) has editable Tectonic
+sources in the repository. Its builder runs the examples, generates numeric
+tables and snippets, cross-checks arithmetic, and checks nine pages, embedded
+fonts, text bounds and overflow. Generator checks reject both a fabricated
+numeric result and a manually changed table cell. A layout-only archived-data
+rebuild is explicitly distinguished from new formal verification.

@@ -1,0 +1,2 @@
+Pygments>=2.18,<3
+PyMuPDF>=1.24,<2

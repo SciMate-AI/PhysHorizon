@@ -1,0 +1,36 @@
+\pagehead{02 / 架构}{MEANING · DEPENDENCY · EVIDENCE}{把建模过程拆成可检查对象}
+
+当前实现围绕不可变的 \texttt{Artifact} 和 \texttt{Bundle}。
+前者保存一种明确语义的对象，后者将对象按依赖连接，并选择一个验证请求。
+内容引用固定输入版本，使结论能够追溯到准确的模型。
+
+\begin{center}
+\begin{tikzpicture}[node distance=7mm and 8mm]
+\node[card,text width=42mm] (s) {Scenario\\来源、实体与未知槽位};
+\node[card,text width=42mm,right=of s] (m) {Context + Horizon\\状态、定律与适用域};
+\node[card,text width=42mm,right=of m] (q) {Claim + Request\\观测与验证义务};
+\node[card,text width=42mm,below=of q] (p) {检查器\\预期命题与实际证明};
+\node[card,text width=42mm,left=of p] (e) {Evidence + Contract\\证书、误差与依赖};
+\node[card,text width=42mm,left=of e] (a) {Assessment\\保证与可选验收};
+\draw[flow](s)--(m);\draw[flow](m)--(q);\draw[flow](q)--(p);
+\draw[flow](p)--(e);\draw[flow](e)--(a);
+\end{tikzpicture}
+\end{center}
+{\fontsize{11}{16}\selectfont\color{muted}箭头表示请求处理与证据产生的流程；内容依赖另外由固定引用记录。\par}
+
+\begin{briefTable}
+\begin{tabular}{@{}p{.29\linewidth}p{.65\linewidth}@{}}
+\toprule
+组件 & 具体职责 \\
+\midrule
+Theory Package & 可复用定义、定律、完整定理类型及受支持的构建器。 \\
+Horizon Link & 对齐同一对象的观测、单位与适用域，提交关系及误差命题。 \\
+Registry / Adapter & 显式分发验证；外部求解器产生候选计算结果。 \\
+Lean Backend & 检查预期类型、内核证明及其传递公理依赖。 \\
+Assessment / replay & 保留独立检查结果，并对绑定请求实际重新执行。 \\
+\bottomrule
+\end{tabular}
+\end{briefTable}
+
+数学、数值和经验支持具有不同含义。已支持的插件按结构产生验证义务；
+检查器完成对应义务。求解器返回成功、资源检索命中或内容哈希一致，都不能单独承担证明。

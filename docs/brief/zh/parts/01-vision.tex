@@ -1,0 +1,34 @@
+\vspace*{5mm}
+{\sffamily\color{teal}\fontsize{12}{18}\selectfont 开源物理形式化框架\quad /\quad 项目理念与实践\par}
+\vspace{10mm}
+{\sffamily\bfseries\color{ink}\fontsize{45}{51}\selectfont PhysHorizon\par}
+\vspace{6mm}
+{\sffamily\bfseries\fontsize{26}{36}\selectfont 让物理建模成为\par 可检查的公共知识\par}
+\vspace{6mm}
+物理推理的可靠性，既来自推导，也来自模型的选择、近似的条件和计算的证据。
+项目希望把这条完整链条表达成可以阅读、复用与检查的代码。
+
+\begin{principle}{一个想法，落到一条可检查的联络}
+同一个下落场景，可以采用平方反比引力，也可以采用常重力。
+系统明确两种模型，再证明相同观测量的差异，而后由使用者决定误差是否满足需求。
+\end{principle}
+
+\vspace{3mm}
+\begin{center}
+\begin{tikzpicture}
+\node[card,text width=35mm] (scene) {同一场景\\来源与未知信息};
+\node[card,text width=35mm,right=9mm of scene] (models) {不同 Horizon\\模型、定律与适用域};
+\node[card,text width=35mm,right=9mm of models] (evidence) {可检查结论\\误差、证据与验收};
+\draw[flow] (scene)--(models);
+\draw[flow] (models)--(evidence);
+\end{tikzpicture}
+\end{center}
+
+\subhead{本册的阅读路线}
+先理解场景、模型和视域的分工，再沿自由落体与粒子质心两个实例看代码、定理和结果。
+最后讨论证据组合、社区协作，以及如何从一个小贡献开始。
+
+{\color{muted}\fontsize{11}{17}\selectfont
+面向具备基础力学与 Python 阅读能力的研究者和开发者；无需预先学习 Lean。
+本册对应公开版本 \PackageVersion，示例已经实际执行 Lean 检查与重放。
+完整源码与双语教程由 SciMate-AI 社区共同维护。\par}

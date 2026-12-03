@@ -52,6 +52,41 @@ results remain pending while independent checks retain their results. See the
 [installation guide](https://scimate-ai.github.io/PhysHorizon/getting-started/installation/) for source,
 wheel, platform, cache, and troubleshooting instructions.
 
+## A concrete example: when a center-of-mass model loses information
+
+Two particles with masses 1 and 3 kg sit at −1 and 1 m, with velocities 2 and
+−2 m/s. Choose the explicit acceleration field `a(x) = 1 + 2x + 3x²` in SI units.
+How much changes if we retain only the center of mass?
+
+```python
+from physhorizon import evaluate
+from physhorizon.coarse_graining import build_projection
+
+bundle = build_projection(
+    masses=["1", "3"], positions=["-1", "1"],
+    velocities=["2", "-2"], field=["1", "2", "3"],
+)
+assessment = evaluate(bundle)
+print(assessment["moment_projection"]["moments"])
+print(assessment["guarantee"])
+```
+
+| Prediction / check | Result with the actual Lean backend ready |
+| --- | --- |
+| Center position / velocity | `1/2` m / `-1` m/s |
+| Particle-mean acceleration / field at the center | `5` / `11/4` m/s² |
+| Exact correction `c × position_variance` | `9/4` m/s² |
+| Microscopic kinetic energy = bulk + internal | `8 = 2 + 6` J |
+| Checked link guarantee | `pass` |
+
+The numbers are model inputs; the correction and energy split are derived and
+checked in Lean. No tolerance is required. A caller's stricter budgets may fail
+while the link theorem still passes. The
+[full worked example](https://scimate-ai.github.io/PhysHorizon/tutorials/micro-macro/)
+explains every step and includes replay and this budget contrast. Also see
+[two gravity models](https://scimate-ai.github.io/PhysHorizon/tutorials/free-fall/)
+and [code design and meaning](https://scimate-ai.github.io/PhysHorizon/tutorials/reading-the-code/).
+
 ## Your first checked theorem
 
 No physical parameter values or tolerance are needed to check a universal
@@ -108,6 +143,14 @@ textbook or discipline to be formalized.
 The project separates discoverability from proof, source facts from model
 assumptions, and a candidate result from a certified conclusion. Textbook
 citations are optional; input provenance and exact proof-artifact binding are not.
+
+Coding assistants can follow the versioned
+[development Skill](https://github.com/SciMate-AI/PhysHorizon/tree/main/skills/physhorizon-development)
+and its [usage guide](https://scimate-ai.github.io/PhysHorizon/contributing/agent-development/).
+The [nine-page Chinese project brief](https://scimate-ai.github.io/PhysHorizon/assets/PhysHorizon-zh.pdf)
+explains the philosophy, architecture, worked examples, and why the project is open source;
+its [editable source and build instructions](https://github.com/SciMate-AI/PhysHorizon/tree/main/docs/brief/zh)
+are included in the repository.
 
 ## Develop and test
 

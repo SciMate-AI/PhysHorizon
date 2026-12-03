@@ -4,6 +4,7 @@ import argparse
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -19,11 +20,18 @@ def main():
     count=0
     marker=chr(96)*3
     tutorials=('getting-started/quickstart.md','tutorials/first-theorem.md',
-               'tutorials/model-and-horizon.md','tutorials/reuse.md')
+               'tutorials/model-and-horizon.md','tutorials/reuse.md',
+               'tutorials/free-fall.md','tutorials/micro-macro.md')
     for relative, localized in ((relative, relative.replace('.md', suffix))
                                 for suffix in ('.md', '.zh.md') for relative in tutorials):
         path=ROOT/'site_docs'/localized
         blocks=re.findall(marker+r'python\n(.*?)'+marker,path.read_text(),re.S)
+        source_name={'tutorials/free-fall.md':'free_fall.py',
+                     'tutorials/micro-macro.md':'micro_macro.py'}.get(relative)
+        if source_name:
+            source=(ROOT/'examples/tutorials'/source_name).read_text()
+            source='\n'.join(line for line in source.splitlines() if not re.match(r'# \[(?:start|end):',line))
+            assert len(blocks)==1 and blocks[0].strip()==source.strip(), localized+' differs from runnable source'
         for block in blocks:
             checks=''
             if args.require_lean:
@@ -36,7 +44,17 @@ def main():
                     checks += 'assert replay(bundle, assessment)["verdict"] == "pass"\n'
                 if relative.endswith('reuse.md'):
                     checks += 'assert application["complete"]\nassert application_replay["verdict"] == "pass"\nassert result["complete"] is False\nassert result["remaining_obligations"]\nassert "certificate" not in result\n'
+                if source_name:
+                    checks += 'assert assessment["guarantee"]["verdict"] == "pass"\nassert assessment["acceptance"] is None\nassert assessment["theorem_certificates"]\nassert replayed["verdict"] == "pass"\n'
+                if relative.endswith('micro-macro.md'):
+                    checks += 'assert strict_assessment["guarantee"]["verdict"] == "pass"\nassert strict_assessment["acceptance"]["verdict"] == "fail"\n'
+            if relative.endswith('micro-macro.md'):
+                checks += '\nassert assessment["moment_projection"]["moments"]["closure"] == "9/4"\nassert assessment["moment_projection"]["moments"]["internal_energy"] == "6"\n'
             with tempfile.TemporaryDirectory(prefix='physhorizon-tutorial-') as temp:
+                if relative.endswith('free-fall.md'):
+                    fixture=Path(temp)/'examples/free_fall/guarantees.bundle.json'
+                    fixture.parent.mkdir(parents=True)
+                    shutil.copyfile(ROOT/'examples/free_fall/guarantees.bundle.json',fixture)
                 script=Path(temp)/'tutorial.py';script.write_text(block+checks)
                 p=subprocess.run([sys.executable,str(script)],cwd=temp,env=env,capture_output=True,text=True)
                 if p.returncode:raise RuntimeError(localized+'\n'+p.stdout+'\n'+p.stderr)

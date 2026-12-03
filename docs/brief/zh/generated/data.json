@@ -1,0 +1,446 @@
+{
+  "schema_version": "documentation_examples/0.1",
+  "runtime_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+  "backend": {
+    "available": true,
+    "reason": "ready",
+    "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068"
+  },
+  "cases": {
+    "free_fall": {
+      "bundle_digest": "sha256:d4f17f63c233bb29447074b2800d38ce9785dd810c75b50667c0ffeed27293d3",
+      "assessment_digest": "sha256:18fa9794190f4ed5230e431d9b93b68558caf696b01788356d1524d367f3cfd1",
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "horizon_link",
+            "law_instantiation",
+            "model_consistency",
+            "numeric_enclosure"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "dimensions": {
+        "derivation": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "claims": {
+              "claim:acceleration_comparison": {
+                "execution_state": "completed",
+                "verdict": "pass",
+                "details": {
+                  "method": "lean4_kernel_with_type_and_axiom_audit",
+                  "audit": {
+                    "axioms": [
+                      "propext",
+                      "Classical.choice",
+                      "Quot.sound"
+                    ],
+                    "binding_digest": "sha256:530b9c12a36f7d3fb9dd2255d7811b10dba97e08327543aa5310412625d8b048",
+                    "expected_declaration": "Expected",
+                    "format": "physhorizon.lean.audit/0.1",
+                    "kernel_checked": true,
+                    "statement": "(∀ (z v : ℝ), eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ (z v : ℝ), eval (env H R g z v) decodedTarget = -g) ∧\n    (∀ (z v : ℝ), eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n      (∀ (z v : ℝ), eval (env H R g z v) decodedMu = g * R ^ 2) ∧ AccelerationBound H R g",
+                    "theorem": "checked"
+                  },
+                  "wrapper_source_digest": "sha256:5990f1806e8925f9436d8cba40b085823badfb102894136682f729fc7e941d94",
+                  "wrapper_source": "import PhysHorizon\nset_option autoImplicit false\nset_option maxRecDepth 2048\nopen PhysHorizon.FreeFall PhysHorizon.Bridge PhysHorizon.Syntax\nnoncomputable section\ndef H : ℝ := ((100 : ℝ) / (1 : ℝ))\ndef R : ℝ := ((6371000 : ℝ) / (1 : ℝ))\ndef g : ℝ := ((196133 : ℝ) / (20000 : ℝ))\ndef decodedSource : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"mu\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"z\")) 2)))\ndef decodedTarget : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.var \"g0\"))\ndef decodedDelta : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.sub (PhysHorizon.Syntax.Expr.rat (1) 1) (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"H\"))) 2)))\ndef decodedMu : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.var \"R\") 2))\ntheorem sourceShape : decodedSource = inverseRhs := rfl\ntheorem targetShape : decodedTarget = constantRhs := rfl\ntheorem deltaShape : decodedDelta = deltaRhs := rfl\ntheorem muShape : decodedMu = muRhs := rfl\ntheorem sourceSemantics (z v : ℝ) : eval (env H R g z v) decodedSource = -gravity R g z := by\n  rw [sourceShape]\n  exact inverse_rhs_semantics H R g z v\ntheorem targetSemantics (z v : ℝ) : eval (env H R g z v) decodedTarget = -g := by\n  rw [targetShape]\n  exact constant_rhs_semantics H R g z v\ntheorem deltaSemantics (z v : ℝ) : eval (env H R g z v) decodedDelta = deltaGravity H R g := by\n  rw [deltaShape]\n  exact delta_rhs_semantics H R g z v\ntheorem muSemantics (z v : ℝ) : eval (env H R g z v) decodedMu = g * R ^ 2 := by\n  rw [muShape]\n  exact mu_rhs_semantics H R g z v\ndef Expected : Prop :=\n  (∀ z v : ℝ, eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedTarget = -g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedMu = g * R ^ 2) ∧\n  AccelerationBound H R g\ntheorem checked : Expected := ⟨sourceSemantics, targetSemantics, deltaSemantics, muSemantics, acceleration_bound H R g (by norm_num [H]) (by norm_num [R]) (by norm_num [g])⟩\nphyshorizon_audit checked expected Expected binding \"sha256:530b9c12a36f7d3fb9dd2255d7811b10dba97e08327543aa5310412625d8b048\"\n",
+                  "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068",
+                  "toolchain": "leanprover/lean4:v4.36.0",
+                  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+                },
+                "evidence_refs": [
+                  "sha256:41971a83b4fc10e306ee96b766060a8300062e369b2c6cd0b2590722fd7a6f62"
+                ]
+              },
+              "claim:common_preimpact_domain": {
+                "execution_state": "completed",
+                "verdict": "pass",
+                "details": {
+                  "method": "lean4_kernel_with_type_and_axiom_audit",
+                  "audit": {
+                    "axioms": [
+                      "propext",
+                      "Classical.choice",
+                      "Quot.sound"
+                    ],
+                    "binding_digest": "sha256:28584fed7657447bbde1b3ade3ce66973baa5f3de656f9b450a1bf2adc9d802f",
+                    "expected_declaration": "Expected",
+                    "format": "physhorizon.lean.audit/0.1",
+                    "kernel_checked": true,
+                    "statement": "(∀ (z v : ℝ), eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ (z v : ℝ), eval (env H R g z v) decodedTarget = -g) ∧\n    (∀ (z v : ℝ), eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n      (∀ (z v : ℝ), eval (env H R g z v) decodedMu = g * R ^ 2) ∧ CommonPreimpactDomain H R g",
+                    "theorem": "checked"
+                  },
+                  "wrapper_source_digest": "sha256:ec8b2b6f38976b757eca6ecc909c932532660c29be0d006ef0aa025a4af4491d",
+                  "wrapper_source": "import PhysHorizon\nset_option autoImplicit false\nset_option maxRecDepth 2048\nopen PhysHorizon.FreeFall PhysHorizon.Bridge PhysHorizon.Syntax\nnoncomputable section\ndef H : ℝ := ((100 : ℝ) / (1 : ℝ))\ndef R : ℝ := ((6371000 : ℝ) / (1 : ℝ))\ndef g : ℝ := ((196133 : ℝ) / (20000 : ℝ))\ndef decodedSource : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"mu\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"z\")) 2)))\ndef decodedTarget : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.var \"g0\"))\ndef decodedDelta : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.sub (PhysHorizon.Syntax.Expr.rat (1) 1) (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"H\"))) 2)))\ndef decodedMu : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.var \"R\") 2))\ntheorem sourceShape : decodedSource = inverseRhs := rfl\ntheorem targetShape : decodedTarget = constantRhs := rfl\ntheorem deltaShape : decodedDelta = deltaRhs := rfl\ntheorem muShape : decodedMu = muRhs := rfl\ntheorem sourceSemantics (z v : ℝ) : eval (env H R g z v) decodedSource = -gravity R g z := by\n  rw [sourceShape]\n  exact inverse_rhs_semantics H R g z v\ntheorem targetSemantics (z v : ℝ) : eval (env H R g z v) decodedTarget = -g := by\n  rw [targetShape]\n  exact constant_rhs_semantics H R g z v\ntheorem deltaSemantics (z v : ℝ) : eval (env H R g z v) decodedDelta = deltaGravity H R g := by\n  rw [deltaShape]\n  exact delta_rhs_semantics H R g z v\ntheorem muSemantics (z v : ℝ) : eval (env H R g z v) decodedMu = g * R ^ 2 := by\n  rw [muShape]\n  exact mu_rhs_semantics H R g z v\ndef Expected : Prop :=\n  (∀ z v : ℝ, eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedTarget = -g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedMu = g * R ^ 2) ∧\n  CommonPreimpactDomain H R g\ntheorem checked : Expected := ⟨sourceSemantics, targetSemantics, deltaSemantics, muSemantics, common_preimpact_domain H R g (by norm_num [H]) (by norm_num [R]) (by norm_num [g])⟩\nphyshorizon_audit checked expected Expected binding \"sha256:28584fed7657447bbde1b3ade3ce66973baa5f3de656f9b450a1bf2adc9d802f\"\n",
+                  "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068",
+                  "toolchain": "leanprover/lean4:v4.36.0",
+                  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+                },
+                "evidence_refs": [
+                  "sha256:edcd78c3f52f4cbe3137be9b8097a88ed7fb7bfdea07beee5b792b8c127199f3"
+                ]
+              },
+              "claim:first_crossing_comparison": {
+                "execution_state": "completed",
+                "verdict": "pass",
+                "details": {
+                  "method": "lean4_kernel_with_type_and_axiom_audit",
+                  "audit": {
+                    "axioms": [
+                      "propext",
+                      "Classical.choice",
+                      "Quot.sound"
+                    ],
+                    "binding_digest": "sha256:2e2913f3c1289856c527a5f7cc5c69d639814439e6408d5cccdf043a9e94d820",
+                    "expected_declaration": "Expected",
+                    "format": "physhorizon.lean.audit/0.1",
+                    "kernel_checked": true,
+                    "statement": "(∀ (z v : ℝ), eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ (z v : ℝ), eval (env H R g z v) decodedTarget = -g) ∧\n    (∀ (z v : ℝ), eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n      (∀ (z v : ℝ), eval (env H R g z v) decodedMu = g * R ^ 2) ∧ CertifiedFirstCrossingBound H R g",
+                    "theorem": "checked"
+                  },
+                  "wrapper_source_digest": "sha256:68866867718255ed802601aeef09af08ef331eb1c339b2a992cdc6e8c92c2cc7",
+                  "wrapper_source": "import PhysHorizon\nset_option autoImplicit false\nset_option maxRecDepth 2048\nopen PhysHorizon.FreeFall PhysHorizon.Bridge PhysHorizon.Syntax\nnoncomputable section\ndef H : ℝ := ((100 : ℝ) / (1 : ℝ))\ndef R : ℝ := ((6371000 : ℝ) / (1 : ℝ))\ndef g : ℝ := ((196133 : ℝ) / (20000 : ℝ))\ndef decodedSource : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"mu\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"z\")) 2)))\ndef decodedTarget : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.var \"g0\"))\ndef decodedDelta : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.sub (PhysHorizon.Syntax.Expr.rat (1) 1) (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"H\"))) 2)))\ndef decodedMu : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.var \"R\") 2))\ntheorem sourceShape : decodedSource = inverseRhs := rfl\ntheorem targetShape : decodedTarget = constantRhs := rfl\ntheorem deltaShape : decodedDelta = deltaRhs := rfl\ntheorem muShape : decodedMu = muRhs := rfl\ntheorem sourceSemantics (z v : ℝ) : eval (env H R g z v) decodedSource = -gravity R g z := by\n  rw [sourceShape]\n  exact inverse_rhs_semantics H R g z v\ntheorem targetSemantics (z v : ℝ) : eval (env H R g z v) decodedTarget = -g := by\n  rw [targetShape]\n  exact constant_rhs_semantics H R g z v\ntheorem deltaSemantics (z v : ℝ) : eval (env H R g z v) decodedDelta = deltaGravity H R g := by\n  rw [deltaShape]\n  exact delta_rhs_semantics H R g z v\ntheorem muSemantics (z v : ℝ) : eval (env H R g z v) decodedMu = g * R ^ 2 := by\n  rw [muShape]\n  exact mu_rhs_semantics H R g z v\ndef Expected : Prop :=\n  (∀ z v : ℝ, eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedTarget = -g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedMu = g * R ^ 2) ∧\n  CertifiedFirstCrossingBound H R g\ntheorem checked : Expected := ⟨sourceSemantics, targetSemantics, deltaSemantics, muSemantics, certified_first_crossing_bound H R g (common_preimpact_domain H R g (by norm_num [H]) (by norm_num [R]) (by norm_num [g])) (event_comparison H R g (by norm_num [H]) (by norm_num [R]) (by norm_num [g]) (position_comparison H R g (acceleration_bound H R g (by norm_num [H]) (by norm_num [R]) (by norm_num [g]))))⟩\nphyshorizon_audit checked expected Expected binding \"sha256:2e2913f3c1289856c527a5f7cc5c69d639814439e6408d5cccdf043a9e94d820\"\n",
+                  "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068",
+                  "toolchain": "leanprover/lean4:v4.36.0",
+                  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+                },
+                "evidence_refs": [
+                  "sha256:bd71e0203cceac57ee6bf88936a89c7c774201b6f0503a4f7c91fcf4163f9310"
+                ]
+              },
+              "claim:position_comparison": {
+                "execution_state": "completed",
+                "verdict": "pass",
+                "details": {
+                  "method": "lean4_kernel_with_type_and_axiom_audit",
+                  "audit": {
+                    "axioms": [
+                      "propext",
+                      "Classical.choice",
+                      "Quot.sound"
+                    ],
+                    "binding_digest": "sha256:206aa4035264aa9d557a121a1aa5228568389b73d3d1aeac89b453d6b995c5d7",
+                    "expected_declaration": "Expected",
+                    "format": "physhorizon.lean.audit/0.1",
+                    "kernel_checked": true,
+                    "statement": "(∀ (z v : ℝ), eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ (z v : ℝ), eval (env H R g z v) decodedTarget = -g) ∧\n    (∀ (z v : ℝ), eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n      (∀ (z v : ℝ), eval (env H R g z v) decodedMu = g * R ^ 2) ∧ CertifiedPositionBound H R g",
+                    "theorem": "checked"
+                  },
+                  "wrapper_source_digest": "sha256:91f7e1d4111209108efdfe528d6b3ca82bad89e9d6beaf24d2aa461a6df33c28",
+                  "wrapper_source": "import PhysHorizon\nset_option autoImplicit false\nset_option maxRecDepth 2048\nopen PhysHorizon.FreeFall PhysHorizon.Bridge PhysHorizon.Syntax\nnoncomputable section\ndef H : ℝ := ((100 : ℝ) / (1 : ℝ))\ndef R : ℝ := ((6371000 : ℝ) / (1 : ℝ))\ndef g : ℝ := ((196133 : ℝ) / (20000 : ℝ))\ndef decodedSource : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"mu\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"z\")) 2)))\ndef decodedTarget : Expr := (PhysHorizon.Syntax.Expr.neg (PhysHorizon.Syntax.Expr.var \"g0\"))\ndef decodedDelta : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.sub (PhysHorizon.Syntax.Expr.rat (1) 1) (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.div (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.add (PhysHorizon.Syntax.Expr.var \"R\") (PhysHorizon.Syntax.Expr.var \"H\"))) 2)))\ndef decodedMu : Expr := (PhysHorizon.Syntax.Expr.mul (PhysHorizon.Syntax.Expr.var \"g0\") (PhysHorizon.Syntax.Expr.pow (PhysHorizon.Syntax.Expr.var \"R\") 2))\ntheorem sourceShape : decodedSource = inverseRhs := rfl\ntheorem targetShape : decodedTarget = constantRhs := rfl\ntheorem deltaShape : decodedDelta = deltaRhs := rfl\ntheorem muShape : decodedMu = muRhs := rfl\ntheorem sourceSemantics (z v : ℝ) : eval (env H R g z v) decodedSource = -gravity R g z := by\n  rw [sourceShape]\n  exact inverse_rhs_semantics H R g z v\ntheorem targetSemantics (z v : ℝ) : eval (env H R g z v) decodedTarget = -g := by\n  rw [targetShape]\n  exact constant_rhs_semantics H R g z v\ntheorem deltaSemantics (z v : ℝ) : eval (env H R g z v) decodedDelta = deltaGravity H R g := by\n  rw [deltaShape]\n  exact delta_rhs_semantics H R g z v\ntheorem muSemantics (z v : ℝ) : eval (env H R g z v) decodedMu = g * R ^ 2 := by\n  rw [muShape]\n  exact mu_rhs_semantics H R g z v\ndef Expected : Prop :=\n  (∀ z v : ℝ, eval (env H R g z v) decodedSource = -gravity R g z) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedTarget = -g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedDelta = deltaGravity H R g) ∧\n  (∀ z v : ℝ, eval (env H R g z v) decodedMu = g * R ^ 2) ∧\n  CertifiedPositionBound H R g\ntheorem checked : Expected := ⟨sourceSemantics, targetSemantics, deltaSemantics, muSemantics, certified_position_bound H R g (common_preimpact_domain H R g (by norm_num [H]) (by norm_num [R]) (by norm_num [g])) (position_comparison H R g (acceleration_bound H R g (by norm_num [H]) (by norm_num [R]) (by norm_num [g])))⟩\nphyshorizon_audit checked expected Expected binding \"sha256:206aa4035264aa9d557a121a1aa5228568389b73d3d1aeac89b453d6b995c5d7\"\n",
+                  "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068",
+                  "toolchain": "leanprover/lean4:v4.36.0",
+                  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+                },
+                "evidence_refs": [
+                  "sha256:c9e4ce14a064612336a3c9a3800b47b4d1cc3b0c97d2b374b42cf8883fb091a7"
+                ]
+              }
+            }
+          },
+          "evidence_refs": []
+        },
+        "horizon_link": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "link_ref": "link:inverse_to_constant",
+            "scope_ref": "context:vacuum_radial",
+            "reason": "dependency_theorems_checked"
+          },
+          "evidence_refs": []
+        },
+        "law_instantiation": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "versioned_law_template_instantiation",
+            "package_digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d"
+          },
+          "evidence_refs": []
+        },
+        "model_consistency": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "scalar_types_and_pinned_scope",
+            "scope_ref": "context:vacuum_radial"
+          },
+          "evidence_refs": []
+        },
+        "numeric_enclosure": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "exact_rationals_and_integer_square_enclosure",
+            "sqrt_certificate": {
+              "radicand": "4000000/196133",
+              "lower": "4516007557517875196519922491420762087854965543869678958599089/1000000000000000000000000000000000000000000000000000000000000",
+              "upper": "451600755751787519651992249142076208785496554386967895859909/100000000000000000000000000000000000000000000000000000000000"
+            },
+            "precision": 60
+          },
+          "evidence_refs": []
+        }
+      },
+      "enclosures": {
+        "delta_g_m_per_s2": {
+          "lower": "0.000307845522374956078256901170275436122643660884334122901388",
+          "upper": "0.000307845522374956078256901170275436122643660884334122901389",
+          "unit": "m/s^2",
+          "exact_rational_endpoints": [
+            "24991462993/81181830420000",
+            "24991462993/81181830420000"
+          ]
+        },
+        "constant_gravity_impact_time_s": {
+          "lower": "4.516007557517875196519922491420762087854965543869678958599089",
+          "upper": "4.516007557517875196519922491420762087854965543869678958599090",
+          "unit": "s",
+          "exact_rational_endpoints": [
+            "4516007557517875196519922491420762087854965543869678958599089/1000000000000000000000000000000000000000000000000000000000000",
+            "451600755751787519651992249142076208785496554386967895859909/100000000000000000000000000000000000000000000000000000000000"
+          ]
+        },
+        "position_bound_expression_at_T0_m": {
+          "lower": "0.003139150702584022864657157849779854717397489298936159660934",
+          "upper": "0.003139150702584022864657157849779854717397489298936159660935",
+          "unit": "m",
+          "exact_rational_endpoints": [
+            "12742100/4059091521",
+            "12742100/4059091521"
+          ]
+        },
+        "velocity_bound_expression_at_T0_m_per_s": {
+          "lower": "0.001390232705593339797348957647850610458192780252674046564182",
+          "upper": "0.001390232705593339797348957647850610458192780252674046564183",
+          "unit": "m/s",
+          "exact_rational_endpoints": [
+            "112861635749816296909820245331570335710484786140909199708619911867013377/81181830420000000000000000000000000000000000000000000000000000000000000000",
+            "11286163574981629690982024533157033571048478614090919970861993685847637/8118183042000000000000000000000000000000000000000000000000000000000000000"
+          ]
+        },
+        "impact_delay_bound_expression_s": {
+          "lower": "0.000070883810351873727774602456308597741137262055311092119896",
+          "upper": "0.000070883810351873727774602456308597741137262055311092119897",
+          "unit": "s",
+          "exact_rational_endpoints": [
+            "4516007557517875196519922491420762087854965543869678958599089/63710000000000000000000000000000000000000000000000000000000000000",
+            "1630327638093095738815856495097748046157027272155118757617/23000000000000000000000000000000000000000000000000000000000000"
+          ]
+        }
+      },
+      "replay": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "method": "deterministic_reexecution",
+          "assessment_digest": "sha256:18fa9794190f4ed5230e431d9b93b68558caf696b01788356d1524d367f3cfd1"
+        },
+        "evidence_refs": []
+      },
+      "certificate_count": 4,
+      "parameters": {
+        "H": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "m",
+          "value": "100"
+        },
+        "R": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "m",
+          "value": "6371000"
+        },
+        "g0": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "m/s^2",
+          "value": "9.80665"
+        }
+      }
+    },
+    "micro_macro": {
+      "bundle_digest": "sha256:fb1778449948077023ca52a9a2914fdfa6185c94be10d7ca5ec18ed1f6360c04",
+      "assessment_digest": "sha256:e5a8d3c3a10643f37cf5efcbc100ae4333cbe68913895b073c418990eb70f7a1",
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "horizon_link",
+            "law_instantiation",
+            "model_consistency",
+            "numeric_enclosure"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "dimensions": {
+        "derivation": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "horizon_link": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "law_instantiation": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "model_consistency": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "same_entity_state_field_and_units"
+          },
+          "evidence_refs": []
+        },
+        "numeric_enclosure": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "exact_rational_moments"
+          },
+          "evidence_refs": []
+        }
+      },
+      "enclosures": {
+        "acceleration_error": {
+          "lower": "2.250000000000000000000000000000000000000000000000000000000000",
+          "upper": "2.250000000000000000000000000000000000000000000000000000000000",
+          "unit": "m/s^2",
+          "exact_rational_endpoints": [
+            "9/4",
+            "9/4"
+          ]
+        },
+        "kinetic_energy_error": {
+          "lower": "6.000000000000000000000000000000000000000000000000000000000000",
+          "upper": "6.000000000000000000000000000000000000000000000000000000000000",
+          "unit": "J",
+          "exact_rational_endpoints": [
+            "6",
+            "6"
+          ]
+        }
+      },
+      "replay": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "method": "deterministic_reexecution",
+          "assessment_digest": "sha256:e5a8d3c3a10643f37cf5efcbc100ae4333cbe68913895b073c418990eb70f7a1"
+        },
+        "evidence_refs": []
+      },
+      "certificate_count": 1,
+      "moments": {
+        "total_mass": "4",
+        "center_position": "1/2",
+        "center_velocity": "-1",
+        "position_variance": "3/4",
+        "velocity_variance": "3",
+        "micro_acceleration": "5",
+        "macro_acceleration": "11/4",
+        "closure": "9/4",
+        "micro_energy": "8",
+        "bulk_energy": "2",
+        "internal_energy": "6"
+      },
+      "strict_guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "horizon_link",
+            "law_instantiation",
+            "model_consistency",
+            "numeric_enclosure"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "strict_acceptance": {
+        "execution_state": "completed",
+        "verdict": "fail",
+        "details": {
+          "required_dimensions": [
+            "error_budget"
+          ],
+          "accepted": false
+        },
+        "evidence_refs": []
+      },
+      "inputs": {
+        "masses": [
+          "1",
+          "3"
+        ],
+        "positions": [
+          "-1",
+          "1"
+        ],
+        "velocities": [
+          "2",
+          "-2"
+        ],
+        "field": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "caller_limits": {
+        "acceleration": "2",
+        "kinetic_energy": "5"
+      }
+    }
+  },
+  "scope": "Re-executed examples; this teaching summary is not a replacement for checking the bound certificates",
+  "inventory": {
+    "resource_count": 625,
+    "theorem_count": 406,
+    "declaration_module_count": 45,
+    "package_version": "0.19.0"
+  }
+}

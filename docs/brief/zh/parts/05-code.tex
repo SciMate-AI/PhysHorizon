@@ -1,0 +1,25 @@
+\pagehead{04 / 从代码读懂物理}{INPUT → CLAIM → CHECK}{短代码背后，谁负责什么？}
+
+从仓库根目录运行以下完整样例。输入 bundle 已经将场景、两个模型、适用域、
+观测与命题分别记录；本请求只报告保证。
+
+\inputminted{python}{generated/free-fall-full.py}
+
+\subhead{按五个动作理解代码}
+\begin{enumerate}
+\item \textbf{读取。} \texttt{Bundle.load} 检查格式、精确内容与依赖引用。
+原始场景的未知参数，仍与模型中明确指定的参数分开。
+\item \textbf{提出义务。} \texttt{evaluate} 根据位置和落地时间观测，
+要求场比较、共同域、轨迹和事件比较。
+\item \textbf{检查命题。} Lean 检查准确的命题和证明；数值部分计算保守包围。
+执行成功与命题通过分别记录。
+\item \textbf{读出结果。} \texttt{enclosures} 给出区间，\texttt{guarantee}
+是证据判定。没有要求容差时，\texttt{acceptance} 为 \texttt{None}。
+\item \textbf{实际重放。} \texttt{replay} 对准确输入和检查器重新运行。
+输入或运行时改变后，旧记录会成为过期证据。
+\end{enumerate}
+
+\begin{principle}[amber]{模型输入与解的候选，放在不同位置}
+冲量关系属于模型定律，碰后状态与轨迹是待证明候选。
+题目可要求所有合法解的目标观测唯一，而不把答案填入初态。
+\end{principle}

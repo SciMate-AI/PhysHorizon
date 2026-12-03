@@ -1,0 +1,23 @@
+\pagehead{05 / 实例二}{MICRO → MACRO}{质心相同，预测一定相同吗？}
+
+在一维惯性系中指定两个粒子，外部加速度为 $a(x)=\FieldA+\FieldB x+\FieldC x^2$。
+输入采用 SI 单位。微观保留全部粒子，宏观只保留质心；以下是构建片段：
+
+\inputminted{python}{generated/projection.py}
+
+\input{generated/micro-table.tex}
+
+质量加权平均记作 $\langle f\rangle_m=\sum_i m_i f_i/M$。
+对任意二次场 $a+bx+cx^2$，通用定理给出：
+\[
+\underbrace{\langle a+bx+cx^2\rangle_m}_{\text{逐粒子平均}}
+-\underbrace{(a+bX+cX^2)}_{\text{质心处场值}}
+=c\,\mathrm{Var}_m(x).
+\]
+本例修正为 $\Closure\,\mathrm{m/s^2}$。同一命题还检查动能分解：
+\[
+T_{\rm micro}=\frac{MV^2}{2}+\frac{M\mathrm{Var}_m(v)}{2}
+=\BulkEnergy+\InternalEnergy=\MicroEnergy\ \mathrm J.
+\]
+这是一项指定微观状态的精确联络。讨论整段运动时，还要使用逐粒子动力学与
+全时段条件下的轨迹定理；状态恒等式和演化保证各有自己的命题。

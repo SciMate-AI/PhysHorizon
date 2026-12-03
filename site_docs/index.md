@@ -14,6 +14,20 @@ with what error.
     [version 0.19.0](https://pypi.org/project/physhorizon/0.19.0/).
     Source is available at [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
 
+## See a concrete physical result
+
+In a quadratic acceleration field, two particles have mean acceleration
+`5 m/s²`, while the same field at their center gives `11/4 m/s²`. The checked
+link identifies the exact correction `9/4 m/s²` as the field's quadratic
+coefficient times the position variance. It also verifies `8 = 2 + 6 J` for
+microscopic, bulk, and internal kinetic energy.
+
+Run [the complete particle example](tutorials/micro-macro.md), including
+proof/replay and an explicit budget that fails while the theorem passes.
+Then compare [two gravity models](tutorials/free-fall.md) and read
+[code design and meaning](tutorials/reading-the-code.md) to understand the
+objects behind the calls.
+
 ## Start here
 
 1. Follow [Installation](getting-started/installation.md).
@@ -21,6 +35,11 @@ with what error.
 3. Check [your first theorem](tutorials/first-theorem.md).
 4. Keep [scenarios and models separate](tutorials/model-and-horizon.md).
 5. Contribute a [definition, theorem, link, or tutorial](contributing/contribution-map.md).
+
+The [nine-page Chinese brief](assets/PhysHorizon-zh.pdf) introduces the project's
+motivation, examples, and open-source model. A reusable
+[development Skill](contributing/agent-development.md) helps external coding
+assistants follow the same contribution and evidence workflow.
 
 ## A shared library, built in small pieces
 

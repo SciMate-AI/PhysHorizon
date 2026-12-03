@@ -22,6 +22,13 @@ physhorizon setup-lean
 [社区包示例](examples/community_package/README.md)展示完整的外部扩展，
 包括实际验证和重放，无需编辑内置目录。
 
+编程助手的工作流见受版本管理的
+[开发 Skill](skills/physhorizon-development/SKILL.md) 和
+[使用指南](site_docs/contributing/agent-development.zh.md)。扩展接口前，建议先运行
+[粒子系统示例](site_docs/tutorials/micro-macro.zh.md)，再读
+[代码设计与含义](site_docs/tutorials/reading-the-code.zh.md)。
+Skill 是贡献工具，不会给库加入 Agent。
+
 ## 提交一个小而完整的贡献
 
 1. 明确物理对象、模型范围、定律和目标观测量。

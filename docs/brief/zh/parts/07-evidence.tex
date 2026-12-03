@@ -1,0 +1,35 @@
+\pagehead{06 / 证据与近似}{GUARANTEE / ACCEPTANCE}{把“约等于”变成可组合契约}
+
+对同一域、单位和观测，若 $|A-B|\le\varepsilon_1$、
+$|B-C|\le\varepsilon_2$，三角不等式给出
+$|A-C|\le\varepsilon_1+\varepsilon_2$。
+若下游映射放大误差，还需要稳定性因子，例如
+$|F(A)-F(B)|\le L|A-B|$。
+
+\begin{center}
+\begin{tikzpicture}
+\node[card,text width=31mm] (a) {模型 A};
+\node[card,text width=31mm,right=20mm of a] (b) {模型 B};
+\node[card,text width=31mm,right=20mm of b] (c) {模型 C};
+\draw[flow](a)--node[above,font=\small]{$\varepsilon_1$}(b);
+\draw[flow](b)--node[above,font=\small]{$\varepsilon_2$}(c);
+\end{tikzpicture}
+\end{center}
+
+每个契约记录源与目标、适用域、观测、界和证据依赖。
+组合前必须检查这些信息能否对接；概率传播还需要明确的概率空间和依赖条件。
+系统保留不同证据维度，不将它们混成一个来源不明的“可信度百分比”。
+
+\subhead{同一结果，可以证明通过而预算失败}
+把上一页的同一物理状态分别用于两个请求，实际得到：
+\input{generated/policy-table.tex}
+
+修正 $\Closure\,\mathrm{m/s^2}$ 与内部动能 $\InternalEnergy\,\mathrm J$
+都已被准确计算并检查。第二行只说明使用者提出的预算不满足；联络定理仍然成立。
+没有提供预算时，系统只报告界，不替用户选择容差。
+
+\begin{principle}[amber]{理论分歧可以成为一个明确的检查问题}
+同一实验、观测和条件下，两模型预测带若彼此分离，可以证明它们无法同时覆盖同一结果。
+系统已有相应条件定理。发现值得检验的新模型仍需要物理思想与实验；
+外部 Agent 可以提出候选，确定性检查器负责验收具体命题。
+\end{principle}

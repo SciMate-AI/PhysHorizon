@@ -1,0 +1,38 @@
+audience: prospective_physics_and_software_contributors
+basis: project_discussion_and_requested_public_explanation
+survey_status: not_administered_no_answers_inferred
+assumptions:
+  - Can read elementary Newtonian equations and short Python examples.
+  - Does not need prior Lean, category theory, or proof-assistant knowledge.
+goal: Explain why explicit models and checked Horizon links enable reusable physics.
+dependency_checks:
+  - id: scene_model
+    prompt: Can you separate a sourced initial datum from a chosen model assumption?
+    treatment: Separate Scenario and model objects on pages 2 and 3.
+  - id: conditional_theorem
+    prompt: Can you say what proving B under A establishes?
+    treatment: Explicit conditional statement and domain on pages 2 and 4.
+  - id: coarse_graining
+    prompt: Can two distinct particle states have the same center of mass?
+    treatment: Fully worked particle example on page 6.
+  - id: error_contract
+    prompt: Can you compose two observation error bounds?
+    treatment: Triangle inequality and stability factors on page 7.
+  - id: evidence_budget
+    prompt: Can a proved error estimate exceed a caller's allowed error?
+    treatment: Same-state guarantee-pass and budget-fail comparison on page 7.
+  - id: exact_numbers
+    prompt: Can you distinguish an exact rational endpoint from a displayed decimal?
+    treatment: Numeric enclosure and explicit units on pages 4 and 5.
+  - id: proof_vs_run
+    prompt: Does solver exit status prove the requested proposition?
+    treatment: Expected statement, kernel checks and replay on pages 3 and 5.
+  - id: community_extension
+    prompt: Can one theorem package contribute without covering all physics?
+    treatment: Reviewable contribution unit and external Skill on pages 8 and 9.
+layout:
+  pages: 9
+  body_pt: 13
+  baseline_pt: 21
+  table_min_pt: 11
+  format: A4_single_column

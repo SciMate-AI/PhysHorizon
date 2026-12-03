@@ -24,6 +24,8 @@ markdown_extensions:
   - tables
   - pymdownx.details
   - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
 plugins:
   - i18n:
       docs_structure: suffix
@@ -46,11 +48,15 @@ plugins:
             Your first theorem: 第一个定理
             Scenarios, models, and Horizons: 场景、模型与视域
             Reuse and missing premises: 复用与缺失前提
+            Particles and the center of mass: 粒子系统与质心
+            Two gravity models: 两种重力模型
+            Code design and meaning: 代码设计与含义
             Contribute: 参与贡献
             Contribution map: 贡献方向
             Add a theory or theorem: 添加理论或定理
             Add a Horizon link: 添加视域联络
             Development and review: 开发与评审
+            Develop with a coding assistant: 借助编程助手开发
             Reference: 参考
             Architecture: 架构
             Python and CLI: Python 与命令行
@@ -68,11 +74,15 @@ nav:
       - Your first theorem: tutorials/first-theorem.md
       - Scenarios, models, and Horizons: tutorials/model-and-horizon.md
       - Reuse and missing premises: tutorials/reuse.md
+      - Particles and the center of mass: tutorials/micro-macro.md
+      - Two gravity models: tutorials/free-fall.md
+      - Code design and meaning: tutorials/reading-the-code.md
   - Contribute:
       - Contribution map: contributing/contribution-map.md
       - Add a theory or theorem: contributing/theory-package.md
       - Add a Horizon link: contributing/horizon-links.md
       - Development and review: contributing/development.md
+      - Develop with a coding assistant: contributing/agent-development.md
   - Reference:
       - Architecture: reference/architecture.md
       - Python and CLI: reference/interfaces.md
@@ -81,3 +91,6 @@ nav:
       - Release validation: reference/validation.md
 extra_css:
   - assets/extra.css
+extra_javascript:
+  - assets/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js

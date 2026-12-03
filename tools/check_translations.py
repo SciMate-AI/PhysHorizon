@@ -70,6 +70,10 @@ def check():
             if language == "zh":
                 assert "开始使用" in "".join(page.text) and "贡献方向" in "".join(page.text), output
             assert any(link.get("href") == REPOSITORY for link in page.links), output
+            if relative.as_posix() in ("tutorials/micro-macro.md", "tutorials/free-fall.md"):
+                html=output.read_text()
+                assert 'class="arithmatex"' in html, (output, "Missing math markup")
+                assert "mathjax@3.2.2/es5/tex-mml-chtml.js" in html, (output, "Missing formula renderer")
             for locale, target in routes.items():
                 assert any(link.get("hreflang") == locale and
                            urlsplit(urljoin(page_address, link["href"])).path == target
@@ -92,6 +96,12 @@ def check():
         assert translated in (ROOT / original).read_text(), original
         assert original in (ROOT / translated).read_text(), translated
         assert code_blocks(ROOT / original) == code_blocks(ROOT / translated), original
+    actual_motion=re.search(r"^structure Motion .*?^  ∀ t i, m\*q.acceleration t i = force t i\n",
+                            (ROOT/"lean/PhysHorizon/Newton.lean").read_text(), re.M|re.S)
+    assert actual_motion is not None
+    for suffix in (".md", ".zh.md"):
+        law_blocks=[body for language,body in code_blocks(DOCS/("tutorials/reading-the-code"+suffix)) if language=="lean"]
+        assert law_blocks==[actual_motion.group(0)], "Law excerpt differs from actual source"
     search = json.loads((SITE / "search/search_index.json").read_text())
     assert {"en", "zh"}.issubset(search["config"]["lang"]), search["config"]
     assert any(doc["title"].replace("\u200b", "") == "复用与缺失前提" for doc in search["docs"])

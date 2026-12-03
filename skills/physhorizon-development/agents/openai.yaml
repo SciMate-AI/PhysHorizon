@@ -1,0 +1,4 @@
+interface:
+  display_name: "PhysHorizon Development"
+  short_description: "Build physics contributions with checked evidence"
+  default_prompt: "Use $physhorizon-development to implement a focused PhysHorizon contribution and validate its physical meaning and evidence."

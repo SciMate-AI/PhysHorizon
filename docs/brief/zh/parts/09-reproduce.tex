@@ -1,0 +1,32 @@
+\pagehead{08 / 从这里开始}{REPRODUCE · CONTRIBUTE · EXTEND}{让想法落到可运行的贡献}
+
+\subhead{安装，并显式准备形式化后端}
+\begin{minted}{bash}
+python -m pip install physhorizon
+physhorizon setup-lean
+physhorizon doctor
+\end{minted}
+当前包为 \PackageVersion，要求 Python \PythonMinimum{} 或更新版本。
+
+\subhead{本册怎样复现}
+\texttt{examples/tutorials/} 保存完整案例。从仓库根目录执行以下命令，
+会重跑案例及重放、生成表格，并排版和检查九页 PDF：
+\begin{minted}{bash}
+python3 docs/brief/zh/build.py --require-lean
+\end{minted}
+依赖与字体说明见 \texttt{docs/brief/zh/README.md}。
+示例数值由程序生成，显示小数与精确包围端点分开保存。
+
+\subhead{当前能力与后续方向}
+公开库包含 \TheoremCount{} 个全称模板、\ResourceCount{} 个可发现资源、
+\ModuleCount{} 个 Lean 声明模块，覆盖已列明的力学、模型联络与部分计算认证。
+这些数量是接口清单。后续沿依赖完善力学，再扩展电动力学；一般流形、
+更多求解器与微宏联络仍需具体语义和验证。
+
+\begin{principle}{继续阅读与参与}
+\href{https://github.com/SciMate-AI/PhysHorizon}{GitHub：SciMate-AI/PhysHorizon}\par
+\href{https://scimate-ai.github.io/PhysHorizon/zh/}{中文教程：安装、具体算例、代码设计与含义}\par
+\href{https://scimate-ai.github.io/PhysHorizon/}{English documentation}\par
+\href{https://pypi.org/project/physhorizon/}{PyPI：physhorizon}\par
+从一个小定理、一条联络或一个反例开始，把可检查的知识留给下一位使用者。
+\end{principle}

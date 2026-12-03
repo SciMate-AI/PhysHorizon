@@ -47,6 +47,40 @@ physhorizon doctor
 后端未就绪时，依赖证明的结果保持待验证，已完成的独立检查保留自己的结果。
 源码、wheel、平台、缓存及排障说明见[安装指南](https://scimate-ai.github.io/PhysHorizon/zh/getting-started/installation/)。
 
+## 具体示例：质心模型会丢失什么信息
+
+两个粒子的质量分别为 1 和 3 kg，位置为 −1 和 1 m，速度为 2 和 −2 m/s。
+显式选定采用 SI 单位的加速度场 `a(x) = 1 + 2x + 3x²`。
+如果只保留质心，预测究竟会改变多少？
+
+```python
+from physhorizon import evaluate
+from physhorizon.coarse_graining import build_projection
+
+bundle = build_projection(
+    masses=["1", "3"], positions=["-1", "1"],
+    velocities=["2", "-2"], field=["1", "2", "3"],
+)
+assessment = evaluate(bundle)
+print(assessment["moment_projection"]["moments"])
+print(assessment["guarantee"])
+```
+
+| 预测／检查 | 实际 Lean 后端就绪时的结果 |
+| --- | --- |
+| 质心位置／速度 | `1/2` m／`-1` m/s |
+| 粒子平均加速度／质心处场值 | `5`／`11/4` m/s² |
+| 精确修正 `c × position_variance` | `9/4` m/s² |
+| 微观动能 = 整体平动 + 内部运动 | `8 = 2 + 6` J |
+| 联络证明保证 | `pass` |
+
+数值属于显式模型输入，修正项与能量分解则由定理推导，并由 Lean 检查，无需预设容差。
+即使调用者给出的严格预算不通过，联络定理仍然可以通过。
+[完整示例](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/micro-macro/)
+逐步解释代码，并展示重放和严格预算对照。另见
+[两种重力模型](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/free-fall/)
+与[代码设计与含义](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/reading-the-code/)。
+
 ## 第一个经过检查的定理
 
 检查全称命题不需要指定物理参数值或容差。下面通过三角不等式验证两个绝对误差界的组合。
@@ -95,6 +129,13 @@ physhorizon describe mechanics.newton_particle/inertial_motion
 
 项目区分可发现性与证明、来源事实与建模假设、候选结果与认证结论。
 教材引用可选；输入来源和精确证明工件绑定必须保留。
+
+编程助手可以遵循受版本管理的
+[开发 Skill](https://github.com/SciMate-AI/PhysHorizon/tree/main/skills/physhorizon-development)
+及其[使用指南](https://scimate-ai.github.io/PhysHorizon/zh/contributing/agent-development/)。
+[九页中文项目说明](https://scimate-ai.github.io/PhysHorizon/assets/PhysHorizon-zh.pdf)
+阐述理念、架构、具体实例和开源原因，仓库同时提供
+[可编辑源码与构建说明](https://github.com/SciMate-AI/PhysHorizon/tree/main/docs/brief/zh)。
 
 ## 开发与测试
 

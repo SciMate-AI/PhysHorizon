@@ -12,6 +12,17 @@ PhysHorizon 将物理场景、模型选择、定律、推导和近似契约表�
     [0.19.0 版本](https://pypi.org/project/physhorizon/0.19.0/)。
     源码位于 [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon)。
 
+## 先看一个具体物理结果
+
+在二次加速度场中，两个粒子的平均加速度为 `5 m/s²`，而在质心处直接计算场值得到
+`11/4 m/s²`。经过检查的联络把精确修正 `9/4 m/s²` 表达为“二次项系数 × 位置方差”，
+并验证微观动能、整体平动动能与内部动能的分解 `8 = 2 + 6 J`。
+
+运行[完整粒子系统示例](tutorials/micro-macro.md)，实际检查证明与重放，
+并观察“联络定理通过、显式预算失败”的对照。接着比较
+[两种重力模型](tutorials/free-fall.md)，再读
+[代码设计与含义](tutorials/reading-the-code.md)，理解这些调用背后的对象。
+
 ## 从这里开始
 
 1. 按照[安装指南](getting-started/installation.md)准备环境。
@@ -19,6 +30,10 @@ PhysHorizon 将物理场景、模型选择、定律、推导和近似契约表�
 3. 检查[第一个定理](tutorials/first-theorem.md)。
 4. 理解[场景与模型的区分](tutorials/model-and-horizon.md)。
 5. 贡献一个[定义、定理、联络或教程](contributing/contribution-map.md)。
+
+[九页中文项目说明](assets/PhysHorizon-zh.pdf)介绍动机、实例与开源协作方式。
+可复用的[开发 Skill](contributing/agent-development.md)
+帮助外部编程助手遵循同样的贡献和证据流程。
 
 ## 以小组件共建共享理论库
 

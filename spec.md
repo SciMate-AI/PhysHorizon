@@ -1149,7 +1149,7 @@ Simplified Chinese tutorials. CONTRIBUTING.md has a paired Chinese version;
 community documentation and discussion may use either language.
 
 The MkDocs site keeps existing English routes and adds /zh/ for Simplified
-Chinese. Each of the 15 English pages has a complete name.zh.md counterpart.
+Chinese. Each of the 19 English pages has a complete name.zh.md counterpart.
 mkdocs-static-i18n generates page-specific language links, translated navigation,
 localized UI language and alternate-language metadata. Shared release assets
 remain language independent. Chinese search uses jieba segmentation; i18n and
@@ -1158,8 +1158,47 @@ jieba are optional documentation-build dependencies only.
 tools/check_translations.py requires complete page pairing, equal fenced code,
 the canonical repository label, reciprocal page language links, local output
 links, bilingual search content and paired repository READMEs/contribution
-guides. tools/check_tutorials.py executes all eight English/Chinese tutorial
+guides. tools/check_tutorials.py executes all twelve English/Chinese tutorial
 blocks and retains actual-backend assertions with --require-lean. CI, Pages
 and release validation run the bilingual structure check after strict build.
 No Python runtime, Lean, JSON or plugin interface changes are introduced.
 The published 0.19.0 files and release tag are unchanged.
+
+### 11.8 Contributor Skill, worked examples, and Chinese project brief
+
+`skills/physhorizon-development/SKILL.md` is a portable development Skill for
+external coding assistants. Its workflow reference and optional Codex UI metadata
+ship in the same folder. The public usage guide explains direct instruction-file
+use and copying into a local skill directory. It grants no publication permission
+and adds no agent runtime, law selector, or planning loop to the library.
+
+The English/Chinese tutorials now include `tutorials/micro-macro`,
+`tutorials/free-fall`, and `tutorials/reading-the-code`, plus the contributor Skill
+guide. Their executable Python blocks match the source examples in
+`examples/tutorials/` after snippet markers are removed. The free-fall tutorial
+uses the versioned guarantee-only bundle from the checkout; the particle example
+works with the installed package. Tests materialize the former's input file in
+a temporary working directory and check actual guarantee/replay and strict-budget
+behavior with `--require-lean`. The code design page quotes the actual
+`Motion`/`SecondLaw` declarations, checked against the formal source.
+
+Math formulas use `pymdownx.arithmatex` and a pinned MathJax 3.2.2 renderer.
+The nine-page Chinese brief is `site_docs/assets/PhysHorizon-zh.pdf`; editable
+Tectonic sources and build instructions are in `docs/brief/zh/`.
+
+```sh
+python3 tools/run_showcases.py --require-lean
+python3 docs/brief/zh/build.py --require-lean
+python3 docs/brief/zh/build.py --reuse-results
+```
+
+The first command executes both examples and actual replay, cross-checks exact
+particle arithmetic, and writes local teaching results and bound assessments.
+The fresh PDF build repeats that work, generates tables and marker-based code
+snippets, independently checks free-fall expressions using exact fractions and
+high-precision square roots, then checks page count, font embedding, text bounds,
+and TeX overflow. The generator rejects fabricated results and edited table cells.
+The last command only typesets archived teaching data; it is explicitly not a new
+formal verification. The public teaching summary and PDF do not replace exact
+certificate checking. These are development/documentation interfaces; Python,
+Lean, exchange dialects, and the published PyPI artifacts are unchanged.

@@ -24,6 +24,13 @@ Read the [contribution map](site_docs/contributing/contribution-map.md) and
 [community package](examples/community_package/README.md) is a complete external
 extension, including real verification and replay, with no built-in catalogue edits.
 
+For coding-assistant workflows, use the versioned
+[development Skill](skills/physhorizon-development/SKILL.md) and its
+[usage guide](site_docs/contributing/agent-development.md). Read the
+[worked particle example](site_docs/tutorials/micro-macro.md) and
+[code design guide](site_docs/tutorials/reading-the-code.md) before extending
+the interfaces. The Skill is a contributor tool, not an agent inside the library.
+
 ## Make a small, complete contribution
 
 1. State the objects, model scope, laws, and requested observations.
