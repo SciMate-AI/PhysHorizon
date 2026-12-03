@@ -1,0 +1,377 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:acceleration_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "acceleration_formula.universal.v1",
+        "theorem_id": "acceleration_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3d118496eeee88bcebc5d6cfdb41ca0a00db4b93b57609303a730e2becbc7840",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_pullback",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_pullback.universal.v1",
+        "theorem_id": "energy_pullback"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a975ded0045f6706f9acf5968ff8cf4d9ab3b585cc131ea9f9ae8711714e7552",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_lagrange_pullback",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_lagrange_pullback.universal.v1",
+        "theorem_id": "euler_lagrange_pullback"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:118304bf5ecf20a83bc1a5be0ac5febd0c074884007cebd8ec9f3d0abb5be38a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_lagrange_reflect",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_lagrange_reflect.universal.v1",
+        "theorem_id": "euler_lagrange_reflect"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9e737856df9f866a5f23785e92485ae34b88da4203604f3fcd85ce62b560a186",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:momentum_pullback",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "momentum_pullback.universal.v1",
+        "theorem_id": "momentum_pullback"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:48ff3010cf3979f35d7f8b39f19b7993ba342d282e21f723bfe53c47447b149a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nonlinear_kinematics",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonlinear_kinematics.universal.v1",
+        "theorem_id": "nonlinear_kinematics"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d83b6d19cbfdd68e027272cd4562d939999ef9875163c8cb428135d4e802d45a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:state_motion",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "state_motion.universal.v1",
+        "theorem_id": "state_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c110e24033bf1ffb91fc22b4f1e6ba17707af90065fde96f71658d1770b324cd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_formula.universal.v1",
+        "theorem_id": "velocity_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7d38ecc1848b72e5b65b6861ff71ac9f5f30646fa495c5e353173369d22b694b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.time_coordinates",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "clock_lift",
+            "time_dependent_map",
+            "mixed_hessian",
+            "cotangent_pullback"
+          ],
+          "laws": [
+            "euler_lagrange_on"
+          ],
+          "observables": [],
+          "package_id": "mechanics.time_coordinates",
+          "theorems": [
+            "acceleration_formula",
+            "energy_pullback",
+            "euler_lagrange_pullback",
+            "euler_lagrange_reflect",
+            "momentum_pullback",
+            "nonlinear_kinematics",
+            "state_motion",
+            "velocity_formula"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:6e086cbf6b175f301e22fcf2a8abd4425e26e7f7dca5b135bb9f3288a184d34e",
+        "templates": {
+          "acceleration_formula": "acceleration_formula.universal.v1",
+          "energy_pullback": "energy_pullback.universal.v1",
+          "euler_lagrange_pullback": "euler_lagrange_pullback.universal.v1",
+          "euler_lagrange_reflect": "euler_lagrange_reflect.universal.v1",
+          "momentum_pullback": "momentum_pullback.universal.v1",
+          "nonlinear_kinematics": "nonlinear_kinematics.universal.v1",
+          "state_motion": "state_motion.universal.v1",
+          "velocity_formula": "velocity_formula.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:3d118496eeee88bcebc5d6cfdb41ca0a00db4b93b57609303a730e2becbc7840",
+          "id": "claim:acceleration_formula"
+        },
+        {
+          "digest": "sha256:a975ded0045f6706f9acf5968ff8cf4d9ab3b585cc131ea9f9ae8711714e7552",
+          "id": "claim:energy_pullback"
+        },
+        {
+          "digest": "sha256:118304bf5ecf20a83bc1a5be0ac5febd0c074884007cebd8ec9f3d0abb5be38a",
+          "id": "claim:euler_lagrange_pullback"
+        },
+        {
+          "digest": "sha256:9e737856df9f866a5f23785e92485ae34b88da4203604f3fcd85ce62b560a186",
+          "id": "claim:euler_lagrange_reflect"
+        },
+        {
+          "digest": "sha256:48ff3010cf3979f35d7f8b39f19b7993ba342d282e21f723bfe53c47447b149a",
+          "id": "claim:momentum_pullback"
+        },
+        {
+          "digest": "sha256:d83b6d19cbfdd68e027272cd4562d939999ef9875163c8cb428135d4e802d45a",
+          "id": "claim:nonlinear_kinematics"
+        },
+        {
+          "digest": "sha256:c110e24033bf1ffb91fc22b4f1e6ba17707af90065fde96f71658d1770b324cd",
+          "id": "claim:state_motion"
+        },
+        {
+          "digest": "sha256:7d38ecc1848b72e5b65b6861ff71ac9f5f30646fa495c5e353173369d22b694b",
+          "id": "claim:velocity_formula"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:983fd0a65a96140a68959d11fe709e5a05f8dbdd103ffe338db84a6d257c6941",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:acceleration_formula",
+          "claim:energy_pullback",
+          "claim:euler_lagrange_pullback",
+          "claim:euler_lagrange_reflect",
+          "claim:momentum_pullback",
+          "claim:nonlinear_kinematics",
+          "claim:state_motion",
+          "claim:velocity_formula"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0d9a4c14a97a49323095757a66444a87a84b816315ecacac272402596c3a1a13",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:0d9a4c14a97a49323095757a66444a87a84b816315ecacac272402596c3a1a13"
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f89e07f14ccf2b571c09fca5a9c3d0a754d26a83eacb754bc4cfbefab05a34e8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:403866d0043ad4b96a20307829d1737078f4f46a407268728f9fc410bf832448",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:aa3db2e8b47056b9cd7425dc286b7a31f14d5a008678fa9eca1ca57eb49e99c9",
+          "id": "space"
+        },
+        {
+          "digest": "sha256:a15741a663b5bec0ea5d9ed6ed968f5059526e996436d1e3aa3bdc37efe6d982",
+          "id": "view:0"
+        },
+        {
+          "digest": "sha256:88752333eca0c9d89db8d1aaf624640781784393d47c397c2c29f84ef7e17a69",
+          "id": "view:1"
+        },
+        {
+          "digest": "sha256:959306a919286cc843f7bb6ed8e330084c54a2e7b77d78b7095c73b6a180a476",
+          "id": "view:2"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.finite_probability",
+        "context_ref": "context",
+        "edges": [
+          {
+            "contribution_id": "0",
+            "failure_limit": "1/10",
+            "upper_bound": "1/100"
+          },
+          {
+            "contribution_id": "1",
+            "failure_limit": "1/10",
+            "upper_bound": "1/100"
+          }
+        ],
+        "package_ref": "package",
+        "postprocess": {
+          "input_unit": "m",
+          "offset": "7",
+          "output_unit": "m/s",
+          "slope": "-3/2"
+        },
+        "premise_refs": [],
+        "source_view_ref": "view:0",
+        "space_ref": "space",
+        "statement_id": "finite_probability_path_guarantee.v1",
+        "target_view_ref": "view:2",
+        "theorem_id": "finite_error_path",
+        "view_refs": [
+          "view:0",
+          "view:1",
+          "view:2"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:db2be2b289338b510f72b17f7c6aff026116f5e970731daf6ade7a4c108abf64",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:df192037a33d2fff59ab89b300d27e6ba5cda7f287bca870702ee30c1dbbfb1b",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:a44051aa9d1a2e391acc2d7ee83b5d1cfc029ef4f60bdbee45d11c528f5db4b6",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "declared_finite_distribution",
+          "shared_outcome_coupling"
+        ],
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:db2be2b289338b510f72b17f7c6aff026116f5e970731daf6ade7a4c108abf64",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:403866d0043ad4b96a20307829d1737078f4f46a407268728f9fc410bf832448",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:aa3db2e8b47056b9cd7425dc286b7a31f14d5a008678fa9eca1ca57eb49e99c9",
+          "id": "space"
+        },
+        {
+          "digest": "sha256:a15741a663b5bec0ea5d9ed6ed968f5059526e996436d1e3aa3bdc37efe6d982",
+          "id": "view:0"
+        },
+        {
+          "digest": "sha256:88752333eca0c9d89db8d1aaf624640781784393d47c397c2c29f84ef7e17a69",
+          "id": "view:1"
+        },
+        {
+          "digest": "sha256:959306a919286cc843f7bb6ed8e330084c54a2e7b77d78b7095c73b6a180a476",
+          "id": "view:2"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "edges": [
+          {
+            "contribution_id": "0",
+            "failure_limit": "1/10",
+            "upper_bound": "1/100"
+          },
+          {
+            "contribution_id": "1",
+            "failure_limit": "1/10",
+            "upper_bound": "1/100"
+          }
+        ],
+        "package_ref": "package",
+        "plugin_id": "probability.finite_error_path",
+        "postprocess": {
+          "input_unit": "m",
+          "offset": "7",
+          "output_unit": "m/s",
+          "slope": "-3/2"
+        },
+        "source_view_ref": "view:0",
+        "space_ref": "space",
+        "target_view_ref": "view:2",
+        "view_refs": [
+          "view:0",
+          "view:1",
+          "view:2"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:37158108a73f9354344b56bcfee858a89072cc6526790dbb7565b582ba3a70c9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "combination": "failure_event_union_bound",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "independence": "not_required",
+        "package_id": "core.finite_probability",
+        "semantics": "one_explicit_finite_probability_space",
+        "statement_id": "finite_probability_path_guarantee.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:403866d0043ad4b96a20307829d1737078f4f46a407268728f9fc410bf832448",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:f89e07f14ccf2b571c09fca5a9c3d0a754d26a83eacb754bc4cfbefab05a34e8",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:37158108a73f9354344b56bcfee858a89072cc6526790dbb7565b582ba3a70c9",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:a15741a663b5bec0ea5d9ed6ed968f5059526e996436d1e3aa3bdc37efe6d982",
+          "id": "view:0"
+        },
+        {
+          "digest": "sha256:959306a919286cc843f7bb6ed8e330084c54a2e7b77d78b7095c73b6a180a476",
+          "id": "view:2"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [
+          "failure_probability"
+        ],
+        "plugin_id": "probability.finite_error_path",
+        "source_view_ref": "view:0",
+        "target_view_ref": "view:2"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c77cc20e39ba3606d364baed480eb3228b3094d0a66cc6603b5af33fb04a4bf1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:a44051aa9d1a2e391acc2d7ee83b5d1cfc029ef4f60bdbee45d11c528f5db4b6",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "description": "A coupled finite stochastic model comparison",
+        "parameter_slots": {
+          "empirical_calibration": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:df192037a33d2fff59ab89b300d27e6ba5cda7f287bca870702ee30c1dbbfb1b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "Exact finite distribution supplied as a model; both errors share the same tail outcome"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a44051aa9d1a2e391acc2d7ee83b5d1cfc029ef4f60bdbee45d11c528f5db4b6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "space",
+      "input_refs": [
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        }
+      ],
+      "kind": "probability_space",
+      "payload": {
+        "context_ref": "context",
+        "probabilities": {
+          "ordinary": "9/10",
+          "tail": "1/10"
+        },
+        "semantics": "exact_model_probabilities"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:aa3db2e8b47056b9cd7425dc286b7a31f14d5a008678fa9eca1ca57eb49e99c9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "view:0",
+      "input_refs": [
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:aa3db2e8b47056b9cd7425dc286b7a31f14d5a008678fa9eca1ca57eb49e99c9",
+          "id": "space"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "space_ref": "space",
+        "unit": "m",
+        "values": {
+          "ordinary": "0",
+          "tail": "0"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a15741a663b5bec0ea5d9ed6ed968f5059526e996436d1e3aa3bdc37efe6d982",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "view:1",
+      "input_refs": [
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:aa3db2e8b47056b9cd7425dc286b7a31f14d5a008678fa9eca1ca57eb49e99c9",
+          "id": "space"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "space_ref": "space",
+        "unit": "m",
+        "values": {
+          "ordinary": "1/100",
+          "tail": "1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:88752333eca0c9d89db8d1aaf624640781784393d47c397c2c29f84ef7e17a69",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_probability/0.1",
+      "id": "view:2",
+      "input_refs": [
+        {
+          "digest": "sha256:9475d98823fcd36c33a9c2c60010b50ed61d58e3bb66c2a069442b40613d6ff4",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:aa3db2e8b47056b9cd7425dc286b7a31f14d5a008678fa9eca1ca57eb49e99c9",
+          "id": "space"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "space_ref": "space",
+        "unit": "m",
+        "values": {
+          "ordinary": "1/50",
+          "tail": "2"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:959306a919286cc843f7bb6ed8e330084c54a2e7b77d78b7095c73b6a180a476",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:c77cc20e39ba3606d364baed480eb3228b3094d0a66cc6603b5af33fb04a4bf1"
+  }
+}

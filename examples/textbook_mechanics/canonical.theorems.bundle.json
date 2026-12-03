@@ -1,0 +1,1073 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_composition",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_composition.universal.v1",
+        "theorem_id": "canonical_composition"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d3f22b5a5b48050e4d79423ada198da57460793b4363c493177de2a0732476f2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_derivative_bijective",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_derivative_bijective.universal.v1",
+        "theorem_id": "canonical_derivative_bijective"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:291cfc8f48f13573abcd20ffb1b528fe8c58ccae9ffc92ca8dad20b9eaf51f00",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_hamilton_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_hamilton_iff.universal.v1",
+        "theorem_id": "canonical_hamilton_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bd49fc7ab6a3e1ee2852ce273f8f4d9a7d1fa38e5d12e6249a098483b47e94db",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_hamilton_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_hamilton_transport.universal.v1",
+        "theorem_id": "canonical_hamilton_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:159b6539d311a92c0647a1e35a35d6e9210e5f39ebba11fb02fe126101990093",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_hamiltonian_vector",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_hamiltonian_vector.universal.v1",
+        "theorem_id": "canonical_hamiltonian_vector"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5bd7aa0f26daa40707d0c6c8e5c44ca6044ac43cc4728c0d3a8c6ae970b44bf9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_poisson_covariance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_poisson_covariance.universal.v1",
+        "theorem_id": "canonical_poisson_covariance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9dfd1382b8e8be2c3ff2b0bd4e66623594c25a49d28668be2453c01a9005ac4e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_position_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_position_momentum.universal.v1",
+        "theorem_id": "canonical_position_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3b0f89b47bac73ea157898a191cffa9fc2723e4431b7b0deb34e0b657c6d24b8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_same_brackets",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_same_brackets.universal.v1",
+        "theorem_id": "canonical_same_brackets"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:74b21ec6be5589c70dc4733e766009af0d38fb9821f3d9ae5490a0b246fbd5e2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:first_integral",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "first_integral.universal.v1",
+        "theorem_id": "first_integral"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8f632252e5e5dd262dde637046f865455943f0ab28bc024fafed24cce5db74c4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:generating_kick_canonical",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "generating_kick_canonical.universal.v1",
+        "theorem_id": "generating_kick_canonical"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e43b3a066abc8d2ac713ac069609f3f609fcf979884d306a4408923063f14c86",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:generating_kick_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "generating_kick_inverse.universal.v1",
+        "theorem_id": "generating_kick_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:92f9137b4d88f0b6c31b36fb54ec6e3892de4cbf3cb3d47651d66c818312edd4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hamiltonian_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hamiltonian_conservation.universal.v1",
+        "theorem_id": "hamiltonian_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a048bd3057a7eed12d4ea14f5ccb89ae23617b17154ef39974d99921d03a4ffe",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hamiltonian_divergence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hamiltonian_divergence.universal.v1",
+        "theorem_id": "hamiltonian_divergence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:09ca8fc0683d13e352884a9bf9377ed7a04ee5e2a2d46f14e39fdb886ad42fba",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hamiltonian_symplectic",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hamiltonian_symplectic.universal.v1",
+        "theorem_id": "hamiltonian_symplectic"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f8b68f929a0b4ff75842337d8e96cd4f045026aff4383b42cc82667fd7c5557f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inverse_generating_kick_canonical",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inverse_generating_kick_canonical.universal.v1",
+        "theorem_id": "inverse_generating_kick_canonical"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c4121845d854d247b06e457db10ab66b8a109fa380755db28becb9bfce8f89b3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kick_hamilton_equivalence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kick_hamilton_equivalence.universal.v1",
+        "theorem_id": "kick_hamilton_equivalence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ecb7f1b012073a301b2f70858f7dac0e05b3d501d1a6fd3a2acfeea087844f5a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kick_hamiltonian_differential",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kick_hamiltonian_differential.universal.v1",
+        "theorem_id": "kick_hamiltonian_differential"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:523d82bf11ca453c721150ce3b52040671be49617f773e6904efcc02f79aa043",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kick_hamiltonian_value",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kick_hamiltonian_value.universal.v1",
+        "theorem_id": "kick_hamiltonian_value"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5bcf6273c24a85f73ee10103218290bbd2169e932ae42e13e43d81167359a363",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kick_poisson_covariance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kick_poisson_covariance.universal.v1",
+        "theorem_id": "kick_poisson_covariance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:15a12dd48825b44de541e2633233c3c5ccd341880570d8730257a8324bf0691e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:omega_antisymmetric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "omega_antisymmetric.universal.v1",
+        "theorem_id": "omega_antisymmetric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6292654dbba118bdf36cf1c7d1d00d1bff69048c6596e0d5b6aa23d77ffdd847",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:omega_nondegenerate",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "omega_nondegenerate.universal.v1",
+        "theorem_id": "omega_nondegenerate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c8002fc2264c7711b8675512a278d04b3de946dfd6858e12023791759314a7b6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:poisson_antisymmetric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poisson_antisymmetric.universal.v1",
+        "theorem_id": "poisson_antisymmetric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e64e6078026d0a91db010168baebe34e9a83e8d9f304d2e9759cfd51d3136f35",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:poisson_evolution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poisson_evolution.universal.v1",
+        "theorem_id": "poisson_evolution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c37f05f688e52c8f0942137c4222a93cc85bb2feaeaa027a64fc9f4866b7192b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:poisson_jacobi",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poisson_jacobi.universal.v1",
+        "theorem_id": "poisson_jacobi"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bc7ddb397429996df0c75a1e62657b3fd0ca65dcd4b6050e468fa87682465f5e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:poisson_leibniz",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poisson_leibniz.universal.v1",
+        "theorem_id": "poisson_leibniz"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:491734b43e1eabfc19144078ed7592002ccddaea451461a09ccaa2e6f4c63854",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_inverse.universal.v1",
+        "theorem_id": "shear_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d217e175bbe09d28b70aa34dacb865b9fcd7360b36b85bad49173787f90156c3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:symmetric_shear",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "symmetric_shear.universal.v1",
+        "theorem_id": "symmetric_shear"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2254085e16add13d1d0f7f2a5898e755b172459dab825c1214bd2c6a4d8d54e2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:symplectic_composition",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "symplectic_composition.universal.v1",
+        "theorem_id": "symplectic_composition"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:52c9787d45f1eb218033ba01e583a3838971f5a1a47356336e05c911fd683a72",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:symplectic_injective",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "symplectic_injective.universal.v1",
+        "theorem_id": "symplectic_injective"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2186464531b854563fe56014597c8bc2bc477ae7ce1149c118e1a8cdd3215b9f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.canonical",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "canonical_observable",
+            "poisson_bracket",
+            "symplectic_form",
+            "linear_symplectic_map",
+            "nonlinear_canonical_map",
+            "transformed_hamiltonian"
+          ],
+          "laws": [
+            "hamilton_on",
+            "canonical_covariance"
+          ],
+          "observables": [],
+          "package_id": "mechanics.canonical",
+          "theorems": [
+            "canonical_composition",
+            "canonical_derivative_bijective",
+            "canonical_hamilton_iff",
+            "canonical_hamilton_transport",
+            "canonical_hamiltonian_vector",
+            "canonical_poisson_covariance",
+            "canonical_position_momentum",
+            "canonical_same_brackets",
+            "first_integral",
+            "generating_kick_canonical",
+            "generating_kick_inverse",
+            "hamiltonian_conservation",
+            "hamiltonian_divergence",
+            "hamiltonian_symplectic",
+            "inverse_generating_kick_canonical",
+            "kick_hamilton_equivalence",
+            "kick_hamiltonian_differential",
+            "kick_hamiltonian_value",
+            "kick_poisson_covariance",
+            "omega_antisymmetric",
+            "omega_nondegenerate",
+            "poisson_antisymmetric",
+            "poisson_evolution",
+            "poisson_jacobi",
+            "poisson_leibniz",
+            "shear_inverse",
+            "symmetric_shear",
+            "symplectic_composition",
+            "symplectic_injective"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:4f9f2fdbbda2ab7ba40a7845c7fa1a0c35c14a5a6ae0be4457b8cd1493247f85",
+        "templates": {
+          "canonical_composition": "canonical_composition.universal.v1",
+          "canonical_derivative_bijective": "canonical_derivative_bijective.universal.v1",
+          "canonical_hamilton_iff": "canonical_hamilton_iff.universal.v1",
+          "canonical_hamilton_transport": "canonical_hamilton_transport.universal.v1",
+          "canonical_hamiltonian_vector": "canonical_hamiltonian_vector.universal.v1",
+          "canonical_poisson_covariance": "canonical_poisson_covariance.universal.v1",
+          "canonical_position_momentum": "canonical_position_momentum.universal.v1",
+          "canonical_same_brackets": "canonical_same_brackets.universal.v1",
+          "first_integral": "first_integral.universal.v1",
+          "generating_kick_canonical": "generating_kick_canonical.universal.v1",
+          "generating_kick_inverse": "generating_kick_inverse.universal.v1",
+          "hamiltonian_conservation": "hamiltonian_conservation.universal.v1",
+          "hamiltonian_divergence": "hamiltonian_divergence.universal.v1",
+          "hamiltonian_symplectic": "hamiltonian_symplectic.universal.v1",
+          "inverse_generating_kick_canonical": "inverse_generating_kick_canonical.universal.v1",
+          "kick_hamilton_equivalence": "kick_hamilton_equivalence.universal.v1",
+          "kick_hamiltonian_differential": "kick_hamiltonian_differential.universal.v1",
+          "kick_hamiltonian_value": "kick_hamiltonian_value.universal.v1",
+          "kick_poisson_covariance": "kick_poisson_covariance.universal.v1",
+          "omega_antisymmetric": "omega_antisymmetric.universal.v1",
+          "omega_nondegenerate": "omega_nondegenerate.universal.v1",
+          "poisson_antisymmetric": "poisson_antisymmetric.universal.v1",
+          "poisson_evolution": "poisson_evolution.universal.v1",
+          "poisson_jacobi": "poisson_jacobi.universal.v1",
+          "poisson_leibniz": "poisson_leibniz.universal.v1",
+          "shear_inverse": "shear_inverse.universal.v1",
+          "symmetric_shear": "symmetric_shear.universal.v1",
+          "symplectic_composition": "symplectic_composition.universal.v1",
+          "symplectic_injective": "symplectic_injective.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:d3f22b5a5b48050e4d79423ada198da57460793b4363c493177de2a0732476f2",
+          "id": "claim:canonical_composition"
+        },
+        {
+          "digest": "sha256:291cfc8f48f13573abcd20ffb1b528fe8c58ccae9ffc92ca8dad20b9eaf51f00",
+          "id": "claim:canonical_derivative_bijective"
+        },
+        {
+          "digest": "sha256:bd49fc7ab6a3e1ee2852ce273f8f4d9a7d1fa38e5d12e6249a098483b47e94db",
+          "id": "claim:canonical_hamilton_iff"
+        },
+        {
+          "digest": "sha256:159b6539d311a92c0647a1e35a35d6e9210e5f39ebba11fb02fe126101990093",
+          "id": "claim:canonical_hamilton_transport"
+        },
+        {
+          "digest": "sha256:5bd7aa0f26daa40707d0c6c8e5c44ca6044ac43cc4728c0d3a8c6ae970b44bf9",
+          "id": "claim:canonical_hamiltonian_vector"
+        },
+        {
+          "digest": "sha256:9dfd1382b8e8be2c3ff2b0bd4e66623594c25a49d28668be2453c01a9005ac4e",
+          "id": "claim:canonical_poisson_covariance"
+        },
+        {
+          "digest": "sha256:3b0f89b47bac73ea157898a191cffa9fc2723e4431b7b0deb34e0b657c6d24b8",
+          "id": "claim:canonical_position_momentum"
+        },
+        {
+          "digest": "sha256:74b21ec6be5589c70dc4733e766009af0d38fb9821f3d9ae5490a0b246fbd5e2",
+          "id": "claim:canonical_same_brackets"
+        },
+        {
+          "digest": "sha256:8f632252e5e5dd262dde637046f865455943f0ab28bc024fafed24cce5db74c4",
+          "id": "claim:first_integral"
+        },
+        {
+          "digest": "sha256:e43b3a066abc8d2ac713ac069609f3f609fcf979884d306a4408923063f14c86",
+          "id": "claim:generating_kick_canonical"
+        },
+        {
+          "digest": "sha256:92f9137b4d88f0b6c31b36fb54ec6e3892de4cbf3cb3d47651d66c818312edd4",
+          "id": "claim:generating_kick_inverse"
+        },
+        {
+          "digest": "sha256:a048bd3057a7eed12d4ea14f5ccb89ae23617b17154ef39974d99921d03a4ffe",
+          "id": "claim:hamiltonian_conservation"
+        },
+        {
+          "digest": "sha256:09ca8fc0683d13e352884a9bf9377ed7a04ee5e2a2d46f14e39fdb886ad42fba",
+          "id": "claim:hamiltonian_divergence"
+        },
+        {
+          "digest": "sha256:f8b68f929a0b4ff75842337d8e96cd4f045026aff4383b42cc82667fd7c5557f",
+          "id": "claim:hamiltonian_symplectic"
+        },
+        {
+          "digest": "sha256:c4121845d854d247b06e457db10ab66b8a109fa380755db28becb9bfce8f89b3",
+          "id": "claim:inverse_generating_kick_canonical"
+        },
+        {
+          "digest": "sha256:ecb7f1b012073a301b2f70858f7dac0e05b3d501d1a6fd3a2acfeea087844f5a",
+          "id": "claim:kick_hamilton_equivalence"
+        },
+        {
+          "digest": "sha256:523d82bf11ca453c721150ce3b52040671be49617f773e6904efcc02f79aa043",
+          "id": "claim:kick_hamiltonian_differential"
+        },
+        {
+          "digest": "sha256:5bcf6273c24a85f73ee10103218290bbd2169e932ae42e13e43d81167359a363",
+          "id": "claim:kick_hamiltonian_value"
+        },
+        {
+          "digest": "sha256:15a12dd48825b44de541e2633233c3c5ccd341880570d8730257a8324bf0691e",
+          "id": "claim:kick_poisson_covariance"
+        },
+        {
+          "digest": "sha256:6292654dbba118bdf36cf1c7d1d00d1bff69048c6596e0d5b6aa23d77ffdd847",
+          "id": "claim:omega_antisymmetric"
+        },
+        {
+          "digest": "sha256:c8002fc2264c7711b8675512a278d04b3de946dfd6858e12023791759314a7b6",
+          "id": "claim:omega_nondegenerate"
+        },
+        {
+          "digest": "sha256:e64e6078026d0a91db010168baebe34e9a83e8d9f304d2e9759cfd51d3136f35",
+          "id": "claim:poisson_antisymmetric"
+        },
+        {
+          "digest": "sha256:c37f05f688e52c8f0942137c4222a93cc85bb2feaeaa027a64fc9f4866b7192b",
+          "id": "claim:poisson_evolution"
+        },
+        {
+          "digest": "sha256:bc7ddb397429996df0c75a1e62657b3fd0ca65dcd4b6050e468fa87682465f5e",
+          "id": "claim:poisson_jacobi"
+        },
+        {
+          "digest": "sha256:491734b43e1eabfc19144078ed7592002ccddaea451461a09ccaa2e6f4c63854",
+          "id": "claim:poisson_leibniz"
+        },
+        {
+          "digest": "sha256:d217e175bbe09d28b70aa34dacb865b9fcd7360b36b85bad49173787f90156c3",
+          "id": "claim:shear_inverse"
+        },
+        {
+          "digest": "sha256:2254085e16add13d1d0f7f2a5898e755b172459dab825c1214bd2c6a4d8d54e2",
+          "id": "claim:symmetric_shear"
+        },
+        {
+          "digest": "sha256:52c9787d45f1eb218033ba01e583a3838971f5a1a47356336e05c911fd683a72",
+          "id": "claim:symplectic_composition"
+        },
+        {
+          "digest": "sha256:2186464531b854563fe56014597c8bc2bc477ae7ce1149c118e1a8cdd3215b9f",
+          "id": "claim:symplectic_injective"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c9cddb467aa5a953e1e1b72aae07796b6abd39710576b61395d84ea00c11b935",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:canonical_composition",
+          "claim:canonical_derivative_bijective",
+          "claim:canonical_hamilton_iff",
+          "claim:canonical_hamilton_transport",
+          "claim:canonical_hamiltonian_vector",
+          "claim:canonical_poisson_covariance",
+          "claim:canonical_position_momentum",
+          "claim:canonical_same_brackets",
+          "claim:first_integral",
+          "claim:generating_kick_canonical",
+          "claim:generating_kick_inverse",
+          "claim:hamiltonian_conservation",
+          "claim:hamiltonian_divergence",
+          "claim:hamiltonian_symplectic",
+          "claim:inverse_generating_kick_canonical",
+          "claim:kick_hamilton_equivalence",
+          "claim:kick_hamiltonian_differential",
+          "claim:kick_hamiltonian_value",
+          "claim:kick_poisson_covariance",
+          "claim:omega_antisymmetric",
+          "claim:omega_nondegenerate",
+          "claim:poisson_antisymmetric",
+          "claim:poisson_evolution",
+          "claim:poisson_jacobi",
+          "claim:poisson_leibniz",
+          "claim:shear_inverse",
+          "claim:symmetric_shear",
+          "claim:symplectic_composition",
+          "claim:symplectic_injective"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e52266d262e16b95ea8f343afa214e3e010689eca6112a0abc3f6e3f14180f6b",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e52266d262e16b95ea8f343afa214e3e010689eca6112a0abc3f6e3f14180f6b"
+  }
+}

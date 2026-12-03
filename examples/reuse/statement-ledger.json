@@ -1,0 +1,111 @@
+{
+  "context_id": "contest_selected_model",
+  "schema_version": "0.1",
+  "sources": [
+    "user_problem"
+  ],
+  "statements": [
+    {
+      "dependencies": [
+        "impact_result",
+        "post_model"
+      ],
+      "evidence_ids": [
+        "answer_claim"
+      ],
+      "id": "answer",
+      "role": "derived",
+      "source_ids": [],
+      "statement": "All admissible post-impact motions have the submitted closest-approach time"
+    },
+    {
+      "dependencies": [],
+      "evidence_ids": [],
+      "id": "elastic",
+      "role": "given",
+      "source_ids": [
+        "user_problem"
+      ],
+      "statement": "B-D impact is elastic; strings sever immediately after impact"
+    },
+    {
+      "dependencies": [
+        "elastic",
+        "scene"
+      ],
+      "evidence_ids": [],
+      "id": "impact_model",
+      "role": "model_assumption",
+      "source_ids": [],
+      "statement": "Instantaneous planar normal impact, tension nonnegativity, nonextension and impulse-rate complementarity"
+    },
+    {
+      "dependencies": [
+        "impact_model",
+        "newton"
+      ],
+      "evidence_ids": [
+        "impact_claim"
+      ],
+      "id": "impact_result",
+      "role": "derived",
+      "source_ids": [],
+      "statement": "Selected impact laws have the submitted unique solution"
+    },
+    {
+      "dependencies": [
+        "scene"
+      ],
+      "evidence_ids": [],
+      "id": "newton",
+      "role": "model_assumption",
+      "source_ids": [],
+      "statement": "Fixed positive masses and Newtonian impulse balance"
+    },
+    {
+      "dependencies": [],
+      "evidence_ids": [],
+      "id": "parameters",
+      "role": "unknown",
+      "source_ids": [],
+      "statement": "Numerical values m,l,v0 are unspecified"
+    },
+    {
+      "dependencies": [
+        "elastic",
+        "scene"
+      ],
+      "evidence_ids": [],
+      "id": "post_model",
+      "role": "model_assumption",
+      "source_ids": [],
+      "statement": "Severing gives no impulse; projected post-impact motion is force-free"
+    },
+    {
+      "dependencies": [],
+      "evidence_ids": [],
+      "id": "proposed_state",
+      "role": "candidate",
+      "source_ids": [],
+      "statement": "Submission.collision proposes outgoing velocities and impulses"
+    },
+    {
+      "dependencies": [],
+      "evidence_ids": [],
+      "id": "scene",
+      "role": "given",
+      "source_ids": [
+        "user_problem"
+      ],
+      "statement": "Four equal masses, given geometry and incoming motion"
+    },
+    {
+      "dependencies": [],
+      "evidence_ids": [],
+      "id": "state_variables",
+      "role": "unknown",
+      "source_ids": [],
+      "statement": "Outgoing velocities, contact and string impulses"
+    }
+  ]
+}

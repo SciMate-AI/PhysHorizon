@@ -1,0 +1,444 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:angular_velocity_skew",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "angular_velocity_skew.universal.v1",
+        "theorem_id": "angular_velocity_skew"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ae0d9f0e5a8f9c0e3be64c3bd3964a9e4600a1a7d4f37f855960809353852996",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:frame_cocycle",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "frame_cocycle.universal.v1",
+        "theorem_id": "frame_cocycle"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4af49865b51797779a553b17ff8c1c75730b6c71e1aa7301766f6a1b084aa7b6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:frame_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "frame_inverse.universal.v1",
+        "theorem_id": "frame_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1d38725f8c6c6a0e48e43db571184606467472d65b498cb407c9c745e2314489",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:frame_metric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "frame_metric.universal.v1",
+        "theorem_id": "frame_metric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f2b490b0715c7d8cb1fa725ca68662ebd289e3210714b95d37b21e85e9200514",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:galilei_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "galilei_inverse.universal.v1",
+        "theorem_id": "galilei_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6e251dd44877b1bf6ee70b68658602ee65a1a0250e8b7be0cf9603200fd94fa2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:galilei_time_metric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "galilei_time_metric.universal.v1",
+        "theorem_id": "galilei_time_metric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:744f3072d23f9abfd820924bc5977a4135a81b5ea749a245b33642e7d1259eba",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inertial_sufficiency",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inertial_sufficiency.universal.v1",
+        "theorem_id": "inertial_sufficiency"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3a05c5086e85545729affb115dc8213792f2dd274565d83e5006aa2bf7bcafd8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:local_inertia_position",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "local_inertia_position.universal.v1",
+        "theorem_id": "local_inertia_position"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c65eeb700361e2df09eb992b1e360c6159e8fffa66af44dbc133eaa6abb4951c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:noninertial_witness",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "noninertial_witness.universal.v1",
+        "theorem_id": "noninertial_witness"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:48766bceec6a141b37e143d5a27cb958b04742e32d999b6fecd50e666e64d047",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:second_law_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "second_law_transport.universal.v1",
+        "theorem_id": "second_law_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:eba40f892930cd00a86c0a09939118dd6a60b371eb9c1f6f5718fb4e2f94a245",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.frames",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "twice_differentiable_frame",
+            "galilean_spacetime",
+            "inertial_property",
+            "noninertial_witness",
+            "angular_velocity"
+          ],
+          "laws": [
+            "interval_second_law"
+          ],
+          "observables": [],
+          "package_id": "mechanics.frames",
+          "theorems": [
+            "angular_velocity_skew",
+            "frame_cocycle",
+            "frame_inverse",
+            "frame_metric",
+            "galilei_inverse",
+            "galilei_time_metric",
+            "inertial_sufficiency",
+            "local_inertia_position",
+            "noninertial_witness",
+            "second_law_transport"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:80553313b4401d2abdba7f126d0ed121efdbef95227d5057d684d38df56ea294",
+        "templates": {
+          "angular_velocity_skew": "angular_velocity_skew.universal.v1",
+          "frame_cocycle": "frame_cocycle.universal.v1",
+          "frame_inverse": "frame_inverse.universal.v1",
+          "frame_metric": "frame_metric.universal.v1",
+          "galilei_inverse": "galilei_inverse.universal.v1",
+          "galilei_time_metric": "galilei_time_metric.universal.v1",
+          "inertial_sufficiency": "inertial_sufficiency.universal.v1",
+          "local_inertia_position": "local_inertia_position.universal.v1",
+          "noninertial_witness": "noninertial_witness.universal.v1",
+          "second_law_transport": "second_law_transport.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:ae0d9f0e5a8f9c0e3be64c3bd3964a9e4600a1a7d4f37f855960809353852996",
+          "id": "claim:angular_velocity_skew"
+        },
+        {
+          "digest": "sha256:4af49865b51797779a553b17ff8c1c75730b6c71e1aa7301766f6a1b084aa7b6",
+          "id": "claim:frame_cocycle"
+        },
+        {
+          "digest": "sha256:1d38725f8c6c6a0e48e43db571184606467472d65b498cb407c9c745e2314489",
+          "id": "claim:frame_inverse"
+        },
+        {
+          "digest": "sha256:f2b490b0715c7d8cb1fa725ca68662ebd289e3210714b95d37b21e85e9200514",
+          "id": "claim:frame_metric"
+        },
+        {
+          "digest": "sha256:6e251dd44877b1bf6ee70b68658602ee65a1a0250e8b7be0cf9603200fd94fa2",
+          "id": "claim:galilei_inverse"
+        },
+        {
+          "digest": "sha256:744f3072d23f9abfd820924bc5977a4135a81b5ea749a245b33642e7d1259eba",
+          "id": "claim:galilei_time_metric"
+        },
+        {
+          "digest": "sha256:3a05c5086e85545729affb115dc8213792f2dd274565d83e5006aa2bf7bcafd8",
+          "id": "claim:inertial_sufficiency"
+        },
+        {
+          "digest": "sha256:c65eeb700361e2df09eb992b1e360c6159e8fffa66af44dbc133eaa6abb4951c",
+          "id": "claim:local_inertia_position"
+        },
+        {
+          "digest": "sha256:48766bceec6a141b37e143d5a27cb958b04742e32d999b6fecd50e666e64d047",
+          "id": "claim:noninertial_witness"
+        },
+        {
+          "digest": "sha256:eba40f892930cd00a86c0a09939118dd6a60b371eb9c1f6f5718fb4e2f94a245",
+          "id": "claim:second_law_transport"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4336541fadf596d5a24b8b4f412debe040d96bc9dec8e9d8ab245b874675e7b7",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:angular_velocity_skew",
+          "claim:frame_cocycle",
+          "claim:frame_inverse",
+          "claim:frame_metric",
+          "claim:galilei_inverse",
+          "claim:galilei_time_metric",
+          "claim:inertial_sufficiency",
+          "claim:local_inertia_position",
+          "claim:noninertial_witness",
+          "claim:second_law_transport"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f54d41ab2885aefaed479e2200d046e51e764d636160c8bcfd637790c9a9f6a6",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:f54d41ab2885aefaed479e2200d046e51e764d636160c8bcfd637790c9a9f6a6"
+  }
+}

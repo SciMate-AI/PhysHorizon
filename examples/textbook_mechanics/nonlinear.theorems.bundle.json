@@ -1,0 +1,412 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:cubic_lipschitz",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "cubic_lipschitz.universal.v1",
+        "theorem_id": "cubic_lipschitz"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b719a511f78e89d178fdbb6d5de1bdd2d07ea7533d0fd9bc0c37e79635bca96c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:dissipation_nonpositive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "dissipation_nonpositive.universal.v1",
+        "theorem_id": "dissipation_nonpositive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f074f1df08b2da1c2843685b6ad8dfb2ef08c8c4afd376adfbde43571c96b957",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:dissipative_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "dissipative_energy.universal.v1",
+        "theorem_id": "dissipative_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8cf7839709c3192bf52f94917391f02375f4ef556848d59882c04b938c7ac24e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:logistic_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "logistic_derivative.universal.v1",
+        "theorem_id": "logistic_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:228a8418255baf17a1a2246fc787ccdbec3b617094d116a710c9af4480e74ea2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:logistic_fixed",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "logistic_fixed.universal.v1",
+        "theorem_id": "logistic_fixed"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bad30986a348d22f6c014dd214e112de8107aec7101a08fc137154769ae2edd0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:logistic_interval",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "logistic_interval.universal.v1",
+        "theorem_id": "logistic_interval"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:03606bf29e9533f9bcc7e78ab43d1c53d5b714c9cab9f214065586461febb223",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:potential_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "potential_derivative.universal.v1",
+        "theorem_id": "potential_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:81959a369bc2aea2a9ea95e2622cb228c549fb77154d66f28378d79bd4c7386c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:residual_flow_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "residual_flow_bound.universal.v1",
+        "theorem_id": "residual_flow_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8ef8b538f64eda5e76777add0a5a5e670c39519b3f0b7a2ba04f3235fdb9d1b6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:truncation_residual",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "truncation_residual.universal.v1",
+        "theorem_id": "truncation_residual"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:50487fbb8821f3a4282f89fa138c46f261bac91c7d9f6bcb77747484a3740ab7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.nonlinear",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "duffing_potential",
+            "dissipation",
+            "truncation_residual",
+            "state_tube",
+            "logistic_map"
+          ],
+          "laws": [
+            "duffing_second_law",
+            "lipschitz_vector_field"
+          ],
+          "observables": [],
+          "package_id": "mechanics.nonlinear",
+          "theorems": [
+            "cubic_lipschitz",
+            "dissipation_nonpositive",
+            "dissipative_energy",
+            "logistic_derivative",
+            "logistic_fixed",
+            "logistic_interval",
+            "potential_derivative",
+            "residual_flow_bound",
+            "truncation_residual"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:f13b8d8d2b44eeb92164a1fcb6987f185338abb3bc980476228ee9319f93ea63",
+        "templates": {
+          "cubic_lipschitz": "cubic_lipschitz.universal.v1",
+          "dissipation_nonpositive": "dissipation_nonpositive.universal.v1",
+          "dissipative_energy": "dissipative_energy.universal.v1",
+          "logistic_derivative": "logistic_derivative.universal.v1",
+          "logistic_fixed": "logistic_fixed.universal.v1",
+          "logistic_interval": "logistic_interval.universal.v1",
+          "potential_derivative": "potential_derivative.universal.v1",
+          "residual_flow_bound": "residual_flow_bound.universal.v1",
+          "truncation_residual": "truncation_residual.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:b719a511f78e89d178fdbb6d5de1bdd2d07ea7533d0fd9bc0c37e79635bca96c",
+          "id": "claim:cubic_lipschitz"
+        },
+        {
+          "digest": "sha256:f074f1df08b2da1c2843685b6ad8dfb2ef08c8c4afd376adfbde43571c96b957",
+          "id": "claim:dissipation_nonpositive"
+        },
+        {
+          "digest": "sha256:8cf7839709c3192bf52f94917391f02375f4ef556848d59882c04b938c7ac24e",
+          "id": "claim:dissipative_energy"
+        },
+        {
+          "digest": "sha256:228a8418255baf17a1a2246fc787ccdbec3b617094d116a710c9af4480e74ea2",
+          "id": "claim:logistic_derivative"
+        },
+        {
+          "digest": "sha256:bad30986a348d22f6c014dd214e112de8107aec7101a08fc137154769ae2edd0",
+          "id": "claim:logistic_fixed"
+        },
+        {
+          "digest": "sha256:03606bf29e9533f9bcc7e78ab43d1c53d5b714c9cab9f214065586461febb223",
+          "id": "claim:logistic_interval"
+        },
+        {
+          "digest": "sha256:81959a369bc2aea2a9ea95e2622cb228c549fb77154d66f28378d79bd4c7386c",
+          "id": "claim:potential_derivative"
+        },
+        {
+          "digest": "sha256:8ef8b538f64eda5e76777add0a5a5e670c39519b3f0b7a2ba04f3235fdb9d1b6",
+          "id": "claim:residual_flow_bound"
+        },
+        {
+          "digest": "sha256:50487fbb8821f3a4282f89fa138c46f261bac91c7d9f6bcb77747484a3740ab7",
+          "id": "claim:truncation_residual"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:efc9f316e77e56ff1c53f23d594ff62ededde8a1a1b92b22de32c9d4763ab660",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:cubic_lipschitz",
+          "claim:dissipation_nonpositive",
+          "claim:dissipative_energy",
+          "claim:logistic_derivative",
+          "claim:logistic_fixed",
+          "claim:logistic_interval",
+          "claim:potential_derivative",
+          "claim:residual_flow_bound",
+          "claim:truncation_residual"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6690b11b43222d6155783b8683e5e7ce53d22f8ef8981e3c2072725d3b2598c8",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:6690b11b43222d6155783b8683e5e7ce53d22f8ef8981e3c2072725d3b2598c8"
+  }
+}

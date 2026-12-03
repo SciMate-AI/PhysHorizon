@@ -1,0 +1,10 @@
+include README.md LICENSE NOTICE pyproject.toml setup.py
+include lean/lean-toolchain lean/lakefile.toml lean/lake-manifest.json lean/requirements.lock.json lean/PhysHorizon.lean
+recursive-include lean/PhysHorizon *.lean
+recursive-include schemas *.json
+prune books
+prune .physhorizon
+prune lean/.lake
+prune site
+prune docs/research/data
+global-exclude .DS_Store *.py[cod]

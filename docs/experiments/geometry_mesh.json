@@ -1,0 +1,1763 @@
+{
+  "schema_version": "0.1",
+  "runtime": {
+    "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+    "capabilities": [
+      {
+        "plugin_id": "certificate.affine_program",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.certificate_program/0.1"
+        ],
+        "produces": [
+          "evidence_composition",
+          "domain_restriction",
+          "lipschitz_propagation",
+          "conditional_error_contract"
+        ],
+        "trust_dependencies": [
+          "pinned_leaf_requests",
+          "exact_polynomial_reconstruction",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "computation.relu_poisson",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.relu_candidate/0.1"
+        ],
+        "produces": [
+          "solver_output_validation",
+          "run_manifest_validation",
+          "validated_enclosure",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "stored_weight_semantics",
+          "continuous_reconstruction_transfer",
+          "untrusted_candidate_producer"
+        ]
+      },
+      {
+        "plugin_id": "geometry.affine_tensor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.affine_tensor/0.1"
+        ],
+        "produces": [
+          "tensor_type_check",
+          "chart_transition_check",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "exact_rational_components",
+          "global_affine_chart_semantics"
+        ]
+      },
+      {
+        "plugin_id": "horizon.scalar_triangle_chain",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.link_chain/0.1"
+        ],
+        "produces": [
+          "ordered_link_execution",
+          "evidence_composition",
+          "conditional_error_contract"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "pinned_step_plugins",
+          "scalar_triangle_rule"
+        ]
+      },
+      {
+        "plugin_id": "lean4.affine_tensor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:1f8eb32ea89aa04b2804b3155ac25023bfb4f6cb57fd842dec3faa9cadc7cefa",
+        "dialects": [
+          "physhorizon.affine_tensor/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "finite_tensor_decoder",
+          "affine_chart_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.certificate_program",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:99c5721c0195c7e72cca2a48c30664fc1a567fc609e97ee33acab8b6d32bbcb8",
+        "dialects": [
+          "physhorizon.certificate_program/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "fixed_certificate_interpreter",
+          "polynomial_leaf_recheck"
+        ]
+      },
+      {
+        "plugin_id": "lean4.finite_moment_projection",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:873848b967b317abca82ac6a7a9c3b804752812e76c7f18abb1a4cdea72a653e",
+        "dialects": [
+          "physhorizon.finite_moment_projection/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_rational_encoder",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "lean4.finite_probability",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:d61ffbbfec5f84400a488247b9d62bbd32748830b6ef4c0feedcb3d1e3ffe2e7",
+        "dialects": [
+          "physhorizon.finite_probability/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "finite_exact_probability_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.free_fall",
+        "version": "0.3.0",
+        "implementation_digest": "sha256:292c2dfc36d65aae7a4580ac7635a926c09776adc50c5af8de989fdb95e03d20",
+        "dialects": [
+          "physhorizon.free_fall/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "restricted_ast_decoder",
+          "axiom_allowlist"
+        ]
+      },
+      {
+        "plugin_id": "lean4.harmonic_motion",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:05fa2a239799ae7f50d4bc113df2b02062022f345a991a025e1006c32656aaed",
+        "dialects": [
+          "physhorizon.harmonic_motion/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_trigonometric_solution",
+          "conservation_uniqueness",
+          "natural_analytical_views"
+        ]
+      },
+      {
+        "plugin_id": "lean4.installed_theory",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:d3577378dcffe4b061e731e20507f27bf57dd2137883e631adf4b18395a7c132",
+        "dialects": [
+          "physhorizon.theory_catalog/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "typed_theory_catalogue"
+        ]
+      },
+      {
+        "plugin_id": "lean4.library_theorems",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:42413217ff2d501b384ec6950c478276af893aac7ff78b493cfa523fc1b1c007",
+        "dialects": [
+          "physhorizon.theorem_query/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "installed_universal_theorem_templates"
+        ]
+      },
+      {
+        "plugin_id": "lean4.mechanical_objects",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:db67dfb7dda3db90cf106744b9bbc69311283b71318cffba2d1c90ed9f253b9d",
+        "dialects": [
+          "physhorizon.mechanical_objects/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "second_derivative_frames",
+          "rigidity",
+          "mass_center_projection"
+        ]
+      },
+      {
+        "plugin_id": "lean4.newton_particle",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:f448d0db4a345f03cef90a2a3066dcdd61bbd4adde019fc87cda78a5fcf15037",
+        "dialects": [
+          "physhorizon.newton_particle/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "explicit_physical_law_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson1d",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:43900aecb6e02902741d1ae446fb35ef1a1d5d17524c458d23e7c94a66323547",
+        "dialects": [
+          "physhorizon.poisson1d/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "polynomial_decoder",
+          "continuous_poisson_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson_mesh",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:0d15a4200233b48181ba22bb8f6f2d84ade8a70ddce1087fdb40a2207c7cb78a",
+        "dialects": [
+          "physhorizon.interval_mesh/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "poisson_residual_stability",
+          "cell_reconstruction_transfer"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson_residual",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:e63b8bdc7a56339ab0bf0e4aefbde7d122f57f8258db33f5b95681cd5652a6f9",
+        "dialects": [
+          "physhorizon.poisson_residual/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "uniform_residual_stability",
+          "continuous_load_existence"
+        ]
+      },
+      {
+        "plugin_id": "lean4.relu_poisson",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:697d42683fa58a929f37c301936a358dd9cd29e85c9c24837c7d0ea62137ab65",
+        "dialects": [
+          "physhorizon.relu_candidate/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "actual_network_cell_semantics",
+          "continuous_residual_stability"
+        ]
+      },
+      {
+        "plugin_id": "lean4.scalar_chain",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "dialects": [
+          "physhorizon.link_chain/0.1"
+        ],
+        "produces": [
+          "formal_composition"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "scalar_triangle",
+          "fixed_radial_uniform_route"
+        ]
+      },
+      {
+        "plugin_id": "lean4.scalar_polynomial",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:f3d6f7d44b80bd775fc892088c124a249dfeb2053b061a6a79d42c5427a85a2c",
+        "dialects": [
+          "physhorizon.scalar_polynomial/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_polynomial_decoder",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "lean4.textbook_models",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:796e4775e0218a237fc6ba99879670e475c7d402490eef4f64329f0b5c56496e",
+        "dialects": [
+          "physhorizon.textbook_models/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_textbook_models"
+        ]
+      },
+      {
+        "plugin_id": "lean4.typed_model",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:7392d5f471936a6b69608915597b999054ff01cbcd7b40cdbc062600f124de78",
+        "dialects": [
+          "physhorizon.modeling/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "grounded_formula_decoder",
+          "polynomial_reconstruction"
+        ]
+      },
+      {
+        "plugin_id": "lean4.uniform_parameter_change",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "dialects": [
+          "physhorizon.uniform_gravity/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "fixed_uniform_parameter_semantics"
+        ]
+      },
+      {
+        "plugin_id": "library.installed_theory",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.theory_catalog/0.1"
+        ],
+        "produces": [
+          "universal_theorem_plan",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "installed_typed_theorems"
+        ]
+      },
+      {
+        "plugin_id": "library.universal_theorems",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.theorem_query/0.1"
+        ],
+        "produces": [
+          "universal_theorem_plan",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "installed_theorem_templates"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.finite_moment_projection",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.finite_moment_projection/0.1"
+        ],
+        "produces": [
+          "moment_projection",
+          "closure_error",
+          "kinetic_decomposition"
+        ],
+        "trust_dependencies": [
+          "exact_rational_encoder",
+          "lean_kernel"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.harmonic_motion",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.harmonic_motion/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "initial_condition_check",
+          "exact_model_views"
+        ],
+        "trust_dependencies": [
+          "exact_trigonometric_semantics",
+          "explicit_hooke_law",
+          "natural_analytical_mechanics_1d"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.newton_constant_force",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.newton_particle/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "initial_condition_check"
+        ],
+        "trust_dependencies": [
+          "explicit_newton_second_law",
+          "SI_coordinates"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.objects",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.mechanical_objects/0.1"
+        ],
+        "produces": [
+          "mechanical_object_construction",
+          "representation_bridge",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "explicit_system_boundary",
+          "second_derivative_frames",
+          "rigid_kinematics"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.textbook_models",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.textbook_models/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "exact_conservation",
+          "exact_characteristic"
+        ],
+        "trust_dependencies": [
+          "circular_kepler",
+          "coupled_pair",
+          "free_hamilton_jacobi",
+          "noether_oscillator",
+          "symmetric_top"
+        ]
+      },
+      {
+        "plugin_id": "model.typed_constructor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.modeling/0.1"
+        ],
+        "produces": [
+          "typed_scenario",
+          "model_construction",
+          "semantic_compilation",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "typed_relational_decoder",
+          "explicit_context_facts",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "newtonian.radial.inverse_to_constant",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.free_fall/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "rational_arithmetic",
+          "dialect_validator",
+          "law_templates"
+        ]
+      },
+      {
+        "plugin_id": "newtonian.uniform.parameter_change",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.uniform_gravity/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "rational_arithmetic",
+          "ordered_uniform_gravity_dialect"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.mesh_certificate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.interval_mesh/0.1"
+        ],
+        "produces": [
+          "mesh_validation",
+          "discretization_check",
+          "solver_output_validation",
+          "validated_enclosure",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "exact_interval_assembly",
+          "smooth_reconstruction_stability"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.polynomial_candidate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.poisson1d/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure",
+          "solver_output_validation"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_polynomial_reconstruction",
+          "fixed_poisson_semantics"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.residual_certificate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.poisson_residual/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "validated_enclosure",
+          "solver_output_validation",
+          "residual_error_certificate"
+        ],
+        "trust_dependencies": [
+          "exact_candidate_reconstruction",
+          "poisson_stability_theorem"
+        ]
+      },
+      {
+        "plugin_id": "probability.finite_error_path",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.finite_probability/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "validated_enclosure",
+          "probabilistic_error_contract",
+          "union_bound"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_outcome_tables",
+          "declared_probability_space"
+        ]
+      },
+      {
+        "plugin_id": "scalar.polynomial_pipeline",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.scalar_polynomial/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure",
+          "domain_restriction",
+          "lipschitz_propagation"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_polynomial_algebra",
+          "si_quantity_checker"
+        ]
+      }
+    ]
+  },
+  "lean": {
+    "available": true,
+    "reason": "ready",
+    "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068"
+  },
+  "experiments": [
+    {
+      "name": "three_chart_all_tensor_variances",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:8fcf0eb50d4d70a0f79cd5b96b1b4d2b900adfbc9823f6c12c2bb1e84e8a7b59"
+      },
+      "bundle_digest": "sha256:d8246d4cf91840d77feebb646dbe0e4d729a881e336abd39de5374d0a0030edd",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:e67f996ffad976424f10be36e59f9fd9d69234b8a9fc6f7085c05ef66d31c4e0",
+      "theorem_certificate_digests": [
+        "sha256:47f7da719ce54788dd41474038effb3e73dbdb95ffb6dcf5c827faea08fa2306"
+      ],
+      "bounds": [],
+      "replay": "pass",
+      "geometry_semantics": {
+        "manifold": "real_affine_space",
+        "dimension": 2,
+        "chart_count": 3,
+        "transition_count": 9,
+        "tensor_count": 7,
+        "rank_max": 2,
+        "coordinate_unit": "m",
+        "requested_rules": [
+          "smooth_charts",
+          "jacobian",
+          "two_sided_inverse",
+          "transition_cocycle",
+          "variance_transform",
+          "dual_pairing",
+          "bilinear_invariance",
+          "mixed_trace",
+          "mixed_action",
+          "contraction_type"
+        ]
+      }
+    },
+    {
+      "name": "uniform_mesh_cells=2",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:c31e5d5addb9b323ebf6cdf353de6cbd3f33ea09dbe7bf7c6c43c66ab1ec7f4c"
+      },
+      "bundle_digest": "sha256:d1b345c83f7929d5d6279858f9dec4fd71b5a742f387ecebb0e598ad1859554b",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:bbfc77fab8527c8b0bd2ca9f9ea919ad5f7bca10e80587a09b0d2a787146d3cd",
+      "theorem_certificate_digests": [
+        "sha256:0dc0d1fbdfddcf766455e1ab382b1c181274afc7b6d220be42a5d45f43ccbe4a"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "27/8",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "15/4",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:7d6a86f9e28af243d51d632b32d290453f60739d3a8a8ad1875005d3e2832238"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:dffa30fd9024dc9334e8137222e527ceb45656e9dcbb304faf572b405fcf6959"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:96639c70d1b416d262b5148b97489ef2840fdec37c1603136f42205d756287d3"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:918b2a373d221e7a753b3bce4a9f8ad843e9ee618d2e5092ee0964d34765c48c"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 2,
+        "stiffness": [
+          [
+            "2",
+            "-2",
+            "0"
+          ],
+          [
+            "-2",
+            "4",
+            "-2"
+          ],
+          [
+            "0",
+            "-2",
+            "2"
+          ]
+        ],
+        "load": [
+          "1/4",
+          "3/2",
+          "5/4"
+        ],
+        "algebraic_defect": [
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "-3",
+          "6"
+        ],
+        "smooth_residual_bound": "3",
+        "reconstruction_gap": {
+          "value": "3/8",
+          "gradient": "3/4"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "uniform_mesh_cells=3",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:eeed4df86e086ff8917fc53533cc9b0e0d754d0ddd750f06989aa4acb470b841"
+      },
+      "bundle_digest": "sha256:b685c1a4b3f76dd645ecd5ecda48f91a8a2b7c6e4c8c412fa6bf76b4c1fc2ca0",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:ba59da4cb70119f59646c081b25be1ed322a606338ed06f64abe6f3b3dac1982",
+      "theorem_certificate_digests": [
+        "sha256:90194c73c995ce030974d9ec158cad40574a0347fc103736c2c3ca4067794184"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "7/27",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "8/9",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:34c91128d563a76c8c0f3f407ad3178d92efc1b9c898af0d6ea1d79754193a5c"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:52c456fc2b89b07a2c47bc0664bbeca31790b2278b256cd4fcb7c36af9d4725a"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:91ae8eaec0a993e8e41a44f0387678709a44c7b6db4491483831c02329d0183f"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:8084d1db0168c50d6974a40d46fa3264d5750e68fe4e29b30792142fad35344b"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 3,
+        "stiffness": [
+          [
+            "3",
+            "-3",
+            "0",
+            "0"
+          ],
+          [
+            "-3",
+            "6",
+            "-3",
+            "0"
+          ],
+          [
+            "0",
+            "-3",
+            "6",
+            "-3"
+          ],
+          [
+            "0",
+            "0",
+            "-3",
+            "3"
+          ]
+        ],
+        "load": [
+          "1/9",
+          "2/3",
+          "4/3",
+          "8/9"
+        ],
+        "algebraic_defect": [
+          "0",
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "0",
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "7/27",
+          "gradient": "8/9"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "uniform_mesh_cells=4",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:d7cb797b2aaaf344ccca5cf87b0330c9875000587877785175281336942d6cec"
+      },
+      "bundle_digest": "sha256:c8bb053c0e605c360556e39cbf8d75336e2d9741a8c74a3fb859e14953397694",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:06ee2401f997915391a98d06821a7c4133fe6d00fec9a135e6fc5c065685dd69",
+      "theorem_certificate_digests": [
+        "sha256:603d6d7d4f958416b24acff990cbdb8eef74a1b5868c834676f7ae238aea522a"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "5/32",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "11/16",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:b99bf32164777039258545d5e841c6bb77c44ea75558013029beb3cc2dd2c170"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:a9bcaa8066686e8946da5e025d0e9d45e099e74648a35e06da78d4da9ab2cc18"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:c51c4508877cdc66984686d33fa08f0b61b3b84f9eb2eae7e932e7d9f8f5a383"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:5934589e7c8b9122d3ae7396ac1c4a00abdf16b7422c72e586a397c447c7c36f"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 4,
+        "stiffness": [
+          [
+            "4",
+            "-4",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-4",
+            "8",
+            "-4",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-4",
+            "8",
+            "-4",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-4",
+            "8",
+            "-4"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-4",
+            "4"
+          ]
+        ],
+        "load": [
+          "1/16",
+          "3/8",
+          "3/4",
+          "9/8",
+          "11/16"
+        ],
+        "algebraic_defect": [
+          "0",
+          "0",
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "0",
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "5/32",
+          "gradient": "11/16"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "uniform_mesh_cells=6",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:db39e40c003000cdb9abf4309e4091c1b5667f0c7084172cb09e84dde4b7e89f"
+      },
+      "bundle_digest": "sha256:1553724273f70968878fba607e55e423d929ef91d63ff6cc8e2db266db58a508",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:8cfc0c041cacd23acd659a53643d2b5ff27a10bc92faf2042282521fb6752e7b",
+      "theorem_certificate_digests": [
+        "sha256:c2fa580096258871cac302a6281483baea326c3350029e3532510a5d5b567d65"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "2/27",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "17/36",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:6981f2d25bc000c7f31057feb8112827c7d8bc2d8d9f7402063d3bd914fefa05"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:7c2577ed08a733bd6b07815382ad346003c541fa03c7792d1fd196dc3b966d2d"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:dd9f5660d2782285960b4e92736d185e3a64239dcbd46297f68744cdcb2a5d69"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:14d676920ca9781dc5a22982ec480ae8d30dfede435c247d2944442a45f9cc80"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 6,
+        "stiffness": [
+          [
+            "6",
+            "-6",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-6",
+            "12",
+            "-6",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-6",
+            "12",
+            "-6",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-6",
+            "12",
+            "-6",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-6",
+            "12",
+            "-6",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "-6",
+            "12",
+            "-6"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "-6",
+            "6"
+          ]
+        ],
+        "load": [
+          "1/36",
+          "1/6",
+          "1/3",
+          "1/2",
+          "2/3",
+          "5/6",
+          "17/36"
+        ],
+        "algebraic_defect": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "0",
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "2/27",
+          "gradient": "17/36"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "nonuniform_mesh",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:98162b33a336ee7658e25ad932ea6a0d0c1e2dc32099dffbdddec5a0849eba03"
+      },
+      "bundle_digest": "sha256:06055258ab5336c357447001da31edf69871b077b2740ea88d90c17cb4f5f34f",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:f9bdd46357b905a4b1b5958bbe80ac1f75c187f4e790b561ffb5e39730496304",
+      "theorem_certificate_digests": [
+        "sha256:f0bb406b0282a2b4fb2fd1f79a3825767adaff30d724277f9d46efb8268a7886"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "81/500",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "63/100",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:6c13078e19438c5c08cc0762e5bb44cdeb05abf48a34393c5f5d46ce3e61251d"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:7f31f5b401bf64b447a73cb3b18cf780a4eb6fd6a95ddde6b6dc7c008b9d2818"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:760c47e4acab858c5ca92d6eb7ac8a5c8eaf7a86eca4ad8e0ebaaabd92b0f764"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:ae1dd67b1ca50847068d63a024d1ff74d3eef7830465a56453aa595ff4177caa"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 4,
+        "stiffness": [
+          [
+            "5",
+            "-5",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-5",
+            "25/3",
+            "-10/3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-10/3",
+            "20/3",
+            "-10/3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-10/3",
+            "25/3",
+            "-5"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-5",
+            "5"
+          ]
+        ],
+        "load": [
+          "1/25",
+          "7/20",
+          "9/10",
+          "23/20",
+          "14/25"
+        ],
+        "algebraic_defect": [
+          "0",
+          "0",
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "0",
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "81/500",
+          "gradient": "63/100"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "nonzero_dirichlet",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:72baea7d30b53c045c650d89ec97aef16b925b20887941a9828dbaef9bcb5b5b"
+      },
+      "bundle_digest": "sha256:d6987babc8c7af5fbe715808e847fbd3bd536b21cbafdfe71e24e4262b80796c",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:7b0eeddfc66f5f94cb63d95a9475d88b556176e1b2e950e5e7d1e0537839eba3",
+      "theorem_certificate_digests": [
+        "sha256:bb81d9d09f80bf8d0ada587fce78b170aeeeb5c4ee0c098770bbc44e0d770cbf"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "4/9",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "2/3",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:7c814959a32a8a7ad310c646afc1ae34e307fb513a79c5e91436c50de8322568"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:25136479d7a6b95834d469421cc40d44ca6256114d5abb5e9eac7a2a71010171"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:7ad0a7f5036e42014a75e91067ae8f147b66e3d6993d1dcc7b5225c9760baacd"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:d5ce8bc6cb8a547a45f2650991fdfba4586569617a4c0ed265f629680f88d0b9"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 2,
+        "stiffness": [
+          [
+            "3",
+            "-3",
+            "0"
+          ],
+          [
+            "-3",
+            "9/2",
+            "-3/2"
+          ],
+          [
+            "0",
+            "-3/2",
+            "3/2"
+          ]
+        ],
+        "load": [
+          "1/3",
+          "1",
+          "2/3"
+        ],
+        "algebraic_defect": [
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "4/9",
+          "gradient": "2/3"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "caller_strict_tolerance",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:ee383c8766c0d418a1c4fdfe45113001a881060e062f55e8c27eee6860c63999"
+      },
+      "bundle_digest": "sha256:728f8c614d3c41e777499d5d053f5bf023dd232818c06abed0814f66e1532205",
+      "overall": "inconclusive",
+      "guarantee": "pass",
+      "acceptance": {
+        "execution_state": "completed",
+        "verdict": "inconclusive",
+        "details": {
+          "required_dimensions": [
+            "error_budget"
+          ],
+          "accepted": false
+        },
+        "evidence_refs": []
+      },
+      "kernel_checked": true,
+      "assessment_digest": "sha256:5d9099801c935552c14c1c9c55128615ad3356e3a60c8239302da211aea048e5",
+      "theorem_certificate_digests": [
+        "sha256:90194c73c995ce030974d9ec158cad40574a0347fc103736c2c3ca4067794184"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "7/27",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "8/9",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:34c91128d563a76c8c0f3f407ad3178d92efc1b9c898af0d6ea1d79754193a5c"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:52c456fc2b89b07a2c47bc0664bbeca31790b2278b256cd4fcb7c36af9d4725a"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:91ae8eaec0a993e8e41a44f0387678709a44c7b6db4491483831c02329d0183f"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:8084d1db0168c50d6974a40d46fa3264d5750e68fe4e29b30792142fad35344b"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 3,
+        "stiffness": [
+          [
+            "3",
+            "-3",
+            "0",
+            "0"
+          ],
+          [
+            "-3",
+            "6",
+            "-3",
+            "0"
+          ],
+          [
+            "0",
+            "-3",
+            "6",
+            "-3"
+          ],
+          [
+            "0",
+            "0",
+            "-3",
+            "3"
+          ]
+        ],
+        "load": [
+          "1/9",
+          "2/3",
+          "4/3",
+          "8/9"
+        ],
+        "algebraic_defect": [
+          "0",
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "0",
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "7/27",
+          "gradient": "8/9"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "inexact_discrete_candidate_actual_continuous_bound",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:8795b13c9b07aacafd00c65b8da97f5e7cde9f02502bff0881e25bcae5e682bc"
+      },
+      "bundle_digest": "sha256:8ec560424021746b6ef59cf11d513730c4434500a5e5916ee9eb16a326c7d7a1",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:e29d7c70c18cd8f7aa4d1e382bfdec4b21efa535c392aa3ac991820d9d5bde35",
+      "theorem_certificate_digests": [
+        "sha256:7d7a556f409eaad74369f627cc308731e8a26aa71621b32daf49fe95a9caf813"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "1/3",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "13/9",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:34c91128d563a76c8c0f3f407ad3178d92efc1b9c898af0d6ea1d79754193a5c"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:52c456fc2b89b07a2c47bc0664bbeca31790b2278b256cd4fcb7c36af9d4725a"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:91ae8eaec0a993e8e41a44f0387678709a44c7b6db4491483831c02329d0183f"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:5d086a874e3b79f28f6b944a7924ce2ab934c4344b346e5129825ee06b25bc72"
+        },
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "cell_count": 3,
+        "stiffness": [
+          [
+            "3",
+            "-3",
+            "0",
+            "0"
+          ],
+          [
+            "-3",
+            "6",
+            "-3",
+            "0"
+          ],
+          [
+            "0",
+            "-3",
+            "6",
+            "-3"
+          ],
+          [
+            "0",
+            "0",
+            "-3",
+            "3"
+          ]
+        ],
+        "load": [
+          "1/9",
+          "2/3",
+          "4/3",
+          "8/9"
+        ],
+        "algebraic_defect": [
+          "-16/9",
+          "8/9"
+        ],
+        "discrete_equations_satisfied": false,
+        "smooth_residual_coefficients": [
+          "0",
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "1/3",
+          "gradient": "13/9"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    },
+    {
+      "name": "external_sympy_nonuniform_mesh",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:bac70f0917a0f06798d6a2e0925beb4084214f2feaa6abfae922b0bd44aab80d"
+      },
+      "bundle_digest": "sha256:d02aa6c11e1ef9878c893ba3b36f4718bdc4eea3688266c6f59f2acb7a619b44",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "assessment_digest": "sha256:a20bf7a6e5e0b334f0208446408b93b0b54743d32c42883bbbc477289cf08b8b",
+      "theorem_certificate_digests": [
+        "sha256:0f54a21385375993bdf98e7604d47351ce33bde7296a1217243dc6bb78dd64a9"
+      ],
+      "bounds": [
+        {
+          "observable": "poisson_mesh:value",
+          "upper_bound": "81/500",
+          "unit": "1"
+        },
+        {
+          "observable": "poisson_mesh:gradient",
+          "upper_bound": "63/100",
+          "unit": "1"
+        }
+      ],
+      "replay": "pass",
+      "solver_evidence": {
+        "mesh_ref": {
+          "id": "mesh",
+          "digest": "sha256:6c13078e19438c5c08cc0762e5bb44cdeb05abf48a34393c5f5d46ce3e61251d"
+        },
+        "discretization_ref": {
+          "id": "discretization",
+          "digest": "sha256:7f31f5b401bf64b447a73cb3b18cf780a4eb6fd6a95ddde6b6dc7c008b9d2818"
+        },
+        "run_ref": {
+          "id": "run",
+          "digest": "sha256:32ba3ad07e34a42d8a03eb294b44660d3e382a903abea645f469317cecb42791"
+        },
+        "candidate_ref": {
+          "id": "candidate",
+          "digest": "sha256:7a4a7a13a4f6635446903be4e0b97bf7a8aa2a4ba5ceb88c88ee674471662e2e"
+        },
+        "producer": {
+          "adapter_id": "external.sympy_p1_mesh",
+          "input": {
+            "boundary": [
+              "0",
+              "0"
+            ],
+            "forcing": [
+              "0",
+              "6"
+            ],
+            "nodes": [
+              "0",
+              "1/5",
+              "1/2",
+              "4/5",
+              "1"
+            ]
+          },
+          "method": "exact_integral_P1_assembly_linear_solve_nodal_interpolation",
+          "script_digest": "sha256:ab1c7fb8c1c105bade03d31c0343b636ae7f3b4d5c79c9202e6fb20001d52e77",
+          "sympy_version": "1.14.0",
+          "version": "0.1.0"
+        },
+        "cell_count": 4,
+        "stiffness": [
+          [
+            "5",
+            "-5",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-5",
+            "25/3",
+            "-10/3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "-10/3",
+            "20/3",
+            "-10/3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "-10/3",
+            "25/3",
+            "-5"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-5",
+            "5"
+          ]
+        ],
+        "load": [
+          "1/25",
+          "7/20",
+          "9/10",
+          "23/20",
+          "14/25"
+        ],
+        "algebraic_defect": [
+          "0",
+          "0",
+          "0"
+        ],
+        "discrete_equations_satisfied": true,
+        "smooth_residual_coefficients": [
+          "0",
+          "0"
+        ],
+        "smooth_residual_bound": "0",
+        "reconstruction_gap": {
+          "value": "81/500",
+          "gradient": "63/100"
+        },
+        "reference_solution_used": false,
+        "boundary_checked": true,
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "certification_scope": "continuous_problem_all_points_including_cell_interiors"
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "name": "wrong_inverse",
+      "error_code": "chart_inverse_mismatch"
+    },
+    {
+      "name": "wrong_transition",
+      "error_code": "transition_mismatch"
+    },
+    {
+      "name": "wrong_variance",
+      "error_code": "tensor_transform_mismatch"
+    },
+    {
+      "name": "wrong_chart",
+      "error_code": "tensor_chart_mismatch"
+    },
+    {
+      "name": "zero_length_cell",
+      "error_code": "invalid_mesh"
+    },
+    {
+      "name": "missing_cell",
+      "error_code": "mesh_topology_mismatch"
+    },
+    {
+      "name": "wrong_boundary",
+      "error_code": "boundary_mismatch"
+    },
+    {
+      "name": "wrong_discretization",
+      "error_code": "discretization_mismatch"
+    },
+    {
+      "name": "wrong_run_input",
+      "error_code": "solver_manifest_mismatch"
+    }
+  ],
+  "reference_solver_guard": "solve_exact and solve_p1 raise during verification and replay",
+  "experiment_digest": "sha256:65c1bf24ccb2b2661466596d7eb83a7d85703a88190e22316fdabe3e25b92b72"
+}

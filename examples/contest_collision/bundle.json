@@ -1,0 +1,587 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2b666c30c677d0caca88e4459a9e5bdad65541a3c153831029fc6c7519eb23f9",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "answer_claim",
+      "input_refs": [
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c2d035f70cf716bc35151131e0a1585478466c5b7b7106373483f0d35a2b6620",
+          "id": "formal_problem"
+        },
+        {
+          "digest": "sha256:73963af5ef319e8656e0e195f15de13b33c42a8bd1f35f9139ea247d5bcd8a0f",
+          "id": "impact_claim"
+        },
+        {
+          "digest": "sha256:9ba474d97e6480fe3536f22b2a3123c57fad2d7d4fc218c503df881c709a1559",
+          "id": "submission"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "example.lean4.contest_collision",
+        "context_ref": "context",
+        "premise_refs": [
+          "impact_claim"
+        ],
+        "problem_ref": "formal_problem",
+        "statement_id": "contest_collision.answer.v1",
+        "submission_ref": "submission",
+        "theorem_id": "answer_meets_independent_problem_spec"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:280c4e0e3f8982625bce7f56959a2ec82f9b89652c04f389172fd84275c712b0",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:ea48fc3f1a7648e7e804b24ae6e06a1fb28249ce69c909779f09b42f6035671a",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:697f34207f29251ad94a5fe82dc13e0ffc74079d60466e6edfe0ace1cb81c657",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "dimension": 2,
+        "frame": "inertial_cartesian_horizontal_plane",
+        "impact_geometry": {
+          "A": [
+            "-l",
+            "0"
+          ],
+          "B": [
+            "0",
+            "0"
+          ],
+          "C": [
+            "l/2",
+            "sqrt(3)*l/2"
+          ],
+          "D": [
+            "0",
+            "0"
+          ]
+        },
+        "incoming_velocities": {
+          "A": [
+            "0",
+            "0"
+          ],
+          "B": [
+            "0",
+            "0"
+          ],
+          "C": [
+            "0",
+            "0"
+          ],
+          "D": [
+            "0",
+            "-v0"
+          ]
+        },
+        "interpretation": "translational_point_center_contest_model",
+        "parameters": {
+          "l": {
+            "domain": "positive_real",
+            "role": "universally_quantified",
+            "unit": "m"
+          },
+          "m": {
+            "domain": "positive_real",
+            "role": "universally_quantified",
+            "unit": "kg"
+          },
+          "v0": {
+            "domain": "positive_real",
+            "role": "universally_quantified",
+            "unit": "m/s"
+          }
+        },
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "parameters": "all_m_l_v0_strictly_positive",
+        "post_impact_time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "unbounded"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:95341a6062c54ad45c29b568854e82500e31af0a1fa6915f42959b4143da1331",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "formal_problem",
+      "input_refs": [
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:77033dc462d8ac8a2cfb43c09262b9fb5b3bb700cea3237fbc8c3be4d62f7b26",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:9067dcd9f25bd38e696d9b8d4a5aa575d5cf219570ed8f5ee7232649c448bc39",
+          "id": "provenance"
+        }
+      ],
+      "kind": "formal_problem",
+      "payload": {
+        "context_ref": "context",
+        "file_digest": "sha256:e7f1f8be10b1d1e8a2335df1b65ea84ce637730cf8196d4643fe2a2e505a0c1f",
+        "general_goal_declaration": "ContestCollision.ObservationSpec",
+        "goal": "existence_unique_impact_and_unique_global_minimum_for_every_admissible_motion",
+        "grading_declaration": "ContestCollision.SubmissionSpec",
+        "horizon_ref": "horizon",
+        "law_declarations": [
+          "ContestCollision.ImpactLaws",
+          "ContestCollision.FreeFlight"
+        ],
+        "local_file": "Problem.lean",
+        "model_file_digest": "sha256:a2788ab6db538bd7ccbbe52199348b082e67fed76dc09d4088fe173365832a4a",
+        "provenance_ref": "provenance",
+        "scenario_file_digest": "sha256:4affeac5db8737f37cf4465a80edc7863ab91a4c3e0be6c78e167336ab0cc962",
+        "selected_dynamics": "ContestCollision.textbookDynamics"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c2d035f70cf716bc35151131e0a1585478466c5b7b7106373483f0d35a2b6620",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:95341a6062c54ad45c29b568854e82500e31af0a1fa6915f42959b4143da1331",
+          "id": "domain"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "center_of_mass_members": [
+          "A",
+          "B",
+          "C"
+        ],
+        "context_ref": "context",
+        "cut_timing": "after_impact_without_impulse",
+        "domain_ref": "domain",
+        "impact_laws": [
+          "newton_impulse",
+          "frictionless_contact_impulse_along_y",
+          "nonnegative_contact_and_tension_impulses",
+          "string_nonextension",
+          "string_impulse_rate_complementarity",
+          "normal_restitution_e_equals_1"
+        ],
+        "phases": [
+          "instantaneous_velocity_jump",
+          "force_free_smooth_post_impact_motion"
+        ],
+        "post_impact_law": "m_acceleration_equals_zero",
+        "spacetime": "galilean_time_euclidean_plane"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:77033dc462d8ac8a2cfb43c09262b9fb5b3bb700cea3237fbc8c3be4d62f7b26",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "impact_claim",
+      "input_refs": [
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c2d035f70cf716bc35151131e0a1585478466c5b7b7106373483f0d35a2b6620",
+          "id": "formal_problem"
+        },
+        {
+          "digest": "sha256:9ba474d97e6480fe3536f22b2a3123c57fad2d7d4fc218c503df881c709a1559",
+          "id": "submission"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "example.lean4.contest_collision",
+        "context_ref": "context",
+        "premise_refs": [],
+        "problem_ref": "formal_problem",
+        "statement_id": "contest_collision.impact.v1",
+        "submission_ref": "submission",
+        "theorem_id": "impact_determined_and_conservative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:73963af5ef319e8656e0e195f15de13b33c42a8bd1f35f9139ea247d5bcd8a0f",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "provenance",
+      "input_refs": [
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:77033dc462d8ac8a2cfb43c09262b9fb5b3bb700cea3237fbc8c3be4d62f7b26",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:ea48fc3f1a7648e7e804b24ae6e06a1fb28249ce69c909779f09b42f6035671a",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:697f34207f29251ad94a5fe82dc13e0ffc74079d60466e6edfe0ace1cb81c657",
+          "id": "source"
+        }
+      ],
+      "kind": "statement_ledger",
+      "payload": {
+        "context_id": "contest_selected_model",
+        "schema_version": "0.1",
+        "sources": [
+          "user_problem"
+        ],
+        "statements": [
+          {
+            "dependencies": [
+              "impact_result",
+              "post_model"
+            ],
+            "evidence_ids": [
+              "answer_claim"
+            ],
+            "id": "answer",
+            "role": "derived",
+            "source_ids": [],
+            "statement": "All admissible post-impact motions have the submitted closest-approach time"
+          },
+          {
+            "dependencies": [],
+            "evidence_ids": [],
+            "id": "elastic",
+            "role": "given",
+            "source_ids": [
+              "user_problem"
+            ],
+            "statement": "B-D impact is elastic; strings sever immediately after impact"
+          },
+          {
+            "dependencies": [
+              "elastic",
+              "scene"
+            ],
+            "evidence_ids": [],
+            "id": "impact_model",
+            "role": "model_assumption",
+            "source_ids": [],
+            "statement": "Instantaneous planar normal impact, tension nonnegativity, nonextension and impulse-rate complementarity"
+          },
+          {
+            "dependencies": [
+              "impact_model",
+              "newton"
+            ],
+            "evidence_ids": [
+              "impact_claim"
+            ],
+            "id": "impact_result",
+            "role": "derived",
+            "source_ids": [],
+            "statement": "Selected impact laws have the submitted unique solution"
+          },
+          {
+            "dependencies": [
+              "scene"
+            ],
+            "evidence_ids": [],
+            "id": "newton",
+            "role": "model_assumption",
+            "source_ids": [],
+            "statement": "Fixed positive masses and Newtonian impulse balance"
+          },
+          {
+            "dependencies": [],
+            "evidence_ids": [],
+            "id": "parameters",
+            "role": "unknown",
+            "source_ids": [],
+            "statement": "Numerical values m,l,v0 are unspecified"
+          },
+          {
+            "dependencies": [
+              "elastic",
+              "scene"
+            ],
+            "evidence_ids": [],
+            "id": "post_model",
+            "role": "model_assumption",
+            "source_ids": [],
+            "statement": "Severing gives no impulse; projected post-impact motion is force-free"
+          },
+          {
+            "dependencies": [],
+            "evidence_ids": [],
+            "id": "proposed_state",
+            "role": "candidate",
+            "source_ids": [],
+            "statement": "Submission.collision proposes outgoing velocities and impulses"
+          },
+          {
+            "dependencies": [],
+            "evidence_ids": [],
+            "id": "scene",
+            "role": "given",
+            "source_ids": [
+              "user_problem"
+            ],
+            "statement": "Four equal masses, given geometry and incoming motion"
+          },
+          {
+            "dependencies": [],
+            "evidence_ids": [],
+            "id": "state_variables",
+            "role": "unknown",
+            "source_ids": [],
+            "statement": "Outgoing velocities, contact and string impulses"
+          }
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9067dcd9f25bd38e696d9b8d4a5aa575d5cf219570ed8f5ee7232649c448bc39",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2b666c30c677d0caca88e4459a9e5bdad65541a3c153831029fc6c7519eb23f9",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:280c4e0e3f8982625bce7f56959a2ec82f9b89652c04f389172fd84275c712b0",
+          "id": "answer_claim"
+        },
+        {
+          "digest": "sha256:1493b2414b1cd59f4c73d6f6da4b8dc3f08ec00fee4fc7b451978280cf045754",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c2d035f70cf716bc35151131e0a1585478466c5b7b7106373483f0d35a2b6620",
+          "id": "formal_problem"
+        },
+        {
+          "digest": "sha256:73963af5ef319e8656e0e195f15de13b33c42a8bd1f35f9139ea247d5bcd8a0f",
+          "id": "impact_claim"
+        },
+        {
+          "digest": "sha256:9ba474d97e6480fe3536f22b2a3123c57fad2d7d4fc218c503df881c709a1559",
+          "id": "submission"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "impact_claim",
+          "answer_claim"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "plugin_id": "example.contest_collision",
+        "problem_ref": "formal_problem",
+        "submission_ref": "submission"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dd90e6371f47a98e93d13e8a102f9224de8115d860bc4c7bddd972214df14013",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:697f34207f29251ad94a5fe82dc13e0ffc74079d60466e6edfe0ace1cb81c657",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "assertions": [
+          "four_equal_masses",
+          "A_B_C_initially_at_rest",
+          "AB_BC_equal_lengths",
+          "angle_positive_x_to_BC_is_pi_over_3",
+          "D_incoming_along_negative_y",
+          "elastic_head_on_B_D_impact",
+          "strings_sever_immediately_after_impact"
+        ],
+        "connections": [
+          {
+            "id": "AB",
+            "kind": "flexible_massless_inextensible_string"
+          },
+          {
+            "id": "BC",
+            "kind": "flexible_massless_inextensible_string"
+          }
+        ],
+        "entities": [
+          {
+            "id": "A",
+            "sort": "rigid_small_ball"
+          },
+          {
+            "id": "B",
+            "sort": "rigid_small_ball"
+          },
+          {
+            "id": "C",
+            "sort": "rigid_small_ball"
+          },
+          {
+            "id": "D",
+            "sort": "rigid_small_ball"
+          }
+        ],
+        "parameter_slots": {
+          "l": {
+            "kind": "Unknown"
+          },
+          "m": {
+            "kind": "Unknown"
+          },
+          "v0": {
+            "kind": "Unknown"
+          }
+        },
+        "question": {
+          "center_of_mass_members": [
+            "A",
+            "B",
+            "C"
+          ],
+          "moving_entity": "D",
+          "observable": "time_of_closest_approach"
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ea48fc3f1a7648e7e804b24ae6e06a1fb28249ce69c909779f09b42f6035671a",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "source_kind": "user_problem",
+        "text": "A、B、C 三个刚性小球静止在光滑水平面上，质量均为 m，用长度均为 l、不可伸长的柔软轻线 AB、BC 相连。AB 的延长线与 BC 的夹角为 π/3。取 B 为原点，AB 的延长方向为 x 轴正向。另一质量为 m 的小球 D 沿 y 轴负向以速度 v0 与 B 发生弹性正碰。碰撞时间极短；刚碰完，两条连线立即断开。求碰后经过多少时间，D 到 A、B、C 三球系统的质心最近。",
+        "transcription": "reviewed_from_user_image"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:697f34207f29251ad94a5fe82dc13e0ffc74079d60466e6edfe0ace1cb81c657",
+      "metadata": {}
+    },
+    {
+      "dialect": "example.contest_collision/0.2",
+      "id": "submission",
+      "input_refs": [
+        {
+          "digest": "sha256:c2d035f70cf716bc35151131e0a1585478466c5b7b7106373483f0d35a2b6620",
+          "id": "formal_problem"
+        }
+      ],
+      "kind": "proof_submission",
+      "payload": {
+        "answer": {
+          "coefficient": "1/4",
+          "form": "coefficient_sqrt3_l_over_v0",
+          "unit": "s"
+        },
+        "answer_declaration": "ContestCollision.Submission.answerTime",
+        "file_digest": "sha256:85c1fdd0042ffd0d74e3b19ab9f27cd9cfa125b311e9eb4de7fc15eeed15c031",
+        "local_file": "Submission.lean",
+        "problem_ref": "formal_problem",
+        "proof_declaration": "ContestCollision.Submission.correct"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9ba474d97e6480fe3536f22b2a3123c57fad2d7d4fc218c503df881c709a1559",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:dd90e6371f47a98e93d13e8a102f9224de8115d860bc4c7bddd972214df14013"
+  }
+}

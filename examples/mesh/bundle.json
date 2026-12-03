@@ -1,0 +1,449 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:71c425433b8344a05cf4973c416ad41a2e7eab8e75d103e916a28f88c991808d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "candidate",
+      "input_refs": [
+        {
+          "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:52c456fc2b89b07a2c47bc0664bbeca31790b2278b256cd4fcb7c36af9d4725a",
+          "id": "discretization"
+        },
+        {
+          "digest": "sha256:34c91128d563a76c8c0f3f407ad3178d92efc1b9c898af0d6ea1d79754193a5c",
+          "id": "mesh"
+        },
+        {
+          "digest": "sha256:ef20cbc7447d030debaeaf8c1fc541d697f6b33645c6ef6db3a8f3366207cd49",
+          "id": "problem"
+        },
+        {
+          "digest": "sha256:91ae8eaec0a993e8e41a44f0387678709a44c7b6db4491483831c02329d0183f",
+          "id": "run"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "discretization_ref": "discretization",
+        "mesh_ref": "mesh",
+        "problem_ref": "problem",
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        },
+        "representation": "P1_nodal",
+        "run_ref": "run",
+        "smooth_reconstruction": [
+          "0",
+          "1",
+          "0",
+          "-1"
+        ],
+        "values": [
+          "0",
+          "8/27",
+          "10/27",
+          "0"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8084d1db0168c50d6974a40d46fa3264d5750e68fe4e29b30792142fad35344b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:8084d1db0168c50d6974a40d46fa3264d5750e68fe4e29b30792142fad35344b",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e82f19b6f609441f4f5e4ff93d7f1c4cd2cc72a68cb2c22e3c23f42754e95c0e",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:89e9152fcd3bce06ee17c83adb99ecd946af2047de1cfd2fd095fb786a54be1b",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:ef20cbc7447d030debaeaf8c1fc541d697f6b33645c6ef6db3a8f3366207cd49",
+          "id": "problem"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.poisson_mesh",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "premise_refs": [],
+        "source_view_ref": "problem",
+        "statement_id": "poisson_mesh_reconstruction_transfer.v1",
+        "target_view_ref": "candidate",
+        "theorem_id": "poisson_mesh"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:97b983cb045366cc211d5f236dabd69095e5ecfcd7eb228d0610baa9959fd254",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:8e3c93c304d542dee7dadf0c0bb501bde8bfc3663a01332d4d82ac4940bf122e",
+          "id": "scenario"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "classical_scalar_poisson",
+          "closed_unit_interval"
+        ],
+        "scenario_ref": "scenario",
+        "unit_system": "dimensionless"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "discretization",
+      "input_refs": [
+        {
+          "digest": "sha256:34c91128d563a76c8c0f3f407ad3178d92efc1b9c898af0d6ea1d79754193a5c",
+          "id": "mesh"
+        },
+        {
+          "digest": "sha256:ef20cbc7447d030debaeaf8c1fc541d697f6b33645c6ef6db3a8f3366207cd49",
+          "id": "problem"
+        }
+      ],
+      "kind": "discretization",
+      "payload": {
+        "assembly": "exact_polynomial_integrals",
+        "basis": "continuous_P1",
+        "boundary_enforcement": "strong_dirichlet",
+        "cell_selector": "left_at_interior_vertices",
+        "mesh_ref": "mesh",
+        "problem_ref": "problem"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:52c456fc2b89b07a2c47bc0664bbeca31790b2278b256cd4fcb7c36af9d4725a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e82f19b6f609441f4f5e4ff93d7f1c4cd2cc72a68cb2c22e3c23f42754e95c0e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:8084d1db0168c50d6974a40d46fa3264d5750e68fe4e29b30792142fad35344b",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:97b983cb045366cc211d5f236dabd69095e5ecfcd7eb228d0610baa9959fd254",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e82f19b6f609441f4f5e4ff93d7f1c4cd2cc72a68cb2c22e3c23f42754e95c0e",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:89e9152fcd3bce06ee17c83adb99ecd946af2047de1cfd2fd095fb786a54be1b",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:ef20cbc7447d030debaeaf8c1fc541d697f6b33645c6ef6db3a8f3366207cd49",
+          "id": "problem"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "plugin_id": "pde.poisson1d.mesh_certificate",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dcabe363578c7ed76b7e4991eb22f0ad66b689fa3f6f9555f8397656c24ef9ae",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "mesh",
+      "input_refs": [],
+      "kind": "mesh",
+      "payload": {
+        "boundary_tags": {
+          "left": [
+            0
+          ],
+          "right": [
+            3
+          ]
+        },
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "coordinate_unit": "1",
+        "nodes": [
+          "0",
+          "1/3",
+          "2/3",
+          "1"
+        ],
+        "topology": "interval_chain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:34c91128d563a76c8c0f3f407ad3178d92efc1b9c898af0d6ea1d79754193a5c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "candidate": "continuous_P1",
+        "certificate": "smooth_residual_plus_cell_reconstruction",
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "package_id": "pde.poisson1d.mesh",
+        "problem": "-u''=f on [0,1]; Dirichlet endpoints",
+        "statement_id": "poisson_mesh_reconstruction_transfer.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:89e9152fcd3bce06ee17c83adb99ecd946af2047de1cfd2fd095fb786a54be1b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "problem",
+      "input_refs": [
+        {
+          "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "boundary": {
+          "kind": "dirichlet",
+          "left": "0",
+          "right": "0"
+        },
+        "context_ref": "context",
+        "domain": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "forcing": [
+          "0",
+          "6"
+        ],
+        "law_id": "negative_second_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ef20cbc7447d030debaeaf8c1fc541d697f6b33645c6ef6db3a8f3366207cd49",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:71c425433b8344a05cf4973c416ad41a2e7eab8e75d103e916a28f88c991808d",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:8084d1db0168c50d6974a40d46fa3264d5750e68fe4e29b30792142fad35344b",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:dafe2f8a569e08b98aabe46419cbf1aa5a3bbd90a7f8c35c59d5064572156bde",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:dcabe363578c7ed76b7e4991eb22f0ad66b689fa3f6f9555f8397656c24ef9ae",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:ef20cbc7447d030debaeaf8c1fc541d697f6b33645c6ef6db3a8f3366207cd49",
+          "id": "problem"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [
+          "value",
+          "gradient"
+        ],
+        "plugin_id": "pde.poisson1d.mesh_certificate",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:eeed4df86e086ff8917fc53533cc9b0e0d754d0ddd750f06989aa4acb470b841",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "run",
+      "input_refs": [
+        {
+          "digest": "sha256:52c456fc2b89b07a2c47bc0664bbeca31790b2278b256cd4fcb7c36af9d4725a",
+          "id": "discretization"
+        },
+        {
+          "digest": "sha256:34c91128d563a76c8c0f3f407ad3178d92efc1b9c898af0d6ea1d79754193a5c",
+          "id": "mesh"
+        },
+        {
+          "digest": "sha256:ef20cbc7447d030debaeaf8c1fc541d697f6b33645c6ef6db3a8f3366207cd49",
+          "id": "problem"
+        }
+      ],
+      "kind": "solver_run",
+      "payload": {
+        "arithmetic": "exact_rational",
+        "discretization_ref": "discretization",
+        "execution_state": "completed",
+        "mesh_ref": "mesh",
+        "problem_ref": "problem",
+        "producer": {
+          "adapter_id": "exact_p1_interval",
+          "method": "exact_assembly_and_elimination",
+          "version": "0.1.0"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:91ae8eaec0a993e8e41a44f0387678709a44c7b6db4491483831c02329d0183f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:737503638d144a5a36a6f1cfa875f5cb0abdef4ebbf5e163d16334cc717f6e8b",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "parameter_slots": {
+          "material_measurement": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e3c93c304d542dee7dadf0c0bb501bde8bfc3663a01332d4d82ac4940bf122e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.interval_mesh/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "A declared one-dimensional Poisson problem and a caller-supplied interval mesh."
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:737503638d144a5a36a6f1cfa875f5cb0abdef4ebbf5e163d16334cc717f6e8b",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:eeed4df86e086ff8917fc53533cc9b0e0d754d0ddd750f06989aa4acb470b841"
+  }
+}

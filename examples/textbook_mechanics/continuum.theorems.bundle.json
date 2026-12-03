@@ -1,0 +1,842 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:bernoulli_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "bernoulli_conservation.universal.v1",
+        "theorem_id": "bernoulli_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e6bdb8a8f0a78ef63b089eb1f7999820f2b267b01b21670846038e9cb4ba406e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:constant_density_incompressible",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "constant_density_incompressible.universal.v1",
+        "theorem_id": "constant_density_incompressible"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:87af8e9c48a9ea9d3bec88e78de8a1e75262981b6e50dfeafae187efe10c914c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:continuity_material",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "continuity_material.universal.v1",
+        "theorem_id": "continuity_material"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3efa9f263ecaca4e852430c9811bc64e2879a5c56bf310a0df7dc61cb3e17c10",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:elastic_energy_nonnegative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "elastic_energy_nonnegative.universal.v1",
+        "theorem_id": "elastic_energy_nonnegative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3cf28fda27feb862b8adfd469dccc218633750cc708ad05712ffbb1eb4f567af",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:equal_area_velocity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "equal_area_velocity.universal.v1",
+        "theorem_id": "equal_area_velocity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:53f914d08b048dc0ddc6acafd7772a70d994908396da8fbea1c2cf142aebfb01",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:eulerian_local_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "eulerian_local_derivative.universal.v1",
+        "theorem_id": "eulerian_local_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d23c02130f807bb26627fd13263987316a4aa5ee68a74f2209358430c418473e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:eulerian_local_limit",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "eulerian_local_limit.universal.v1",
+        "theorem_id": "eulerian_local_limit"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:68d4906db43d35f64c1e5fb037dfdaa073d6a8f4b1d1de0ed15e8a92851b6ff9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flux_product",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flux_product.universal.v1",
+        "theorem_id": "flux_product"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e647b435d472997a229407485502e2e83088e95292720c140bd4d7b33a33ff4e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flux_speed_strict",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flux_speed_strict.universal.v1",
+        "theorem_id": "flux_speed_strict"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7ae33efb328bed7ee65130089b2d5ffa6ccf347f17ed3b7d2de4d7c2160ba492",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:gradient_split",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "gradient_split.universal.v1",
+        "theorem_id": "gradient_split"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:eee3f49126d8f8d44f5d40bb36639bc40cb9f4ce1e0d2c22cadde6ef4c5b0262",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inviscid_reduction",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inviscid_reduction.universal.v1",
+        "theorem_id": "inviscid_reduction"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7b85e13cb861e750561831114b5387e7912858a7e1b817b6d57cff990a95a370",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lagrangian_acceleration",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lagrangian_acceleration.universal.v1",
+        "theorem_id": "lagrangian_acceleration"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b7f3d45fbe220b916b9e0a43a77b7aadc7f493a92190e2c77fbbb4f11ae73722",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:material_acceleration",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "material_acceleration.universal.v1",
+        "theorem_id": "material_acceleration"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d2b167cb763dc5688c7e3232ed938304da1831e334b9934237d518d4e64fa33e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:material_chain",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "material_chain.universal.v1",
+        "theorem_id": "material_chain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1df9fbbbfec6408d91c7e09f07ce8df65f557b227cded80c08db1f2145e4a31f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:spin_skew",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "spin_skew.universal.v1",
+        "theorem_id": "spin_skew"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:28f6896de6d44e43b005cc5297e535224904b8b50097c9deda4d7fcac53f52f5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:steady_material",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "steady_material.universal.v1",
+        "theorem_id": "steady_material"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c9bb23f629ca0d854f7416bc9eab8df13f87147766e501c5727b0bc2d27a3754",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:steady_streamline",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "steady_streamline.universal.v1",
+        "theorem_id": "steady_streamline"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0512b72eafafc660188dd7c8c3e007772b01ef0c5402ec191b2a12fb21f04979",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:steady_velocity_time",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "steady_velocity_time.universal.v1",
+        "theorem_id": "steady_velocity_time"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:94905607cfb5e295c6cff971ec42446534db829cc892ca370cf270ad8408e939",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:strain_symmetric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "strain_symmetric.universal.v1",
+        "theorem_id": "strain_symmetric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bf96ae393f402379d2a2838168394d3e91f66f07d530f348d1b30ec0eab1e53e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:stress_symmetric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "stress_symmetric.universal.v1",
+        "theorem_id": "stress_symmetric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:42180e4055f0a7244fe4c1df008153b4127f9098e563195a76c6a20ae5f717c4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:torricelli",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "torricelli.universal.v1",
+        "theorem_id": "torricelli"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e01833bea6dbbe9d30499c929843df2957cf7c8d66941f59b10bd103a3ac19d1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:venturi",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "venturi.universal.v1",
+        "theorem_id": "venturi"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:da374013c997f41287eca975f502cf18709024a6bf1a556e4a308df2870d36d4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.continuum",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "spacetime_field",
+            "material_derivative",
+            "mass_flux",
+            "linear_strain",
+            "isotropic_elastic_stress"
+          ],
+          "laws": [
+            "continuity",
+            "euler_momentum",
+            "incompressible_navier_stokes"
+          ],
+          "observables": [],
+          "package_id": "mechanics.continuum",
+          "theorems": [
+            "bernoulli_conservation",
+            "constant_density_incompressible",
+            "continuity_material",
+            "elastic_energy_nonnegative",
+            "equal_area_velocity",
+            "eulerian_local_derivative",
+            "eulerian_local_limit",
+            "flux_product",
+            "flux_speed_strict",
+            "gradient_split",
+            "inviscid_reduction",
+            "lagrangian_acceleration",
+            "material_acceleration",
+            "material_chain",
+            "spin_skew",
+            "steady_material",
+            "steady_streamline",
+            "steady_velocity_time",
+            "strain_symmetric",
+            "stress_symmetric",
+            "torricelli",
+            "venturi"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:1fe5abb86d94c899391acb34407c8787886c878f9e4711bcbd90df695737032c",
+        "templates": {
+          "bernoulli_conservation": "bernoulli_conservation.universal.v1",
+          "constant_density_incompressible": "constant_density_incompressible.universal.v1",
+          "continuity_material": "continuity_material.universal.v1",
+          "elastic_energy_nonnegative": "elastic_energy_nonnegative.universal.v1",
+          "equal_area_velocity": "equal_area_velocity.universal.v1",
+          "eulerian_local_derivative": "eulerian_local_derivative.universal.v1",
+          "eulerian_local_limit": "eulerian_local_limit.universal.v1",
+          "flux_product": "flux_product.universal.v1",
+          "flux_speed_strict": "flux_speed_strict.universal.v1",
+          "gradient_split": "gradient_split.universal.v1",
+          "inviscid_reduction": "inviscid_reduction.universal.v1",
+          "lagrangian_acceleration": "lagrangian_acceleration.universal.v1",
+          "material_acceleration": "material_acceleration.universal.v1",
+          "material_chain": "material_chain.universal.v1",
+          "spin_skew": "spin_skew.universal.v1",
+          "steady_material": "steady_material.universal.v1",
+          "steady_streamline": "steady_streamline.universal.v1",
+          "steady_velocity_time": "steady_velocity_time.universal.v1",
+          "strain_symmetric": "strain_symmetric.universal.v1",
+          "stress_symmetric": "stress_symmetric.universal.v1",
+          "torricelli": "torricelli.universal.v1",
+          "venturi": "venturi.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:e6bdb8a8f0a78ef63b089eb1f7999820f2b267b01b21670846038e9cb4ba406e",
+          "id": "claim:bernoulli_conservation"
+        },
+        {
+          "digest": "sha256:87af8e9c48a9ea9d3bec88e78de8a1e75262981b6e50dfeafae187efe10c914c",
+          "id": "claim:constant_density_incompressible"
+        },
+        {
+          "digest": "sha256:3efa9f263ecaca4e852430c9811bc64e2879a5c56bf310a0df7dc61cb3e17c10",
+          "id": "claim:continuity_material"
+        },
+        {
+          "digest": "sha256:3cf28fda27feb862b8adfd469dccc218633750cc708ad05712ffbb1eb4f567af",
+          "id": "claim:elastic_energy_nonnegative"
+        },
+        {
+          "digest": "sha256:53f914d08b048dc0ddc6acafd7772a70d994908396da8fbea1c2cf142aebfb01",
+          "id": "claim:equal_area_velocity"
+        },
+        {
+          "digest": "sha256:d23c02130f807bb26627fd13263987316a4aa5ee68a74f2209358430c418473e",
+          "id": "claim:eulerian_local_derivative"
+        },
+        {
+          "digest": "sha256:68d4906db43d35f64c1e5fb037dfdaa073d6a8f4b1d1de0ed15e8a92851b6ff9",
+          "id": "claim:eulerian_local_limit"
+        },
+        {
+          "digest": "sha256:e647b435d472997a229407485502e2e83088e95292720c140bd4d7b33a33ff4e",
+          "id": "claim:flux_product"
+        },
+        {
+          "digest": "sha256:7ae33efb328bed7ee65130089b2d5ffa6ccf347f17ed3b7d2de4d7c2160ba492",
+          "id": "claim:flux_speed_strict"
+        },
+        {
+          "digest": "sha256:eee3f49126d8f8d44f5d40bb36639bc40cb9f4ce1e0d2c22cadde6ef4c5b0262",
+          "id": "claim:gradient_split"
+        },
+        {
+          "digest": "sha256:7b85e13cb861e750561831114b5387e7912858a7e1b817b6d57cff990a95a370",
+          "id": "claim:inviscid_reduction"
+        },
+        {
+          "digest": "sha256:b7f3d45fbe220b916b9e0a43a77b7aadc7f493a92190e2c77fbbb4f11ae73722",
+          "id": "claim:lagrangian_acceleration"
+        },
+        {
+          "digest": "sha256:d2b167cb763dc5688c7e3232ed938304da1831e334b9934237d518d4e64fa33e",
+          "id": "claim:material_acceleration"
+        },
+        {
+          "digest": "sha256:1df9fbbbfec6408d91c7e09f07ce8df65f557b227cded80c08db1f2145e4a31f",
+          "id": "claim:material_chain"
+        },
+        {
+          "digest": "sha256:28f6896de6d44e43b005cc5297e535224904b8b50097c9deda4d7fcac53f52f5",
+          "id": "claim:spin_skew"
+        },
+        {
+          "digest": "sha256:c9bb23f629ca0d854f7416bc9eab8df13f87147766e501c5727b0bc2d27a3754",
+          "id": "claim:steady_material"
+        },
+        {
+          "digest": "sha256:0512b72eafafc660188dd7c8c3e007772b01ef0c5402ec191b2a12fb21f04979",
+          "id": "claim:steady_streamline"
+        },
+        {
+          "digest": "sha256:94905607cfb5e295c6cff971ec42446534db829cc892ca370cf270ad8408e939",
+          "id": "claim:steady_velocity_time"
+        },
+        {
+          "digest": "sha256:bf96ae393f402379d2a2838168394d3e91f66f07d530f348d1b30ec0eab1e53e",
+          "id": "claim:strain_symmetric"
+        },
+        {
+          "digest": "sha256:42180e4055f0a7244fe4c1df008153b4127f9098e563195a76c6a20ae5f717c4",
+          "id": "claim:stress_symmetric"
+        },
+        {
+          "digest": "sha256:e01833bea6dbbe9d30499c929843df2957cf7c8d66941f59b10bd103a3ac19d1",
+          "id": "claim:torricelli"
+        },
+        {
+          "digest": "sha256:da374013c997f41287eca975f502cf18709024a6bf1a556e4a308df2870d36d4",
+          "id": "claim:venturi"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6a99e4e8faaad68766cfdc9628019cc5fc36e3f42842bba4e295af2c0138024f",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:bernoulli_conservation",
+          "claim:constant_density_incompressible",
+          "claim:continuity_material",
+          "claim:elastic_energy_nonnegative",
+          "claim:equal_area_velocity",
+          "claim:eulerian_local_derivative",
+          "claim:eulerian_local_limit",
+          "claim:flux_product",
+          "claim:flux_speed_strict",
+          "claim:gradient_split",
+          "claim:inviscid_reduction",
+          "claim:lagrangian_acceleration",
+          "claim:material_acceleration",
+          "claim:material_chain",
+          "claim:spin_skew",
+          "claim:steady_material",
+          "claim:steady_streamline",
+          "claim:steady_velocity_time",
+          "claim:strain_symmetric",
+          "claim:stress_symmetric",
+          "claim:torricelli",
+          "claim:venturi"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:aa16fbdce788f507b9eaa22499b12b5fd6b5019f1ac4626180e47f5179955704",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:aa16fbdce788f507b9eaa22499b12b5fd6b5019f1ac4626180e47f5179955704"
+  }
+}

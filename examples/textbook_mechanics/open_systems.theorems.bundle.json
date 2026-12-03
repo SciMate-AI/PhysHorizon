@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rocket_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2c59803861b014e084d795817ebc0af2f9bfcf78719a1502df1cc68cd5adae7f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rocket_equation.universal.v1",
+        "theorem_id": "rocket_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:340b4d8ade271a2166226e08788343474baeeaf56e6f834d1f007b9ab8cb2c9e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:tsiolkovsky",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2c59803861b014e084d795817ebc0af2f9bfcf78719a1502df1cc68cd5adae7f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "tsiolkovsky.universal.v1",
+        "theorem_id": "tsiolkovsky"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:21ff05af5c3cbcdeffe84efa6f767e00315f69528667f69bfff4eaf3ec874cf9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:tsiolkovsky_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2c59803861b014e084d795817ebc0af2f9bfcf78719a1502df1cc68cd5adae7f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "tsiolkovsky_derivative.universal.v1",
+        "theorem_id": "tsiolkovsky_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:024710ec5b163dadac59737f2514a1ef8384963aeda949b4aef79882bf52cd48",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.open_systems",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "variable_mass",
+            "mass_flux",
+            "transfer_velocity"
+          ],
+          "laws": [
+            "open_momentum_balance"
+          ],
+          "observables": [],
+          "package_id": "mechanics.open_systems",
+          "theorems": [
+            "rocket_equation",
+            "tsiolkovsky",
+            "tsiolkovsky_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:feb82955c388ed504c620b5df507dc9ec556ea45855fbbb2f75812736d2a92a3",
+        "templates": {
+          "rocket_equation": "rocket_equation.universal.v1",
+          "tsiolkovsky": "tsiolkovsky.universal.v1",
+          "tsiolkovsky_derivative": "tsiolkovsky_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2c59803861b014e084d795817ebc0af2f9bfcf78719a1502df1cc68cd5adae7f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:340b4d8ade271a2166226e08788343474baeeaf56e6f834d1f007b9ab8cb2c9e",
+          "id": "claim:rocket_equation"
+        },
+        {
+          "digest": "sha256:21ff05af5c3cbcdeffe84efa6f767e00315f69528667f69bfff4eaf3ec874cf9",
+          "id": "claim:tsiolkovsky"
+        },
+        {
+          "digest": "sha256:024710ec5b163dadac59737f2514a1ef8384963aeda949b4aef79882bf52cd48",
+          "id": "claim:tsiolkovsky_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2c59803861b014e084d795817ebc0af2f9bfcf78719a1502df1cc68cd5adae7f",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:rocket_equation",
+          "claim:tsiolkovsky",
+          "claim:tsiolkovsky_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8919955be93db4637d24fa19906922f21b51e515f9ea4fc88c9ad68fc5ae2002",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:8919955be93db4637d24fa19906922f21b51e515f9ea4fc88c9ad68fc5ae2002"
+  }
+}

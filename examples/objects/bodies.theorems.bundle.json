@@ -1,0 +1,546 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:center_affine",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "center_affine.universal.v1",
+        "theorem_id": "center_affine"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:09342ad127ccd5131d01c80aadc8952549df0509563a3e5f3d0ad1791d2b5040",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:center_second_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "center_second_law.universal.v1",
+        "theorem_id": "center_second_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3fb89b348870c6facc438434d1ec9e2ab11ec3c577421614478942ae81b64429",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:centered_rigid_motion",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "centered_rigid_motion.universal.v1",
+        "theorem_id": "centered_rigid_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8d1b30dbb22956fd22ffb700f0469121c618f5d484f992e0cc12d3cb42071a24",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inertia_action",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inertia_action.universal.v1",
+        "theorem_id": "inertia_action"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e9dd2145c73586d06266894f4fdc17a063b6e462a0a8a25a3a8ddbf209365831",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inertia_symmetry",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inertia_symmetry.universal.v1",
+        "theorem_id": "inertia_symmetry"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:39e442008afd7ec2b2d9af36b83f44227b2e3ee26b1f26d2fcff14f54d56e321",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:internal_force_cancel",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "internal_force_cancel.universal.v1",
+        "theorem_id": "internal_force_cancel"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5628f9a374f83b584a4c3a60a294d936c13377faaebc751210d0444a3522fb5a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:no_interaction_zero",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "no_interaction_zero.universal.v1",
+        "theorem_id": "no_interaction_zero"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:90bca7215c19fb4c9d72c8e3b6fc46833a737d95484a19cc76ccffbd3c3ee660",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rigid_distance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rigid_distance.universal.v1",
+        "theorem_id": "rigid_distance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:14630b75ce72a99c531c7be81d21bceaf7060c61679e3140def489eae0eb2677",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rigid_point_projection",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rigid_point_projection.universal.v1",
+        "theorem_id": "rigid_point_projection"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cb4946b2411c2b84c27d835160bd64a611a01ccfad349ee9046ab262b3b68581",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rotational_angular_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rotational_angular_momentum.universal.v1",
+        "theorem_id": "rotational_angular_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:551622b50471e699494705e8c288e4724e94a173d3d989ec676f46ec46cc61bc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rotational_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rotational_energy.universal.v1",
+        "theorem_id": "rotational_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c85e1671829da25cfac39409f16d04ab5669e131cb5ae536d91f0c9afa7bd525",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rotational_energy_nonnegative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rotational_energy_nonnegative.universal.v1",
+        "theorem_id": "rotational_energy_nonnegative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c70ac61d6bc7260bc2ab95f1450c9416d960514cdbcaccbd5bd572eddba07866",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:scenario_projection",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "scenario_projection.universal.v1",
+        "theorem_id": "scenario_projection"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:60b3f5e74eeea89601e451921ab7ca542ae2e6e30832d7d4013c1ad498d7743a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.bodies",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "physical_entity",
+            "system_boundary",
+            "interaction",
+            "point_particle",
+            "rigid_body",
+            "mass_distribution",
+            "inertia_tensor"
+          ],
+          "laws": [
+            "second_law",
+            "third_law"
+          ],
+          "observables": [],
+          "package_id": "mechanics.bodies",
+          "theorems": [
+            "center_affine",
+            "center_second_law",
+            "centered_rigid_motion",
+            "inertia_action",
+            "inertia_symmetry",
+            "internal_force_cancel",
+            "no_interaction_zero",
+            "rigid_distance",
+            "rigid_point_projection",
+            "rotational_angular_momentum",
+            "rotational_energy",
+            "rotational_energy_nonnegative",
+            "scenario_projection"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:3d899d25045445092f2b089295358433133f1a6e50df3458d0dd99e90349f265",
+        "templates": {
+          "center_affine": "center_affine.universal.v1",
+          "center_second_law": "center_second_law.universal.v1",
+          "centered_rigid_motion": "centered_rigid_motion.universal.v1",
+          "inertia_action": "inertia_action.universal.v1",
+          "inertia_symmetry": "inertia_symmetry.universal.v1",
+          "internal_force_cancel": "internal_force_cancel.universal.v1",
+          "no_interaction_zero": "no_interaction_zero.universal.v1",
+          "rigid_distance": "rigid_distance.universal.v1",
+          "rigid_point_projection": "rigid_point_projection.universal.v1",
+          "rotational_angular_momentum": "rotational_angular_momentum.universal.v1",
+          "rotational_energy": "rotational_energy.universal.v1",
+          "rotational_energy_nonnegative": "rotational_energy_nonnegative.universal.v1",
+          "scenario_projection": "scenario_projection.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:09342ad127ccd5131d01c80aadc8952549df0509563a3e5f3d0ad1791d2b5040",
+          "id": "claim:center_affine"
+        },
+        {
+          "digest": "sha256:3fb89b348870c6facc438434d1ec9e2ab11ec3c577421614478942ae81b64429",
+          "id": "claim:center_second_law"
+        },
+        {
+          "digest": "sha256:8d1b30dbb22956fd22ffb700f0469121c618f5d484f992e0cc12d3cb42071a24",
+          "id": "claim:centered_rigid_motion"
+        },
+        {
+          "digest": "sha256:e9dd2145c73586d06266894f4fdc17a063b6e462a0a8a25a3a8ddbf209365831",
+          "id": "claim:inertia_action"
+        },
+        {
+          "digest": "sha256:39e442008afd7ec2b2d9af36b83f44227b2e3ee26b1f26d2fcff14f54d56e321",
+          "id": "claim:inertia_symmetry"
+        },
+        {
+          "digest": "sha256:5628f9a374f83b584a4c3a60a294d936c13377faaebc751210d0444a3522fb5a",
+          "id": "claim:internal_force_cancel"
+        },
+        {
+          "digest": "sha256:90bca7215c19fb4c9d72c8e3b6fc46833a737d95484a19cc76ccffbd3c3ee660",
+          "id": "claim:no_interaction_zero"
+        },
+        {
+          "digest": "sha256:14630b75ce72a99c531c7be81d21bceaf7060c61679e3140def489eae0eb2677",
+          "id": "claim:rigid_distance"
+        },
+        {
+          "digest": "sha256:cb4946b2411c2b84c27d835160bd64a611a01ccfad349ee9046ab262b3b68581",
+          "id": "claim:rigid_point_projection"
+        },
+        {
+          "digest": "sha256:551622b50471e699494705e8c288e4724e94a173d3d989ec676f46ec46cc61bc",
+          "id": "claim:rotational_angular_momentum"
+        },
+        {
+          "digest": "sha256:c85e1671829da25cfac39409f16d04ab5669e131cb5ae536d91f0c9afa7bd525",
+          "id": "claim:rotational_energy"
+        },
+        {
+          "digest": "sha256:c70ac61d6bc7260bc2ab95f1450c9416d960514cdbcaccbd5bd572eddba07866",
+          "id": "claim:rotational_energy_nonnegative"
+        },
+        {
+          "digest": "sha256:60b3f5e74eeea89601e451921ab7ca542ae2e6e30832d7d4013c1ad498d7743a",
+          "id": "claim:scenario_projection"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7ccb0a9a4f65c32e55a97d2af572b07690eb8d3f68f03dd79832ae4ef7b5fc44",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:center_affine",
+          "claim:center_second_law",
+          "claim:centered_rigid_motion",
+          "claim:inertia_action",
+          "claim:inertia_symmetry",
+          "claim:internal_force_cancel",
+          "claim:no_interaction_zero",
+          "claim:rigid_distance",
+          "claim:rigid_point_projection",
+          "claim:rotational_angular_momentum",
+          "claim:rotational_energy",
+          "claim:rotational_energy_nonnegative",
+          "claim:scenario_projection"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fb5c8df96a09e644565b996b484afb1ba0c3822a6908dba50b26a167bcf95d69",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:fb5c8df96a09e644565b996b484afb1ba0c3822a6908dba50b26a167bcf95d69"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "checked_date": "2026-12-02",
+  "sources": [
+    {
+      "id": "angular_momentum",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum",
+      "http_status": 200,
+      "content_type": "text/html",
+      "content_digest": "sha256:19d105f1dfe87d87032d35f848761bd917ed34360ba4a4ded3c814845f0e64e8",
+      "title": "11.3 Conservation of Angular Momentum - University Physics Volume 1 | OpenStax",
+      "source_role": "chapter_topic_reference"
+    },
+    {
+      "id": "harmonic_motion",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion",
+      "http_status": 200,
+      "content_type": "text/html",
+      "content_digest": "sha256:dd28ab2c4f40f158ae3f8ef19fea060a4f7ab646e1cef5cf49247aeac8a42118",
+      "title": "15.1 Simple Harmonic Motion - University Physics Volume 1 | OpenStax",
+      "source_role": "chapter_topic_reference"
+    },
+    {
+      "id": "analytical_mechanics",
+      "url": "https://www.damtp.cam.ac.uk/user/tong/dynamics/clas.pdf",
+      "retrieval_status": "unavailable",
+      "error": "HTTP Error 403: Forbidden",
+      "source_role": "requested_reference_not_ingested"
+    }
+  ]
+}

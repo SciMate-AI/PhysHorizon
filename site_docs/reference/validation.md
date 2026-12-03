@@ -1,0 +1,51 @@
+# Release validation
+
+This records the local validation of version 0.19.0 on December 3, 2026.
+These checks preceded the public source push to SciMate-AI/PhysHorizon.
+Package-index publication is a separate release step. A configured workflow
+is not a completed remote CI run; the results below describe local execution.
+
+## Installation checks
+
+| Path | Actual result | Scope |
+| --- | --- | --- |
+| Wheel and source distribution | Passed build, metadata, license, and source-content checks | Private books and build caches excluded |
+| Source distribution rebuild | Built a wheel independently from the archive | Original verification sources and locks included |
+| Fresh virtual environment | Installed the wheel outside the checkout | Discovered 625 resources and 45 Lean source modules |
+| Wheel without Lean | Structure checks passed, formal checks stayed pending | No implicit setup or missing-value substitution |
+| Wheel-owned verification project | Built and checked a theorem, then replayed it | Writable cache; reused pinned dependency checkouts |
+| Explicit setup command | Download/cache/build path completed | Existing locked toolchain and checkouts; not a fresh-machine test |
+| Independent community distribution | Installed and checked the impulse theorem, then replayed it | Explicit registration outside the built-in catalogue |
+
+The local platform was macOS on Apple Silicon with Python 3.9.6 and the pinned
+Lean 4.36.0 environment. Linux and additional Python versions are configured
+in CI; they are not reported here as locally tested.
+
+## Formal and documentation checks
+
+- All 45 declaration modules were independently rechecked with leanchecker.
+- Four public tutorial blocks ran outside the checkout working directory with
+  the actual formal backend.
+- The English documentation site built successfully in strict mode.
+- With the backend deliberately unavailable, the ordinary suite ran 136 tests
+  successfully with 14 expected backend-related skips.
+
+The required-backend full regression passed all **229 tests**, with no skips,
+in 1977.224 seconds. All eight historical experiment matrices were actually
+rerun: 134 experiments, 157 rejection checks, and 18 additional concrete Lean
+kernel instances. The reuse audit re-exported all 406 complete theorem types.
+The contest example's two main certificates, independent refutation, six
+rejection cases, and fresh-backend replay were regenerated and archived.
+
+The final design check passed for 75 rebuildable bundles and 429 local links,
+including exact runtime, source, and evidence bindings. All four tutorial blocks
+also passed with the backend deliberately unavailable; actual-backend runs
+assert their advertised proof, replay, and missing-premise outcomes.
+
+The inspected wheel is 325,903 bytes; the source distribution is 318,596 bytes.
+Artifact checks compare packaged Python, Lean, lock, and schema bytes against
+the current source tree. Counts describe executed checks; hashes, resource
+metadata, and ordinary software tests are not mathematical proofs.
+
+See the [release process](releases.md) for publication steps and
+[evidence and trust](evidence.md) for certificate semantics.

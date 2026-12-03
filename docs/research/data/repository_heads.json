@@ -1,0 +1,47 @@
+[
+  {
+    "repo": "leanprover-community/physlib",
+    "head": "63e2ac70b4a85a96046ad6dded4a5b66b3ba7330",
+    "error": null
+  },
+  {
+    "repo": "AlgebraicJulia/Decapodes.jl",
+    "head": "13c6d4525d61e07c30f54fa9d954268f725280bf",
+    "error": null
+  },
+  {
+    "repo": "AlgebraicJulia/DiagrammaticEquations.jl",
+    "head": "b21c56c8d42e056340036ed836204b81914a53ca",
+    "error": null
+  },
+  {
+    "repo": "lecopivo/SciLean",
+    "head": "95f8119a2884e9c41f82136523bd5568ea7075c5",
+    "error": null
+  },
+  {
+    "repo": "gyorilab/mira",
+    "head": "afbde16147f9111295e6617a107d00637a5604dd",
+    "error": null
+  },
+  {
+    "repo": "DARPA-ASKEM/Model-Representations",
+    "head": "ba580acd37841a4aeb4da5e2dadb80f5a2f3bb4c",
+    "error": null
+  },
+  {
+    "repo": "aiidateam/aiida-core",
+    "head": "ef2027d8c19c8767dc47537f2e1c22468f91d7de",
+    "error": null
+  },
+  {
+    "repo": "soarlab/FPTaylor",
+    "head": "b5a77cae348400f21f83512210d9f43c4bffb381",
+    "error": null
+  },
+  {
+    "repo": "hanningzhang/PhysProver",
+    "head": "4d0912c52decf6ebda08cfd5499f35672ab953d8",
+    "error": null
+  }
+]

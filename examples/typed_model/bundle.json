@@ -1,0 +1,435 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ea121cc6d84b0bf563a9a78f1c0d9865346e7e906a164c182712e50d11dc8543",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f87a473332d382fa84ca7da37804a88a2a29cd87e0893ae24701af7ba64186f6",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:2fff3e4250f9badafe333beeeafac6292e28c633f6ab8e7b97c4dac1d3002ae0",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:89eaa74b1bef72dcf1fa1c08fda511087109bb95e2f6102b9c517873f587e343",
+          "id": "scenario"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.typed_model",
+        "context_ref": "context",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "scenario_ref": "scenario",
+        "statement_id": "typed_scenario_compilation_and_model_realization.v1",
+        "theorem_id": "typed_model"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:89181a3c5cce2d61e404d118f5cdedafc15f239e4a5f11310287f65b3aa756a2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:2fff3e4250f9badafe333beeeafac6292e28c633f6ab8e7b97c4dac1d3002ae0",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:89eaa74b1bef72dcf1fa1c08fda511087109bb95e2f6102b9c517873f587e343",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:f94d49d8005ebd93a20a780fca1d55fe9700878793bb1ca1a9c657233e9f7205",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          {
+            "epistemic_role": "model_specification",
+            "formula": {
+              "arguments": [
+                "frame:0"
+              ],
+              "op": "atom",
+              "predicate": "inertial"
+            },
+            "id": "frame_assumption",
+            "source_refs": [
+              "source"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "id": "particle:0",
+            "sort": "particle"
+          },
+          {
+            "id": "frame:0",
+            "sort": "frame"
+          }
+        ],
+        "facts": [
+          {
+            "arguments": [
+              "particle:0",
+              "frame:0"
+            ],
+            "predicate": "in_frame",
+            "source_refs": [
+              "source"
+            ],
+            "value": true
+          },
+          {
+            "arguments": [
+              "frame:0"
+            ],
+            "predicate": "inertial",
+            "source_refs": [
+              "source"
+            ],
+            "value": true
+          }
+        ],
+        "interpretation": {
+          "body": "particle:0",
+          "lab": "frame:0"
+        },
+        "package_ref": "package",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "t",
+        "interval": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "unit": "s"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f8309e0e2f64cea430a844d539d1c99b461ed0aeea78141a0ff6eb7fb90da1fa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f8309e0e2f64cea430a844d539d1c99b461ed0aeea78141a0ff6eb7fb90da1fa",
+          "id": "domain"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "constraints": [
+          {
+            "lower": "2",
+            "term": {
+              "var": "state_derivative"
+            },
+            "unit": "m/s",
+            "upper": "2"
+          }
+        ],
+        "context_ref": "context",
+        "domain_ref": "domain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d50ae6d2f1b29fa614e054b458005afe0269394b7852c8210c24ca1e4f31a93f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:89181a3c5cce2d61e404d118f5cdedafc15f239e4a5f11310287f65b3aa756a2",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f87a473332d382fa84ca7da37804a88a2a29cd87e0893ae24701af7ba64186f6",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:2fff3e4250f9badafe333beeeafac6292e28c633f6ab8e7b97c4dac1d3002ae0",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:89eaa74b1bef72dcf1fa1c08fda511087109bb95e2f6102b9c517873f587e343",
+          "id": "scenario"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "package_ref": "package",
+        "plugin_id": "model.typed_constructor",
+        "scenario_ref": "scenario"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f17ef4d35401dd23e0bba2fc565684c71ae5d489c9a70a9b799dc513be51a46b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d50ae6d2f1b29fa614e054b458005afe0269394b7852c8210c24ca1e4f31a93f",
+          "id": "horizon"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": {
+          "name": "t",
+          "unit": "s"
+        },
+        "horizon_ref": "horizon",
+        "laws": [
+          {
+            "lhs": {
+              "var": "state_derivative"
+            },
+            "rhs": {
+              "unit": "m/s",
+              "value": "2"
+            }
+          }
+        ],
+        "observable": {
+          "var": "position"
+        },
+        "state": {
+          "coefficient_units": [
+            "m",
+            "m/s"
+          ],
+          "coefficients": [
+            "0",
+            "2"
+          ],
+          "name": "position",
+          "unit": "m"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f87a473332d382fa84ca7da37804a88a2a29cd87e0893ae24701af7ba64186f6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "package_id": "core.typed_model",
+        "semantics": "open_world_relations_and_real_polynomial_equations.v1",
+        "signature": {
+          "predicates": {
+            "in_frame": [
+              "particle",
+              "frame"
+            ],
+            "inertial": [
+              "frame"
+            ]
+          },
+          "sorts": [
+            "particle",
+            "frame"
+          ]
+        },
+        "statement_id": "typed_scenario_compilation_and_model_realization.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2fff3e4250f9badafe333beeeafac6292e28c633f6ab8e7b97c4dac1d3002ae0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:ea121cc6d84b0bf563a9a78f1c0d9865346e7e906a164c182712e50d11dc8543",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:28822b3450f9d7d2035d284f6f7477b47b483a8e7445a42e9f7594b273f4a37c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f17ef4d35401dd23e0bba2fc565684c71ae5d489c9a70a9b799dc513be51a46b",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:f87a473332d382fa84ca7da37804a88a2a29cd87e0893ae24701af7ba64186f6",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:89eaa74b1bef72dcf1fa1c08fda511087109bb95e2f6102b9c517873f587e343",
+          "id": "scenario"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [],
+        "plugin_id": "model.typed_constructor",
+        "source_view_ref": "scenario",
+        "target_view_ref": "model"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:01cac20c89dfacb4e61ec85e2359604dadff2d4a7238607f288a817b85c1689a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:2fff3e4250f9badafe333beeeafac6292e28c633f6ab8e7b97c4dac1d3002ae0",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:f94d49d8005ebd93a20a780fca1d55fe9700878793bb1ca1a9c657233e9f7205",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "assertions": [
+          {
+            "epistemic_role": "model_specification",
+            "formula": {
+              "arguments": [
+                "body",
+                "lab"
+              ],
+              "op": "atom",
+              "predicate": "in_frame"
+            },
+            "id": "location",
+            "source_refs": [
+              "source"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "id": "body",
+            "sort": "particle"
+          },
+          {
+            "id": "lab",
+            "sort": "frame"
+          }
+        ],
+        "package_ref": "package",
+        "parameter_slots": {
+          "experimental_calibration": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:89eaa74b1bef72dcf1fa1c08fda511087109bb95e2f6102b9c517873f587e343",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.modeling/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "A free particle in a declared inertial frame; exact initial position 0 and constant velocity supplied by caller."
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f94d49d8005ebd93a20a780fca1d55fe9700878793bb1ca1a9c657233e9f7205",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:01cac20c89dfacb4e61ec85e2359604dadff2d4a7238607f288a817b85c1689a"
+  }
+}

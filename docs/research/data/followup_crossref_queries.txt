@@ -1,0 +1,16 @@
+Approximation metrics for discrete and continuous systems Girard Pappas
+Quantitative Algebraic Reasoning Mardare Panangaden Plotkin 2016
+Combinators for bidirectional tree transformations a linguistic approach to the view-update problem Foster Greenwald Moore Pierce Schmitt
+An optimal control approach to a posteriori error estimation in finite element methods Becker Rannacher
+Bayesian calibration of computer models Kennedy O'Hagan 2001
+Verification and Validation in Scientific Computing Oberkampf Roy 2010
+Rigorous Estimation of Floating-Point Round-off Errors with Symbolic Taylor Expansions Solovyev Jacobsen Rakamaric Gopalakrishnan 2015
+Daisy Framework for Analysis and Optimization of Numerical Programs Darulova 2018
+Formally Verified Computation of Enclosures of Solutions of Ordinary Differential Equations Immler 2014
+A Verified ODE Solver and the Lorenz Attractor Immler 2018
+Towards verified numerical methods in Isabelle HOL Runge Kutta Immler
+The dual weighted residual method goal oriented a posteriori error estimation Becker Rannacher
+AiiDA 1.0 scalable computational infrastructure automated reproducible workflows provenance tracking Huber 2020
+EFT uncertainty quantification power counting is not a bound Bayesian truncation errors Furnstahl
+ModelingToolkit A Composable Graph Transformation System For Equation-Based Modeling 2021
+Theory of Institutions heterogenous specification Hets CASL

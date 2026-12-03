@@ -1,0 +1,442 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:defect_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "defect_conservation.universal.v1",
+        "theorem_id": "defect_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:004c7e1ab6dc65ebf91241d2fc5c1f36d6f77267d632f4cb03d627c1b93e1258",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:linear_mode_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "linear_mode_derivative.universal.v1",
+        "theorem_id": "linear_mode_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0ac7edd4cceeaebdf53a21dabc5b1773a0eda1f03475c7ef7dfaa697cb59251b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lower_axis_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lower_axis_bound.universal.v1",
+        "theorem_id": "lower_axis_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7c343480a1b5d1de87147474a37e796a96ea2437077592c12d1db997e278716f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lower_axis_budget",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lower_axis_budget.universal.v1",
+        "theorem_id": "lower_axis_budget"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7ada7b10bab6bab6b0c7c1b95c99f9fcfcdadb53e922feab36b789ff6025141e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lower_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lower_identity.universal.v1",
+        "theorem_id": "lower_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:389973252fca699e62ce37b155e40d48cb962fa4dfd3b824d9d0bcd2b5553547",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:middle_growth_positive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "middle_growth_positive.universal.v1",
+        "theorem_id": "middle_growth_positive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5670ce5732a50b5f7b11477b4a5e7b8990877cf6d4caa3d54641b4632542e968",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:middle_linearization",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "middle_linearization.universal.v1",
+        "theorem_id": "middle_linearization"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:23c3bd269ba9f69943e00ece3ff7ad9737c7cd40b7e8ff5601282669b12cb746",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:principal_equilibrium",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "principal_equilibrium.universal.v1",
+        "theorem_id": "principal_equilibrium"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:68cece61e3f07ad8c55fc9d92b1fbc704952fcabbfeb0d4000c345ba64d9cd60",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:upper_axis_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "upper_axis_bound.universal.v1",
+        "theorem_id": "upper_axis_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:297ce083e5a41effe0984e730ea6f3c4715cec14842889ae9ae939bea751238f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:upper_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "upper_identity.universal.v1",
+        "theorem_id": "upper_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:028c4ffae112f5617713026f63c6ed3c3f904bd9afb76e5caeca2e3f547f4d9f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.rigid_stability",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "principal_spin",
+            "energy_momentum_defect",
+            "linearized_mode"
+          ],
+          "laws": [
+            "free_euler_equations"
+          ],
+          "observables": [],
+          "package_id": "mechanics.rigid_stability",
+          "theorems": [
+            "defect_conservation",
+            "linear_mode_derivative",
+            "lower_axis_bound",
+            "lower_axis_budget",
+            "lower_identity",
+            "middle_growth_positive",
+            "middle_linearization",
+            "principal_equilibrium",
+            "upper_axis_bound",
+            "upper_identity"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:56ff78bb9e4bb03e09101f4d7655a3da2b91c1b83e084d2def344ee1932ec170",
+        "templates": {
+          "defect_conservation": "defect_conservation.universal.v1",
+          "linear_mode_derivative": "linear_mode_derivative.universal.v1",
+          "lower_axis_bound": "lower_axis_bound.universal.v1",
+          "lower_axis_budget": "lower_axis_budget.universal.v1",
+          "lower_identity": "lower_identity.universal.v1",
+          "middle_growth_positive": "middle_growth_positive.universal.v1",
+          "middle_linearization": "middle_linearization.universal.v1",
+          "principal_equilibrium": "principal_equilibrium.universal.v1",
+          "upper_axis_bound": "upper_axis_bound.universal.v1",
+          "upper_identity": "upper_identity.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:004c7e1ab6dc65ebf91241d2fc5c1f36d6f77267d632f4cb03d627c1b93e1258",
+          "id": "claim:defect_conservation"
+        },
+        {
+          "digest": "sha256:0ac7edd4cceeaebdf53a21dabc5b1773a0eda1f03475c7ef7dfaa697cb59251b",
+          "id": "claim:linear_mode_derivative"
+        },
+        {
+          "digest": "sha256:7c343480a1b5d1de87147474a37e796a96ea2437077592c12d1db997e278716f",
+          "id": "claim:lower_axis_bound"
+        },
+        {
+          "digest": "sha256:7ada7b10bab6bab6b0c7c1b95c99f9fcfcdadb53e922feab36b789ff6025141e",
+          "id": "claim:lower_axis_budget"
+        },
+        {
+          "digest": "sha256:389973252fca699e62ce37b155e40d48cb962fa4dfd3b824d9d0bcd2b5553547",
+          "id": "claim:lower_identity"
+        },
+        {
+          "digest": "sha256:5670ce5732a50b5f7b11477b4a5e7b8990877cf6d4caa3d54641b4632542e968",
+          "id": "claim:middle_growth_positive"
+        },
+        {
+          "digest": "sha256:23c3bd269ba9f69943e00ece3ff7ad9737c7cd40b7e8ff5601282669b12cb746",
+          "id": "claim:middle_linearization"
+        },
+        {
+          "digest": "sha256:68cece61e3f07ad8c55fc9d92b1fbc704952fcabbfeb0d4000c345ba64d9cd60",
+          "id": "claim:principal_equilibrium"
+        },
+        {
+          "digest": "sha256:297ce083e5a41effe0984e730ea6f3c4715cec14842889ae9ae939bea751238f",
+          "id": "claim:upper_axis_bound"
+        },
+        {
+          "digest": "sha256:028c4ffae112f5617713026f63c6ed3c3f904bd9afb76e5caeca2e3f547f4d9f",
+          "id": "claim:upper_identity"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d692e3fb5d1de110b88fb8c18abb15ab14d87128104ca75ff2cd5646b10c9d61",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:defect_conservation",
+          "claim:linear_mode_derivative",
+          "claim:lower_axis_bound",
+          "claim:lower_axis_budget",
+          "claim:lower_identity",
+          "claim:middle_growth_positive",
+          "claim:middle_linearization",
+          "claim:principal_equilibrium",
+          "claim:upper_axis_bound",
+          "claim:upper_identity"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1055f435356ba8ffd79a8865f6944372a7736ea73bf97da8fa0f82156719f24f",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:1055f435356ba8ffd79a8865f6944372a7736ea73bf97da8fa0f82156719f24f"
+  }
+}

@@ -1,0 +1,8 @@
+all:"compositional" AND all:"dynamical systems" AND au:Patterson
+all:"EMMO" AND all:"ontology"
+all:"background method" AND au:Fantuzzi
+all:"Practical" AND all:"error bounds" AND all:"neural operators"
+all:"PhysProver"
+all:"SKEMA" AND all:"model"
+all:"Phase field" AND all:"fracture" AND all:"variational" AND au:Bourdin
+all:"Verifiable" AND all:"Scientific" AND all:"Lean"

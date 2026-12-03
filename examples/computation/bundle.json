@@ -1,0 +1,629 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ffaca3277e9c006af9b4e7b066f60a0e6af44aee07079a5870f645c179b81133",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "candidate",
+      "input_refs": [
+        {
+          "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0f5e55683e3c9a1d71a8e5a3b2a36b4f5aa1a8d1a588cbfe9b9dda7204e2f4e0",
+          "id": "discretization"
+        },
+        {
+          "digest": "sha256:eafc6c6a15b48de377fcafacb23369de176dae6b65e78da72617275c8d424146",
+          "id": "mesh"
+        },
+        {
+          "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+          "id": "problem"
+        },
+        {
+          "digest": "sha256:2c25cad47968c2457c446bd383cf775774bfd62b37ff9f657d5900d55529aa47",
+          "id": "run"
+        },
+        {
+          "digest": "sha256:f47abc9dc1bf3b88b74250cf611e389320207f4f216c53b49e4a2fa14404265f",
+          "id": "weights"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "discretization_ref": "discretization",
+        "mesh_ref": "mesh",
+        "problem_ref": "problem",
+        "producer": {
+          "adapter_id": "stdlib_relu_ritz_gd",
+          "python_version": "3.9.6",
+          "script_digest": "sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0",
+          "version": "0.1.0"
+        },
+        "representation": "stored_relu",
+        "run_ref": "run",
+        "smooth_reconstruction": [
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0"
+        ],
+        "weights_ref": "weights"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:81cb1e28ec5e6a6608560f02091baa350457aee9ac5ee1fd833189b9e820442c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:81cb1e28ec5e6a6608560f02091baa350457aee9ac5ee1fd833189b9e820442c",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2e26b55a5619e0e091ee3deb17d2b5034e641179053144daed9122fda8ec64f6",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:72a956bf98753c40d7b3140f8c33bfd29c93134e0b7f09bad8da239b72fa7cd8",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+          "id": "problem"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.relu_poisson",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "premise_refs": [],
+        "source_view_ref": "problem",
+        "statement_id": "stored_relu_continuous_error.v1",
+        "target_view_ref": "candidate",
+        "theorem_id": "relu_poisson"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4ac656d1eec51cbb3d8df1a63586633c2ec72299e16f4c17941c5353cc43d5d0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:4a699d44bd5aec77a61ee2c0ab864a7f85c45c1dd2729ff72853238f0d6ab000",
+          "id": "scenario"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "classical_scalar_poisson",
+          "closed_unit_interval"
+        ],
+        "scenario_ref": "scenario",
+        "unit_system": "dimensionless"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "discretization",
+      "input_refs": [
+        {
+          "digest": "sha256:eafc6c6a15b48de377fcafacb23369de176dae6b65e78da72617275c8d424146",
+          "id": "mesh"
+        },
+        {
+          "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+          "id": "problem"
+        }
+      ],
+      "kind": "discretization",
+      "payload": {
+        "assembly": "exact_polynomial_integrals",
+        "basis": "continuous_P1",
+        "boundary_enforcement": "strong_dirichlet",
+        "cell_selector": "left_at_interior_vertices",
+        "mesh_ref": "mesh",
+        "problem_ref": "problem"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0f5e55683e3c9a1d71a8e5a3b2a36b4f5aa1a8d1a588cbfe9b9dda7204e2f4e0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2e26b55a5619e0e091ee3deb17d2b5034e641179053144daed9122fda8ec64f6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "input",
+      "input_refs": [
+        {
+          "digest": "sha256:0f5e55683e3c9a1d71a8e5a3b2a36b4f5aa1a8d1a588cbfe9b9dda7204e2f4e0",
+          "id": "discretization"
+        },
+        {
+          "digest": "sha256:eafc6c6a15b48de377fcafacb23369de176dae6b65e78da72617275c8d424146",
+          "id": "mesh"
+        },
+        {
+          "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+          "id": "problem"
+        }
+      ],
+      "kind": "computation_input",
+      "payload": {
+        "discretization_ref": "discretization",
+        "mesh_ref": "mesh",
+        "problem_ref": "problem",
+        "training_spec": {
+          "initial_weights": "zero",
+          "learning_rate": "3/4",
+          "objective": "dirichlet_ritz_energy",
+          "optimizer": "full_batch_gradient_descent",
+          "quadrature_points": 256,
+          "rounding_digits": 6,
+          "steps": 2000
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3fb13201c8a4fe36888a73ce04b3b058f66a210702e0bbe16924a2fd4bed61fd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:81cb1e28ec5e6a6608560f02091baa350457aee9ac5ee1fd833189b9e820442c",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:4ac656d1eec51cbb3d8df1a63586633c2ec72299e16f4c17941c5353cc43d5d0",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2e26b55a5619e0e091ee3deb17d2b5034e641179053144daed9122fda8ec64f6",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:72a956bf98753c40d7b3140f8c33bfd29c93134e0b7f09bad8da239b72fa7cd8",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+          "id": "problem"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "plugin_id": "computation.relu_poisson",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3f2bb9dd99520a0210aa9df9d8e746ad63f543a6f7e57d98e12327a11abd35a6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "log",
+      "input_refs": [
+        {
+          "digest": "sha256:3fb13201c8a4fe36888a73ce04b3b058f66a210702e0bbe16924a2fd4bed61fd",
+          "id": "input"
+        },
+        {
+          "digest": "sha256:9804620b37a0ccc4ec1644a5e5b94cb7b0c4d064853eceb5ead89f2da367818e",
+          "id": "output"
+        },
+        {
+          "digest": "sha256:947fe32db323c8962b89f505307c9e3d92e158a00984761e35e45883b836c739",
+          "id": "producer"
+        }
+      ],
+      "kind": "run_log",
+      "payload": {
+        "exit_code": 0,
+        "input_ref": "input",
+        "output_ref": "output",
+        "producer_ref": "producer",
+        "stderr": "",
+        "stdout_digest": "sha256:cdb910f711d4d411217fe2e3f6db9a7a2a48cff9d4a26922cda71767c59516f9",
+        "training_log": {
+          "final_loss": "-0.369140625",
+          "gradient_linf": "1.110223024625157e-16",
+          "initial_loss": "0",
+          "iterations": 2000,
+          "loss_role": "untrusted_training_diagnostic"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bac8fbb1e83fe0d19717d83f9155b0119b3f7ab71d6c718c31d15ed5ef1a55a6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "mesh",
+      "input_refs": [],
+      "kind": "mesh",
+      "payload": {
+        "boundary_tags": {
+          "left": [
+            0
+          ],
+          "right": [
+            4
+          ]
+        },
+        "cells": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "coordinate_unit": "1",
+        "nodes": [
+          "0",
+          "1/4",
+          "1/2",
+          "3/4",
+          "1"
+        ],
+        "topology": "interval_chain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:eafc6c6a15b48de377fcafacb23369de176dae6b65e78da72617275c8d424146",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "output",
+      "input_refs": [
+        {
+          "digest": "sha256:3fb13201c8a4fe36888a73ce04b3b058f66a210702e0bbe16924a2fd4bed61fd",
+          "id": "input"
+        },
+        {
+          "digest": "sha256:f47abc9dc1bf3b88b74250cf611e389320207f4f216c53b49e4a2fa14404265f",
+          "id": "weights"
+        }
+      ],
+      "kind": "computation_output",
+      "payload": {
+        "input_ref": "input",
+        "producer": {
+          "adapter_id": "stdlib_relu_ritz_gd",
+          "python_version": "3.9.6",
+          "script_digest": "sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0",
+          "version": "0.1.0"
+        },
+        "raw_stdout": "{\"input_digest\": \"sha256:80c250850845545049bf397ae4013447dad6d3471a6cf6b8fa56a97326fd45b7\", \"producer\": {\"adapter_id\": \"stdlib_relu_ritz_gd\", \"python_version\": \"3.9.6\", \"script_digest\": \"sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0\", \"version\": \"0.1.0\"}, \"smooth_reconstruction\": [\"0\", \"1\", \"0\", \"-1\", \"0\"], \"training_log\": {\"final_loss\": \"-0.369140625\", \"gradient_linf\": \"1.110223024625157e-16\", \"initial_loss\": \"0\", \"iterations\": 2000, \"loss_role\": \"untrusted_training_diagnostic\"}, \"weights\": {\"architecture\": \"relu_single_hidden_fixed_knots\", \"bias\": \"0\", \"neurons\": [{\"knot\": \"1/4\", \"weight\": \"-0.375000\"}, {\"knot\": \"1/2\", \"weight\": \"-0.750000\"}, {\"knot\": \"3/4\", \"weight\": \"-1.125000\"}], \"slope\": \"15/16\", \"unit\": \"1\"}}\n",
+        "representation": "stored_relu",
+        "smooth_reconstruction": [
+          "0",
+          "1",
+          "0",
+          "-1",
+          "0"
+        ],
+        "weights_ref": "weights"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9804620b37a0ccc4ec1644a5e5b94cb7b0c4d064853eceb5ead89f2da367818e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "certificate": "all_cells_network_identity_and_continuous_error",
+        "gradient_semantics": "selected_cell_slope_including_one_sided_vertex_values",
+        "network": "bias+slope*x+sum(weight*max(0,x-knot)); gain=1",
+        "package_id": "computation.relu_poisson",
+        "statement_id": "stored_relu_continuous_error.v1",
+        "version": "0.1.0",
+        "weight_semantics": "exact_stored_rationals"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:72a956bf98753c40d7b3140f8c33bfd29c93134e0b7f09bad8da239b72fa7cd8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "problem",
+      "input_refs": [
+        {
+          "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "boundary": {
+          "kind": "dirichlet",
+          "left": "0",
+          "right": "0"
+        },
+        "context_ref": "context",
+        "domain": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "forcing": [
+          "0",
+          "6"
+        ],
+        "law_id": "negative_second_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "producer",
+      "input_refs": [],
+      "kind": "producer_source",
+      "payload": {
+        "content_digest": "sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0",
+        "language": "python",
+        "text": "#!/usr/bin/env python3\n\"\"\"Independent fixed-knot ReLU training via weak Dirichlet Ritz energy.\n\nReads an explicit JSON computation input, runs full-batch gradient descent, then\nexports the rounded weights as exact decimals and an exact nodal reconstruction.\nThe verifier neither imports nor executes this producer.\n\"\"\"\nfrom fractions import Fraction as F\nimport hashlib\nimport json\nfrom pathlib import Path\nimport platform\nimport sys\n\n\ndef canonical(value):\n    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(\",\", \":\")).encode()\n\n\ndef plus(a,b):\n    return tuple((a[i] if i<len(a) else F(0))+(b[i] if i<len(b) else F(0)) for i in range(max(len(a),len(b))))\n\n\ndef times(a,b):\n    c=[F(0)]*(len(a)+len(b)-1)\n    for i,x in enumerate(a):\n        for j,y in enumerate(b):c[i+j]+=x*y\n    return tuple(c)\n\n\ndef main():\n    raw=json.load(sys.stdin); nodes=tuple(F(x) for x in raw[\"nodes\"]); knots=nodes[1:-1]\n    left,right=map(F,raw[\"boundary\"]); forcing=tuple(F(x) for x in raw[\"forcing\"]); spec=raw[\"training_spec\"]\n    if (spec[\"objective\"],spec[\"optimizer\"],spec[\"initial_weights\"]) != (\"dirichlet_ritz_energy\",\"full_batch_gradient_descent\",\"zero\"):\n        raise ValueError(\"Unsupported training recipe\")\n    Q=spec[\"quadrature_points\"]; eta=float(F(spec[\"learning_rate\"])); rows=[]\n    for j in range(Q):\n        x=(j+.5)/Q\n        phi=[max(0.,x-float(k))-x*(1-float(k)) for k in knots]\n        dphi=[(1. if x>float(k) else 0.)-(1-float(k)) for k in knots]\n        f=sum(float(c)*x**i for i,c in enumerate(forcing))\n        rows.append((x,phi,dphi,f))\n    # Precompute the quadratic loss/gradient using numerical quadrature.\n    A=[[sum(d[i]*d[j] for _,_,d,_ in rows)/Q for j in range(len(knots))] for i in range(len(knots))]\n    b=[sum(float(right-left)*d[i]-f*v[i] for _,v,d,f in rows)/Q for i in range(len(knots))]\n    weights=[0.]*len(knots)\n    def loss(w):\n        return sum(.5*(float(right-left)+sum(a*b for a,b in zip(w,d)))**2-f*(float(left)+float(right-left)*x+sum(a*b for a,b in zip(w,v))) for x,v,d,f in rows)/Q\n    initial=loss(weights)\n    for _ in range(spec[\"steps\"]):\n        gradient=[sum(a*w for a,w in zip(row,weights))+bi for row,bi in zip(A,b)]\n        weights=[w-eta*g for w,g in zip(weights,gradient)]\n    final=loss(weights)\n    gradient=[sum(a*w for a,w in zip(row,weights))+bi for row,bi in zip(A,b)]\n    strings=[format(w,\".\"+str(spec[\"rounding_digits\"])+\"f\") for w in weights]\n    exact=tuple(F(x) for x in strings)\n    # Enforce the two Dirichlet values algebraically after rounding.\n    bias=left; slope=right-left-sum((w*(1-k) for w,k in zip(exact,knots)),F(0))\n    values=tuple(bias+slope*x+sum((w*max(F(0),x-k) for w,k in zip(exact,knots)),F(0)) for x in nodes)\n    reconstruction=(F(0),)\n    for i,(x,y) in enumerate(zip(nodes,values)):\n        term=(y,)\n        for j,z in enumerate(nodes):\n            if i!=j:term=tuple(v/(x-z) for v in times(term,(-z,F(1))))\n        reconstruction=plus(reconstruction,term)\n    result={\"input_digest\":\"sha256:\"+hashlib.sha256(canonical(raw)).hexdigest(),\n        \"producer\":{\"adapter_id\":\"stdlib_relu_ritz_gd\",\"version\":\"0.1.0\",\"python_version\":platform.python_version(),\n                    \"script_digest\":\"sha256:\"+hashlib.sha256(Path(__file__).read_bytes()).hexdigest()},\n        \"weights\":{\"architecture\":\"relu_single_hidden_fixed_knots\",\"bias\":str(bias),\"slope\":str(slope),\n                   \"neurons\":[{\"weight\":w,\"knot\":str(k)} for w,k in zip(strings,knots)],\"unit\":\"1\"},\n        \"smooth_reconstruction\":list(map(str,reconstruction)),\n        \"training_log\":{\"iterations\":spec[\"steps\"],\"initial_loss\":format(initial,\".16g\"),\"final_loss\":format(final,\".16g\"),\n                        \"gradient_linf\":format(max(map(abs,gradient),default=0.),\".16g\"),\"loss_role\":\"untrusted_training_diagnostic\"}}\n    print(json.dumps(result,ensure_ascii=False,sort_keys=True))\n\n\nif __name__==\"__main__\":main()\n"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:947fe32db323c8962b89f505307c9e3d92e158a00984761e35e45883b836c739",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:ffaca3277e9c006af9b4e7b066f60a0e6af44aee07079a5870f645c179b81133",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:81cb1e28ec5e6a6608560f02091baa350457aee9ac5ee1fd833189b9e820442c",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:af42374e3edb975261587f711d2a6ee213b7ae64cc0d645f5b5a713c838b677d",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3f2bb9dd99520a0210aa9df9d8e746ad63f543a6f7e57d98e12327a11abd35a6",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+          "id": "problem"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [
+          "value",
+          "gradient"
+        ],
+        "plugin_id": "computation.relu_poisson",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:472ddd5bfc37a3f20a7e22823f5f68c1dd6799a52c4c137653991e57a80aff52",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "run",
+      "input_refs": [
+        {
+          "digest": "sha256:0f5e55683e3c9a1d71a8e5a3b2a36b4f5aa1a8d1a588cbfe9b9dda7204e2f4e0",
+          "id": "discretization"
+        },
+        {
+          "digest": "sha256:3fb13201c8a4fe36888a73ce04b3b058f66a210702e0bbe16924a2fd4bed61fd",
+          "id": "input"
+        },
+        {
+          "digest": "sha256:bac8fbb1e83fe0d19717d83f9155b0119b3f7ab71d6c718c31d15ed5ef1a55a6",
+          "id": "log"
+        },
+        {
+          "digest": "sha256:eafc6c6a15b48de377fcafacb23369de176dae6b65e78da72617275c8d424146",
+          "id": "mesh"
+        },
+        {
+          "digest": "sha256:9804620b37a0ccc4ec1644a5e5b94cb7b0c4d064853eceb5ead89f2da367818e",
+          "id": "output"
+        },
+        {
+          "digest": "sha256:ff8aeb379a25a722290f742c8799f984f829cde8f50d858799a7e561cc1010d4",
+          "id": "problem"
+        },
+        {
+          "digest": "sha256:947fe32db323c8962b89f505307c9e3d92e158a00984761e35e45883b836c739",
+          "id": "producer"
+        }
+      ],
+      "kind": "solver_run",
+      "payload": {
+        "arithmetic": "binary64_training_exact_stored_decimal",
+        "discretization_ref": "discretization",
+        "execution_state": "completed",
+        "input_ref": "input",
+        "log_ref": "log",
+        "mesh_ref": "mesh",
+        "output_ref": "output",
+        "problem_ref": "problem",
+        "producer": {
+          "adapter_id": "stdlib_relu_ritz_gd",
+          "python_version": "3.9.6",
+          "script_digest": "sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0",
+          "version": "0.1.0"
+        },
+        "producer_ref": "producer"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2c25cad47968c2457c446bd383cf775774bfd62b37ff9f657d5900d55529aa47",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:ab16a95eed109875a31578cb9233706b19cf604509eef740726bfe9ecb9499e9",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "parameter_slots": {
+          "material_measurement": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4a699d44bd5aec77a61ee2c0ab864a7f85c45c1dd2729ff72853238f0d6ab000",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "An explicit Poisson boundary value problem; a separately trained ReLU candidate."
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ab16a95eed109875a31578cb9233706b19cf604509eef740726bfe9ecb9499e9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.relu_candidate/0.1",
+      "id": "weights",
+      "input_refs": [],
+      "kind": "network_weights",
+      "payload": {
+        "architecture": "relu_single_hidden_fixed_knots",
+        "bias": "0",
+        "neurons": [
+          {
+            "knot": "1/4",
+            "weight": "-0.375000"
+          },
+          {
+            "knot": "1/2",
+            "weight": "-0.750000"
+          },
+          {
+            "knot": "3/4",
+            "weight": "-1.125000"
+          }
+        ],
+        "slope": "15/16",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f47abc9dc1bf3b88b74250cf611e389320207f4f216c53b49e4a2fa14404265f",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:472ddd5bfc37a3f20a7e22823f5f68c1dd6799a52c4c137653991e57a80aff52"
+  }
+}

@@ -1,0 +1,753 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4cc4f1767a990c60441df0a9916fdc62111cb7c74f7c707c465c1388e64e5448",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:certificate_derivation_sound",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "certificate_derivation_sound.universal.v1",
+        "theorem_id": "certificate_derivation_sound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cd996de2d63b86e815e792f672834b8131fe2b1aa81fff63b919eb2b0c3e0753",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:certificate_model_semantics",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "certificate_model_semantics.universal.v1",
+        "theorem_id": "certificate_model_semantics"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:94895c6e9459e59b649e5ac2f14f245baea12086b438ca74df624fff8d1060bd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:discrete_error_propagation",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "discrete_error_propagation.universal.v1",
+        "theorem_id": "discrete_error_propagation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7dc1da082969ff7d6af0d9a77180b544370b3d01ef84beba159d24d3545f58df",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:dynamical_gronwall",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "dynamical_gronwall.universal.v1",
+        "theorem_id": "dynamical_gronwall"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8a75c2047b3c66c148607b49ce06a65e891f347e666e0a9fb3ba6b8501b0db82",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:expression_substitution",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "expression_substitution.universal.v1",
+        "theorem_id": "expression_substitution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6955a5e2b2270c59336ec234579e44ac0097859ba7c7faff70fcb0bf5a16ecee",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:model_approximation_composition",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "model_approximation_composition.universal.v1",
+        "theorem_id": "model_approximation_composition"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:780886e4913e13327dc6f4f3ba03605161ca763436398716aeb7cac14752405f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:model_approximation_sound",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "model_approximation_sound.universal.v1",
+        "theorem_id": "model_approximation_sound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bfb7dc5231a416466dc5d1f2c90f9f9cd5f6371190e93ffb95d10085edbb5256",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:model_builder_correct",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "model_builder_correct.universal.v1",
+        "theorem_id": "model_builder_correct"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:75df18f7b7dad83c6434228dcc5b51128f861dd6eecee5695b5ef6037bda5314",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:model_refinement_sound",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "model_refinement_sound.universal.v1",
+        "theorem_id": "model_refinement_sound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:04c602d8de835090ee03d0f0c47dd4bcbd32fa4b625870aec9508bf7586bd3a5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:nonlinear_derivative_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonlinear_derivative_transport.universal.v1",
+        "theorem_id": "nonlinear_derivative_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:92e6f9d4c2b774097ad93896ff312bc735b7c48abde8debed0a9e1395811f765",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:poisson_continuous_existence",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poisson_continuous_existence.universal.v1",
+        "theorem_id": "poisson_continuous_existence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:96085e8681bac7da7ca99e1f0598ce95965124dc8508377524bb971f170114de",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:poisson_residual_stability",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poisson_residual_stability.universal.v1",
+        "theorem_id": "poisson_residual_stability"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:89da8a88258b07732ff1d2cc6a8a25530852abe8a1a17953a5962017526d0bd6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:probabilistic_failure_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "probabilistic_failure_transport.universal.v1",
+        "theorem_id": "probabilistic_failure_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:648d469586d26801cd2e19fa13420f2687b1d35eb1daacc1c9d23c92fb496791",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:probabilistic_metric_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "probabilistic_metric_transport.universal.v1",
+        "theorem_id": "probabilistic_metric_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e8d91ccdad4e0c2be15645fbf2f8d3f100854e352c2ad6f3f3d333c25aac77f2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:scalar_typechecking",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "scalar_typechecking.universal.v1",
+        "theorem_id": "scalar_typechecking"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:499b74b3defb8df40cee641c351125f090d4f2a6dce31ef82bda3e27c33b890e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:scenario_semantic_compilation",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "scenario_semantic_compilation.universal.v1",
+        "theorem_id": "scenario_semantic_compilation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:23148a03fa826477d2f73bcafa17745d7565a77376dbb27aee833fe11f996b32",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:scenario_typechecking",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "scenario_typechecking.universal.v1",
+        "theorem_id": "scenario_typechecking"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3f3fc1370e90a5c625521f28b927ef56ded10bbadd40f4e27c1fd344e4bcebc3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:scenario_typed_compilation",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "scenario_typed_compilation.universal.v1",
+        "theorem_id": "scenario_typed_compilation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c6ab159b014d344dfd1d40acd3c4c493f2ff1fd1bd5bcdfb5ebff864e5332418",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:transformer_algebra",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "transformer_algebra.universal.v1",
+        "theorem_id": "transformer_algebra"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2aa78a3d894fd47bdc76487349c141e1e85dc1146f09d4a6f2b156959770fb53",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "scalar",
+            "path",
+            "trajectory",
+            "poisson",
+            "probability_space",
+            "typed_scenario",
+            "model_realization",
+            "certificate_derivation"
+          ],
+          "laws": [],
+          "observables": [],
+          "package_id": "core.certified_theorems",
+          "theorems": [
+            "bounded_path",
+            "certificate_derivation_sound",
+            "certificate_model_semantics",
+            "discrete_error_propagation",
+            "dynamical_gronwall",
+            "expression_substitution",
+            "model_approximation_composition",
+            "model_approximation_sound",
+            "model_builder_correct",
+            "model_refinement_sound",
+            "nonlinear_derivative_transport",
+            "poisson_continuous_existence",
+            "poisson_residual_stability",
+            "poisson_uniqueness",
+            "probabilistic_failure_transport",
+            "probabilistic_metric_transport",
+            "probability_union",
+            "quadratic_lipschitz",
+            "radial_trajectories",
+            "scalar_triangle",
+            "scalar_typechecking",
+            "scenario_semantic_compilation",
+            "scenario_typechecking",
+            "scenario_typed_compilation",
+            "transformer_algebra"
+          ],
+          "version": "0.2.0"
+        },
+        "signature_digest": "sha256:94ea8d7c91c70396acfe7279e535b8c29159c97dbb3bb35fc3590a8be68d1d62",
+        "templates": {
+          "bounded_path": "bounded_path.universal.v1",
+          "certificate_derivation_sound": "certificate_derivation_sound.universal.v1",
+          "certificate_model_semantics": "certificate_model_semantics.universal.v1",
+          "discrete_error_propagation": "discrete_error_propagation.universal.v1",
+          "dynamical_gronwall": "dynamical_gronwall.universal.v1",
+          "expression_substitution": "expression_substitution.universal.v1",
+          "model_approximation_composition": "model_approximation_composition.universal.v1",
+          "model_approximation_sound": "model_approximation_sound.universal.v1",
+          "model_builder_correct": "model_builder_correct.universal.v1",
+          "model_refinement_sound": "model_refinement_sound.universal.v1",
+          "nonlinear_derivative_transport": "nonlinear_derivative_transport.universal.v1",
+          "poisson_continuous_existence": "poisson_continuous_existence.universal.v1",
+          "poisson_residual_stability": "poisson_residual_stability.universal.v1",
+          "poisson_uniqueness": "poisson_uniqueness.universal.v1",
+          "probabilistic_failure_transport": "probabilistic_failure_transport.universal.v1",
+          "probabilistic_metric_transport": "probabilistic_metric_transport.universal.v1",
+          "probability_union": "probability_union.universal.v1",
+          "quadratic_lipschitz": "quadratic_lipschitz.universal.v1",
+          "radial_trajectories": "radial_trajectories.universal.v1",
+          "scalar_triangle": "scalar_triangle.universal.v1",
+          "scalar_typechecking": "scalar_typechecking.universal.v1",
+          "scenario_semantic_compilation": "scenario_semantic_compilation.universal.v1",
+          "scenario_typechecking": "scenario_typechecking.universal.v1",
+          "scenario_typed_compilation": "scenario_typed_compilation.universal.v1",
+          "transformer_algebra": "transformer_algebra.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:4cc4f1767a990c60441df0a9916fdc62111cb7c74f7c707c465c1388e64e5448",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:cd996de2d63b86e815e792f672834b8131fe2b1aa81fff63b919eb2b0c3e0753",
+          "id": "claim:certificate_derivation_sound"
+        },
+        {
+          "digest": "sha256:94895c6e9459e59b649e5ac2f14f245baea12086b438ca74df624fff8d1060bd",
+          "id": "claim:certificate_model_semantics"
+        },
+        {
+          "digest": "sha256:7dc1da082969ff7d6af0d9a77180b544370b3d01ef84beba159d24d3545f58df",
+          "id": "claim:discrete_error_propagation"
+        },
+        {
+          "digest": "sha256:8a75c2047b3c66c148607b49ce06a65e891f347e666e0a9fb3ba6b8501b0db82",
+          "id": "claim:dynamical_gronwall"
+        },
+        {
+          "digest": "sha256:6955a5e2b2270c59336ec234579e44ac0097859ba7c7faff70fcb0bf5a16ecee",
+          "id": "claim:expression_substitution"
+        },
+        {
+          "digest": "sha256:780886e4913e13327dc6f4f3ba03605161ca763436398716aeb7cac14752405f",
+          "id": "claim:model_approximation_composition"
+        },
+        {
+          "digest": "sha256:bfb7dc5231a416466dc5d1f2c90f9f9cd5f6371190e93ffb95d10085edbb5256",
+          "id": "claim:model_approximation_sound"
+        },
+        {
+          "digest": "sha256:75df18f7b7dad83c6434228dcc5b51128f861dd6eecee5695b5ef6037bda5314",
+          "id": "claim:model_builder_correct"
+        },
+        {
+          "digest": "sha256:04c602d8de835090ee03d0f0c47dd4bcbd32fa4b625870aec9508bf7586bd3a5",
+          "id": "claim:model_refinement_sound"
+        },
+        {
+          "digest": "sha256:92e6f9d4c2b774097ad93896ff312bc735b7c48abde8debed0a9e1395811f765",
+          "id": "claim:nonlinear_derivative_transport"
+        },
+        {
+          "digest": "sha256:96085e8681bac7da7ca99e1f0598ce95965124dc8508377524bb971f170114de",
+          "id": "claim:poisson_continuous_existence"
+        },
+        {
+          "digest": "sha256:89da8a88258b07732ff1d2cc6a8a25530852abe8a1a17953a5962017526d0bd6",
+          "id": "claim:poisson_residual_stability"
+        },
+        {
+          "digest": "sha256:648d469586d26801cd2e19fa13420f2687b1d35eb1daacc1c9d23c92fb496791",
+          "id": "claim:probabilistic_failure_transport"
+        },
+        {
+          "digest": "sha256:e8d91ccdad4e0c2be15645fbf2f8d3f100854e352c2ad6f3f3d333c25aac77f2",
+          "id": "claim:probabilistic_metric_transport"
+        },
+        {
+          "digest": "sha256:499b74b3defb8df40cee641c351125f090d4f2a6dce31ef82bda3e27c33b890e",
+          "id": "claim:scalar_typechecking"
+        },
+        {
+          "digest": "sha256:23148a03fa826477d2f73bcafa17745d7565a77376dbb27aee833fe11f996b32",
+          "id": "claim:scenario_semantic_compilation"
+        },
+        {
+          "digest": "sha256:3f3fc1370e90a5c625521f28b927ef56ded10bbadd40f4e27c1fd344e4bcebc3",
+          "id": "claim:scenario_typechecking"
+        },
+        {
+          "digest": "sha256:c6ab159b014d344dfd1d40acd3c4c493f2ff1fd1bd5bcdfb5ebff864e5332418",
+          "id": "claim:scenario_typed_compilation"
+        },
+        {
+          "digest": "sha256:2aa78a3d894fd47bdc76487349c141e1e85dc1146f09d4a6f2b156959770fb53",
+          "id": "claim:transformer_algebra"
+        },
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:certificate_derivation_sound",
+          "claim:certificate_model_semantics",
+          "claim:discrete_error_propagation",
+          "claim:dynamical_gronwall",
+          "claim:expression_substitution",
+          "claim:model_approximation_composition",
+          "claim:model_approximation_sound",
+          "claim:model_builder_correct",
+          "claim:model_refinement_sound",
+          "claim:nonlinear_derivative_transport",
+          "claim:poisson_continuous_existence",
+          "claim:poisson_residual_stability",
+          "claim:probabilistic_failure_transport",
+          "claim:probabilistic_metric_transport",
+          "claim:scalar_typechecking",
+          "claim:scenario_semantic_compilation",
+          "claim:scenario_typechecking",
+          "claim:scenario_typed_compilation",
+          "claim:transformer_algebra"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e6d3605c77d69ef473d2b07df99570f8c85eaa63ffd9e9b456c8ed57187e4ec3",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e6d3605c77d69ef473d2b07df99570f8c85eaa63ffd9e9b456c8ed57187e4ec3"
+  }
+}

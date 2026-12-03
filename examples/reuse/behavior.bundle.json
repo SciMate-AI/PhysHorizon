@@ -1,0 +1,308 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:answer_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "answer_unique.universal.v1",
+        "theorem_id": "answer_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:862dc97b9317b3def214997d922b8c218338f9312ffe60d71c2ba30ce2c0cd19",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:candidate_laws",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "candidate_laws.universal.v1",
+        "theorem_id": "candidate_laws"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:45ab67391cc9057c063736ce02ccc8cd45b8847e219b815be5dc03da2873df51",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:different_observations",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "different_observations.universal.v1",
+        "theorem_id": "different_observations"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:61eb203fab08cf0389c937cf1d7a00f9e487f35e21846f29068e268fd0524564",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hidden_state",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hidden_state.universal.v1",
+        "theorem_id": "hidden_state"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:866e25b4c9a7312e986cef0e081f5f60fa3ffb94c6992516f0cc4271252aeae9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:interval",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "interval.universal.v1",
+        "theorem_id": "interval"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d1690ce596ac7833a4fe3c818ed281408264267771b6290a1c63b62290310863",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:state_unique_sufficient",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "state_unique_sufficient.universal.v1",
+        "theorem_id": "state_unique_sufficient"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d63df8df01608fd9dee08e548e2225ccb15ec493ac37cf1bc89620a76c390e0d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "semantics.admissible_observations",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "admissible_behavior",
+            "observable_identification",
+            "unknown_law_family"
+          ],
+          "laws": [],
+          "observables": [],
+          "package_id": "semantics.admissible_observations",
+          "theorems": [
+            "answer_unique",
+            "candidate_laws",
+            "different_observations",
+            "hidden_state",
+            "interval",
+            "state_unique_sufficient"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:3eb1772500dca4bd3e50b7048e66bad8efe2ed4cfeba0372bbd6e7da72500857",
+        "templates": {
+          "answer_unique": "answer_unique.universal.v1",
+          "candidate_laws": "candidate_laws.universal.v1",
+          "different_observations": "different_observations.universal.v1",
+          "hidden_state": "hidden_state.universal.v1",
+          "interval": "interval.universal.v1",
+          "state_unique_sufficient": "state_unique_sufficient.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:862dc97b9317b3def214997d922b8c218338f9312ffe60d71c2ba30ce2c0cd19",
+          "id": "claim:answer_unique"
+        },
+        {
+          "digest": "sha256:45ab67391cc9057c063736ce02ccc8cd45b8847e219b815be5dc03da2873df51",
+          "id": "claim:candidate_laws"
+        },
+        {
+          "digest": "sha256:61eb203fab08cf0389c937cf1d7a00f9e487f35e21846f29068e268fd0524564",
+          "id": "claim:different_observations"
+        },
+        {
+          "digest": "sha256:866e25b4c9a7312e986cef0e081f5f60fa3ffb94c6992516f0cc4271252aeae9",
+          "id": "claim:hidden_state"
+        },
+        {
+          "digest": "sha256:d1690ce596ac7833a4fe3c818ed281408264267771b6290a1c63b62290310863",
+          "id": "claim:interval"
+        },
+        {
+          "digest": "sha256:d63df8df01608fd9dee08e548e2225ccb15ec493ac37cf1bc89620a76c390e0d",
+          "id": "claim:state_unique_sufficient"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8c69c4034b94fbe51f8c6863c40fda1d4ea552715d5be144338f7415a0115c23",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:answer_unique",
+          "claim:candidate_laws",
+          "claim:different_observations",
+          "claim:hidden_state",
+          "claim:interval",
+          "claim:state_unique_sufficient"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d63096696fbbd075ab3d3a34accfb1e953813a25e8b9c708db3e826e410872f9",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:d63096696fbbd075ab3d3a34accfb1e953813a25e8b9c708db3e826e410872f9"
+  }
+}

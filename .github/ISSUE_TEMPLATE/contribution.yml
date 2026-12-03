@@ -1,0 +1,29 @@
+name: Theory, Horizon link, or adapter contribution
+description: Propose a small, reviewable scientific contribution.
+body:
+  - type: textarea
+    id: statement
+    attributes:
+      label: Proposed semantic component
+      description: State the definition, law, theorem, model relationship, or computation contract.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Assumptions and scope
+      description: Identify objects, state space, domain, observations, and unknowns.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification and example
+      description: Describe the proof/checker, minimal example, and a meaningful rejection case.
+    validations:
+      required: true
+  - type: textarea
+    id: reuse
+    attributes:
+      label: Reuse and licensing
+      description: List existing modules and licenses for reused code. Textbook citations are optional.

@@ -1,0 +1,12 @@
+Numerical experiments in revisited brittle fracture Bourdin Francfort Marigo 2000
+Revisiting brittle fracture as an energy minimization problem Francfort Marigo 1998
+The variational approach to fracture Bourdin Francfort Marigo 2008
+Automated modeling of dynamical systems with domain knowledge MIRA
+Compositional programming with semiformal models of dynamical systems Patterson Lynch Fairbanks
+Compositional modeling of dynamical systems Baez Pollard 2017
+A compositional framework for passive linear networks Baez Fong 2018
+Quantitative Algebraic Reasoning Mardare Panangaden Plotkin
+The Heterogeneous Tool Set Mossakowski Maeder Luttich 2007
+Satisfiability modulo ODEs Gao Kong Clarke 2013
+delta decidability over the reals Gao Avigad Clarke 2012
+Formally verified numerical computation in scientific computing Boldo Martin Mayero 2013 wave equation

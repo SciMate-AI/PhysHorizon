@@ -1,0 +1,16 @@
+The Unified Form Language A Domain-specific Language for Weak Formulations of Partial Differential Equations Alnaes Logg 2014
+EMMO Elementary Multiperspective Material Ontology materials modelling ontology 2025
+CellML its future present and past Cuellar Lloyd Nielsen 2004
+Systems Biology Markup Language SBML a medium for representation and exchange biochemical network models Hucka 2003
+Simulation Experiment Description Markup Language SED-ML Waltemath 2011
+preCICE A Fully Parallel Library for Multi-Physics Surface Coupling Bungartz 2016
+Operadic Modeling of Dynamical Systems Mathematics and Computation Patterson Fairbanks 2022
+GATlab Modeling and Programming with Generalized Algebraic Theories 2024
+A diagrammatic view of differential equations in physics Patterson Baas Hosgood Fairbanks
+EMMO materials modelling elementary multiperspective ontology epistemology
+Effective Field Theories Georgi 1993
+Effective Field Theories Kaplan 1995
+On the possibility of a materialist philosophy of science effective theories Batterman
+Scientific Models representational Giere 2004
+Toward a Science of Security for AI Agent Physics Model Verification Scientific Machine Learning
+Automates Automated model assembly from text and source code

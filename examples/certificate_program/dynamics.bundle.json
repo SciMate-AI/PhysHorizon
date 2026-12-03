@@ -1,0 +1,1515 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "a:context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fa0d9bbf3dfde785f03564fb05a0538ab2ee2b471c19eb5433311500558ce29a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:claim",
+      "input_refs": [
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        },
+        {
+          "digest": "sha256:4dc5c78033d399c30dd9ec69de3a6b7134cb383e44651e6f3acf6aea0416ad09",
+          "id": "a:domain"
+        },
+        {
+          "digest": "sha256:d6343cd7003c2c7dd99a472b8b75e6affd3127048ebb54e483886e293da6c328",
+          "id": "a:f"
+        },
+        {
+          "digest": "sha256:061d20e50cc50b4eba816c2d0c71fa1b9d00f079823e8e18e6b11a76202ae8aa",
+          "id": "a:g"
+        },
+        {
+          "digest": "sha256:4ad3cd0e62fbea23ffe9f9be2509210201c13c1a602bddd97c7a8730525047f7",
+          "id": "a:observable"
+        },
+        {
+          "digest": "sha256:4283902093361669ad2e8423266acb474995dbf1ad88c30e1aa97774d1e2ae7a",
+          "id": "a:package"
+        },
+        {
+          "digest": "sha256:2470cef1903debb7a2656022c1651ea83877a3c1c9db2ab007f40adfbfefc12e",
+          "id": "a:proof_domain"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.scalar_polynomial",
+        "context_ref": "a:context",
+        "domain_ref": "a:domain",
+        "observable_ref": "a:observable",
+        "package_ref": "a:package",
+        "premise_refs": [],
+        "proof_domain_ref": "a:proof_domain",
+        "source_view_ref": "a:f",
+        "statement_id": "polynomial_domain_observable_pipeline.v1",
+        "target_view_ref": "a:g",
+        "theorem_id": "polynomial_pipeline"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c24edf8a84d0295ff9787e790d2c410c2dea467c2eba46f6807bedfec82ca7a8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:context",
+      "input_refs": [
+        {
+          "digest": "sha256:62db48f5962dd34e58b57008041fbb04405ce7a3882b1cbeaaddd7e9a0b9648b",
+          "id": "a:scenario"
+        },
+        {
+          "digest": "sha256:ebc05e6563a259645b57cd5af07abc991f6ed98027d84f5793c7c75cb9fe1d2a",
+          "id": "a:source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "single_scalar_coordinate",
+          "declared_polynomial_maps"
+        ],
+        "coordinate": "x",
+        "input_unit": "1",
+        "output_unit": "1",
+        "scenario_ref": "a:scenario",
+        "source_refs": [
+          "a:source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:domain",
+      "input_refs": [
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "a:context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "-1",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4dc5c78033d399c30dd9ec69de3a6b7134cb383e44651e6f3acf6aea0416ad09",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:f",
+      "input_refs": [
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "0",
+          "1"
+        ],
+        "context_ref": "a:context",
+        "law_id": "polynomial_map"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d6343cd7003c2c7dd99a472b8b75e6affd3127048ebb54e483886e293da6c328",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:g",
+      "input_refs": [
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "1/100",
+          "1"
+        ],
+        "context_ref": "a:context",
+        "law_id": "polynomial_map"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:061d20e50cc50b4eba816c2d0c71fa1b9d00f079823e8e18e6b11a76202ae8aa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:link",
+      "input_refs": [
+        {
+          "digest": "sha256:c24edf8a84d0295ff9787e790d2c410c2dea467c2eba46f6807bedfec82ca7a8",
+          "id": "a:claim"
+        },
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        },
+        {
+          "digest": "sha256:4dc5c78033d399c30dd9ec69de3a6b7134cb383e44651e6f3acf6aea0416ad09",
+          "id": "a:domain"
+        },
+        {
+          "digest": "sha256:d6343cd7003c2c7dd99a472b8b75e6affd3127048ebb54e483886e293da6c328",
+          "id": "a:f"
+        },
+        {
+          "digest": "sha256:061d20e50cc50b4eba816c2d0c71fa1b9d00f079823e8e18e6b11a76202ae8aa",
+          "id": "a:g"
+        },
+        {
+          "digest": "sha256:4ad3cd0e62fbea23ffe9f9be2509210201c13c1a602bddd97c7a8730525047f7",
+          "id": "a:observable"
+        },
+        {
+          "digest": "sha256:4283902093361669ad2e8423266acb474995dbf1ad88c30e1aa97774d1e2ae7a",
+          "id": "a:package"
+        },
+        {
+          "digest": "sha256:2470cef1903debb7a2656022c1651ea83877a3c1c9db2ab007f40adfbfefc12e",
+          "id": "a:proof_domain"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "a:claim",
+        "context_ref": "a:context",
+        "domain_ref": "a:domain",
+        "observable_ref": "a:observable",
+        "package_ref": "a:package",
+        "plugin_id": "scalar.polynomial_pipeline",
+        "proof_domain_ref": "a:proof_domain",
+        "source_view_ref": "a:f",
+        "target_view_ref": "a:g"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2945ee825c222b95eb3faeb52247b21ac6da7fb261322283f1867207d7799030",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:observable",
+      "input_refs": [
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        }
+      ],
+      "kind": "observable",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "0",
+          "1"
+        ],
+        "context_ref": "a:context",
+        "input_unit": "1",
+        "output_unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4ad3cd0e62fbea23ffe9f9be2509210201c13c1a602bddd97c7a8730525047f7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "coefficient_order": "ascending",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "max_degree": 8,
+        "max_observable_degree": 2,
+        "package_id": "core.scalar_polynomial",
+        "rules": [
+          "exact_polynomial_identity",
+          "closed_interval_restriction",
+          "quadratic_lipschitz"
+        ],
+        "statement_id": "polynomial_domain_observable_pipeline.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4283902093361669ad2e8423266acb474995dbf1ad88c30e1aa97774d1e2ae7a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:proof_domain",
+      "input_refs": [
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "a:context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "-1",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2470cef1903debb7a2656022c1651ea83877a3c1c9db2ab007f40adfbfefc12e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:request",
+      "input_refs": [
+        {
+          "digest": "sha256:fa0d9bbf3dfde785f03564fb05a0538ab2ee2b471c19eb5433311500558ce29a",
+          "id": "a:acceptance"
+        },
+        {
+          "digest": "sha256:149794aceaa51b7da644ea037455c5cef1edc105b9f43aa4d6caf706950b7657",
+          "id": "a:context"
+        },
+        {
+          "digest": "sha256:d6343cd7003c2c7dd99a472b8b75e6affd3127048ebb54e483886e293da6c328",
+          "id": "a:f"
+        },
+        {
+          "digest": "sha256:061d20e50cc50b4eba816c2d0c71fa1b9d00f079823e8e18e6b11a76202ae8aa",
+          "id": "a:g"
+        },
+        {
+          "digest": "sha256:2945ee825c222b95eb3faeb52247b21ac6da7fb261322283f1867207d7799030",
+          "id": "a:link"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "a:acceptance",
+        "context_ref": "a:context",
+        "link_ref": "a:link",
+        "observables": [
+          "value"
+        ],
+        "plugin_id": "scalar.polynomial_pipeline",
+        "source_view_ref": "a:f",
+        "target_view_ref": "a:g"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:47650501a813b689655e75e8531f41cc4420636f4df53ec6894b215a4cba2f15",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:ebc05e6563a259645b57cd5af07abc991f6ed98027d84f5793c7c75cb9fe1d2a",
+          "id": "a:source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "description": "Compare two scalar response models on a requested interval",
+        "parameter_slots": {
+          "experimental_calibration": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "a:source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:62db48f5962dd34e58b57008041fbb04405ce7a3882b1cbeaaddd7e9a0b9648b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "a:source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "Explicit polynomial model comparison; exact coefficients supplied by the caller"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ebc05e6563a259645b57cd5af07abc991f6ed98027d84f5793c7c75cb9fe1d2a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:be09e088cfbc2415acc8a22350e733effbf70b2bd3ea29b03d2af24486fcde50",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "b:context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0cafb2fda109b754dd005fae434f941f34ba63cdeb9520eddc47bd0678626583",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:claim",
+      "input_refs": [
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        },
+        {
+          "digest": "sha256:a2a21ccd36bc3aa913bffd3f6a2dda662f8777ac97b26368ae2f32814966a284",
+          "id": "b:domain"
+        },
+        {
+          "digest": "sha256:2582a2a093ca15130adad26d034dec0df9296cb937a9649409fc5084b6942144",
+          "id": "b:f"
+        },
+        {
+          "digest": "sha256:61ce9b92aeb38648e2e29ad311c36edda4c48cfc5459b97d117120901d740228",
+          "id": "b:g"
+        },
+        {
+          "digest": "sha256:ab7720004dc1869b10ccef43f9c1e1bfaecda78688cb2e2f5fa831978942c570",
+          "id": "b:observable"
+        },
+        {
+          "digest": "sha256:96f0a0ee4e395c18f87a2ab05f3c08c827ad8cf729533c4bf5e13649d912da9e",
+          "id": "b:package"
+        },
+        {
+          "digest": "sha256:1016c0e6bce21da810e7318bcc80d19d43f603535f2f47f7a5ebe6d810a03a5e",
+          "id": "b:proof_domain"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.scalar_polynomial",
+        "context_ref": "b:context",
+        "domain_ref": "b:domain",
+        "observable_ref": "b:observable",
+        "package_ref": "b:package",
+        "premise_refs": [],
+        "proof_domain_ref": "b:proof_domain",
+        "source_view_ref": "b:f",
+        "statement_id": "polynomial_domain_observable_pipeline.v1",
+        "target_view_ref": "b:g",
+        "theorem_id": "polynomial_pipeline"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b47aafed163eeb0507f6bd1765634229d133852529e7ed2ed6fcb0ebcee02e7e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:context",
+      "input_refs": [
+        {
+          "digest": "sha256:be25228fe0825e77b04c831fe9d72495eb6e3d25c3677403609f6f28a6cf570a",
+          "id": "b:scenario"
+        },
+        {
+          "digest": "sha256:c021cbc42db8f4b2ec9f025251f52bdea08b5187f3630e33572bd52afcadd2c0",
+          "id": "b:source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "single_scalar_coordinate",
+          "declared_polynomial_maps"
+        ],
+        "coordinate": "x",
+        "input_unit": "1",
+        "output_unit": "1",
+        "scenario_ref": "b:scenario",
+        "source_refs": [
+          "b:source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:domain",
+      "input_refs": [
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "b:context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "-1",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a2a21ccd36bc3aa913bffd3f6a2dda662f8777ac97b26368ae2f32814966a284",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:f",
+      "input_refs": [
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "1/100",
+          "1"
+        ],
+        "context_ref": "b:context",
+        "law_id": "polynomial_map"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2582a2a093ca15130adad26d034dec0df9296cb937a9649409fc5084b6942144",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:g",
+      "input_refs": [
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "1/50",
+          "1"
+        ],
+        "context_ref": "b:context",
+        "law_id": "polynomial_map"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:61ce9b92aeb38648e2e29ad311c36edda4c48cfc5459b97d117120901d740228",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:link",
+      "input_refs": [
+        {
+          "digest": "sha256:b47aafed163eeb0507f6bd1765634229d133852529e7ed2ed6fcb0ebcee02e7e",
+          "id": "b:claim"
+        },
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        },
+        {
+          "digest": "sha256:a2a21ccd36bc3aa913bffd3f6a2dda662f8777ac97b26368ae2f32814966a284",
+          "id": "b:domain"
+        },
+        {
+          "digest": "sha256:2582a2a093ca15130adad26d034dec0df9296cb937a9649409fc5084b6942144",
+          "id": "b:f"
+        },
+        {
+          "digest": "sha256:61ce9b92aeb38648e2e29ad311c36edda4c48cfc5459b97d117120901d740228",
+          "id": "b:g"
+        },
+        {
+          "digest": "sha256:ab7720004dc1869b10ccef43f9c1e1bfaecda78688cb2e2f5fa831978942c570",
+          "id": "b:observable"
+        },
+        {
+          "digest": "sha256:96f0a0ee4e395c18f87a2ab05f3c08c827ad8cf729533c4bf5e13649d912da9e",
+          "id": "b:package"
+        },
+        {
+          "digest": "sha256:1016c0e6bce21da810e7318bcc80d19d43f603535f2f47f7a5ebe6d810a03a5e",
+          "id": "b:proof_domain"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "b:claim",
+        "context_ref": "b:context",
+        "domain_ref": "b:domain",
+        "observable_ref": "b:observable",
+        "package_ref": "b:package",
+        "plugin_id": "scalar.polynomial_pipeline",
+        "proof_domain_ref": "b:proof_domain",
+        "source_view_ref": "b:f",
+        "target_view_ref": "b:g"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cec506a778de7f51b167e4c9b30114739a5be7dc324e0d6676ce946b039a5fa5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:observable",
+      "input_refs": [
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        }
+      ],
+      "kind": "observable",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "0",
+          "1"
+        ],
+        "context_ref": "b:context",
+        "input_unit": "1",
+        "output_unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ab7720004dc1869b10ccef43f9c1e1bfaecda78688cb2e2f5fa831978942c570",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "coefficient_order": "ascending",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "max_degree": 8,
+        "max_observable_degree": 2,
+        "package_id": "core.scalar_polynomial",
+        "rules": [
+          "exact_polynomial_identity",
+          "closed_interval_restriction",
+          "quadratic_lipschitz"
+        ],
+        "statement_id": "polynomial_domain_observable_pipeline.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:96f0a0ee4e395c18f87a2ab05f3c08c827ad8cf729533c4bf5e13649d912da9e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:proof_domain",
+      "input_refs": [
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "b:context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "-1",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1016c0e6bce21da810e7318bcc80d19d43f603535f2f47f7a5ebe6d810a03a5e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:request",
+      "input_refs": [
+        {
+          "digest": "sha256:0cafb2fda109b754dd005fae434f941f34ba63cdeb9520eddc47bd0678626583",
+          "id": "b:acceptance"
+        },
+        {
+          "digest": "sha256:2af32f67325c73f5592763368787e24e3535e67c555fc48ff3fa5296b44af99c",
+          "id": "b:context"
+        },
+        {
+          "digest": "sha256:2582a2a093ca15130adad26d034dec0df9296cb937a9649409fc5084b6942144",
+          "id": "b:f"
+        },
+        {
+          "digest": "sha256:61ce9b92aeb38648e2e29ad311c36edda4c48cfc5459b97d117120901d740228",
+          "id": "b:g"
+        },
+        {
+          "digest": "sha256:cec506a778de7f51b167e4c9b30114739a5be7dc324e0d6676ce946b039a5fa5",
+          "id": "b:link"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "b:acceptance",
+        "context_ref": "b:context",
+        "link_ref": "b:link",
+        "observables": [
+          "value"
+        ],
+        "plugin_id": "scalar.polynomial_pipeline",
+        "source_view_ref": "b:f",
+        "target_view_ref": "b:g"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a484bae713dcee1d34108e19bd4e2393a14d93e1d386d991bedb4ebb44faf9fa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:c021cbc42db8f4b2ec9f025251f52bdea08b5187f3630e33572bd52afcadd2c0",
+          "id": "b:source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "description": "Compare two scalar response models on a requested interval",
+        "parameter_slots": {
+          "experimental_calibration": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "b:source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:be25228fe0825e77b04c831fe9d72495eb6e3d25c3677403609f6f28a6cf570a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.scalar_polynomial/0.1",
+      "id": "b:source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "Explicit polynomial model comparison; exact coefficients supplied by the caller"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c021cbc42db8f4b2ec9f025251f52bdea08b5187f3630e33572bd52afcadd2c0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:47650501a813b689655e75e8531f41cc4420636f4df53ec6894b215a4cba2f15",
+          "id": "a:request"
+        },
+        {
+          "digest": "sha256:a484bae713dcee1d34108e19bd4e2393a14d93e1d386d991bedb4ebb44faf9fa",
+          "id": "b:request"
+        },
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:045ad6a42d25d4ddea2d5f464683d97a23101ce6ffc54a21748c942f613cc9e2",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:580e78af1ffe7b6e6ddae8d8b1aec9148184f64bef502038c517b3963bdf8f95",
+          "id": "evolved_f"
+        },
+        {
+          "digest": "sha256:27f509171076835c75c3d0539bfe0bb09148751214ef1e146d8770bad1ce5def",
+          "id": "evolved_h"
+        },
+        {
+          "digest": "sha256:8dadf0a2bb53a1bb0de823c9afa17d85cd9cb5e529aae47a36664dc77284518a",
+          "id": "f"
+        },
+        {
+          "digest": "sha256:9dbca4d72ddae88b3ccb68e25de6da7ec5ef0bf9a232541668fb1d21d344f957",
+          "id": "g"
+        },
+        {
+          "digest": "sha256:9d3c4e8028bc57f8f05810fafc456731045dac510d7a600756a4a0a20bb3439d",
+          "id": "h"
+        },
+        {
+          "digest": "sha256:14481139e62eb11f8a8f678963334855b4d23d96f8d6e36d1ddc67e0f4b5d33d",
+          "id": "left"
+        },
+        {
+          "digest": "sha256:622a113eed3bcd801f71494617e8ff757e22e6c3d8393aea6d9a00e5f5bc9d97",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:a982e1ab667e35b7eeb5210792a998622d678adb28fabd319762505924b39c81",
+          "id": "qf"
+        },
+        {
+          "digest": "sha256:36c707c1f7b548f40a20fae123fdcc11232f2046cb26850f2163afdaecfdcf97",
+          "id": "qh"
+        },
+        {
+          "digest": "sha256:f97c86c090132b194a18bf9c15749acc862d2efe80de1f5e853224bf7960a8c7",
+          "id": "restricted"
+        },
+        {
+          "digest": "sha256:4cb4dc15c2287d8a7a88d0cc35cb07991819ac23269c9d6b9627b229f32d577a",
+          "id": "right"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.certificate_program",
+        "context_ref": "context",
+        "domain_ref": "restricted",
+        "nodes": [
+          {
+            "contribution_id": "a",
+            "domain_ref": "domain",
+            "id": "a",
+            "request_ref": "a:request",
+            "rule": "leaf",
+            "source_view_ref": "f",
+            "target_view_ref": "g"
+          },
+          {
+            "contribution_id": "b",
+            "domain_ref": "domain",
+            "id": "b",
+            "request_ref": "b:request",
+            "rule": "leaf",
+            "source_view_ref": "g",
+            "target_view_ref": "h"
+          },
+          {
+            "domain_ref": "domain",
+            "id": "sum",
+            "left_id": "a",
+            "right_id": "b",
+            "rule": "triangle",
+            "source_view_ref": "f",
+            "target_view_ref": "h"
+          },
+          {
+            "domain_ref": "restricted",
+            "id": "restricted",
+            "parent_id": "sum",
+            "rule": "restrict",
+            "source_view_ref": "f",
+            "target_view_ref": "h"
+          },
+          {
+            "domain_ref": "restricted",
+            "id": "evolved",
+            "parent_id": "restricted",
+            "rule": "evolve",
+            "source_view_ref": "evolved_f",
+            "steps": [
+              {
+                "contribution_id": "local:0",
+                "gain": "3/2",
+                "source_offset": "0",
+                "target_offset": "1/1000",
+                "unit": "1"
+              },
+              {
+                "contribution_id": "local:1",
+                "gain": "-1/2",
+                "source_offset": "0",
+                "target_offset": "1/1000",
+                "unit": "1"
+              },
+              {
+                "contribution_id": "local:2",
+                "gain": "2",
+                "source_offset": "0",
+                "target_offset": "1/1000",
+                "unit": "1"
+              }
+            ],
+            "target_view_ref": "evolved_h"
+          },
+          {
+            "coefficient_units": [
+              "1",
+              "1"
+            ],
+            "domain_ref": "restricted",
+            "id": "output",
+            "input_unit": "1",
+            "map_coefficients": [
+              "0",
+              "1"
+            ],
+            "output_unit": "1",
+            "parent_id": "evolved",
+            "rule": "transport",
+            "source_view_ref": "qf",
+            "target_view_ref": "qh"
+          }
+        ],
+        "package_ref": "package",
+        "premise_refs": [],
+        "root_id": "output",
+        "source_view_ref": "qf",
+        "statement_id": "certificate_program_denotation_bound.v1",
+        "target_view_ref": "qh",
+        "theorem_id": "certificate_program"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b16105983154e99499c640aa6cf7de0c48dbfa78e61baec17d3d00864a406e11",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "explicit_total_polynomial_maps"
+        ],
+        "coordinate": "x",
+        "input_unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "-1",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:045ad6a42d25d4ddea2d5f464683d97a23101ce6ffc54a21748c942f613cc9e2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "evolved_f",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "0",
+          "-3/2"
+        ],
+        "context_ref": "context",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:580e78af1ffe7b6e6ddae8d8b1aec9148184f64bef502038c517b3963bdf8f95",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "evolved_h",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "-7/250",
+          "-3/2"
+        ],
+        "context_ref": "context",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:27f509171076835c75c3d0539bfe0bb09148751214ef1e146d8770bad1ce5def",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "f",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "0",
+          "1"
+        ],
+        "context_ref": "context",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8dadf0a2bb53a1bb0de823c9afa17d85cd9cb5e529aae47a36664dc77284518a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "g",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "1/100",
+          "1"
+        ],
+        "context_ref": "context",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9dbca4d72ddae88b3ccb68e25de6da7ec5ef0bf9a232541668fb1d21d344f957",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "h",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "1/50",
+          "1"
+        ],
+        "context_ref": "context",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9d3c4e8028bc57f8f05810fafc456731045dac510d7a600756a4a0a20bb3439d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "left",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "-1",
+          "upper": "0"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:14481139e62eb11f8a8f678963334855b4d23d96f8d6e36d1ddc67e0f4b5d33d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:47650501a813b689655e75e8531f41cc4420636f4df53ec6894b215a4cba2f15",
+          "id": "a:request"
+        },
+        {
+          "digest": "sha256:a484bae713dcee1d34108e19bd4e2393a14d93e1d386d991bedb4ebb44faf9fa",
+          "id": "b:request"
+        },
+        {
+          "digest": "sha256:b16105983154e99499c640aa6cf7de0c48dbfa78e61baec17d3d00864a406e11",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:045ad6a42d25d4ddea2d5f464683d97a23101ce6ffc54a21748c942f613cc9e2",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:580e78af1ffe7b6e6ddae8d8b1aec9148184f64bef502038c517b3963bdf8f95",
+          "id": "evolved_f"
+        },
+        {
+          "digest": "sha256:27f509171076835c75c3d0539bfe0bb09148751214ef1e146d8770bad1ce5def",
+          "id": "evolved_h"
+        },
+        {
+          "digest": "sha256:8dadf0a2bb53a1bb0de823c9afa17d85cd9cb5e529aae47a36664dc77284518a",
+          "id": "f"
+        },
+        {
+          "digest": "sha256:9dbca4d72ddae88b3ccb68e25de6da7ec5ef0bf9a232541668fb1d21d344f957",
+          "id": "g"
+        },
+        {
+          "digest": "sha256:9d3c4e8028bc57f8f05810fafc456731045dac510d7a600756a4a0a20bb3439d",
+          "id": "h"
+        },
+        {
+          "digest": "sha256:14481139e62eb11f8a8f678963334855b4d23d96f8d6e36d1ddc67e0f4b5d33d",
+          "id": "left"
+        },
+        {
+          "digest": "sha256:622a113eed3bcd801f71494617e8ff757e22e6c3d8393aea6d9a00e5f5bc9d97",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:a982e1ab667e35b7eeb5210792a998622d678adb28fabd319762505924b39c81",
+          "id": "qf"
+        },
+        {
+          "digest": "sha256:36c707c1f7b548f40a20fae123fdcc11232f2046cb26850f2163afdaecfdcf97",
+          "id": "qh"
+        },
+        {
+          "digest": "sha256:f97c86c090132b194a18bf9c15749acc862d2efe80de1f5e853224bf7960a8c7",
+          "id": "restricted"
+        },
+        {
+          "digest": "sha256:4cb4dc15c2287d8a7a88d0cc35cb07991819ac23269c9d6b9627b229f32d577a",
+          "id": "right"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "domain_ref": "restricted",
+        "nodes": [
+          {
+            "contribution_id": "a",
+            "domain_ref": "domain",
+            "id": "a",
+            "request_ref": "a:request",
+            "rule": "leaf",
+            "source_view_ref": "f",
+            "target_view_ref": "g"
+          },
+          {
+            "contribution_id": "b",
+            "domain_ref": "domain",
+            "id": "b",
+            "request_ref": "b:request",
+            "rule": "leaf",
+            "source_view_ref": "g",
+            "target_view_ref": "h"
+          },
+          {
+            "domain_ref": "domain",
+            "id": "sum",
+            "left_id": "a",
+            "right_id": "b",
+            "rule": "triangle",
+            "source_view_ref": "f",
+            "target_view_ref": "h"
+          },
+          {
+            "domain_ref": "restricted",
+            "id": "restricted",
+            "parent_id": "sum",
+            "rule": "restrict",
+            "source_view_ref": "f",
+            "target_view_ref": "h"
+          },
+          {
+            "domain_ref": "restricted",
+            "id": "evolved",
+            "parent_id": "restricted",
+            "rule": "evolve",
+            "source_view_ref": "evolved_f",
+            "steps": [
+              {
+                "contribution_id": "local:0",
+                "gain": "3/2",
+                "source_offset": "0",
+                "target_offset": "1/1000",
+                "unit": "1"
+              },
+              {
+                "contribution_id": "local:1",
+                "gain": "-1/2",
+                "source_offset": "0",
+                "target_offset": "1/1000",
+                "unit": "1"
+              },
+              {
+                "contribution_id": "local:2",
+                "gain": "2",
+                "source_offset": "0",
+                "target_offset": "1/1000",
+                "unit": "1"
+              }
+            ],
+            "target_view_ref": "evolved_h"
+          },
+          {
+            "coefficient_units": [
+              "1",
+              "1"
+            ],
+            "domain_ref": "restricted",
+            "id": "output",
+            "input_unit": "1",
+            "map_coefficients": [
+              "0",
+              "1"
+            ],
+            "output_unit": "1",
+            "parent_id": "evolved",
+            "rule": "transport",
+            "source_view_ref": "qf",
+            "target_view_ref": "qh"
+          }
+        ],
+        "package_ref": "package",
+        "plugin_id": "certificate.affine_program",
+        "root_id": "output",
+        "source_view_ref": "qf",
+        "target_view_ref": "qh"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2c6160965b44c62f9b25591dca2ddd0000f31a5f080761bccee6b358a7f01567",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "package_id": "core.certificate_program",
+        "rules": [
+          "polynomial_leaf",
+          "triangle",
+          "restrict",
+          "transport",
+          "cover",
+          "evolve"
+        ],
+        "semantics": "pointwise_real_maps_with_affine_error_transformers",
+        "statement_id": "certificate_program_denotation_bound.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:622a113eed3bcd801f71494617e8ff757e22e6c3d8393aea6d9a00e5f5bc9d97",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "qf",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "0",
+          "-3/2",
+          "0"
+        ],
+        "context_ref": "context",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a982e1ab667e35b7eeb5210792a998622d678adb28fabd319762505924b39c81",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "qh",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_units": [
+          "1",
+          "1",
+          "1"
+        ],
+        "coefficients": [
+          "-7/250",
+          "-3/2",
+          "0"
+        ],
+        "context_ref": "context",
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:36c707c1f7b548f40a20fae123fdcc11232f2046cb26850f2163afdaecfdcf97",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:be09e088cfbc2415acc8a22350e733effbf70b2bd3ea29b03d2af24486fcde50",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2c6160965b44c62f9b25591dca2ddd0000f31a5f080761bccee6b358a7f01567",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:a982e1ab667e35b7eeb5210792a998622d678adb28fabd319762505924b39c81",
+          "id": "qf"
+        },
+        {
+          "digest": "sha256:36c707c1f7b548f40a20fae123fdcc11232f2046cb26850f2163afdaecfdcf97",
+          "id": "qh"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [
+          "value"
+        ],
+        "plugin_id": "certificate.affine_program",
+        "source_view_ref": "qf",
+        "target_view_ref": "qh"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:20dd42076b8fb0aeaf193f8d4d4097a8100629b2a01f80eb07e2c3629b57d683",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "restricted",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f97c86c090132b194a18bf9c15749acc862d2efe80de1f5e853224bf7960a8c7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.certificate_program/0.1",
+      "id": "right",
+      "input_refs": [
+        {
+          "digest": "sha256:21d2130028d0af77158a25f8609547ab82a6929cea4a2cb83be1b9c3e4490869",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4cb4dc15c2287d8a7a88d0cc35cb07991819ac23269c9d6b9627b229f32d577a",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:20dd42076b8fb0aeaf193f8d4d4097a8100629b2a01f80eb07e2c3629b57d683"
+  }
+}

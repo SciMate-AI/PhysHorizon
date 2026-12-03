@@ -1,0 +1,467 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:b5583e8d67e3f332ad668691592046a387186c9c97e6beeb1a6613401fbbae10",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4f60fa5dc00a825a92dd4761d43ba059758e531d3e34d89bd7dc80221e4cb98f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:b5583e8d67e3f332ad668691592046a387186c9c97e6beeb1a6613401fbbae10",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c237e39067461d0a64d02795b70b22d565aa404a3aaca6aa164702931cf16bb0",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:3b2db9ac6135f36326aecb1efd4cc6a28416f7f725d201eeae94d6508e547415",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:8e9b72b074763566f3c9cceb8d3a204bdeec149489b39cf65a10925359e11b60",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.textbook_models",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theorem_id": "exact_model_instance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cdb82adfd8413f88329be45db5ddae3446520105e9013b57109cc4840250ba61",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:8e3e66d216d934cc8d8b7d3eff1e0cdd63bd12b88cd1614b96909139f6f31e04",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:855b98852832d582492be13698c86bad424e2f9e98ecd1c60960bdeab863c396",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "model_id": "coupled_pair",
+        "parameters": {
+          "cos_antisymmetric": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "1/2"
+          },
+          "cos_symmetric": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "1"
+          },
+          "coupling": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "N/m",
+            "value": "3/2"
+          },
+          "mass": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg",
+            "value": "1"
+          },
+          "omega_antisymmetric": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-1",
+            "value": "2"
+          },
+          "omega_symmetric": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-1",
+            "value": "1"
+          },
+          "sin_antisymmetric": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "-1/4"
+          },
+          "sin_symmetric": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "1/3"
+          },
+          "stiffness": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "N/m",
+            "value": "1"
+          }
+        },
+        "reference_structure": "inertial_euclidean_time",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b5583e8d67e3f332ad668691592046a387186c9c97e6beeb1a6613401fbbae10",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:b5583e8d67e3f332ad668691592046a387186c9c97e6beeb1a6613401fbbae10",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c237e39067461d0a64d02795b70b22d565aa404a3aaca6aa164702931cf16bb0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:b5583e8d67e3f332ad668691592046a387186c9c97e6beeb1a6613401fbbae10",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c237e39067461d0a64d02795b70b22d565aa404a3aaca6aa164702931cf16bb0",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:8e9b72b074763566f3c9cceb8d3a204bdeec149489b39cf65a10925359e11b60",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "laws": [
+          "M*q_ddot+K*q=0",
+          "K=[[k+c,-c],[-c,k+c]]",
+          "m*w1^2=k",
+          "m*w2^2=k+2*c"
+        ],
+        "model_id": "coupled_pair",
+        "package_ref": "package",
+        "scope": "exact_specified_model"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ebc25f8992114e417b062c5cf8222b552ea442e967dda6379341e104b9707228",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:b5583e8d67e3f332ad668691592046a387186c9c97e6beeb1a6613401fbbae10",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ebc25f8992114e417b062c5cf8222b552ea442e967dda6379341e104b9707228",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:8e9b72b074763566f3c9cceb8d3a204bdeec149489b39cf65a10925359e11b60",
+          "id": "package"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "horizon_ref": "horizon",
+        "package_ref": "package",
+        "parameters_ref": "context",
+        "representation": "symmetric_antisymmetric_sin_cos",
+        "time_origin": "0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3b2db9ac6135f36326aecb1efd4cc6a28416f7f725d201eeae94d6508e547415",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "interpretation": "SI_numeric_coordinates",
+        "laws": [
+          "M*q_ddot+K*q=0",
+          "K=[[k+c,-c],[-c,k+c]]",
+          "m*w1^2=k",
+          "m*w2^2=k+2*c"
+        ],
+        "model_id": "coupled_pair",
+        "package_id": "mechanics.textbook_models",
+        "representation": "symmetric_antisymmetric_sin_cos",
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theory_package": {
+          "catalog_id": "mechanics.coupled_oscillations",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "mass_matrix",
+              "stiffness_matrix",
+              "normal_mode",
+              "superposition"
+            ],
+            "laws": [
+              "linear_coupled_motion"
+            ],
+            "observables": [],
+            "package_id": "mechanics.coupled_oscillations",
+            "theorems": [
+              "amplitude_phase",
+              "complete_modal_initial",
+              "complete_normal_motion",
+              "decoupled_law",
+              "diagonal_general_solution",
+              "diagonal_lagrangian",
+              "diagonal_motion_initial",
+              "diagonal_motion_law",
+              "diagonal_motion_unique",
+              "eigen_orthogonality",
+              "eigenvalue_positive",
+              "energy_conservation",
+              "general_modal_solution",
+              "general_normal_motion",
+              "mass_whitening",
+              "mode_initial",
+              "mode_law",
+              "motion_unique",
+              "motion_unique_global",
+              "positive_principal_axes",
+              "principal_axes",
+              "quadratic_euler_lagrange",
+              "quadratic_fderivative",
+              "semidefinite_diagonalization",
+              "simultaneous_diagonalization",
+              "spectral_coordinate_initial",
+              "spectral_coordinate_law",
+              "spectral_motion_complete",
+              "spectral_motion_initial",
+              "spectral_motion_law",
+              "superposition",
+              "symmetric_modal_solution",
+              "symmetric_motion_unique",
+              "symmetric_normal_motion",
+              "symmetric_simultaneous_diagonalization",
+              "transformed_law"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:42e33e8821e7f6aa84bfbf0b52410e511bec405808fe901e27302a07c07f66da",
+          "templates": {
+            "amplitude_phase": "amplitude_phase.universal.v1",
+            "complete_modal_initial": "complete_modal_initial.universal.v1",
+            "complete_normal_motion": "complete_normal_motion.universal.v1",
+            "decoupled_law": "decoupled_law.universal.v1",
+            "diagonal_general_solution": "diagonal_general_solution.universal.v1",
+            "diagonal_lagrangian": "diagonal_lagrangian.universal.v1",
+            "diagonal_motion_initial": "diagonal_motion_initial.universal.v1",
+            "diagonal_motion_law": "diagonal_motion_law.universal.v1",
+            "diagonal_motion_unique": "diagonal_motion_unique.universal.v1",
+            "eigen_orthogonality": "eigen_orthogonality.universal.v1",
+            "eigenvalue_positive": "eigenvalue_positive.universal.v1",
+            "energy_conservation": "energy_conservation.universal.v1",
+            "general_modal_solution": "general_modal_solution.universal.v1",
+            "general_normal_motion": "general_normal_motion.universal.v1",
+            "mass_whitening": "mass_whitening.universal.v1",
+            "mode_initial": "mode_initial.universal.v1",
+            "mode_law": "mode_law.universal.v1",
+            "motion_unique": "motion_unique.universal.v1",
+            "motion_unique_global": "motion_unique_global.universal.v1",
+            "positive_principal_axes": "positive_principal_axes.universal.v1",
+            "principal_axes": "principal_axes.universal.v1",
+            "quadratic_euler_lagrange": "quadratic_euler_lagrange.universal.v1",
+            "quadratic_fderivative": "quadratic_fderivative.universal.v1",
+            "semidefinite_diagonalization": "semidefinite_diagonalization.universal.v1",
+            "simultaneous_diagonalization": "simultaneous_diagonalization.universal.v1",
+            "spectral_coordinate_initial": "spectral_coordinate_initial.universal.v1",
+            "spectral_coordinate_law": "spectral_coordinate_law.universal.v1",
+            "spectral_motion_complete": "spectral_motion_complete.universal.v1",
+            "spectral_motion_initial": "spectral_motion_initial.universal.v1",
+            "spectral_motion_law": "spectral_motion_law.universal.v1",
+            "superposition": "superposition.universal.v1",
+            "symmetric_modal_solution": "symmetric_modal_solution.universal.v1",
+            "symmetric_motion_unique": "symmetric_motion_unique.universal.v1",
+            "symmetric_normal_motion": "symmetric_normal_motion.universal.v1",
+            "symmetric_simultaneous_diagonalization": "symmetric_simultaneous_diagonalization.universal.v1",
+            "transformed_law": "transformed_law.universal.v1"
+          }
+        },
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e9b72b074763566f3c9cceb8d3a204bdeec149489b39cf65a10925359e11b60",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:4f60fa5dc00a825a92dd4761d43ba059758e531d3e34d89bd7dc80221e4cb98f",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:cdb82adfd8413f88329be45db5ddae3446520105e9013b57109cc4840250ba61",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:b5583e8d67e3f332ad668691592046a387186c9c97e6beeb1a6613401fbbae10",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b2db9ac6135f36326aecb1efd4cc6a28416f7f725d201eeae94d6508e547415",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:8e9b72b074763566f3c9cceb8d3a204bdeec149489b39cf65a10925359e11b60",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "mechanics.textbook_models"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c6b77d554f520ed37a82e7f23fb54f365d38bb26aa360f1b2195b5be4b6bdf3d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:855b98852832d582492be13698c86bad424e2f9e98ecd1c60960bdeab863c396",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "system",
+            "sort": "physical_system"
+          }
+        ],
+        "parameter_slots": {
+          "cos_antisymmetric": {
+            "kind": "Unknown"
+          },
+          "cos_symmetric": {
+            "kind": "Unknown"
+          },
+          "coupling": {
+            "kind": "Unknown"
+          },
+          "mass": {
+            "kind": "Unknown"
+          },
+          "omega_antisymmetric": {
+            "kind": "Unknown"
+          },
+          "omega_symmetric": {
+            "kind": "Unknown"
+          },
+          "sin_antisymmetric": {
+            "kind": "Unknown"
+          },
+          "sin_symmetric": {
+            "kind": "Unknown"
+          },
+          "stiffness": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e3e66d216d934cc8d8b7d3eff1e0cdd63bd12b88cd1614b96909139f6f31e04",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "model_id": "coupled_pair",
+        "source_kind": "explicit_model_specification"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:855b98852832d582492be13698c86bad424e2f9e98ecd1c60960bdeab863c396",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:c6b77d554f520ed37a82e7f23fb54f365d38bb26aa360f1b2195b5be4b6bdf3d"
+  }
+}

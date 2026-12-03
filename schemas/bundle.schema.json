@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:physhorizon:schema:bundle:0.1",
+  "title": "PhysHorizon Bundle 0.1",
+  "description": "Exchange envelope. Runtime additionally checks content digests, pinned references, dependency cycles and dialect semantics.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "artifacts", "request_ref"],
+  "properties": {
+    "schema_version": {"const": "0.1"},
+    "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "request_ref": {"$ref": "#/$defs/reference"}
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "digest"],
+      "properties": {"id": {"type": "string", "minLength": 1}, "digest": {"$ref": "#/$defs/digest"}}
+    },
+    "exactJson": {
+      "oneOf": [
+        {"type": "null"},
+        {"type": "boolean"},
+        {"type": "integer"},
+        {"type": "string"},
+        {"type": "array", "items": {"$ref": "#/$defs/exactJson"}},
+        {"type": "object", "additionalProperties": {"$ref": "#/$defs/exactJson"}}
+      ]
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "id", "kind", "dialect", "input_refs", "payload", "digest"],
+      "properties": {
+        "schema_version": {"const": "0.1"},
+        "id": {"type": "string", "minLength": 1},
+        "kind": {"type": "string", "minLength": 1},
+        "dialect": {"type": "string", "minLength": 1},
+        "input_refs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/reference"}},
+        "payload": {"type": "object", "additionalProperties": {"$ref": "#/$defs/exactJson"}},
+        "digest": {"$ref": "#/$defs/digest"},
+        "metadata": {"type": "object", "additionalProperties": {"$ref": "#/$defs/exactJson"}}
+      }
+    }
+  }
+}

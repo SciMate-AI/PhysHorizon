@@ -1,0 +1,36 @@
+name: Actual Lean verification
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['lean/**', 'src/**', 'tests/**', 'examples/community_package/**', '.github/workflows/formal.yml']
+permissions:
+  contents: read
+jobs:
+  formal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.elan
+            ~/.cache/mathlib
+            lean/.lake
+          key: 'lean-${{ runner.os }}-${{ hashFiles(''lean/lean-toolchain'', ''lean/lake-manifest.json'', ''lean/**/*.lean'', ''lean/lakefile.toml'') }}'
+          restore-keys: 'lean-${{ runner.os }}-'
+      - run: python -m pip install -e '.[dev]'
+      - run: physhorizon setup-lean
+      - run: physhorizon doctor
+      - run: python -m unittest discover -s tests -v
+        env:
+          PHYSHORIZON_REQUIRE_LEAN: '1'
+      - run: python tools/check_lean.py
+      - run: python tools/check_tutorials.py --require-lean
+      - run: python -m pip install --no-deps -e examples/community_package
+      - run: physhorizon-community-impulse
+      - run: python tools/check_release.py
+      - run: python tools/smoke_wheel.py dist/physhorizon-*-py3-none-any.whl --require-lean

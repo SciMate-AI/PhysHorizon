@@ -1,0 +1,545 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:cross_cofactor",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "cross_cofactor.universal.v1",
+        "theorem_id": "cross_cofactor"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7f02e66bd89f1acda04c2862732144c2086ed79d0258099ba5761dae8b2a6b37",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:diagonal_euler",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "diagonal_euler.universal.v1",
+        "theorem_id": "diagonal_euler"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3e2dcb83cf4a9e6e49e4328967b9729196c21a57990e555180e4dd1bf4fb2c77",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_balance.universal.v1",
+        "theorem_id": "energy_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0b7274dea0be240136651c534ba51724aeb3414e9542e1fca927e0d74cdce19b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_base_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_base_balance.universal.v1",
+        "theorem_id": "euler_base_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:29bfd92c3df928f1a54819ade4361f3679b26df7b95f5f8196f1647f8cf0ee1d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_rotation_equivalence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_rotation_equivalence.universal.v1",
+        "theorem_id": "euler_rotation_equivalence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dafefb0f4deca9c18ad64d2d726f6973ef271d5c6f9fa7c5c23ba1090a79fc20",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_energy.universal.v1",
+        "theorem_id": "free_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a3ad818fbdbbcc228d46d9f01a5a271b7f16b8efadd6835af8c8cc174065f4e7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_momentum_norm",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_momentum_norm.universal.v1",
+        "theorem_id": "free_momentum_norm"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a66f091606f419eab2ef05eaf8671a2395cdd2c47e90ec88fbdfe11dd355229a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:momentum_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "momentum_derivative.universal.v1",
+        "theorem_id": "momentum_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7777342a6f1757d621b523054af7722316ff26eb992b4507c0de817563d739f3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:momentum_square_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "momentum_square_balance.universal.v1",
+        "theorem_id": "momentum_square_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5ffeca753d17706328126e7230b7d5bf249eb23f8d463ccc985cc7ccf4af0b57",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:oriented_principal_axes",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "oriented_principal_axes.universal.v1",
+        "theorem_id": "oriented_principal_axes"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:22f1a59a91044eed192cfe811a827ad0a7aadc1904c2fd52096467c8e0949a87",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:positive_oriented_principal_axes",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "positive_oriented_principal_axes.universal.v1",
+        "theorem_id": "positive_oriented_principal_axes"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8da9e7d10ba06928a955e116d14924014a50d92a20e64e047563a5d4d7cd03f4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:principal_euler_equivalence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "principal_euler_equivalence.universal.v1",
+        "theorem_id": "principal_euler_equivalence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0ca8e9ffe48014c89bc20a50a39317d47672dd6c2f537036ac96d33b2e618e4b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rotation_cross",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rotation_cross.universal.v1",
+        "theorem_id": "rotation_cross"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d2de9a72b584c092ae2120f94f7cbb8e5aa7035cb7dfb9ad26400bf97942bd03",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.rigid_dynamics",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "differentiable_spin",
+            "body_frame_momentum",
+            "principal_axis_equations",
+            "proper_principal_frame",
+            "rotated_spin"
+          ],
+          "laws": [
+            "euler_body_dynamics",
+            "base_angular_balance",
+            "proper_rotation_covariance"
+          ],
+          "observables": [],
+          "package_id": "mechanics.rigid_dynamics",
+          "theorems": [
+            "cross_cofactor",
+            "diagonal_euler",
+            "energy_balance",
+            "euler_base_balance",
+            "euler_rotation_equivalence",
+            "free_energy",
+            "free_momentum_norm",
+            "momentum_derivative",
+            "momentum_square_balance",
+            "oriented_principal_axes",
+            "positive_oriented_principal_axes",
+            "principal_euler_equivalence",
+            "rotation_cross"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:6c45abd5dff61c9a842715d4e58a9317904ad427a18938be7035261391acb71e",
+        "templates": {
+          "cross_cofactor": "cross_cofactor.universal.v1",
+          "diagonal_euler": "diagonal_euler.universal.v1",
+          "energy_balance": "energy_balance.universal.v1",
+          "euler_base_balance": "euler_base_balance.universal.v1",
+          "euler_rotation_equivalence": "euler_rotation_equivalence.universal.v1",
+          "free_energy": "free_energy.universal.v1",
+          "free_momentum_norm": "free_momentum_norm.universal.v1",
+          "momentum_derivative": "momentum_derivative.universal.v1",
+          "momentum_square_balance": "momentum_square_balance.universal.v1",
+          "oriented_principal_axes": "oriented_principal_axes.universal.v1",
+          "positive_oriented_principal_axes": "positive_oriented_principal_axes.universal.v1",
+          "principal_euler_equivalence": "principal_euler_equivalence.universal.v1",
+          "rotation_cross": "rotation_cross.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:7f02e66bd89f1acda04c2862732144c2086ed79d0258099ba5761dae8b2a6b37",
+          "id": "claim:cross_cofactor"
+        },
+        {
+          "digest": "sha256:3e2dcb83cf4a9e6e49e4328967b9729196c21a57990e555180e4dd1bf4fb2c77",
+          "id": "claim:diagonal_euler"
+        },
+        {
+          "digest": "sha256:0b7274dea0be240136651c534ba51724aeb3414e9542e1fca927e0d74cdce19b",
+          "id": "claim:energy_balance"
+        },
+        {
+          "digest": "sha256:29bfd92c3df928f1a54819ade4361f3679b26df7b95f5f8196f1647f8cf0ee1d",
+          "id": "claim:euler_base_balance"
+        },
+        {
+          "digest": "sha256:dafefb0f4deca9c18ad64d2d726f6973ef271d5c6f9fa7c5c23ba1090a79fc20",
+          "id": "claim:euler_rotation_equivalence"
+        },
+        {
+          "digest": "sha256:a3ad818fbdbbcc228d46d9f01a5a271b7f16b8efadd6835af8c8cc174065f4e7",
+          "id": "claim:free_energy"
+        },
+        {
+          "digest": "sha256:a66f091606f419eab2ef05eaf8671a2395cdd2c47e90ec88fbdfe11dd355229a",
+          "id": "claim:free_momentum_norm"
+        },
+        {
+          "digest": "sha256:7777342a6f1757d621b523054af7722316ff26eb992b4507c0de817563d739f3",
+          "id": "claim:momentum_derivative"
+        },
+        {
+          "digest": "sha256:5ffeca753d17706328126e7230b7d5bf249eb23f8d463ccc985cc7ccf4af0b57",
+          "id": "claim:momentum_square_balance"
+        },
+        {
+          "digest": "sha256:22f1a59a91044eed192cfe811a827ad0a7aadc1904c2fd52096467c8e0949a87",
+          "id": "claim:oriented_principal_axes"
+        },
+        {
+          "digest": "sha256:8da9e7d10ba06928a955e116d14924014a50d92a20e64e047563a5d4d7cd03f4",
+          "id": "claim:positive_oriented_principal_axes"
+        },
+        {
+          "digest": "sha256:0ca8e9ffe48014c89bc20a50a39317d47672dd6c2f537036ac96d33b2e618e4b",
+          "id": "claim:principal_euler_equivalence"
+        },
+        {
+          "digest": "sha256:d2de9a72b584c092ae2120f94f7cbb8e5aa7035cb7dfb9ad26400bf97942bd03",
+          "id": "claim:rotation_cross"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:594eb316f6d8a11ebd2b02b5e61b2b0404816f337175a2bd211f1e880d95493d",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:cross_cofactor",
+          "claim:diagonal_euler",
+          "claim:energy_balance",
+          "claim:euler_base_balance",
+          "claim:euler_rotation_equivalence",
+          "claim:free_energy",
+          "claim:free_momentum_norm",
+          "claim:momentum_derivative",
+          "claim:momentum_square_balance",
+          "claim:oriented_principal_axes",
+          "claim:positive_oriented_principal_axes",
+          "claim:principal_euler_equivalence",
+          "claim:rotation_cross"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6dd4266130baf212eafed787d383b0ad87e24f099b025f65a20bd0811fa44001",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:6dd4266130baf212eafed787d383b0ad87e24f099b025f65a20bd0811fa44001"
+  }
+}

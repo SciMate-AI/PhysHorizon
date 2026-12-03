@@ -1,0 +1,80 @@
+{
+  "input": {
+    "nodes": [
+      "0",
+      "1/4",
+      "1/2",
+      "3/4",
+      "1"
+    ],
+    "forcing": [
+      "0",
+      "6"
+    ],
+    "boundary": [
+      "0",
+      "0"
+    ],
+    "training_spec": {
+      "objective": "dirichlet_ritz_energy",
+      "optimizer": "full_batch_gradient_descent",
+      "steps": 2000,
+      "learning_rate": "3/4",
+      "quadrature_points": 256,
+      "initial_weights": "zero",
+      "rounding_digits": 6
+    }
+  },
+  "output": {
+    "input_digest": "sha256:80c250850845545049bf397ae4013447dad6d3471a6cf6b8fa56a97326fd45b7",
+    "producer": {
+      "adapter_id": "stdlib_relu_ritz_gd",
+      "python_version": "3.9.6",
+      "script_digest": "sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0",
+      "version": "0.1.0"
+    },
+    "smooth_reconstruction": [
+      "0",
+      "1",
+      "0",
+      "-1",
+      "0"
+    ],
+    "training_log": {
+      "final_loss": "-0.369140625",
+      "gradient_linf": "1.110223024625157e-16",
+      "initial_loss": "0",
+      "iterations": 2000,
+      "loss_role": "untrusted_training_diagnostic"
+    },
+    "weights": {
+      "architecture": "relu_single_hidden_fixed_knots",
+      "bias": "0",
+      "neurons": [
+        {
+          "knot": "1/4",
+          "weight": "-0.375000"
+        },
+        {
+          "knot": "1/2",
+          "weight": "-0.750000"
+        },
+        {
+          "knot": "3/4",
+          "weight": "-1.125000"
+        }
+      ],
+      "slope": "15/16",
+      "unit": "1"
+    }
+  },
+  "stdout": "{\"input_digest\": \"sha256:80c250850845545049bf397ae4013447dad6d3471a6cf6b8fa56a97326fd45b7\", \"producer\": {\"adapter_id\": \"stdlib_relu_ritz_gd\", \"python_version\": \"3.9.6\", \"script_digest\": \"sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0\", \"version\": \"0.1.0\"}, \"smooth_reconstruction\": [\"0\", \"1\", \"0\", \"-1\", \"0\"], \"training_log\": {\"final_loss\": \"-0.369140625\", \"gradient_linf\": \"1.110223024625157e-16\", \"initial_loss\": \"0\", \"iterations\": 2000, \"loss_role\": \"untrusted_training_diagnostic\"}, \"weights\": {\"architecture\": \"relu_single_hidden_fixed_knots\", \"bias\": \"0\", \"neurons\": [{\"knot\": \"1/4\", \"weight\": \"-0.375000\"}, {\"knot\": \"1/2\", \"weight\": \"-0.750000\"}, {\"knot\": \"3/4\", \"weight\": \"-1.125000\"}], \"slope\": \"15/16\", \"unit\": \"1\"}}\n",
+  "exit_code": 0,
+  "stderr": "",
+  "stdout_digest": "sha256:cdb910f711d4d411217fe2e3f6db9a7a2a48cff9d4a26922cda71767c59516f9",
+  "producer_source": {
+    "language": "python",
+    "text": "#!/usr/bin/env python3\n\"\"\"Independent fixed-knot ReLU training via weak Dirichlet Ritz energy.\n\nReads an explicit JSON computation input, runs full-batch gradient descent, then\nexports the rounded weights as exact decimals and an exact nodal reconstruction.\nThe verifier neither imports nor executes this producer.\n\"\"\"\nfrom fractions import Fraction as F\nimport hashlib\nimport json\nfrom pathlib import Path\nimport platform\nimport sys\n\n\ndef canonical(value):\n    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(\",\", \":\")).encode()\n\n\ndef plus(a,b):\n    return tuple((a[i] if i<len(a) else F(0))+(b[i] if i<len(b) else F(0)) for i in range(max(len(a),len(b))))\n\n\ndef times(a,b):\n    c=[F(0)]*(len(a)+len(b)-1)\n    for i,x in enumerate(a):\n        for j,y in enumerate(b):c[i+j]+=x*y\n    return tuple(c)\n\n\ndef main():\n    raw=json.load(sys.stdin); nodes=tuple(F(x) for x in raw[\"nodes\"]); knots=nodes[1:-1]\n    left,right=map(F,raw[\"boundary\"]); forcing=tuple(F(x) for x in raw[\"forcing\"]); spec=raw[\"training_spec\"]\n    if (spec[\"objective\"],spec[\"optimizer\"],spec[\"initial_weights\"]) != (\"dirichlet_ritz_energy\",\"full_batch_gradient_descent\",\"zero\"):\n        raise ValueError(\"Unsupported training recipe\")\n    Q=spec[\"quadrature_points\"]; eta=float(F(spec[\"learning_rate\"])); rows=[]\n    for j in range(Q):\n        x=(j+.5)/Q\n        phi=[max(0.,x-float(k))-x*(1-float(k)) for k in knots]\n        dphi=[(1. if x>float(k) else 0.)-(1-float(k)) for k in knots]\n        f=sum(float(c)*x**i for i,c in enumerate(forcing))\n        rows.append((x,phi,dphi,f))\n    # Precompute the quadratic loss/gradient using numerical quadrature.\n    A=[[sum(d[i]*d[j] for _,_,d,_ in rows)/Q for j in range(len(knots))] for i in range(len(knots))]\n    b=[sum(float(right-left)*d[i]-f*v[i] for _,v,d,f in rows)/Q for i in range(len(knots))]\n    weights=[0.]*len(knots)\n    def loss(w):\n        return sum(.5*(float(right-left)+sum(a*b for a,b in zip(w,d)))**2-f*(float(left)+float(right-left)*x+sum(a*b for a,b in zip(w,v))) for x,v,d,f in rows)/Q\n    initial=loss(weights)\n    for _ in range(spec[\"steps\"]):\n        gradient=[sum(a*w for a,w in zip(row,weights))+bi for row,bi in zip(A,b)]\n        weights=[w-eta*g for w,g in zip(weights,gradient)]\n    final=loss(weights)\n    gradient=[sum(a*w for a,w in zip(row,weights))+bi for row,bi in zip(A,b)]\n    strings=[format(w,\".\"+str(spec[\"rounding_digits\"])+\"f\") for w in weights]\n    exact=tuple(F(x) for x in strings)\n    # Enforce the two Dirichlet values algebraically after rounding.\n    bias=left; slope=right-left-sum((w*(1-k) for w,k in zip(exact,knots)),F(0))\n    values=tuple(bias+slope*x+sum((w*max(F(0),x-k) for w,k in zip(exact,knots)),F(0)) for x in nodes)\n    reconstruction=(F(0),)\n    for i,(x,y) in enumerate(zip(nodes,values)):\n        term=(y,)\n        for j,z in enumerate(nodes):\n            if i!=j:term=tuple(v/(x-z) for v in times(term,(-z,F(1))))\n        reconstruction=plus(reconstruction,term)\n    result={\"input_digest\":\"sha256:\"+hashlib.sha256(canonical(raw)).hexdigest(),\n        \"producer\":{\"adapter_id\":\"stdlib_relu_ritz_gd\",\"version\":\"0.1.0\",\"python_version\":platform.python_version(),\n                    \"script_digest\":\"sha256:\"+hashlib.sha256(Path(__file__).read_bytes()).hexdigest()},\n        \"weights\":{\"architecture\":\"relu_single_hidden_fixed_knots\",\"bias\":str(bias),\"slope\":str(slope),\n                   \"neurons\":[{\"weight\":w,\"knot\":str(k)} for w,k in zip(strings,knots)],\"unit\":\"1\"},\n        \"smooth_reconstruction\":list(map(str,reconstruction)),\n        \"training_log\":{\"iterations\":spec[\"steps\"],\"initial_loss\":format(initial,\".16g\"),\"final_loss\":format(final,\".16g\"),\n                        \"gradient_linf\":format(max(map(abs,gradient),default=0.),\".16g\"),\"loss_role\":\"untrusted_training_diagnostic\"}}\n    print(json.dumps(result,ensure_ascii=False,sort_keys=True))\n\n\nif __name__==\"__main__\":main()\n",
+    "content_digest": "sha256:c268d773f7d615fdbce2d587b4adfeb67a4e3175dd7b132cd3074b890101d9f0"
+  }
+}

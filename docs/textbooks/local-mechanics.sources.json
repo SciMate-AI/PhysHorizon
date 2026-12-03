@@ -1,0 +1,2143 @@
+{
+  "schema_version": "0.1",
+  "checked_date": "2026-12-02",
+  "page_numbering": "PDF pages are one-based; printed page is independently recorded; no global offset assumed",
+  "source_priority": "梁昆淼和阿诺尔德为主，朗道仅检查与补充",
+  "books": [
+    {
+      "id": "liang",
+      "local_path": "books/力学第四版(理论力学)(梁昆淼) (梁昆淼) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "title": "力学 下册 理论力学 第4版",
+      "authors": [
+        "梁昆淼"
+      ],
+      "edition": "高等教育出版社，2009年7月，第4版；修订：鞠国兴、施毅",
+      "isbn": "978-7-04-027283-3",
+      "role": "primary",
+      "pdf_page_count": 494,
+      "byte_count": 30153626,
+      "file_digest": "sha256:6129e520441214829a76b3a0d98c11889473636acadc712cbdfb0c6b1f6c6443",
+      "rights": "local_user_supplied_reference_only",
+      "ingestion": "selected_original_scan_pages_visually_read; no_full_book_OCR_or_transcription",
+      "toc_entry_count": 231,
+      "toc_digest": "sha256:a36f47af63d5e5cbf1a0e66e069b535f862f0cc4e648c9cacd9b0e369c5c81e0",
+      "toc_normalization": "Invalid UTF-8 surrogate bytes discarded and outer whitespace stripped; bookmark typos preserved"
+    },
+    {
+      "id": "arnold",
+      "local_path": "books/经典力学的数学方法 (В. И. 阿诺尔德  齐民友) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "title": "经典力学的数学方法 第4版",
+      "authors": [
+        "В. И. 阿诺尔德"
+      ],
+      "edition": "齐民友译，高等教育出版社，2006年1月，中文版第2版",
+      "isbn": "7-04-018403-6",
+      "role": "primary",
+      "pdf_page_count": 435,
+      "byte_count": 18867813,
+      "file_digest": "sha256:5ce4797570002598c63bd01952fb2b816f34ddbb8a695fcb95385a269636f0ea",
+      "rights": "local_user_supplied_reference_only",
+      "ingestion": "selected_original_scan_pages_visually_read; no_full_book_OCR_or_transcription",
+      "toc_entry_count": 90,
+      "toc_digest": "sha256:cf25943e88181132b308508592f5efb6c16926c0e6eef6cc0f89253183bc50b8",
+      "toc_normalization": "Invalid UTF-8 surrogate bytes discarded and outer whitespace stripped; bookmark typos preserved"
+    },
+    {
+      "id": "landau",
+      "local_path": "books/力学 (Mechanics) (L. D. Landau, E. M. Lifshitz 李俊峰, 鞠国兴(译校)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+      "title": "力学 第5版",
+      "authors": [
+        "L. D. Landau",
+        "E. M. Lifshitz"
+      ],
+      "edition": "李俊峰、鞠国兴译校，高等教育出版社，2007年4月，2010年7月第2次印刷",
+      "isbn": "978-7-04-020849-8",
+      "role": "crosscheck",
+      "pdf_page_count": 192,
+      "byte_count": 14196287,
+      "file_digest": "sha256:3f0eea801c6d341d067e4ee2fafe1b4266d3626e72c4f3afce5d5f68980cf876",
+      "rights": "local_user_supplied_reference_only",
+      "ingestion": "selected_original_scan_pages_visually_read; no_full_book_OCR_or_transcription",
+      "toc_entry_count": 65,
+      "toc_digest": "sha256:5db9a12468efb3d63606781f4ae61225844b586ab0b53c272fd1df42a4ecb507",
+      "toc_normalization": "Invalid UTF-8 surrogate bytes discarded and outer whitespace stripped; bookmark typos preserved"
+    }
+  ],
+  "reviewed_pages": [
+    {
+      "id": "liang-3",
+      "book_id": "liang",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "版权页",
+      "selected_content": "书名、作者、版次、出版年和 ISBN",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-25",
+      "book_id": "liang",
+      "pdf_page": 25,
+      "printed_page": "12",
+      "section": "§1.2",
+      "selected_content": "Newton 定律和惯性系；第一定律的物理内容不由 ma 的代数恒等替代",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-30",
+      "book_id": "liang",
+      "pdf_page": 30,
+      "printed_page": "17",
+      "section": "§1.3",
+      "selected_content": "动系速度分解和随时间旋转的基底",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-31",
+      "book_id": "liang",
+      "pdf_page": 31,
+      "printed_page": "18",
+      "section": "§1.3",
+      "selected_content": "加速度分解、平动惯性项、转动项和系数 2 的 Coriolis 项",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-73",
+      "book_id": "liang",
+      "pdf_page": 73,
+      "printed_page": "60",
+      "section": "§3.1",
+      "selected_content": "约束与达朗贝尔原理；本实现只取线性完整约束的理想反力零虚功",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-90",
+      "book_id": "liang",
+      "pdf_page": 90,
+      "printed_page": "77",
+      "section": "§3.2.3",
+      "selected_content": "无穷小变换、拉格朗日不变性及 Noether 主题",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-163",
+      "book_id": "liang",
+      "pdf_page": 163,
+      "printed_page": "150",
+      "section": "§6.1",
+      "selected_content": "刚体材料点间距离不变的构形条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-180",
+      "book_id": "liang",
+      "pdf_page": 180,
+      "printed_page": "167",
+      "section": "§6.2",
+      "selected_content": "转动动能与惯量分量；正惯量积定义和惯量矩阵非对角负号的区分",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-219",
+      "book_id": "liang",
+      "pdf_page": 219,
+      "printed_page": "206",
+      "section": "§7.1",
+      "selected_content": "正则动量和 Hamilton 方程；本实现限制固定质量 Cartesian 自然系统",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-259",
+      "book_id": "liang",
+      "pdf_page": 259,
+      "printed_page": "246",
+      "section": "§8.2",
+      "selected_content": "作用量、固定端点变分和驻值；本实现限制一维二次势的充分方向",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-3",
+      "book_id": "arnold",
+      "pdf_page": 3,
+      "printed_page": null,
+      "section": "扉页",
+      "selected_content": "书名、作者、译者和版次",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-4",
+      "book_id": "arnold",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "版权页",
+      "selected_content": "中文版版次、出版年和 ISBN",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-19",
+      "book_id": "arnold",
+      "pdf_page": 19,
+      "printed_page": "4",
+      "section": "§2",
+      "selected_content": "Galilei 时空、时间间隔、等时欧氏空间；实现为选定的全局平凡化",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-20",
+      "book_id": "arnold",
+      "pdf_page": 20,
+      "printed_page": "5",
+      "section": "§2",
+      "selected_content": "Galilei 变换的平移、转动、boost 和时间平移",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-58",
+      "book_id": "arnold",
+      "pdf_page": 58,
+      "printed_page": "43",
+      "section": "§12",
+      "selected_content": "变分法章节入口；作用量的实际积分语义",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-59",
+      "book_id": "arnold",
+      "pdf_page": 59,
+      "printed_page": "44",
+      "section": "§12 A/B",
+      "selected_content": "一阶变分、固定端点和分部积分；驻值不等于最小值",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-61",
+      "book_id": "arnold",
+      "pdf_page": 61,
+      "printed_page": "46",
+      "section": "§12–13",
+      "selected_content": "Euler–Lagrange 方程及与 Newton 自然系统的对应",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-63",
+      "book_id": "arnold",
+      "pdf_page": 63,
+      "printed_page": "48",
+      "section": "§13",
+      "selected_content": "循环坐标与动量；Legendre 变换主题入口",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-66",
+      "book_id": "arnold",
+      "pdf_page": 66,
+      "printed_page": "51",
+      "section": "§15",
+      "selected_content": "Lagrange/Hamilton 形式的等价条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-116",
+      "book_id": "arnold",
+      "pdf_page": 116,
+      "printed_page": "101",
+      "section": "§27",
+      "selected_content": "平动非惯性系中的惯性力 −m a0",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-120",
+      "book_id": "arnold",
+      "pdf_page": 120,
+      "printed_page": "105",
+      "section": "§28",
+      "selected_content": "刚体构形为平移加正交姿态；SO(3) 的保定向分支",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-121",
+      "book_id": "arnold",
+      "pdf_page": 121,
+      "printed_page": "106",
+      "section": "§28",
+      "selected_content": "刚体运动的守恒语境；本实现不把给定自转误作一般转动动力学",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-122",
+      "book_id": "arnold",
+      "pdf_page": 122,
+      "printed_page": "107",
+      "section": "§28 C",
+      "selected_content": "惯量算子、角动量和转动动能",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-4",
+      "book_id": "landau",
+      "pdf_page": 4,
+      "printed_page": null,
+      "section": "扉页",
+      "selected_content": "中文书名、版次和译校者",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-5",
+      "book_id": "landau",
+      "pdf_page": 5,
+      "printed_page": null,
+      "section": "版权页",
+      "selected_content": "中文版本、印刷年和 ISBN",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-15",
+      "book_id": "landau",
+      "pdf_page": 15,
+      "printed_page": "2",
+      "section": "§2",
+      "selected_content": "固定端点变分；驻值不保证最小的条件说明",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-17",
+      "book_id": "landau",
+      "pdf_page": 17,
+      "printed_page": "4",
+      "section": "§3",
+      "selected_content": "惯性参考系和 Galilei 相对性",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-114",
+      "book_id": "landau",
+      "pdf_page": 114,
+      "printed_page": "101",
+      "section": "§32",
+      "selected_content": "刚体转动动能及惯量张量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-115",
+      "book_id": "landau",
+      "pdf_page": 115,
+      "printed_page": "102",
+      "section": "§32",
+      "selected_content": "惯量矩阵对称性和分量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-144",
+      "book_id": "landau",
+      "pdf_page": 144,
+      "printed_page": "131",
+      "section": "§39",
+      "selected_content": "非惯性参考系和平动惯性力",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-145",
+      "book_id": "landau",
+      "pdf_page": 145,
+      "printed_page": "132",
+      "section": "§39",
+      "selected_content": "动系运动方程；作为矩阵加速度变换的补充检查",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-36",
+      "book_id": "liang",
+      "pdf_page": 36,
+      "printed_page": "23",
+      "section": "§1.4–1.5.1",
+      "selected_content": "保守能量与双体动力学，质心惯性运动",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-37",
+      "book_id": "liang",
+      "pdf_page": 37,
+      "printed_page": "24",
+      "section": "§1.5.2",
+      "selected_content": "有限质量总质量、加权质心与动量；本批只收录对应子命题",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-38",
+      "book_id": "liang",
+      "pdf_page": 38,
+      "printed_page": "25",
+      "section": "§1.5.2",
+      "selected_content": "质心定理和内力成对抵消；不将内力零合力等同于零内力功",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-61",
+      "book_id": "liang",
+      "pdf_page": 61,
+      "printed_page": "48",
+      "section": "§2.3.1–2.3.2",
+      "selected_content": "冻结时刻的虚位移与完整约束切空间；理想约束入口",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-62",
+      "book_id": "liang",
+      "pdf_page": 62,
+      "printed_page": "49",
+      "section": "§2.3.2",
+      "selected_content": "理想反力零虚功；静态和时变曲面示例，本批限制为固定线性约束",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-63",
+      "book_id": "liang",
+      "pdf_page": 63,
+      "printed_page": "50",
+      "section": "§2.3.2",
+      "selected_content": "理想约束系统总虚功；刚性连接的模型条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-82",
+      "book_id": "liang",
+      "pdf_page": 82,
+      "printed_page": "69",
+      "section": "§3.2.1",
+      "selected_content": "L 不显含循环坐标时正则动量守恒；本批自然 Cartesian 系统子情形",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-91",
+      "book_id": "liang",
+      "pdf_page": 91,
+      "printed_page": null,
+      "section": "§3.2.3",
+      "selected_content": "含时间变换的 Noether 恒等式与守恒量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-92",
+      "book_id": "liang",
+      "pdf_page": 92,
+      "printed_page": null,
+      "section": "§3.2.3",
+      "selected_content": "式3.2.16 的全导数符号；本实现 B=-Π，守恒量 pη-Hξ+Π",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-107",
+      "book_id": "liang",
+      "pdf_page": 107,
+      "printed_page": null,
+      "section": "§4.2.1",
+      "selected_content": "Kepler 定律主题及平方反比场；只映射后续选定轨道关系",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-109",
+      "book_id": "liang",
+      "pdf_page": 109,
+      "printed_page": "96",
+      "section": "§4.2.2",
+      "selected_content": "平方反比运动和圆锥曲线；本实现采用角动量及 Runge–Lenz 向量推导",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-150",
+      "book_id": "liang",
+      "pdf_page": 150,
+      "printed_page": "137",
+      "section": "§5.3",
+      "selected_content": "一般小振动理论、质量与刚度二次型",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-151",
+      "book_id": "liang",
+      "pdf_page": 151,
+      "printed_page": "138",
+      "section": "§5.3.1",
+      "selected_content": "Taylor截断、刚性系数Hessian、广义坐标动能及冻结的质量二次型；近似步骤仍未完整形式化",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-152",
+      "book_id": "liang",
+      "pdf_page": 152,
+      "printed_page": "139",
+      "section": "§5.3.2–3",
+      "selected_content": "§5.3.2全部：可逆简正坐标、同时化T/V平方和、L分离、EL独立方程及振幅/相位解；§5.3.3仅选定范围",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-186",
+      "book_id": "liang",
+      "pdf_page": 186,
+      "printed_page": null,
+      "section": "§6.2.4",
+      "selected_content": "刚体系 Euler 方程与角动量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-187",
+      "book_id": "liang",
+      "pdf_page": 187,
+      "printed_page": null,
+      "section": "§6.2.4",
+      "selected_content": "主轴 Euler 分量与体坐标导数",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-188",
+      "book_id": "liang",
+      "pdf_page": 188,
+      "printed_page": null,
+      "section": "§6.2.4",
+      "selected_content": "动能和角动量守恒条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-275",
+      "book_id": "liang",
+      "pdf_page": 275,
+      "printed_page": null,
+      "section": "§9.1.4",
+      "selected_content": "泊松括号、正则变换符号和不变性主题",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-281",
+      "book_id": "liang",
+      "pdf_page": 281,
+      "printed_page": null,
+      "section": "§9.2.1",
+      "selected_content": "Hamilton 主函数和 Hamilton–Jacobi 方程",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-282",
+      "book_id": "liang",
+      "pdf_page": 282,
+      "printed_page": null,
+      "section": "§9.2.1–2",
+      "selected_content": "主函数与特征函数；本实现只收录局部特征图充分方向",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-308",
+      "book_id": "liang",
+      "pdf_page": 308,
+      "printed_page": null,
+      "section": "§10.1",
+      "selected_content": "非线性振动和扰动范围",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-309",
+      "book_id": "liang",
+      "pdf_page": 309,
+      "printed_page": null,
+      "section": "§10.1",
+      "selected_content": "非谐势展开；本 Duffing 子模型将三次势系数设零并显式补入阻尼",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-336",
+      "book_id": "liang",
+      "pdf_page": 336,
+      "printed_page": null,
+      "section": "§10.8",
+      "selected_content": "logistic 映射与参数化",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-337",
+      "book_id": "liang",
+      "pdf_page": 337,
+      "printed_page": null,
+      "section": "§10.8",
+      "selected_content": "不动点与导数；未形式化倍周期和混沌",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-370",
+      "book_id": "liang",
+      "pdf_page": 370,
+      "printed_page": null,
+      "section": "§11.5.1",
+      "selected_content": "位移梯度、线性应变和旋转分解",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-371",
+      "book_id": "liang",
+      "pdf_page": 371,
+      "printed_page": null,
+      "section": "§11.5.1",
+      "selected_content": "应变张量的对称分量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-380",
+      "book_id": "liang",
+      "pdf_page": 380,
+      "printed_page": null,
+      "section": "§11.6.3",
+      "selected_content": "各向同性应力应变关系；λtr(E)δ+2μE",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-394",
+      "book_id": "liang",
+      "pdf_page": 394,
+      "printed_page": "381",
+      "section": "§12.1.3",
+      "selected_content": "式12.1.5–12.1.8、当地/实体/漂移定义、稳恒流的非零加速度解释",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-395",
+      "book_id": "liang",
+      "pdf_page": 395,
+      "printed_page": "382",
+      "section": "§12.1.3 / §12.2.1",
+      "selected_content": "上部为12.1.3末段和式12.1.9；12.2标题以下另属下一节",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-405",
+      "book_id": "liang",
+      "pdf_page": 405,
+      "printed_page": null,
+      "section": "§12.2.3",
+      "selected_content": "质量连续性与通量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-406",
+      "book_id": "liang",
+      "pdf_page": 406,
+      "printed_page": null,
+      "section": "§12.2.3",
+      "selected_content": "连续方程的守恒形式、物质形式及不可压缩条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-421",
+      "book_id": "liang",
+      "pdf_page": 421,
+      "printed_page": null,
+      "section": "§13.4.1",
+      "selected_content": "无黏 Euler 局部动量方程",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-442",
+      "book_id": "liang",
+      "pdf_page": 442,
+      "printed_page": null,
+      "section": "§13.7.1",
+      "selected_content": "Navier–Stokes 黏性项与条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-443",
+      "book_id": "liang",
+      "pdf_page": 443,
+      "printed_page": null,
+      "section": "§13.7.1",
+      "selected_content": "可压缩公式含 grad(div v)；当前采用 div v=0 子模型",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-74",
+      "book_id": "arnold",
+      "pdf_page": 74,
+      "printed_page": null,
+      "section": "§17",
+      "selected_content": "完整约束与构形空间",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-75",
+      "book_id": "arnold",
+      "pdf_page": 75,
+      "printed_page": null,
+      "section": "§17",
+      "selected_content": "约束刚性势极限为额外问题；本实现只验证约束导数及零虚功",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-84",
+      "book_id": "arnold",
+      "pdf_page": 84,
+      "printed_page": null,
+      "section": "§20",
+      "selected_content": "Noether 对称和动量守恒",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-85",
+      "book_id": "arnold",
+      "pdf_page": 85,
+      "printed_page": null,
+      "section": "§20",
+      "selected_content": "Noether 条件；本实现输入无穷小对称恒等式",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-96",
+      "book_id": "arnold",
+      "pdf_page": 96,
+      "printed_page": null,
+      "section": "§23",
+      "selected_content": "小振动、二次型与给定模态",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-101",
+      "book_id": "arnold",
+      "pdf_page": 101,
+      "printed_page": null,
+      "section": "§24",
+      "selected_content": "本征频率的性态；本实现仅选定正性和正交性质",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-126",
+      "book_id": "arnold",
+      "pdf_page": 126,
+      "printed_page": null,
+      "section": "§29",
+      "selected_content": "刚体 Euler 动力学",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-127",
+      "book_id": "arnold",
+      "pdf_page": 127,
+      "printed_page": null,
+      "section": "§29",
+      "selected_content": "体坐标角动量导数与 Euler 方程",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-128",
+      "book_id": "arnold",
+      "pdf_page": 128,
+      "printed_page": null,
+      "section": "§29",
+      "selected_content": "自由刚体守恒量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-183",
+      "book_id": "arnold",
+      "pdf_page": 183,
+      "printed_page": null,
+      "section": "§40",
+      "selected_content": "Hamilton 函数与 Poisson 括号",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-184",
+      "book_id": "arnold",
+      "pdf_page": 184,
+      "printed_page": null,
+      "section": "§40",
+      "selected_content": "括号坐标顺序及演化关系；从(p,q)转换至(q,p)",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-215",
+      "book_id": "arnold",
+      "pdf_page": 215,
+      "printed_page": null,
+      "section": "§47",
+      "selected_content": "Hamilton–Jacobi 方法与特征线",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-216",
+      "book_id": "arnold",
+      "pdf_page": 216,
+      "printed_page": null,
+      "section": "§47",
+      "selected_content": "完全积分可逆性超出现有局部图定理",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-236",
+      "book_id": "arnold",
+      "pdf_page": 236,
+      "printed_page": null,
+      "section": "§51",
+      "selected_content": "平均化的独立理论；仅核对范围，不映射为已完成",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-237",
+      "book_id": "arnold",
+      "pdf_page": 237,
+      "printed_page": null,
+      "section": "§51",
+      "selected_content": "平均化与有限时间估计背景；不将 Grönwall 证书称为平均化定理",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-49",
+      "book_id": "landau",
+      "pdf_page": 49,
+      "printed_page": null,
+      "section": "§15",
+      "selected_content": "Kepler 圆锥曲线关系；本实现用 LRL 作独立推导",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-81",
+      "book_id": "landau",
+      "pdf_page": 81,
+      "printed_page": null,
+      "section": "§23",
+      "selected_content": "多自由度二次系统、模态和能量",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-131",
+      "book_id": "landau",
+      "pdf_page": 131,
+      "printed_page": null,
+      "section": "§36",
+      "selected_content": "Euler 方程及对称自由陀螺",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-132",
+      "book_id": "landau",
+      "pdf_page": 132,
+      "printed_page": null,
+      "section": "§36",
+      "selected_content": "Euler 主轴分量与符号",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-153",
+      "book_id": "landau",
+      "pdf_page": 153,
+      "printed_page": null,
+      "section": "§42",
+      "selected_content": "Poisson 括号定义",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-154",
+      "book_id": "landau",
+      "pdf_page": 154,
+      "printed_page": null,
+      "section": "§42",
+      "selected_content": "采用 F_p G_q-F_q G_p，与代码括号差负号；演化次序相反",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-166",
+      "book_id": "landau",
+      "pdf_page": 166,
+      "printed_page": null,
+      "section": "§47",
+      "selected_content": "Hamilton–Jacobi 方程",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-167",
+      "book_id": "landau",
+      "pdf_page": 167,
+      "printed_page": null,
+      "section": "§47",
+      "selected_content": "主函数与 Hamilton 轨迹的关系",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-253",
+      "book_id": "liang",
+      "pdf_page": 253,
+      "printed_page": "240",
+      "section": "§8.1.3",
+      "selected_content": "变分分部积分、固定端点与必要 Euler 方程；最速降线例题不在此映射",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-254",
+      "book_id": "liang",
+      "pdf_page": 254,
+      "printed_page": "241",
+      "section": "§8.1.3",
+      "selected_content": "Euler 方程的推导；选择一般光滑 L 的必要方向",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-255",
+      "book_id": "liang",
+      "pdf_page": 255,
+      "printed_page": "242",
+      "section": "§8.1.3",
+      "selected_content": "最速降线例题页，仅用于区分未完成范围",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-270",
+      "book_id": "liang",
+      "pdf_page": 270,
+      "printed_page": "257",
+      "section": "§9.1.2",
+      "selected_content": "正则变换母函数及符号",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-271",
+      "book_id": "liang",
+      "pdf_page": 271,
+      "printed_page": "258",
+      "section": "§9.1.2",
+      "selected_content": "U1–U4 母函数关系；实际选取位置梯度动量 kick",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-272",
+      "book_id": "liang",
+      "pdf_page": 272,
+      "printed_page": "259",
+      "section": "§9.1.3",
+      "selected_content": "正则变换例题；未映射全体例题",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-414",
+      "book_id": "liang",
+      "pdf_page": 414,
+      "printed_page": "401",
+      "section": "§13.3.2",
+      "selected_content": "Bernoulli 定理的稳恒、不可压缩及保守外力条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-415",
+      "book_id": "liang",
+      "pdf_page": 415,
+      "printed_page": "402",
+      "section": "§13.3.2",
+      "selected_content": "沿流线的比能量、压强项及势能符号",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-416",
+      "book_id": "liang",
+      "pdf_page": 416,
+      "printed_page": "403",
+      "section": "§13.3.2",
+      "selected_content": "Torricelli 出流与截面收缩；只证明显式截面平衡条件下的速度",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-417",
+      "book_id": "liang",
+      "pdf_page": 417,
+      "printed_page": "404",
+      "section": "§13.3.2",
+      "selected_content": "喷水作用力例题和 Venturi 引入；作用力例题未形式化",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-418",
+      "book_id": "liang",
+      "pdf_page": 418,
+      "printed_page": "405",
+      "section": "§13.3.2",
+      "selected_content": "Venturi 的定常流量和 Bernoulli 消元公式",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-419",
+      "book_id": "liang",
+      "pdf_page": 419,
+      "printed_page": "406",
+      "section": "§13.3.2",
+      "selected_content": "水箱和喷流例题用于范围复核，未映射为已完成",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-420",
+      "book_id": "liang",
+      "pdf_page": 420,
+      "printed_page": "407",
+      "section": "§13.3.2",
+      "selected_content": "喷流受力例题续页，未映射为已完成",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-422",
+      "book_id": "liang",
+      "pdf_page": 422,
+      "printed_page": "409",
+      "section": "§13.4.2",
+      "selected_content": "沿流线 Euler 第一次积分；体积势与比势换算",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-222",
+      "book_id": "arnold",
+      "pdf_page": 222,
+      "printed_page": "207",
+      "section": "§48",
+      "selected_content": "生成函数 S2(P,q) 的坐标及符号；一般混合 Hessian 可逆定理未实现",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "arnold-223",
+      "book_id": "arnold",
+      "pdf_page": 223,
+      "printed_page": "208",
+      "section": "§48",
+      "selected_content": "生成函数与非线性正则变换的条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-162",
+      "book_id": "landau",
+      "pdf_page": 162,
+      "printed_page": "149",
+      "section": "§45",
+      "selected_content": "正则变换与生成函数",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "landau-163",
+      "book_id": "landau",
+      "pdf_page": 163,
+      "printed_page": "150",
+      "section": "§45",
+      "selected_content": "生成函数符号及变换形式",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-104",
+      "book_id": "liang",
+      "pdf_page": 104,
+      "printed_page": "91",
+      "section": "§4.1",
+      "selected_content": "约化质量、平面极坐标动能及角动量条件",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-105",
+      "book_id": "liang",
+      "pdf_page": 105,
+      "printed_page": "92",
+      "section": "§4.1",
+      "selected_content": "极坐标能量、有效势与消去时间",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-106",
+      "book_id": "liang",
+      "pdf_page": 106,
+      "printed_page": "93",
+      "section": "§4.1",
+      "selected_content": "式4.1.15 Binet 变换及真实径向导数",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-108",
+      "book_id": "liang",
+      "pdf_page": 108,
+      "printed_page": "95",
+      "section": "§4.2.1",
+      "selected_content": "Kepler三定律、面积率和一般椭圆周期；本轮周期只覆盖圆轨道特例",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    },
+    {
+      "id": "liang-110",
+      "book_id": "liang",
+      "pdf_page": 110,
+      "printed_page": "97",
+      "section": "§4.2.2",
+      "selected_content": "式4.2.3–7圆锥参数、偏心率与能量符号；未覆盖全部椭圆积分",
+      "review_status": "original_scan_visually_checked",
+      "review_method": "rendered_original_page; formula_signs_indices_and_conditions_compared",
+      "region": "full_page"
+    }
+  ],
+  "mappings": [
+    {
+      "id": "inertia_and_moving_frames",
+      "catalog_id": "mechanics.frames",
+      "theorem_ids": [
+        "local_inertia_position",
+        "frame_inverse",
+        "frame_metric",
+        "frame_cocycle",
+        "inertial_sufficiency",
+        "noninertial_witness",
+        "second_law_transport",
+        "angular_velocity_skew",
+        "galilei_inverse",
+        "galilei_time_metric"
+      ],
+      "primary_page_ids": [
+        "liang-25",
+        "liang-30",
+        "liang-31",
+        "arnold-19",
+        "arnold-20",
+        "arnold-116"
+      ],
+      "crosscheck_page_ids": [
+        "landau-17",
+        "landau-144",
+        "landau-145"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "C2 欧氏观察系、任意有限维；全体自由测试运动的惯性性质；非惯性反例；局部零合力推出匀速及位置仿射。基准惯性结构是上下文选择。未证明任意域上的完整必要充分分类。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_objects_experiment",
+      "theorem_statement_digests": {
+        "local_inertia_position": "sha256:12334b5a037364c09bf17d1f2363921e76df41fb5b813742db7b2eb4004a9ea4",
+        "frame_inverse": "sha256:d9e1ef9ee081e2502c2352628352c2287e864abe53c9330ba03f8a6b3daeae8b",
+        "frame_metric": "sha256:180b6bd4e2517e8802d89f579ac1a213a26c7cb10a66fcbc497941671c074cec",
+        "frame_cocycle": "sha256:b24b8e719712726dd61ebcedc974c19bf1daa3baa5edf7bb1b38b1d6b5d99406",
+        "inertial_sufficiency": "sha256:07712bb5894d59bf63ff9dec38ff038f7783377210482bfb06dbb3938527422b",
+        "noninertial_witness": "sha256:88705485b8332a1d8dcb5529bd97eeb524545949d50eced5ff1fbe5d70a0a289",
+        "second_law_transport": "sha256:45991fa8b78db983c276fe6c4344ee5654167f6d7374294f71e62cac6354cb34",
+        "angular_velocity_skew": "sha256:316569e51e0f671000af0ea87e56713452aea06f4bb2fed30880b05baf20d50f",
+        "galilei_inverse": "sha256:60365b93ead65e5abed1c574b77a8e137e208a999e1fef7160bdd622e2fb2b93",
+        "galilei_time_metric": "sha256:e287dc60fe3c64421cc6fdedc2fbf8e4d09d6d2a5dd003dabe274037cfb70a6d"
+      }
+    },
+    {
+      "id": "body_identity_and_rigidity",
+      "catalog_id": "mechanics.bodies",
+      "theorem_ids": [
+        "scenario_projection",
+        "no_interaction_zero",
+        "rigid_distance",
+        "center_affine",
+        "center_second_law",
+        "internal_force_cancel",
+        "rigid_point_projection",
+        "centered_rigid_motion"
+      ],
+      "primary_page_ids": [
+        "liang-163",
+        "arnold-120",
+        "arnold-121",
+        "liang-36",
+        "liang-37",
+        "liang-38"
+      ],
+      "crosscheck_page_ids": [
+        "landau-114"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "实体与模型表示分别定义；刚体为任意材料索引的单射嵌入和保定向姿态。质心动力学与投影用有限正质量；不声称连续介质离散化误差为零。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_objects_experiment",
+      "theorem_statement_digests": {
+        "scenario_projection": "sha256:37558c6752765f5e41455ca5769064038f05d6d37b95f93c10b5d45e61e86838",
+        "no_interaction_zero": "sha256:7f9834a63578e26d9a79f8060ee8ca398fa7ccf81c0547e0cd7486b58c3e9d7c",
+        "rigid_distance": "sha256:8b9486ef8765e4a3dd546ecfa0ce06fbb1c574c5dd633122c77adf360f34d2f0",
+        "center_affine": "sha256:670209a0f3591fadb2805f4128603abbcbafed951cee1acd532a3b0c25b8a937",
+        "center_second_law": "sha256:ce0fc2d0504111dcb58d2615dfbe3c66603ec6daeed274eaaf11ba6598275ac7",
+        "internal_force_cancel": "sha256:a66d7be37d7ec52c1e11d1617f66a579d57f34d65e4ef8233c11ccd64da27f16",
+        "rigid_point_projection": "sha256:f49b7e6b0bd234724133cf1338fb535591daef13198f90753e3d879bfe1f524b",
+        "centered_rigid_motion": "sha256:477e5cf3ffc37e74e45f81ebbb7defd27b8fc62d8bfecc8f00e6b4f7288065bb"
+      }
+    },
+    {
+      "id": "inertia_tensor",
+      "catalog_id": "mechanics.bodies",
+      "theorem_ids": [
+        "inertia_symmetry",
+        "inertia_action",
+        "rotational_energy",
+        "rotational_energy_nonnegative",
+        "rotational_angular_momentum"
+      ],
+      "primary_page_ids": [
+        "liang-180",
+        "arnold-122"
+      ],
+      "crosscheck_page_ids": [
+        "landau-114",
+        "landau-115"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "有限质量惯量张量、对称性、作用、转动动能非负及 J=Iω。统一矩阵的非对角项为 −Σm xi xj。Euler 方程现由独立 euler_rigid_dynamics 映射交付；欧拉角和一般陀螺解仍未交付。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_objects_experiment",
+      "theorem_statement_digests": {
+        "inertia_symmetry": "sha256:48b2e8c01a9282000075488c25069818323fc8ac3d8eb9f18130095adf0463b7",
+        "inertia_action": "sha256:329bee6330d4116233f9ba8e9c384b830d8c389c3788db0b1d74bac2cfb88d7b",
+        "rotational_energy": "sha256:b45e96c42b4bce4eed23a4653c2892f6d887b887860ab18a4c00e02a37e96cbf",
+        "rotational_energy_nonnegative": "sha256:52ec745d6532e7246bfab1fc7c3a7bbb24bc8dd5d2b1a05baca4d4ec098dd3f4",
+        "rotational_angular_momentum": "sha256:986e8237c37b73746353e831cff9406f5f6c2de2b3c0c9a1002643cc39f1b92f"
+      }
+    },
+    {
+      "id": "natural_analytical_mechanics",
+      "catalog_id": "mechanics.analytical_nd",
+      "theorem_ids": [
+        "hamilton_position_partial",
+        "hamilton_momentum_partial",
+        "velocity_partial",
+        "position_partial",
+        "newton_euler_lagrange",
+        "newton_hamilton",
+        "legendre_energy",
+        "potential_chain",
+        "conservative_energy"
+      ],
+      "primary_page_ids": [
+        "liang-219",
+        "arnold-61",
+        "arnold-66"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "任意有限 Cartesian 自由度、单一固定质量和时间无显含空间势；真实 Fréchet 梯度、L/H 偏导、Newton/EL/Hamilton 等价、Legendre 与守恒。一般曲坐标动能度量尚未覆盖。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_objects_experiment",
+      "theorem_statement_digests": {
+        "hamilton_position_partial": "sha256:eaa0a8e95026b7cd20db081b220e6c2d55376400a216981781aa3d4d5a476153",
+        "hamilton_momentum_partial": "sha256:c9b9bf64385067d585bcad395aa329904906ba051bb9b900a8c1f180739e5264",
+        "velocity_partial": "sha256:ffe84e885076ea86f3a8175872d041159fabbfc59460c41ceb0d4b5c2e56cdc8",
+        "position_partial": "sha256:a38b313b5f1935e7f3bb894a15c63c55bc3e025053b24e70b8ef7f43cb4c42dc",
+        "newton_euler_lagrange": "sha256:fdf873675d551d0b049be14e3f4c9874ac130e735ec5e2ed6a04587d95c3007c",
+        "newton_hamilton": "sha256:410a47ffb9fc4f5af6773ab3064d3efdfb222dcc3645da1b155bdb51701fc97e",
+        "legendre_energy": "sha256:0181d1127f64890fbf3b6ffe283eda681ad4b991cb3ae81cf932757c20b42118",
+        "potential_chain": "sha256:29b8cd95049d34863c0de88e24990b8c10efd7d371f180139f53dad004a6dbd8",
+        "conservative_energy": "sha256:995a9f0d4f1b20c5e3bd0b03259e412a7f85d82e87ef626ffa2abee8ee3146ee"
+      }
+    },
+    {
+      "id": "linear_constraints",
+      "catalog_id": "mechanics.analytical_nd",
+      "theorem_ids": [
+        "ideal_reaction",
+        "dalembert"
+      ],
+      "primary_page_ids": [
+        "liang-73",
+        "liang-61",
+        "liang-62",
+        "liang-63"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "A x=b 线性完整约束、Aδ=0 虚位移和 Aᵀλ 反力；由 Newton 方程推出零虚功。没有将这一子情形称为一般非完整约束理论。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_objects_experiment",
+      "theorem_statement_digests": {
+        "ideal_reaction": "sha256:2bc0a18610b4e24bfe5d2e12802823c0b38a341c939cdf8493016199a8065f6d",
+        "dalembert": "sha256:831e2bcbc4b376c75a5387466225d30d119894ed12074d838100b93eb738cf3e"
+      }
+    },
+    {
+      "id": "cyclic_coordinate",
+      "catalog_id": "mechanics.analytical_nd",
+      "theorem_ids": [
+        "cyclic_momentum"
+      ],
+      "primary_page_ids": [
+        "liang-90",
+        "arnold-63",
+        "liang-82"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "在给定区间沿解的该势梯度分量为零时正则动量不变；是循环坐标子情形，不是一般 Noether 定理。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_objects_experiment",
+      "theorem_statement_digests": {
+        "cyclic_momentum": "sha256:060ac3b44d141143b866e308497855369f2b9e2a9e9710b844bd48184c78154c"
+      }
+    },
+    {
+      "id": "quadratic_action",
+      "catalog_id": "mechanics.variational_quadratic",
+      "theorem_ids": [
+        "action_expansion",
+        "action_derivative",
+        "hamilton_stationary"
+      ],
+      "primary_page_ids": [
+        "liang-259",
+        "arnold-58",
+        "arnold-59"
+      ],
+      "crosscheck_page_ids": [
+        "landau-15"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "真实区间积分、扰动参数精确二次展开和一阶导数；二次势动力学解在所有光滑固定端点变分下驻值的充分方向，不是一般变分原理的双向定理。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_objects_experiment",
+      "theorem_statement_digests": {
+        "action_expansion": "sha256:9069e4905023d48157f9c04f7d26387b66c0c5c577a94a96f4e6df31ac06f857",
+        "action_derivative": "sha256:e59ea44ae8150cd431b169128cc009713928eb90a59b05eceb62db4e52273bac",
+        "hamilton_stationary": "sha256:6d548913945a6b76d44f96c81929df9c83d718ee5944632c129933585ea65950"
+      }
+    },
+    {
+      "id": "noether_general",
+      "catalog_id": "mechanics.lagrangian",
+      "theorem_ids": [
+        "along_derivative",
+        "energy_balance",
+        "autonomous_energy",
+        "noether_conservation"
+      ],
+      "primary_page_ids": [
+        "liang-90",
+        "liang-91",
+        "liang-92",
+        "arnold-84",
+        "arnold-85"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "任意有限全局坐标图、真实 L(t,q,v) 联合 Fréchet 导数、Euler–Lagrange、能量平衡与无穷小 Noether；含时移及 gauge。代码 gauge B=-梁书Π。输入无穷小恒等式，不声称从有限群作用自动导出；未交付一般流形坐标独立性。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "along_derivative": "sha256:fdd40c4b6619342ced6d0aa09e64572b5cbf11d0bd7bd66f020aa9e490185ba7",
+        "energy_balance": "sha256:8fb5acf1ac9d67f58b404051356be28c7818615550eb0bb0ddbc7a8edd85d096",
+        "autonomous_energy": "sha256:7b2cf812d50bf0f5df0bbf68d969a1acda09a04bd590afcb68bab0323d36bf5c",
+        "noether_conservation": "sha256:11f03721d32115f06c94267f7d56b228738c52fbe17279bb89beebd6f4a3821b"
+      }
+    },
+    {
+      "id": "nonlinear_constraints",
+      "catalog_id": "mechanics.lagrangian",
+      "theorem_ids": [
+        "holonomic_chain",
+        "holonomic_zero_work"
+      ],
+      "primary_page_ids": [
+        "arnold-74",
+        "arnold-75"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "时变非线性完整约束的真实 Jacobian 与时间偏导、沿运动链式法则、Jacobian 转置反力对虚位移零功。未证明刚性势极限或约束解存在。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "holonomic_chain": "sha256:df3a4eacf79f6758bd9b5b715c4a9a94458eae75e515f30daed1f42e5539b197",
+        "holonomic_zero_work": "sha256:768a991fa58fc5fdc67e2472a6d0212e7b2a64d8a5fcde100f406fca2beaf484"
+      }
+    },
+    {
+      "id": "coupled_oscillations",
+      "catalog_id": "mechanics.coupled_oscillations",
+      "theorem_ids": [
+        "energy_conservation",
+        "mode_initial",
+        "mode_law",
+        "superposition",
+        "eigen_orthogonality",
+        "eigenvalue_positive",
+        "principal_axes",
+        "positive_principal_axes",
+        "complete_modal_initial",
+        "complete_normal_motion",
+        "mass_whitening",
+        "general_normal_motion",
+        "motion_unique"
+      ],
+      "primary_page_ids": [
+        "liang-150",
+        "liang-151",
+        "liang-152",
+        "arnold-96",
+        "arnold-101"
+      ],
+      "crosscheck_page_ids": [
+        "landau-81"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "原有实对称谱基、质量白化、任意正定M,K的初态解存在与唯一性；新增完整简正坐标推导见normal_coordinates。K非正定情形的动力学、零模、minmax/Floquet仍未交付，主轴为O(n)。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "energy_conservation": "sha256:6e360f12c45750681f7381fca3030a482bcdc7fec80dbd7348b3c0567a8af3a7",
+        "mode_initial": "sha256:4449a9e16158fd39f40dc793cc83973bbe4ae073e2678b55238980609ba05588",
+        "mode_law": "sha256:53797c9ad9e07a77504de0278d56b58ae84b34c67c4dc75eb4d688c5a697bbad",
+        "superposition": "sha256:8e7ec41a54e9364017add2851bb62dcde463d4a62a83d6ced6559549bf02259b",
+        "eigen_orthogonality": "sha256:ef0ef8b2c5a8d0f3770387a436f6c5a0067fba36c9453fe6d1cc7efda7784c7f",
+        "eigenvalue_positive": "sha256:40f87947b5bf0d2e37b48fddf3468bbfd321e85f136df4eb579be1f4650b669a",
+        "principal_axes": "sha256:6b40609738084cd04cbd7cac8f556b4166288f6500779fe95cc7ea6f55ed172c",
+        "positive_principal_axes": "sha256:19cc378158c04f987bebfd47688ad1436f8b9ceecb85774b24724a79031f04d3",
+        "complete_modal_initial": "sha256:e560e5f4797b211bdb709b0cf047e0c5e8556a17a0b0038853151445a98a59cc",
+        "complete_normal_motion": "sha256:657d0e16917170ccb5c46004a12d57e826334ed6434d775f4fc03edd5c076357",
+        "mass_whitening": "sha256:cf5d58105c1bc50eb1646783722a8aa68d3d7b15623dc83540a2d45e6050520a",
+        "general_normal_motion": "sha256:bd7f13a62e955e1d9768cbcb904d9cccc6119e308addc82448687f408de3cbda",
+        "motion_unique": "sha256:4ee67b0a76cc8584f5aec79580f0b3e95206fc37d0e5d72580d4e66126ac4315"
+      }
+    },
+    {
+      "id": "euler_rigid_dynamics",
+      "catalog_id": "mechanics.rigid_dynamics",
+      "theorem_ids": [
+        "momentum_derivative",
+        "euler_base_balance",
+        "diagonal_euler",
+        "energy_balance",
+        "momentum_square_balance",
+        "free_energy",
+        "free_momentum_norm"
+      ],
+      "primary_page_ids": [
+        "liang-186",
+        "liang-187",
+        "liang-188",
+        "arnold-126",
+        "arnold-127",
+        "arnold-128"
+      ],
+      "crosscheck_page_ids": [
+        "landau-131",
+        "landau-132"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "真实体角速度导数、Euler 体方程与基准角动量平衡等价、主轴分量、力矩功率及角动量平方平衡/自由守恒。Frame 必须另有实际导数；未证明主轴存在、Euler 角或非对称陀螺解。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "momentum_derivative": "sha256:c7773f9f92ec71d78164524e865639eb4a34320b33be759714f6fa8124f833b8",
+        "euler_base_balance": "sha256:19f53c1d48280877cb6ea041348d8a7a40b0fff4c1243b93dd9e97eee27f1110",
+        "diagonal_euler": "sha256:4f3395f38bae6cf17b42ae0f8153d0c3c76bb67b41696ff6b93300f6aa3eadfd",
+        "energy_balance": "sha256:560419fdac7ee2b02bd3d63a266b9a21ef3ac835c320dd5dd61e91fd48c1bbae",
+        "momentum_square_balance": "sha256:02a6994bcf5abd9d5f7f27c872d14de8f263b071427053ca1e753367a5767608",
+        "free_energy": "sha256:29ee36440d47a6484ffbe40f586d4e61b94c684def4fef9e3cb8ca845785cfd2",
+        "free_momentum_norm": "sha256:3bc600c68ec07a97e3902a909e6f05776de1431e5e69afee109eb26ce08039b3"
+      }
+    },
+    {
+      "id": "canonical_poisson",
+      "catalog_id": "mechanics.canonical",
+      "theorem_ids": [
+        "poisson_antisymmetric",
+        "poisson_leibniz",
+        "poisson_evolution",
+        "first_integral",
+        "hamiltonian_conservation",
+        "omega_antisymmetric",
+        "omega_nondegenerate",
+        "hamiltonian_symplectic",
+        "symplectic_injective",
+        "symplectic_composition",
+        "symmetric_shear",
+        "shear_inverse",
+        "poisson_jacobi",
+        "hamiltonian_divergence"
+      ],
+      "primary_page_ids": [
+        "liang-275",
+        "arnold-183",
+        "arnold-184"
+      ],
+      "crosscheck_page_ids": [
+        "landau-153",
+        "landau-154"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "真实C1 Observable和C2 SecondOrder；代码括号 F_qG_p-F_pG_q，dF/dt={F,H}；反对称、Leibniz、第一积分、实际括号导数、Jacobi及Hamilton向量场散度为零。朗道相反符号用{H,F}。标准ω、非退化与对称线性shear为补充；未证明Liouville体积流、不变量测度、一般正则变换或Darboux。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "poisson_antisymmetric": "sha256:2561cd289949d67dcda8644ff1db6d836014a12c840dc2a82f1de5145b5128f1",
+        "poisson_leibniz": "sha256:b80923472265c30bc3d57b11bea9e7de9a232680347b1eb57e230ee8d9c697b0",
+        "poisson_evolution": "sha256:a9cbe6d5e51cfdacf2966aa6ad364864d2681d5d2a292f1e100c578e0da0318b",
+        "first_integral": "sha256:431996778f52c2e3147001cf95f1f8e89c0d7e885b315f111457b88eeccfab2c",
+        "hamiltonian_conservation": "sha256:ab1ef39948c3d776a2638546989263cfb9c4f2bac49ec6cfd3e55fdaa061e93d",
+        "omega_antisymmetric": "sha256:2d6186e7ae0a4dd309d5e8d170385d7930f5fae2a284538c4d3e1b9f3d43edcc",
+        "omega_nondegenerate": "sha256:bcef5ed8a695fece8cbf95e6e2c9cb2c12761b16f196020fd80a9f97807aca0b",
+        "hamiltonian_symplectic": "sha256:c855ea06bb958d31475421e1aeb2569a0f2f8791643a5cf6f5ae0b92349758c0",
+        "symplectic_injective": "sha256:a31c92a1348ed3e2371a6caa76949350d9d5774aac9fe634434f90c0a001ba5b",
+        "symplectic_composition": "sha256:5a9fa4a288a8826255a893b65db65dcfec02d34933cc4401dd9ebc3792053fee",
+        "symmetric_shear": "sha256:0737a0340b3f714c58e7b8e44289d31d806bc4739145264b735702536cd9513f",
+        "shear_inverse": "sha256:fb9bc27cc4b6c7d0f80cbc1f8eb55d8e2ad0d89ccf29411c6b599721a374cb61",
+        "poisson_jacobi": "sha256:fabf7ec612bb85f8950d17d964a0737d45ea37afa6e2b486720f572945691744",
+        "hamiltonian_divergence": "sha256:441b32bd3208649eaa44bed562c882a4bf879ced1e6bd23611882c9af57841c9"
+      }
+    },
+    {
+      "id": "general_variation",
+      "catalog_id": "mechanics.variational_general",
+      "theorem_ids": [
+        "action_derivative",
+        "first_variation_stationary",
+        "hamilton_stationary",
+        "fundamental_lemma",
+        "stationary_euler_lagrange"
+      ],
+      "primary_page_ids": [
+        "liang-259",
+        "arnold-58",
+        "arnold-59",
+        "liang-253",
+        "liang-254"
+      ],
+      "crosscheck_page_ids": [
+        "landau-15"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "真实含时作用量、显式支配下积分求导、分部积分与EL→固定端点驻值。另以连续函数的变分基本引理，从全部光滑紧支撑坐标变分的真实作用量驻值推出开区间EL；要求动量真实导数连续、L_q连续及每个变分的支配条件。未交付最速降线例题或所有泛函变分。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "action_derivative": "sha256:62e6540b9fa7523ba3d1cc1298055ce417975d12c20ac81b19ba484895bf826a",
+        "first_variation_stationary": "sha256:b52ce9ed2136c21ac571222a1abd533bd25cde92eebe387c5a4a86172e735e62",
+        "hamilton_stationary": "sha256:2cc002e76e7b0fb17e19c561a9b8072127815dfdd882dc4fbb027f03c98095a8",
+        "fundamental_lemma": "sha256:944903deabcabfce0cc139202df5715391ec18277037f3f2543a5b94dedf4fd5",
+        "stationary_euler_lagrange": "sha256:31e7226782208998527ec38203dc5c06a90b0e07e3df3529183563a02de32b4f"
+      }
+    },
+    {
+      "id": "kepler_collision_free",
+      "catalog_id": "mechanics.kepler",
+      "theorem_ids": [
+        "radius_derivative",
+        "angular_conservation",
+        "lrl_conservation",
+        "conic_identity",
+        "specific_energy_conservation",
+        "lrl_norm_energy",
+        "polar_radius",
+        "polar_angular_momentum",
+        "polar_kepler_equivalence",
+        "binet_equation",
+        "conic_binet_solution",
+        "eccentricity_energy_classification"
+      ],
+      "primary_page_ids": [
+        "liang-107",
+        "liang-109",
+        "liang-104",
+        "liang-105",
+        "liang-106",
+        "liang-110"
+      ],
+      "crosscheck_page_ids": [
+        "landau-49"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "无碰撞Kepler、h/LRL/比能量守恒及圆锥恒等；极坐标真实运动与两个极坐标方程等价。r>0、非零h及r=1/u(theta)、theta_dot=h*u^2图下导出Binet；构造sin/cos圆锥逆半径；非零角动量且mu>0时偏心率与能量符号分类。未证明全椭圆时间、散射或碰撞解。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "radius_derivative": "sha256:60605eca1487947b31c9663416e1719986dca1db466b7c6aba810376ddf1f0f8",
+        "angular_conservation": "sha256:5e24ae3b5cb9cbea709385f918403165052158f1361aad9c16f4b31e7c3a78d0",
+        "lrl_conservation": "sha256:54ef495f36a5d83e9188de17ec6f37c35c802c4a30c49349f29e483a43299414",
+        "conic_identity": "sha256:c438dca790cafbf77dd2275354f1b70633e534c9e29f79c91e7e2db5d4f1871a",
+        "specific_energy_conservation": "sha256:52274b54566393f5dd666d3fa6db390c75db98139b4cdba78dfba4bedceddec8",
+        "lrl_norm_energy": "sha256:9ede6c2680ac7231e84bd82745b56ce85b83bf468db25654c6c0920c42468c14",
+        "polar_radius": "sha256:4694909c399ff65b84f8d47fca0fe429162052433413e32ea943a605aa45fc30",
+        "polar_angular_momentum": "sha256:8486538a2bbcd8abaaca0327fc112feb50f2eaca42017fbb36080c762f73f45b",
+        "polar_kepler_equivalence": "sha256:b5acd148a45823ec4aeea274548a945cb0e783f1a6288c0cc9c62af8df0394a5",
+        "binet_equation": "sha256:a3526cd4dda1b66a27f815d2819a91914fa384edfb5998cc79c9ec7c2a7dd65d",
+        "conic_binet_solution": "sha256:cede7756a3000139eafde7dfaa4962163b7dbbb065873e822affa0ab5d6890b1",
+        "eccentricity_energy_classification": "sha256:a7cd0e5bea8bd90880eb440acd9f9a702ecf9da4133aa2ff74b5c8d06c622673"
+      }
+    },
+    {
+      "id": "hamilton_jacobi_characteristics",
+      "catalog_id": "mechanics.hamilton_jacobi",
+      "theorem_ids": [
+        "momentum_chain",
+        "differentiated_hj",
+        "characteristic_hamilton"
+      ],
+      "primary_page_ids": [
+        "liang-281",
+        "liang-282",
+        "arnold-215",
+        "arnold-216"
+      ],
+      "crosscheck_page_ids": [
+        "landau-166",
+        "landau-167"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "主函数真实一二阶导数、对称 Hessian、微分 Hamilton–Jacobi PDE，以及满足 qdot=H_p 的特征图提升满足 Hamilton 方程。未声称完全积分参数可逆、caustics 或一般母函数定理。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "momentum_chain": "sha256:19999fb2d5fd933bdb9a4f4f895c1b3a28c82fa0974a532db69401ad5fa71e96",
+        "differentiated_hj": "sha256:81fc6b8dc9c1826a8ccffcf2dccc187b4768272534f6f2f7b48bb5533dfdf1a1",
+        "characteristic_hamilton": "sha256:23c5a04417450dbd203a84a15f5d81759a14357dd2aefc288b2b4dedb31be3f8"
+      }
+    },
+    {
+      "id": "nonlinear_certificates",
+      "catalog_id": "mechanics.nonlinear",
+      "theorem_ids": [
+        "potential_derivative",
+        "dissipative_energy",
+        "dissipation_nonpositive",
+        "cubic_lipschitz",
+        "truncation_residual",
+        "residual_flow_bound"
+      ],
+      "primary_page_ids": [
+        "liang-308",
+        "liang-309"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "梁书非谐势中取无三次势子模型，显式补充线性阻尼；证明 Duffing 势导数、能量耗散、局部 Lipschitz 和截断残差。一般状态管内 Grönwall 为项目补充误差证书；不是教材平均化、微扰展开或 KAM/混沌的证明。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "potential_derivative": "sha256:1175658682b2d00e3142b5972202694ce1a077f2da9ce4511c69d95e5af3d83c",
+        "dissipative_energy": "sha256:01f9088543dfde588223e1cf6a5ca11a3619a19101febda23c06829a5dd6d7a1",
+        "dissipation_nonpositive": "sha256:500fb0739fae58bfc30207e5a70ccf52eae1db9956f8d0c2a8412ce5ad4a69e2",
+        "cubic_lipschitz": "sha256:e57083443e83ae93beb8220af4632514512844f778ce5d4594b0ce182f16463b",
+        "truncation_residual": "sha256:90f0d04607d338881d3eeec28e2d9e4f736ab75a7a89cc5182fe458bc1b37853",
+        "residual_flow_bound": "sha256:0e468909cb38ff30a7e57fd35327bbb4ddef77b919e149700eb841dc718b4568"
+      }
+    },
+    {
+      "id": "logistic_map",
+      "catalog_id": "mechanics.nonlinear",
+      "theorem_ids": [
+        "logistic_interval",
+        "logistic_fixed",
+        "logistic_derivative"
+      ],
+      "primary_page_ids": [
+        "liang-336",
+        "liang-337"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "归一化 r*x*(1-x)、0≤r≤4 的单位区间不变性、两个不动点和真实导数。没有倍周期或混沌证明。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "logistic_interval": "sha256:2bd3168e16777d3e0b0ede835098ae6e74b684f96d3dd31caa1bfbc940cf2676",
+        "logistic_fixed": "sha256:8e30227164b3cccacfef9a53374fcb5d9709f9808248f3c9b7dd0efbfd6cf0e5",
+        "logistic_derivative": "sha256:367a1db1950dfc340f2f8f391e5ef8d617c9d7471336146bede2170294d39f43"
+      }
+    },
+    {
+      "id": "continuum_kinematics",
+      "catalog_id": "mechanics.continuum",
+      "theorem_ids": [
+        "material_chain",
+        "gradient_split",
+        "strain_symmetric",
+        "spin_skew",
+        "material_acceleration",
+        "steady_material",
+        "lagrangian_acceleration",
+        "eulerian_local_derivative",
+        "eulerian_local_limit",
+        "steady_velocity_time",
+        "steady_streamline"
+      ],
+      "primary_page_ids": [
+        "liang-370",
+        "liang-371",
+        "liang-394",
+        "liang-395"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "真实时空场、固定位置时间偏导及差商极限、沿物质路径的链式法则与加速度、稳恒特化与自主流线方程、梯度应变旋转分解；一般流映射存在和应变相容性尚未交付。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "material_chain": "sha256:a2dc51ad7b9c82204a6d1f09d066c10408d3fdacac61b6553762f900cbf78c99",
+        "gradient_split": "sha256:62ecbd5dd04279747966ef677e08eb7c68dccbfc04ccd990f50d304f9eee9a83",
+        "strain_symmetric": "sha256:3d4fce2e9fd406fe369ad7401bb120037dda8f6c6c4e9ae39d7a962f7d1b99cf",
+        "spin_skew": "sha256:ab2d8da663ee74f2ebad43afae9da41208738ce48b49aff921b70c744f1236f6",
+        "material_acceleration": "sha256:0383915c59cf146314f2b7e5eec883abdd1306eedce28bad768e9b04de5a203f",
+        "steady_material": "sha256:17353da32308d4d7b7a52f0058a5f139968176f0a7c35cab883647492734eaed",
+        "lagrangian_acceleration": "sha256:cb18a2f0c3f7eaedb840363bae3d94a69ae584754c01c8dc06fe69800475e7b0",
+        "eulerian_local_derivative": "sha256:dfcf4f76303bb5e5726224e1cefdd974df9df033e2615828c42b7c729354cff9",
+        "eulerian_local_limit": "sha256:31abb45e42c9eb02fde3b975b53a4ec2a697bfa785412cdf1812238a03e7bbc5",
+        "steady_velocity_time": "sha256:05db631c8df98fa1bf3d4157053edeadec65ea8c982a99fa85c6791054d6b0c6",
+        "steady_streamline": "sha256:92d0c11373c3c41c736f3f5b951ff362d134fe66c70582f1306dc2e450d8af91"
+      }
+    },
+    {
+      "id": "continuity_equation",
+      "catalog_id": "mechanics.continuum",
+      "theorem_ids": [
+        "flux_product",
+        "continuity_material",
+        "constant_density_incompressible"
+      ],
+      "primary_page_ids": [
+        "liang-405",
+        "liang-406"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "真实场乘积与质量通量、守恒形式和物质形式连续方程等价，正密度且沿流密度不变时与 div v=0 等价。未证明从移动控制体积分到局部方程的 Reynolds/散度定理。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "flux_product": "sha256:b67063de36c6de5caa587a21783abfc366a22640ec7f989a6f89ad662256f029",
+        "continuity_material": "sha256:c683d9a972797de179e977e9bb26e49388a18801a2d1610b63b0a11cdc170b9a",
+        "constant_density_incompressible": "sha256:df6d2f1c6f26832f292809195cef49869d61f4626577cb159cfbb65dca79b974"
+      }
+    },
+    {
+      "id": "isotropic_elasticity",
+      "catalog_id": "mechanics.continuum",
+      "theorem_ids": [
+        "stress_symmetric",
+        "elastic_energy_nonnegative"
+      ],
+      "primary_page_ids": [
+        "liang-380"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "小应变各向同性 Hooke 本构、应力对称；λ,μ≥0 下弹性能非负是充分条件，不冒充必要充分稳定准则。未交付弹性平衡边界解和波动。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "stress_symmetric": "sha256:1f68587b7506435288c079ef366401ce59b6347dfc525bd0f7132be70fc7920f",
+        "elastic_energy_nonnegative": "sha256:dbca3f819bd789b1ada1ce8fcddcc2e9eb2f8bf0d46e52052e5f0afee855ac65"
+      }
+    },
+    {
+      "id": "fluid_momentum",
+      "catalog_id": "mechanics.continuum",
+      "theorem_ids": [
+        "inviscid_reduction"
+      ],
+      "primary_page_ids": [
+        "liang-421",
+        "liang-442",
+        "liang-443"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "Euler 局部动量定律与实际二阶空间导数的不可压缩 Newton 黏性 NS 定律对象；零黏度推出 Euler 动量方程。梁书可压缩附加 grad(div v) 在当前 div v=0 子模型为零。未声称解存在/正则性、边界流动解；Bernoulli由独立bernoulli_and_sections映射交付。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "inviscid_reduction": "sha256:8012622174e91c723c42d914fce6019c5ea74d56b86d09d18f3bb0f021312449"
+      }
+    },
+    {
+      "id": "nonlinear_generating_transform",
+      "catalog_id": "mechanics.canonical",
+      "theorem_ids": [
+        "canonical_composition",
+        "generating_kick_inverse",
+        "generating_kick_canonical"
+      ],
+      "primary_page_ids": [
+        "liang-270",
+        "liang-271",
+        "arnold-222",
+        "arnold-223"
+      ],
+      "crosscheck_page_ids": [
+        "landau-162",
+        "landau-163"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "新增实际Jacobian保辛的IsCanonical、复合与(q,p+grad S(q))真实可微可逆变换；S携带真实Hessian及对称性。相当于混合母函数q·P-S(q)的特例，符号转换明确；未证明一般隐式母函数可逆性、含时H变换或Liouville体积流。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "canonical_composition": "sha256:723bb4cdee455057a58624558bae2446ecf355c6869eeeb0d38b56daf94bc38c",
+        "generating_kick_inverse": "sha256:2f183567fc200fc82f016a3c548f9894d478cccda16db7df4bd81a3ae3a65721",
+        "generating_kick_canonical": "sha256:fc832243b294ae9fd5af9fc368cbe44b10c5995fcd335448e5775b4fc4bd905d"
+      }
+    },
+    {
+      "id": "bernoulli_and_sections",
+      "catalog_id": "mechanics.continuum",
+      "theorem_ids": [
+        "bernoulli_conservation",
+        "equal_area_velocity",
+        "flux_speed_strict",
+        "torricelli",
+        "venturi"
+      ],
+      "primary_page_ids": [
+        "liang-414",
+        "liang-415",
+        "liang-416",
+        "liang-418",
+        "liang-422"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "从实际Euler动量方程、常正密度、保守外力、时间不变压强及势沿物质路径证明Bernoulli；流线间同常数不作结论。FlowSection显式平衡推出Torricelli及Venturi速度平方；没有控制体积分推导、喷水受力或黏性收缩系数模型。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "bernoulli_conservation": "sha256:548dd34ecb60d31cd5e6c22c2fa80536635e7ee3a9aa063cbe969d5a54020a9e",
+        "equal_area_velocity": "sha256:71eab65bd02f61f85be97d4251fe25b8cc1e330011b909b7520c7dc42856abc5",
+        "flux_speed_strict": "sha256:3c34b19a4adc07db567ec1431aaf02da6b88e5e9353a816b897a83ee033a0b52",
+        "torricelli": "sha256:004992e119b2b775b4c744e686861e376796a94c2f06e65a94668646574e211b",
+        "venturi": "sha256:19f184d67f8b11f7dd73d5f8343668ed9e0bade7f62cd57502177524bd0bda0f"
+      }
+    },
+    {
+      "id": "material_derivative_witness",
+      "catalog_id": "mechanics.textbook_instances",
+      "theorem_ids": [
+        "steady_rotation"
+      ],
+      "primary_page_ids": [
+        "liang-394",
+        "liang-395"
+      ],
+      "crosscheck_page_ids": [],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "真实稳恒旋转速度场和圆形物质路径，R>0,w非零时初始加速度非零；作为稳恒不推出零加速度的构造反例。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "steady_rotation": "sha256:f449c40cbf757a4cb99dc2147fdfb7c274637841fe9f8740e384fd31294b6184"
+      }
+    },
+    {
+      "id": "circular_period",
+      "catalog_id": "mechanics.textbook_instances",
+      "theorem_ids": [
+        "circular_return",
+        "circular_third_law"
+      ],
+      "primary_page_ids": [
+        "liang-107",
+        "liang-108"
+      ],
+      "crosscheck_page_ids": [
+        "landau-49"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "圆轨道位置及速度按2pi/w重复；w>0时T>0并满足mu*T^2=4pi^2*R^3。没有最小正周期或一般椭圆周期证明。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_textbook_experiment",
+      "theorem_statement_digests": {
+        "circular_return": "sha256:9fdb4fb3e6d72bd8f696911ce4a26d64e7e40daa2e0d2b77bc20a3bfa0b1c90a",
+        "circular_third_law": "sha256:a49e2e7dac6fd252e0399927b0a10a918852d8cfe844b6e6944b318ee0c12e54"
+      }
+    },
+    {
+      "id": "normal_coordinates",
+      "catalog_id": "mechanics.coupled_oscillations",
+      "theorem_ids": [
+        "mass_whitening",
+        "quadratic_fderivative",
+        "quadratic_euler_lagrange",
+        "simultaneous_diagonalization",
+        "diagonal_lagrangian",
+        "transformed_law",
+        "decoupled_law",
+        "diagonal_motion_law",
+        "diagonal_motion_initial",
+        "diagonal_general_solution",
+        "general_modal_solution",
+        "amplitude_phase",
+        "motion_unique_global",
+        "general_normal_motion"
+      ],
+      "primary_page_ids": [
+        "liang-152",
+        "arnold-96"
+      ],
+      "crosscheck_page_ids": [
+        "landau-81"
+      ],
+      "semantic_review": "selected_content_and_formal_scope_compared",
+      "formal_scope": "稳定小振动的正定M,K：实际二次L及联合微分、EL矩阵律等价、可逆同时合同、T/V化平方和、动力学坐标等价与解耦、不同频率的真实Motion、任意初态和所有全局解的振幅相位表示；模态质量取1。§5.3.1的Taylor截断不在本节清单内，Arnold同页的非正定势能推广仍为partial。",
+      "mathematical_evidence": "separate_actual_Lean_checks_via_installed_catalogue_and_section_evidence",
+      "theorem_statement_digests": {
+        "mass_whitening": "sha256:cf5d58105c1bc50eb1646783722a8aa68d3d7b15623dc83540a2d45e6050520a",
+        "quadratic_fderivative": "sha256:ccec5852df2022e030879c1c79ff25c8e83ce688587adc2acd594861f724c9d7",
+        "quadratic_euler_lagrange": "sha256:1c77580b54b18ec945b5efa10bdec04248b5bc1c456c831f27c86f30d52aa234",
+        "simultaneous_diagonalization": "sha256:f391fd740199f7fd2359e89f77b18737e1e5e36b336e15cf24978082a3a6f374",
+        "diagonal_lagrangian": "sha256:c9bff0a8aa2aa00ea668ed49f96bd06073fb1a77e5f2ba3a4c397737bfc5ec2f",
+        "transformed_law": "sha256:2204afe1da75aed3ec13dfd5245ac93777b3fedb80adc780929e0606db9d6bba",
+        "decoupled_law": "sha256:0149cabdfb7906d90f32f87038aead1854f27404bc2ee146241549431ec3a87c",
+        "diagonal_motion_law": "sha256:742f26af0aa9ab1ad1b1a5236482e152292a0d516ecf4e640ba9796c9e699c8e",
+        "diagonal_motion_initial": "sha256:b851c6c597d73f1070654513fd0effaa4bb7473baff6792471f384935938fa32",
+        "diagonal_general_solution": "sha256:a4fc5b151d39822d75e8b1336c7eb6c6e49b93292af9c020084257cf3882186e",
+        "general_modal_solution": "sha256:d4940a5d5fb58b9579ff576231e81464b19c31242ae05b99d0acd015bddd5432",
+        "amplitude_phase": "sha256:3f75724bc52497fbfa2cb1600e13ffea2775518cd955f3ce6e563ceed608d1d8",
+        "motion_unique_global": "sha256:43f1af15a76efefb3b0bd8540c6c2705465be532223c1d3a0b215fc2d4cb37de",
+        "general_normal_motion": "sha256:bd7f13a62e955e1d9768cbcb904d9cccc6119e308addc82448687f408de3cbda"
+      }
+    }
+  ],
+  "excluded_assets": "No PDF bytes, page images or OCR corpus are copied into bundles or reports",
+  "completion_scope": "完整书签已索引；按逐节义务清单及实际重放验收；开放条目不算完成，来源复核与数学证明独立",
+  "manifest_digest": "sha256:9865235971313db69f933de95e78ebd0ceac9a850b01ed2663e43ced27208729",
+  "formalization_sources": [
+    {
+      "path": "lean/PhysHorizon/Newton.lean",
+      "source_digest": "sha256:1f6d7e04ba79fcc21dbaccff03f7a79dcfc9487178b0c9f569a0ccaf32db2692"
+    },
+    {
+      "path": "lean/PhysHorizon/Mechanics.lean",
+      "source_digest": "sha256:7964021be3e7310f17e1886b0de31d7b3ee60acc10eade308cb62ced2538d4ad"
+    },
+    {
+      "path": "lean/PhysHorizon/Frames.lean",
+      "source_digest": "sha256:559aba92dd2d61a636d7fd82ed3bf967ef7ffcf05e97eeed55b7a01c1d7830aa"
+    },
+    {
+      "path": "lean/PhysHorizon/Bodies.lean",
+      "source_digest": "sha256:e0e8275ec075c674fb185675cc2434f19a42c9eb515fdede11aa552ac7308b34"
+    },
+    {
+      "path": "lean/PhysHorizon/Analytical.lean",
+      "source_digest": "sha256:581dc03d59e46643be35362d408de7ca01d5ecf752effdceee26ec14ec7c6db5"
+    },
+    {
+      "path": "lean/PhysHorizon/Lagrangian.lean",
+      "source_digest": "sha256:6068e02c8b405f93da48814add67b7394c3395c1b8bf92428a826fc8cf3c7197"
+    },
+    {
+      "path": "lean/PhysHorizon/Oscillations.lean",
+      "source_digest": "sha256:61c6ae808ac99727666a4ebbba8ec6a330d6a5ec21a5747532ac1daa56ffec22"
+    },
+    {
+      "path": "lean/PhysHorizon/RigidDynamics.lean",
+      "source_digest": "sha256:c1e3fdf0e4c503bfad923163dea429f01f710cbb5385c9bda7813b90a47d5b40"
+    },
+    {
+      "path": "lean/PhysHorizon/Canonical.lean",
+      "source_digest": "sha256:fc74f428dae67bf43b67ac8f6d956f962abc35d40f05d83814b241f5feca1da1"
+    },
+    {
+      "path": "lean/PhysHorizon/Continuum.lean",
+      "source_digest": "sha256:927fdb99d65a7c2e322948bd50470c4b16c404eca02e94d5b42409bd58705ec5"
+    },
+    {
+      "path": "lean/PhysHorizon/Variational.lean",
+      "source_digest": "sha256:5b45f70a88dad3930462dd6245121bd95b3eabf28a247e177ce7f877251dc91b"
+    },
+    {
+      "path": "lean/PhysHorizon/Orbits.lean",
+      "source_digest": "sha256:d2b74b0056fdb9f8bf3e953c120b41a8abca8f6b6188509bc60ebfa915e713bd"
+    },
+    {
+      "path": "lean/PhysHorizon/HamiltonJacobi.lean",
+      "source_digest": "sha256:ab34742c615a0e2fe80e5654c75d9968bd69523482f0dcdea7ce77646ba4db33"
+    },
+    {
+      "path": "lean/PhysHorizon/Nonlinear.lean",
+      "source_digest": "sha256:15672087fd48351246a1874d9336af0c1416328cd01d87ec9f44340e5092229c"
+    },
+    {
+      "path": "lean/PhysHorizon/MechanicsInstances.lean",
+      "source_digest": "sha256:77faca16252b10c42a6e7a638b68793441713b9051b9d613076d6eb308990e14"
+    }
+  ]
+}

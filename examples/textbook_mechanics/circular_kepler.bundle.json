@@ -1,0 +1,361 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:b88ea2feb4300e8fefa1340acc64104c693387395100a56e5160af01ebfc6265",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:16088cdc48c2b6063da078637847e334ef06a231c12be2c28fa3ec7c9754a20c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:b88ea2feb4300e8fefa1340acc64104c693387395100a56e5160af01ebfc6265",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bce0d2bfbbfdee3dba58ab26181d509e93a41cb93a6dee258405f6de986594e",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:49cc2f8c44cb10419a631f62b15181b1dea2eb998caab43fa99820d786ac6a44",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:923b4bfdab7027eb6a7ca0b0265f5ee688a207bf27374a2843d38ab7f0ce1cdb",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.textbook_models",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theorem_id": "exact_model_instance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3198e76a89ba1ffe55f5d3ae9d48f8116e282f2640b8525590c1cb273a71748b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:55cb4e985837b66215cabe5779e2917f5a528ae75a40530005fd0af162c1b217",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:93926c78ee3cdbb934dc53be0d9c0d70895c29e90ccbcf4fdb550dc8707d2ed8",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "model_id": "circular_kepler",
+        "parameters": {
+          "angular_frequency": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-1",
+            "value": "1/2"
+          },
+          "gravitational_parameter": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m^3/s^2",
+            "value": "2"
+          },
+          "radius": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "2"
+          }
+        },
+        "reference_structure": "inertial_euclidean_time",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b88ea2feb4300e8fefa1340acc64104c693387395100a56e5160af01ebfc6265",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:b88ea2feb4300e8fefa1340acc64104c693387395100a56e5160af01ebfc6265",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6bce0d2bfbbfdee3dba58ab26181d509e93a41cb93a6dee258405f6de986594e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:b88ea2feb4300e8fefa1340acc64104c693387395100a56e5160af01ebfc6265",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bce0d2bfbbfdee3dba58ab26181d509e93a41cb93a6dee258405f6de986594e",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:923b4bfdab7027eb6a7ca0b0265f5ee688a207bf27374a2843d38ab7f0ce1cdb",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "laws": [
+          "q_ddot=-mu*q/abs(q)^3",
+          "mu=R^3*w^2"
+        ],
+        "model_id": "circular_kepler",
+        "package_ref": "package",
+        "scope": "exact_specified_model"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0b40751362dca024e0196a0e7d10fa9afb0290e938b6771424bbef479e096279",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:b88ea2feb4300e8fefa1340acc64104c693387395100a56e5160af01ebfc6265",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0b40751362dca024e0196a0e7d10fa9afb0290e938b6771424bbef479e096279",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:923b4bfdab7027eb6a7ca0b0265f5ee688a207bf27374a2843d38ab7f0ce1cdb",
+          "id": "package"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "horizon_ref": "horizon",
+        "package_ref": "package",
+        "parameters_ref": "context",
+        "representation": "q=(R*cos(w*t),R*sin(w*t),0)",
+        "time_origin": "0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:49cc2f8c44cb10419a631f62b15181b1dea2eb998caab43fa99820d786ac6a44",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "interpretation": "SI_numeric_coordinates",
+        "laws": [
+          "q_ddot=-mu*q/abs(q)^3",
+          "mu=R^3*w^2"
+        ],
+        "model_id": "circular_kepler",
+        "package_id": "mechanics.textbook_models",
+        "representation": "q=(R*cos(w*t),R*sin(w*t),0)",
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theory_package": {
+          "catalog_id": "mechanics.kepler",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "euclidean_radius",
+              "collision_free_domain",
+              "runge_lenz_vector",
+              "conic_identity"
+            ],
+            "laws": [
+              "inverse_square_acceleration"
+            ],
+            "observables": [],
+            "package_id": "mechanics.kepler",
+            "theorems": [
+              "angular_conservation",
+              "binet_equation",
+              "conic_binet_solution",
+              "conic_identity",
+              "eccentricity_energy_classification",
+              "lrl_conservation",
+              "lrl_norm_energy",
+              "polar_angular_momentum",
+              "polar_kepler_equivalence",
+              "polar_radius",
+              "radius_derivative",
+              "specific_energy_conservation"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:dc6c4abfea549b38d878b2c1b4f616a81fc490fb9c10dc54d01fe98298cf2a8c",
+          "templates": {
+            "angular_conservation": "angular_conservation.universal.v1",
+            "binet_equation": "binet_equation.universal.v1",
+            "conic_binet_solution": "conic_binet_solution.universal.v1",
+            "conic_identity": "conic_identity.universal.v1",
+            "eccentricity_energy_classification": "eccentricity_energy_classification.universal.v1",
+            "lrl_conservation": "lrl_conservation.universal.v1",
+            "lrl_norm_energy": "lrl_norm_energy.universal.v1",
+            "polar_angular_momentum": "polar_angular_momentum.universal.v1",
+            "polar_kepler_equivalence": "polar_kepler_equivalence.universal.v1",
+            "polar_radius": "polar_radius.universal.v1",
+            "radius_derivative": "radius_derivative.universal.v1",
+            "specific_energy_conservation": "specific_energy_conservation.universal.v1"
+          }
+        },
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:923b4bfdab7027eb6a7ca0b0265f5ee688a207bf27374a2843d38ab7f0ce1cdb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:16088cdc48c2b6063da078637847e334ef06a231c12be2c28fa3ec7c9754a20c",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:3198e76a89ba1ffe55f5d3ae9d48f8116e282f2640b8525590c1cb273a71748b",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:b88ea2feb4300e8fefa1340acc64104c693387395100a56e5160af01ebfc6265",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49cc2f8c44cb10419a631f62b15181b1dea2eb998caab43fa99820d786ac6a44",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:923b4bfdab7027eb6a7ca0b0265f5ee688a207bf27374a2843d38ab7f0ce1cdb",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "mechanics.textbook_models"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cecada7d32f3a652d3047b26bc94490c7f9ff3dab18291cbfbaf8b77bc6b9fed",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:93926c78ee3cdbb934dc53be0d9c0d70895c29e90ccbcf4fdb550dc8707d2ed8",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "system",
+            "sort": "physical_system"
+          }
+        ],
+        "parameter_slots": {
+          "angular_frequency": {
+            "kind": "Unknown"
+          },
+          "gravitational_parameter": {
+            "kind": "Unknown"
+          },
+          "radius": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:55cb4e985837b66215cabe5779e2917f5a528ae75a40530005fd0af162c1b217",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "model_id": "circular_kepler",
+        "source_kind": "explicit_model_specification"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:93926c78ee3cdbb934dc53be0d9c0d70895c29e90ccbcf4fdb550dc8707d2ed8",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:cecada7d32f3a652d3047b26bc94490c7f9ff3dab18291cbfbaf8b77bc6b9fed"
+  }
+}

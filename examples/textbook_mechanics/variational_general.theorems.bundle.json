@@ -1,0 +1,277 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:action_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f088654dced623c1db4145dca315ff6508e6581a581eb1277162a3ab783fe99d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "action_derivative.universal.v1",
+        "theorem_id": "action_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:49f5d31beb5e56914db6fa30b46b692b646303d5b8938378236652a7ac7ee963",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:first_variation_stationary",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f088654dced623c1db4145dca315ff6508e6581a581eb1277162a3ab783fe99d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "first_variation_stationary.universal.v1",
+        "theorem_id": "first_variation_stationary"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b089ede415debc4a0b08f9f85bcb162135dbd28984dd492faa2f698e2be80fb0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:fundamental_lemma",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f088654dced623c1db4145dca315ff6508e6581a581eb1277162a3ab783fe99d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "fundamental_lemma.universal.v1",
+        "theorem_id": "fundamental_lemma"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b12e9794025c8cbbb6c387445b3e4e376e2a20b61e27d24ff430c802c841e41d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hamilton_stationary",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f088654dced623c1db4145dca315ff6508e6581a581eb1277162a3ab783fe99d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hamilton_stationary.universal.v1",
+        "theorem_id": "hamilton_stationary"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ee3356c07f8ac0e35fc4a33629f23ed2069cd2e008bf6f0d4596029a5511b8b4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:stationary_euler_lagrange",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f088654dced623c1db4145dca315ff6508e6581a581eb1277162a3ab783fe99d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "stationary_euler_lagrange.universal.v1",
+        "theorem_id": "stationary_euler_lagrange"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c6625b2b778faa5c2d47b1f5ed81912ac3ff35c43cab7013cba4c0b7a918ee64",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.variational_general",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "general_action",
+            "dominated_variation",
+            "fixed_endpoint"
+          ],
+          "laws": [
+            "euler_lagrange_on"
+          ],
+          "observables": [],
+          "package_id": "mechanics.variational_general",
+          "theorems": [
+            "action_derivative",
+            "first_variation_stationary",
+            "fundamental_lemma",
+            "hamilton_stationary",
+            "stationary_euler_lagrange"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:8dbc1478ac06573e45c546eacb39e8c66b3b695ec6fb3761161adf1da6d6df37",
+        "templates": {
+          "action_derivative": "action_derivative.universal.v1",
+          "first_variation_stationary": "first_variation_stationary.universal.v1",
+          "fundamental_lemma": "fundamental_lemma.universal.v1",
+          "hamilton_stationary": "hamilton_stationary.universal.v1",
+          "stationary_euler_lagrange": "stationary_euler_lagrange.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f088654dced623c1db4145dca315ff6508e6581a581eb1277162a3ab783fe99d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:49f5d31beb5e56914db6fa30b46b692b646303d5b8938378236652a7ac7ee963",
+          "id": "claim:action_derivative"
+        },
+        {
+          "digest": "sha256:b089ede415debc4a0b08f9f85bcb162135dbd28984dd492faa2f698e2be80fb0",
+          "id": "claim:first_variation_stationary"
+        },
+        {
+          "digest": "sha256:b12e9794025c8cbbb6c387445b3e4e376e2a20b61e27d24ff430c802c841e41d",
+          "id": "claim:fundamental_lemma"
+        },
+        {
+          "digest": "sha256:ee3356c07f8ac0e35fc4a33629f23ed2069cd2e008bf6f0d4596029a5511b8b4",
+          "id": "claim:hamilton_stationary"
+        },
+        {
+          "digest": "sha256:c6625b2b778faa5c2d47b1f5ed81912ac3ff35c43cab7013cba4c0b7a918ee64",
+          "id": "claim:stationary_euler_lagrange"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f088654dced623c1db4145dca315ff6508e6581a581eb1277162a3ab783fe99d",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:action_derivative",
+          "claim:first_variation_stationary",
+          "claim:fundamental_lemma",
+          "claim:hamilton_stationary",
+          "claim:stationary_euler_lagrange"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2279cc200a3d320648980c43949751e1d0fd49208c969d0b925377dabc8123e5",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:2279cc200a3d320648980c43949751e1d0fd49208c969d0b925377dabc8123e5"
+  }
+}

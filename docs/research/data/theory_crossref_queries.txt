@@ -1,0 +1,9 @@
+The renormalization group and the epsilon expansion Wilson Kogut 1974
+Renormalization and effective Lagrangians Polchinski 1984
+Transport collective motion and Brownian motion Mori 1965
+Memory Effects in Irreversible Thermodynamics Zwanzig 1961
+Estimation of modeling error in computational mechanics Oden Prudhomme 2002
+Goal-oriented estimation of modelling error in computational mechanics Oden Prudhomme
+Proof carrying code Necula 1997
+Port Hamiltonian Systems Theory An Introductory Overview van der Schaft Jeltsema 2014
+The Scientific method of verification validation and uncertainty quantification 2010

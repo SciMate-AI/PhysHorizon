@@ -1,0 +1,386 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:0dc5d0355981cb03a57d6917a75a778318a54ad242f771ecaf38186fdbe8a441",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:59ba089ab0fc200f9c013c3141f03665dfa6e0ff98298b85aa2641b5a09bb3ab",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:0dc5d0355981cb03a57d6917a75a778318a54ad242f771ecaf38186fdbe8a441",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e736c2c498be5636dea013e1b8baba5fb304731381b9daa0a4bf3f3988aa5f54",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:dac5a47b91ce9cf9f3fef2bd8c0b1b705f151c48ea5ac8d347fe3f3b5029fab4",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:1f7b6ce3bc00dc3dfa3812dd2156d8b5fc3df8ef431ce4327df76eef4ef5f38d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.textbook_models",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theorem_id": "exact_model_instance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6e9caafc066c6c64f7ccaba2200ff386028f629848788d4153091b4a7671df74",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:d515858e90bd563ddbbc85bd87569232a2215f754136aafc53e1228dd78c4aab",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:5598e366d687e910ecca03df9a832b2699fdcd056e0ef40c62b11acbd4ca7872",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "model_id": "symmetric_top",
+        "parameters": {
+          "axial_inertia": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg*m^2",
+            "value": "3"
+          },
+          "axial_spin": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-1",
+            "value": "1"
+          },
+          "equatorial_inertia": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg*m^2",
+            "value": "2"
+          },
+          "precession_rate": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-1",
+            "value": "1/2"
+          },
+          "transverse_spin": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-1",
+            "value": "2/3"
+          }
+        },
+        "reference_structure": "inertial_euclidean_time",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0dc5d0355981cb03a57d6917a75a778318a54ad242f771ecaf38186fdbe8a441",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:0dc5d0355981cb03a57d6917a75a778318a54ad242f771ecaf38186fdbe8a441",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e736c2c498be5636dea013e1b8baba5fb304731381b9daa0a4bf3f3988aa5f54",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:0dc5d0355981cb03a57d6917a75a778318a54ad242f771ecaf38186fdbe8a441",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e736c2c498be5636dea013e1b8baba5fb304731381b9daa0a4bf3f3988aa5f54",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:1f7b6ce3bc00dc3dfa3812dd2156d8b5fc3df8ef431ce4327df76eef4ef5f38d",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "laws": [
+          "I=diag(a,a,c)",
+          "I*omega_dot+omega_cross_Iomega=0",
+          "a*rate=(c-a)*axial"
+        ],
+        "model_id": "symmetric_top",
+        "package_ref": "package",
+        "scope": "exact_specified_model"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ac625fd22a14a72d62d5f3de29d1da90e29f9c552c9c36b2edceccacc61679eb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:0dc5d0355981cb03a57d6917a75a778318a54ad242f771ecaf38186fdbe8a441",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ac625fd22a14a72d62d5f3de29d1da90e29f9c552c9c36b2edceccacc61679eb",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:1f7b6ce3bc00dc3dfa3812dd2156d8b5fc3df8ef431ce4327df76eef4ef5f38d",
+          "id": "package"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "horizon_ref": "horizon",
+        "package_ref": "package",
+        "parameters_ref": "context",
+        "representation": "body_spin_cos_sin_constant",
+        "time_origin": "0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dac5a47b91ce9cf9f3fef2bd8c0b1b705f151c48ea5ac8d347fe3f3b5029fab4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "interpretation": "SI_numeric_coordinates",
+        "laws": [
+          "I=diag(a,a,c)",
+          "I*omega_dot+omega_cross_Iomega=0",
+          "a*rate=(c-a)*axial"
+        ],
+        "model_id": "symmetric_top",
+        "package_id": "mechanics.textbook_models",
+        "representation": "body_spin_cos_sin_constant",
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theory_package": {
+          "catalog_id": "mechanics.rigid_dynamics",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "differentiable_spin",
+              "body_frame_momentum",
+              "principal_axis_equations",
+              "proper_principal_frame",
+              "rotated_spin"
+            ],
+            "laws": [
+              "euler_body_dynamics",
+              "base_angular_balance",
+              "proper_rotation_covariance"
+            ],
+            "observables": [],
+            "package_id": "mechanics.rigid_dynamics",
+            "theorems": [
+              "cross_cofactor",
+              "diagonal_euler",
+              "energy_balance",
+              "euler_base_balance",
+              "euler_rotation_equivalence",
+              "free_energy",
+              "free_momentum_norm",
+              "momentum_derivative",
+              "momentum_square_balance",
+              "oriented_principal_axes",
+              "positive_oriented_principal_axes",
+              "principal_euler_equivalence",
+              "rotation_cross"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:6c45abd5dff61c9a842715d4e58a9317904ad427a18938be7035261391acb71e",
+          "templates": {
+            "cross_cofactor": "cross_cofactor.universal.v1",
+            "diagonal_euler": "diagonal_euler.universal.v1",
+            "energy_balance": "energy_balance.universal.v1",
+            "euler_base_balance": "euler_base_balance.universal.v1",
+            "euler_rotation_equivalence": "euler_rotation_equivalence.universal.v1",
+            "free_energy": "free_energy.universal.v1",
+            "free_momentum_norm": "free_momentum_norm.universal.v1",
+            "momentum_derivative": "momentum_derivative.universal.v1",
+            "momentum_square_balance": "momentum_square_balance.universal.v1",
+            "oriented_principal_axes": "oriented_principal_axes.universal.v1",
+            "positive_oriented_principal_axes": "positive_oriented_principal_axes.universal.v1",
+            "principal_euler_equivalence": "principal_euler_equivalence.universal.v1",
+            "rotation_cross": "rotation_cross.universal.v1"
+          }
+        },
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1f7b6ce3bc00dc3dfa3812dd2156d8b5fc3df8ef431ce4327df76eef4ef5f38d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:59ba089ab0fc200f9c013c3141f03665dfa6e0ff98298b85aa2641b5a09bb3ab",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:6e9caafc066c6c64f7ccaba2200ff386028f629848788d4153091b4a7671df74",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:0dc5d0355981cb03a57d6917a75a778318a54ad242f771ecaf38186fdbe8a441",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:dac5a47b91ce9cf9f3fef2bd8c0b1b705f151c48ea5ac8d347fe3f3b5029fab4",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:1f7b6ce3bc00dc3dfa3812dd2156d8b5fc3df8ef431ce4327df76eef4ef5f38d",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "mechanics.textbook_models"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:db7b137ddb5a807fad6365b0c85a1f943fc2041dbb45814c8e33d2e5a73e8037",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:5598e366d687e910ecca03df9a832b2699fdcd056e0ef40c62b11acbd4ca7872",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "system",
+            "sort": "physical_system"
+          }
+        ],
+        "parameter_slots": {
+          "axial_inertia": {
+            "kind": "Unknown"
+          },
+          "axial_spin": {
+            "kind": "Unknown"
+          },
+          "equatorial_inertia": {
+            "kind": "Unknown"
+          },
+          "precession_rate": {
+            "kind": "Unknown"
+          },
+          "transverse_spin": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d515858e90bd563ddbbc85bd87569232a2215f754136aafc53e1228dd78c4aab",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "model_id": "symmetric_top",
+        "source_kind": "explicit_model_specification"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5598e366d687e910ecca03df9a832b2699fdcd056e0ef40c62b11acbd4ca7872",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:db7b137ddb5a807fad6365b0c85a1f943fc2041dbb45814c8e33d2e5a73e8037"
+  }
+}

@@ -1,0 +1,347 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:17270407ee54776ce2ea6fe28fc7db04f0a8027b53dc1411ef91ef65f347bef5",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:613ad6a604813ccc61c0f187631c198ce401c6157812d43818a203d72be22d61",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:17270407ee54776ce2ea6fe28fc7db04f0a8027b53dc1411ef91ef65f347bef5",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d77cd79ab6a8587e1df7312909cfab9d9670840e710716e8f6e1eb7134c14fa",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:e48982e55570bc31d3d4c9dd516d1ddc00582f9b043d4edd33501bc52becdf06",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:786ab5200b14ce21645c4d0e315edebc686c34ecc042eb5c85de64f859936bba",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.textbook_models",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theorem_id": "exact_model_instance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:be5bde166b09f29bf4e72564e20c7acaafd7a66e35b4f17e0a726ec1b2693c74",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:527d9a663aa63e35e04bbe0d0e8ba324f96d45f347f0268d2e0ba090911f407f",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:79e0eea8af28ffd7bd099e058a892ea9314e7cea5914dc6ffcaa69da6b0ffa6d",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "model_id": "free_hamilton_jacobi",
+        "parameters": {
+          "initial_position": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "-1/4"
+          },
+          "mass": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg",
+            "value": "3/2"
+          },
+          "momentum": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg*m/s",
+            "value": "2/3"
+          }
+        },
+        "reference_structure": "inertial_euclidean_time",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:17270407ee54776ce2ea6fe28fc7db04f0a8027b53dc1411ef91ef65f347bef5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:17270407ee54776ce2ea6fe28fc7db04f0a8027b53dc1411ef91ef65f347bef5",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8d77cd79ab6a8587e1df7312909cfab9d9670840e710716e8f6e1eb7134c14fa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:17270407ee54776ce2ea6fe28fc7db04f0a8027b53dc1411ef91ef65f347bef5",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d77cd79ab6a8587e1df7312909cfab9d9670840e710716e8f6e1eb7134c14fa",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:786ab5200b14ce21645c4d0e315edebc686c34ecc042eb5c85de64f859936bba",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "laws": [
+          "H=p^2/(2*m)",
+          "S=P*q-P^2*t/(2*m)",
+          "S_t+H(q,S_q)=0",
+          "q_dot=P/m"
+        ],
+        "model_id": "free_hamilton_jacobi",
+        "package_ref": "package",
+        "scope": "exact_specified_model"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9474cffcba4f030d5aedb1bb8bf6a8024102abcf904b3aa3b6cd4dc740154b88",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:17270407ee54776ce2ea6fe28fc7db04f0a8027b53dc1411ef91ef65f347bef5",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9474cffcba4f030d5aedb1bb8bf6a8024102abcf904b3aa3b6cd4dc740154b88",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:786ab5200b14ce21645c4d0e315edebc686c34ecc042eb5c85de64f859936bba",
+          "id": "package"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "horizon_ref": "horizon",
+        "package_ref": "package",
+        "parameters_ref": "context",
+        "representation": "principal_and_affine_characteristic",
+        "time_origin": "0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e48982e55570bc31d3d4c9dd516d1ddc00582f9b043d4edd33501bc52becdf06",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "interpretation": "SI_numeric_coordinates",
+        "laws": [
+          "H=p^2/(2*m)",
+          "S=P*q-P^2*t/(2*m)",
+          "S_t+H(q,S_q)=0",
+          "q_dot=P/m"
+        ],
+        "model_id": "free_hamilton_jacobi",
+        "package_id": "mechanics.textbook_models",
+        "representation": "principal_and_affine_characteristic",
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theory_package": {
+          "catalog_id": "mechanics.hamilton_jacobi",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "principal_function",
+              "actual_hessian",
+              "characteristic_graph"
+            ],
+            "laws": [
+              "hamilton_jacobi_pde",
+              "position_characteristic"
+            ],
+            "observables": [],
+            "package_id": "mechanics.hamilton_jacobi",
+            "theorems": [
+              "characteristic_hamilton",
+              "differentiated_hj",
+              "momentum_chain"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:9bb69d000083d5b3af3ea85c82e7bc6b51dd73f522c5c09d30b28f051fa9047e",
+          "templates": {
+            "characteristic_hamilton": "characteristic_hamilton.universal.v1",
+            "differentiated_hj": "differentiated_hj.universal.v1",
+            "momentum_chain": "momentum_chain.universal.v1"
+          }
+        },
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:786ab5200b14ce21645c4d0e315edebc686c34ecc042eb5c85de64f859936bba",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:613ad6a604813ccc61c0f187631c198ce401c6157812d43818a203d72be22d61",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:be5bde166b09f29bf4e72564e20c7acaafd7a66e35b4f17e0a726ec1b2693c74",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:17270407ee54776ce2ea6fe28fc7db04f0a8027b53dc1411ef91ef65f347bef5",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e48982e55570bc31d3d4c9dd516d1ddc00582f9b043d4edd33501bc52becdf06",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:786ab5200b14ce21645c4d0e315edebc686c34ecc042eb5c85de64f859936bba",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "mechanics.textbook_models"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:22f1841fc951c88aa27b623732eb6a734da93cda12689ea8ea8afde418719c3c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:79e0eea8af28ffd7bd099e058a892ea9314e7cea5914dc6ffcaa69da6b0ffa6d",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "system",
+            "sort": "physical_system"
+          }
+        ],
+        "parameter_slots": {
+          "initial_position": {
+            "kind": "Unknown"
+          },
+          "mass": {
+            "kind": "Unknown"
+          },
+          "momentum": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:527d9a663aa63e35e04bbe0d0e8ba324f96d45f347f0268d2e0ba090911f407f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "model_id": "free_hamilton_jacobi",
+        "source_kind": "explicit_model_specification"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:79e0eea8af28ffd7bd099e058a892ea9314e7cea5914dc6ffcaa69da6b0ffa6d",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:22f1841fc951c88aa27b623732eb6a734da93cda12689ea8ea8afde418719c3c"
+  }
+}

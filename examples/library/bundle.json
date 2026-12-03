@@ -1,0 +1,350 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4cc4f1767a990c60441df0a9916fdc62111cb7c74f7c707c465c1388e64e5448",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:bounded_path",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "bounded_path.universal.v1",
+        "theorem_id": "bounded_path"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ae8ae22a945fbb378e7e744c03721f15419822ea7cb6edc9434c4d7af4575b19",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:poisson_uniqueness",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poisson_uniqueness.universal.v1",
+        "theorem_id": "poisson_uniqueness"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0cf7a0cf57cc364a3670c9d2f5296cddf7b0c361dcdb5cfd40b9aa2971fc927a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:probability_union",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "probability_union.universal.v1",
+        "theorem_id": "probability_union"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e2cc3d11c640ed806e1904286fecde561ab78262fb770a992033e3d3b94dbc07",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:quadratic_lipschitz",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "quadratic_lipschitz.universal.v1",
+        "theorem_id": "quadratic_lipschitz"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9f977f34da91d4a3d1125facfc7eb5ef50f9948ee169876c7d20f6c73d789fb3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:radial_trajectories",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "radial_trajectories.universal.v1",
+        "theorem_id": "radial_trajectories"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a446a09dac68a0359ba3a309cdcb4ba9200890827d7f356f441a9d84d1a9c08b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "claim:scalar_triangle",
+      "input_refs": [
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.library_theorems",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "scalar_triangle.universal.v1",
+        "theorem_id": "scalar_triangle"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d227278ba0b7552311af059ee5c5f9783483232a4576b094470996d8b912d56b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "scalar",
+            "path",
+            "trajectory",
+            "poisson",
+            "probability_space",
+            "typed_scenario",
+            "model_realization",
+            "certificate_derivation"
+          ],
+          "laws": [],
+          "observables": [],
+          "package_id": "core.certified_theorems",
+          "theorems": [
+            "bounded_path",
+            "certificate_derivation_sound",
+            "certificate_model_semantics",
+            "discrete_error_propagation",
+            "dynamical_gronwall",
+            "expression_substitution",
+            "model_approximation_composition",
+            "model_approximation_sound",
+            "model_builder_correct",
+            "model_refinement_sound",
+            "nonlinear_derivative_transport",
+            "poisson_continuous_existence",
+            "poisson_residual_stability",
+            "poisson_uniqueness",
+            "probabilistic_failure_transport",
+            "probabilistic_metric_transport",
+            "probability_union",
+            "quadratic_lipschitz",
+            "radial_trajectories",
+            "scalar_triangle",
+            "scalar_typechecking",
+            "scenario_semantic_compilation",
+            "scenario_typechecking",
+            "scenario_typed_compilation",
+            "transformer_algebra"
+          ],
+          "version": "0.2.0"
+        },
+        "signature_digest": "sha256:94ea8d7c91c70396acfe7279e535b8c29159c97dbb3bb35fc3590a8be68d1d62",
+        "templates": {
+          "bounded_path": "bounded_path.universal.v1",
+          "certificate_derivation_sound": "certificate_derivation_sound.universal.v1",
+          "certificate_model_semantics": "certificate_model_semantics.universal.v1",
+          "discrete_error_propagation": "discrete_error_propagation.universal.v1",
+          "dynamical_gronwall": "dynamical_gronwall.universal.v1",
+          "expression_substitution": "expression_substitution.universal.v1",
+          "model_approximation_composition": "model_approximation_composition.universal.v1",
+          "model_approximation_sound": "model_approximation_sound.universal.v1",
+          "model_builder_correct": "model_builder_correct.universal.v1",
+          "model_refinement_sound": "model_refinement_sound.universal.v1",
+          "nonlinear_derivative_transport": "nonlinear_derivative_transport.universal.v1",
+          "poisson_continuous_existence": "poisson_continuous_existence.universal.v1",
+          "poisson_residual_stability": "poisson_residual_stability.universal.v1",
+          "poisson_uniqueness": "poisson_uniqueness.universal.v1",
+          "probabilistic_failure_transport": "probabilistic_failure_transport.universal.v1",
+          "probabilistic_metric_transport": "probabilistic_metric_transport.universal.v1",
+          "probability_union": "probability_union.universal.v1",
+          "quadratic_lipschitz": "quadratic_lipschitz.universal.v1",
+          "radial_trajectories": "radial_trajectories.universal.v1",
+          "scalar_triangle": "scalar_triangle.universal.v1",
+          "scalar_typechecking": "scalar_typechecking.universal.v1",
+          "scenario_semantic_compilation": "scenario_semantic_compilation.universal.v1",
+          "scenario_typechecking": "scenario_typechecking.universal.v1",
+          "scenario_typed_compilation": "scenario_typed_compilation.universal.v1",
+          "transformer_algebra": "transformer_algebra.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theorem_query/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:4cc4f1767a990c60441df0a9916fdc62111cb7c74f7c707c465c1388e64e5448",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:ae8ae22a945fbb378e7e744c03721f15419822ea7cb6edc9434c4d7af4575b19",
+          "id": "claim:bounded_path"
+        },
+        {
+          "digest": "sha256:0cf7a0cf57cc364a3670c9d2f5296cddf7b0c361dcdb5cfd40b9aa2971fc927a",
+          "id": "claim:poisson_uniqueness"
+        },
+        {
+          "digest": "sha256:e2cc3d11c640ed806e1904286fecde561ab78262fb770a992033e3d3b94dbc07",
+          "id": "claim:probability_union"
+        },
+        {
+          "digest": "sha256:9f977f34da91d4a3d1125facfc7eb5ef50f9948ee169876c7d20f6c73d789fb3",
+          "id": "claim:quadratic_lipschitz"
+        },
+        {
+          "digest": "sha256:a446a09dac68a0359ba3a309cdcb4ba9200890827d7f356f441a9d84d1a9c08b",
+          "id": "claim:radial_trajectories"
+        },
+        {
+          "digest": "sha256:d227278ba0b7552311af059ee5c5f9783483232a4576b094470996d8b912d56b",
+          "id": "claim:scalar_triangle"
+        },
+        {
+          "digest": "sha256:00ceb99aa81fe4cd50eb0d78cfb7e73e48a7250a820da5ab74069a1b36f02dd1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0abe418feea2bd866ab774b2af9374d4c04d6e8d98a0402d0a237ac1c98d0715",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:bounded_path",
+          "claim:poisson_uniqueness",
+          "claim:probability_union",
+          "claim:quadratic_lipschitz",
+          "claim:radial_trajectories",
+          "claim:scalar_triangle"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7a7944ed5ce5cd985eaff6dbce70209999f67bb6b8e578ab9e974d6f37bd57b6",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:7a7944ed5ce5cd985eaff6dbce70209999f67bb6b8e578ab9e974d6f37bd57b6"
+  }
+}

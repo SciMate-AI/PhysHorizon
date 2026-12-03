@@ -1,0 +1,276 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:existence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cc59fe614e7f66333150d86e4dfb6507acc51262bfc704d1b94ae9ea21e21250",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "existence.universal.v1",
+        "theorem_id": "existence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fefde837ce760ca946d3f57f4362fc1a97cbdba8d7f30811d36620dbcb768ff4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:observable_error",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cc59fe614e7f66333150d86e4dfb6507acc51262bfc704d1b94ae9ea21e21250",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "observable_error.universal.v1",
+        "theorem_id": "observable_error"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d3ab9fc48644cb6f239f292edad3895647613ee3c1203225f1eebfb098fd1379",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reconstruction_error",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cc59fe614e7f66333150d86e4dfb6507acc51262bfc704d1b94ae9ea21e21250",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reconstruction_error.universal.v1",
+        "theorem_id": "reconstruction_error"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7f2a51a683b6f4ede9d230b3a29b157df825659e3a12ce2ee847d56d4f3a8b6e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:residual_error",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cc59fe614e7f66333150d86e4dfb6507acc51262bfc704d1b94ae9ea21e21250",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "residual_error.universal.v1",
+        "theorem_id": "residual_error"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8d70f26a88978b818c38340ab4c4eb9d465508db85f06714f2f25ed6ea8441e7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:uniqueness",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cc59fe614e7f66333150d86e4dfb6507acc51262bfc704d1b94ae9ea21e21250",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "uniqueness.universal.v1",
+        "theorem_id": "uniqueness"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:621e9556150df292bc483eed3388b96d044160cf9d9b6ed1d68479732c4d09d7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "analysis.coercive_weak",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "hilbert_space",
+            "continuous_bilinear_form",
+            "coercivity",
+            "residual"
+          ],
+          "laws": [],
+          "observables": [],
+          "package_id": "analysis.coercive_weak",
+          "theorems": [
+            "existence",
+            "observable_error",
+            "reconstruction_error",
+            "residual_error",
+            "uniqueness"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:b83832c478fc9233f81155de292b6098e5844f6214764f1ae528441643e38232",
+        "templates": {
+          "existence": "existence.universal.v1",
+          "observable_error": "observable_error.universal.v1",
+          "reconstruction_error": "reconstruction_error.universal.v1",
+          "residual_error": "residual_error.universal.v1",
+          "uniqueness": "uniqueness.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cc59fe614e7f66333150d86e4dfb6507acc51262bfc704d1b94ae9ea21e21250",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:fefde837ce760ca946d3f57f4362fc1a97cbdba8d7f30811d36620dbcb768ff4",
+          "id": "claim:existence"
+        },
+        {
+          "digest": "sha256:d3ab9fc48644cb6f239f292edad3895647613ee3c1203225f1eebfb098fd1379",
+          "id": "claim:observable_error"
+        },
+        {
+          "digest": "sha256:7f2a51a683b6f4ede9d230b3a29b157df825659e3a12ce2ee847d56d4f3a8b6e",
+          "id": "claim:reconstruction_error"
+        },
+        {
+          "digest": "sha256:8d70f26a88978b818c38340ab4c4eb9d465508db85f06714f2f25ed6ea8441e7",
+          "id": "claim:residual_error"
+        },
+        {
+          "digest": "sha256:621e9556150df292bc483eed3388b96d044160cf9d9b6ed1d68479732c4d09d7",
+          "id": "claim:uniqueness"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cc59fe614e7f66333150d86e4dfb6507acc51262bfc704d1b94ae9ea21e21250",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:existence",
+          "claim:observable_error",
+          "claim:reconstruction_error",
+          "claim:residual_error",
+          "claim:uniqueness"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:916410a56150c9c7dfd6fb1cc76ad9a6c2b0af679645a49f26b65b11685df554",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:916410a56150c9c7dfd6fb1cc76ad9a6c2b0af679645a49f26b65b11685df554"
+  }
+}

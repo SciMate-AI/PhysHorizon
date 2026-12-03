@@ -1,0 +1,278 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:harmonic_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:35453246cebbfc44528e5dc3540e272c129a716151d711c62381fd2b633274ec",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "harmonic_energy.universal.v1",
+        "theorem_id": "harmonic_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:22c5ad275de34ae57b45a71f221381bdd0c36204eec44e2f46a3468c0c23ee14",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:harmonic_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:35453246cebbfc44528e5dc3540e272c129a716151d711c62381fd2b633274ec",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "harmonic_initial.universal.v1",
+        "theorem_id": "harmonic_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5b92d27a98fbc947337fc39ee6835972ccba5798d4e885c10e7904354fc9ec62",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:harmonic_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:35453246cebbfc44528e5dc3540e272c129a716151d711c62381fd2b633274ec",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "harmonic_law.universal.v1",
+        "theorem_id": "harmonic_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:94a8b590254ec0cdf6668f00f1bd15ea6504ef3fd2960212151c8f249824ae9f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:harmonic_uniqueness",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:35453246cebbfc44528e5dc3540e272c129a716151d711c62381fd2b633274ec",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "harmonic_uniqueness.universal.v1",
+        "theorem_id": "harmonic_uniqueness"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:802f7cd4eb0c5f8c7ec6c65d7a4ccce52c2f500de84f83849216f7e04ab9a5f4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:spring_potential_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:35453246cebbfc44528e5dc3540e272c129a716151d711c62381fd2b633274ec",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "spring_potential_derivative.universal.v1",
+        "theorem_id": "spring_potential_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:27a4aa66c3688e1d96eeb4c9ec0b31a4b1605352af8af0604e5e016e80d62739",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.harmonic_oscillator",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "trigonometric_motion",
+            "spring_potential",
+            "initial_value_problem"
+          ],
+          "laws": [
+            "second_law",
+            "hooke_law"
+          ],
+          "observables": [],
+          "package_id": "mechanics.harmonic_oscillator",
+          "theorems": [
+            "harmonic_energy",
+            "harmonic_initial",
+            "harmonic_law",
+            "harmonic_uniqueness",
+            "spring_potential_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:3dcc85e559f07eee4c1b163d5cb89ba6075d0c9778f6ec4bbdbd14be712d078d",
+        "templates": {
+          "harmonic_energy": "harmonic_energy.universal.v1",
+          "harmonic_initial": "harmonic_initial.universal.v1",
+          "harmonic_law": "harmonic_law.universal.v1",
+          "harmonic_uniqueness": "harmonic_uniqueness.universal.v1",
+          "spring_potential_derivative": "spring_potential_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:35453246cebbfc44528e5dc3540e272c129a716151d711c62381fd2b633274ec",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:22c5ad275de34ae57b45a71f221381bdd0c36204eec44e2f46a3468c0c23ee14",
+          "id": "claim:harmonic_energy"
+        },
+        {
+          "digest": "sha256:5b92d27a98fbc947337fc39ee6835972ccba5798d4e885c10e7904354fc9ec62",
+          "id": "claim:harmonic_initial"
+        },
+        {
+          "digest": "sha256:94a8b590254ec0cdf6668f00f1bd15ea6504ef3fd2960212151c8f249824ae9f",
+          "id": "claim:harmonic_law"
+        },
+        {
+          "digest": "sha256:802f7cd4eb0c5f8c7ec6c65d7a4ccce52c2f500de84f83849216f7e04ab9a5f4",
+          "id": "claim:harmonic_uniqueness"
+        },
+        {
+          "digest": "sha256:27a4aa66c3688e1d96eeb4c9ec0b31a4b1605352af8af0604e5e016e80d62739",
+          "id": "claim:spring_potential_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:35453246cebbfc44528e5dc3540e272c129a716151d711c62381fd2b633274ec",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:harmonic_energy",
+          "claim:harmonic_initial",
+          "claim:harmonic_law",
+          "claim:harmonic_uniqueness",
+          "claim:spring_potential_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:47af2e10ec4b2083842738d8a90fb376cec914b29c1420cb673a78a6797db1ad",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:47af2e10ec4b2083842738d8a90fb376cec914b29c1420cb673a78a6797db1ad"
+  }
+}

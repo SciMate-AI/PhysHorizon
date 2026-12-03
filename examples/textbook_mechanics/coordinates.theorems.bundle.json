@@ -1,0 +1,1075 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:axial_rotation_group",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "axial_rotation_group.universal.v1",
+        "theorem_id": "axial_rotation_group"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:975e814279778a1a927c9d530222329aae1c6013aaf6f7fd584c17e08ba3b414",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:axial_rotation_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "axial_rotation_momentum.universal.v1",
+        "theorem_id": "axial_rotation_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:52a5ca8014bb7bd8f0073a71fc0fa7b7c65f46247629fdfc1f0d8ab5486f9d5f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:boost_boundary_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "boost_boundary_derivative.universal.v1",
+        "theorem_id": "boost_boundary_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:49bd7f05f18ec71aa3d80fea5832df5e4705bcaebbb47a1be79688cd1e0f8f16",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:boost_gauge_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "boost_gauge_derivative.universal.v1",
+        "theorem_id": "boost_gauge_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e4aa190d2d7518123c81e581891d5c58d1bbf239ab8ba642fa0b6e5fcfe30eeb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:boost_noether_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "boost_noether_conservation.universal.v1",
+        "theorem_id": "boost_noether_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:569b31571997c5f7c10ddaf46f2c3e73f6ed56a28744c8b399812c75eb63613f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_pullback",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_pullback.universal.v1",
+        "theorem_id": "energy_pullback"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3b7084eb377156269ba95da0d3aebdfdee6357ec4a110b9375ab8b09427e0cbc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_lagrange_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_lagrange_iff.universal.v1",
+        "theorem_id": "euler_lagrange_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d931a402186536fe01de629f3fd45917f06780dcf77b8a5a747ea483417da46f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_lagrange_pullback",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_lagrange_pullback.universal.v1",
+        "theorem_id": "euler_lagrange_pullback"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4ab620b2b77dec5327297149d64ced31d4aa74d58fb814fa83ea4611445ec422",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_lagrange_reflect",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_lagrange_reflect.universal.v1",
+        "theorem_id": "euler_lagrange_reflect"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:86466aa12f52a34ff50e52addb1e40736d924f3cea2f85817c55ad651b71bed6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_finite_boost",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_finite_boost.universal.v1",
+        "theorem_id": "free_finite_boost"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6ac5d694708af97010a5eec858c6c165658210ae613d00201da6ba07cb285e60",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:jacobian_along",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "jacobian_along.universal.v1",
+        "theorem_id": "jacobian_along"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:aa239a951c324cbf9c71295abc613852a73572706606401052ff1ac3c1ba8b49",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kinetic_metric_positive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kinetic_metric_positive.universal.v1",
+        "theorem_id": "kinetic_metric_positive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba33cb14edbe2c7ff27224207e02acf7f8d53844fa9a7088ea83856ccaf13b6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kinetic_metric_value",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kinetic_metric_value.universal.v1",
+        "theorem_id": "kinetic_metric_value"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:89213cc58104bd41cef8ea00bf58992caf7ae8395210c0a96be80d6bddf1fd00",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:momentum_pullback",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "momentum_pullback.universal.v1",
+        "theorem_id": "momentum_pullback"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e710baad9516847f4699c6e4bf337a50585fbce3c0243e84dac17e3cfc7f8a0d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_coordinate_euler_lagrange",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_coordinate_euler_lagrange.universal.v1",
+        "theorem_id": "natural_coordinate_euler_lagrange"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:aa8a0799b09834900dfc3115e2db35e3ec3a2b1bad5870509c33728128610a99",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_euler_lagrange",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_euler_lagrange.universal.v1",
+        "theorem_id": "natural_euler_lagrange"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:36b94cf593000f1d3e4a160bd2a7bf51a4c286aecb2ec3e8c52439434ebc75ad",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_finite_rotation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_finite_rotation.universal.v1",
+        "theorem_id": "natural_finite_rotation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e64173afacc00a9d6613d697b947d7eccba737628481ff9d3980a71e3b43631f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_finite_translation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_finite_translation.universal.v1",
+        "theorem_id": "natural_finite_translation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c4cb52a761e3a07c0958e88aec5153e8fcf5f0ae5f79b92d93d4f346aa71d20a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_pullback_metric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_pullback_metric.universal.v1",
+        "theorem_id": "natural_pullback_metric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e6d3c4cde39d6b465427724bc1be389325579c1b4cc819c280cc85b1a854f380",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pullback_differential",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pullback_differential.universal.v1",
+        "theorem_id": "pullback_differential"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:38cb455fcdbd88a3a5bc3f8ce34f53f46eb9bb91124ca733c8d1a6dee9fe29ce",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rotation_momentum_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rotation_momentum_conservation.universal.v1",
+        "theorem_id": "rotation_momentum_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:233f350bbdb0145c88c499d343c21f0ad8b29f7dc8156f049ff93b448b4775b0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_acceleration",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_acceleration.universal.v1",
+        "theorem_id": "shear_acceleration"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:094f2e68ca2125db6736a79e349ff59774d61222dbe008d610099e0a1541667a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_free_euler_lagrange",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_free_euler_lagrange.universal.v1",
+        "theorem_id": "shear_free_euler_lagrange"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:22b989de8dffeb50483095058e1f5fedf6b0665dd79be8fdba165d5cf45abc63",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_inverse.universal.v1",
+        "theorem_id": "shear_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f45d40f611a1d18153f43300071ab564610141ed0bf2deb28a52cd3276680ed0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_jacobian_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_jacobian_inverse.universal.v1",
+        "theorem_id": "shear_jacobian_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d6c424220212c6821651c90887f31b1d5b57e88df725de6d50db11563013b452",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_kinetic_metric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_kinetic_metric.universal.v1",
+        "theorem_id": "shear_kinetic_metric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:aff3a3159653240df1ec16476addf3b8d1c233266754caf20ec547b984088b71",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_rank",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_rank.universal.v1",
+        "theorem_id": "shear_rank"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ecf1f78f7f31fdec7e1d30df56f1a6fbccbc4c2a0a2978d4b36fb1abc29a21d4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:translation_momentum_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "translation_momentum_conservation.universal.v1",
+        "theorem_id": "translation_momentum_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f7da1ca33a72a517bef9371c1a3dd290e9e63784400334fbec21c1feac4c9d83",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:zero_jacobian_not_injective",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "zero_jacobian_not_injective.universal.v1",
+        "theorem_id": "zero_jacobian_not_injective"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5cf7f8e93c534e5fedc548f64c8762fcdbe3a0d0ef9a983cc3d14c65ed123a1f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.coordinates",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "nonlinear_coordinate_map",
+            "jacobian",
+            "hessian",
+            "cotangent_momentum",
+            "kinetic_metric",
+            "finite_spatial_variation",
+            "rotation_group"
+          ],
+          "laws": [
+            "euler_lagrange_on",
+            "natural_newton_equation",
+            "finite_potential_symmetry"
+          ],
+          "observables": [],
+          "package_id": "mechanics.coordinates",
+          "theorems": [
+            "axial_rotation_group",
+            "axial_rotation_momentum",
+            "boost_boundary_derivative",
+            "boost_gauge_derivative",
+            "boost_noether_conservation",
+            "energy_pullback",
+            "euler_lagrange_iff",
+            "euler_lagrange_pullback",
+            "euler_lagrange_reflect",
+            "free_finite_boost",
+            "jacobian_along",
+            "kinetic_metric_positive",
+            "kinetic_metric_value",
+            "momentum_pullback",
+            "natural_coordinate_euler_lagrange",
+            "natural_euler_lagrange",
+            "natural_finite_rotation",
+            "natural_finite_translation",
+            "natural_pullback_metric",
+            "pullback_differential",
+            "rotation_momentum_conservation",
+            "shear_acceleration",
+            "shear_free_euler_lagrange",
+            "shear_inverse",
+            "shear_jacobian_inverse",
+            "shear_kinetic_metric",
+            "shear_rank",
+            "translation_momentum_conservation",
+            "zero_jacobian_not_injective"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:fb09f693fafecf149b06208236d6eb0e2da4e49947d73ad6a1a5982c4bba4284",
+        "templates": {
+          "axial_rotation_group": "axial_rotation_group.universal.v1",
+          "axial_rotation_momentum": "axial_rotation_momentum.universal.v1",
+          "boost_boundary_derivative": "boost_boundary_derivative.universal.v1",
+          "boost_gauge_derivative": "boost_gauge_derivative.universal.v1",
+          "boost_noether_conservation": "boost_noether_conservation.universal.v1",
+          "energy_pullback": "energy_pullback.universal.v1",
+          "euler_lagrange_iff": "euler_lagrange_iff.universal.v1",
+          "euler_lagrange_pullback": "euler_lagrange_pullback.universal.v1",
+          "euler_lagrange_reflect": "euler_lagrange_reflect.universal.v1",
+          "free_finite_boost": "free_finite_boost.universal.v1",
+          "jacobian_along": "jacobian_along.universal.v1",
+          "kinetic_metric_positive": "kinetic_metric_positive.universal.v1",
+          "kinetic_metric_value": "kinetic_metric_value.universal.v1",
+          "momentum_pullback": "momentum_pullback.universal.v1",
+          "natural_coordinate_euler_lagrange": "natural_coordinate_euler_lagrange.universal.v1",
+          "natural_euler_lagrange": "natural_euler_lagrange.universal.v1",
+          "natural_finite_rotation": "natural_finite_rotation.universal.v1",
+          "natural_finite_translation": "natural_finite_translation.universal.v1",
+          "natural_pullback_metric": "natural_pullback_metric.universal.v1",
+          "pullback_differential": "pullback_differential.universal.v1",
+          "rotation_momentum_conservation": "rotation_momentum_conservation.universal.v1",
+          "shear_acceleration": "shear_acceleration.universal.v1",
+          "shear_free_euler_lagrange": "shear_free_euler_lagrange.universal.v1",
+          "shear_inverse": "shear_inverse.universal.v1",
+          "shear_jacobian_inverse": "shear_jacobian_inverse.universal.v1",
+          "shear_kinetic_metric": "shear_kinetic_metric.universal.v1",
+          "shear_rank": "shear_rank.universal.v1",
+          "translation_momentum_conservation": "translation_momentum_conservation.universal.v1",
+          "zero_jacobian_not_injective": "zero_jacobian_not_injective.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:975e814279778a1a927c9d530222329aae1c6013aaf6f7fd584c17e08ba3b414",
+          "id": "claim:axial_rotation_group"
+        },
+        {
+          "digest": "sha256:52a5ca8014bb7bd8f0073a71fc0fa7b7c65f46247629fdfc1f0d8ab5486f9d5f",
+          "id": "claim:axial_rotation_momentum"
+        },
+        {
+          "digest": "sha256:49bd7f05f18ec71aa3d80fea5832df5e4705bcaebbb47a1be79688cd1e0f8f16",
+          "id": "claim:boost_boundary_derivative"
+        },
+        {
+          "digest": "sha256:e4aa190d2d7518123c81e581891d5c58d1bbf239ab8ba642fa0b6e5fcfe30eeb",
+          "id": "claim:boost_gauge_derivative"
+        },
+        {
+          "digest": "sha256:569b31571997c5f7c10ddaf46f2c3e73f6ed56a28744c8b399812c75eb63613f",
+          "id": "claim:boost_noether_conservation"
+        },
+        {
+          "digest": "sha256:3b7084eb377156269ba95da0d3aebdfdee6357ec4a110b9375ab8b09427e0cbc",
+          "id": "claim:energy_pullback"
+        },
+        {
+          "digest": "sha256:d931a402186536fe01de629f3fd45917f06780dcf77b8a5a747ea483417da46f",
+          "id": "claim:euler_lagrange_iff"
+        },
+        {
+          "digest": "sha256:4ab620b2b77dec5327297149d64ced31d4aa74d58fb814fa83ea4611445ec422",
+          "id": "claim:euler_lagrange_pullback"
+        },
+        {
+          "digest": "sha256:86466aa12f52a34ff50e52addb1e40736d924f3cea2f85817c55ad651b71bed6",
+          "id": "claim:euler_lagrange_reflect"
+        },
+        {
+          "digest": "sha256:6ac5d694708af97010a5eec858c6c165658210ae613d00201da6ba07cb285e60",
+          "id": "claim:free_finite_boost"
+        },
+        {
+          "digest": "sha256:aa239a951c324cbf9c71295abc613852a73572706606401052ff1ac3c1ba8b49",
+          "id": "claim:jacobian_along"
+        },
+        {
+          "digest": "sha256:2ba33cb14edbe2c7ff27224207e02acf7f8d53844fa9a7088ea83856ccaf13b6",
+          "id": "claim:kinetic_metric_positive"
+        },
+        {
+          "digest": "sha256:89213cc58104bd41cef8ea00bf58992caf7ae8395210c0a96be80d6bddf1fd00",
+          "id": "claim:kinetic_metric_value"
+        },
+        {
+          "digest": "sha256:e710baad9516847f4699c6e4bf337a50585fbce3c0243e84dac17e3cfc7f8a0d",
+          "id": "claim:momentum_pullback"
+        },
+        {
+          "digest": "sha256:aa8a0799b09834900dfc3115e2db35e3ec3a2b1bad5870509c33728128610a99",
+          "id": "claim:natural_coordinate_euler_lagrange"
+        },
+        {
+          "digest": "sha256:36b94cf593000f1d3e4a160bd2a7bf51a4c286aecb2ec3e8c52439434ebc75ad",
+          "id": "claim:natural_euler_lagrange"
+        },
+        {
+          "digest": "sha256:e64173afacc00a9d6613d697b947d7eccba737628481ff9d3980a71e3b43631f",
+          "id": "claim:natural_finite_rotation"
+        },
+        {
+          "digest": "sha256:c4cb52a761e3a07c0958e88aec5153e8fcf5f0ae5f79b92d93d4f346aa71d20a",
+          "id": "claim:natural_finite_translation"
+        },
+        {
+          "digest": "sha256:e6d3c4cde39d6b465427724bc1be389325579c1b4cc819c280cc85b1a854f380",
+          "id": "claim:natural_pullback_metric"
+        },
+        {
+          "digest": "sha256:38cb455fcdbd88a3a5bc3f8ce34f53f46eb9bb91124ca733c8d1a6dee9fe29ce",
+          "id": "claim:pullback_differential"
+        },
+        {
+          "digest": "sha256:233f350bbdb0145c88c499d343c21f0ad8b29f7dc8156f049ff93b448b4775b0",
+          "id": "claim:rotation_momentum_conservation"
+        },
+        {
+          "digest": "sha256:094f2e68ca2125db6736a79e349ff59774d61222dbe008d610099e0a1541667a",
+          "id": "claim:shear_acceleration"
+        },
+        {
+          "digest": "sha256:22b989de8dffeb50483095058e1f5fedf6b0665dd79be8fdba165d5cf45abc63",
+          "id": "claim:shear_free_euler_lagrange"
+        },
+        {
+          "digest": "sha256:f45d40f611a1d18153f43300071ab564610141ed0bf2deb28a52cd3276680ed0",
+          "id": "claim:shear_inverse"
+        },
+        {
+          "digest": "sha256:d6c424220212c6821651c90887f31b1d5b57e88df725de6d50db11563013b452",
+          "id": "claim:shear_jacobian_inverse"
+        },
+        {
+          "digest": "sha256:aff3a3159653240df1ec16476addf3b8d1c233266754caf20ec547b984088b71",
+          "id": "claim:shear_kinetic_metric"
+        },
+        {
+          "digest": "sha256:ecf1f78f7f31fdec7e1d30df56f1a6fbccbc4c2a0a2978d4b36fb1abc29a21d4",
+          "id": "claim:shear_rank"
+        },
+        {
+          "digest": "sha256:f7da1ca33a72a517bef9371c1a3dd290e9e63784400334fbec21c1feac4c9d83",
+          "id": "claim:translation_momentum_conservation"
+        },
+        {
+          "digest": "sha256:5cf7f8e93c534e5fedc548f64c8762fcdbe3a0d0ef9a983cc3d14c65ed123a1f",
+          "id": "claim:zero_jacobian_not_injective"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0a30b2284f72cfc857a12b274820548ceb67b4f925658f2c15a3465eba65d8c7",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:axial_rotation_group",
+          "claim:axial_rotation_momentum",
+          "claim:boost_boundary_derivative",
+          "claim:boost_gauge_derivative",
+          "claim:boost_noether_conservation",
+          "claim:energy_pullback",
+          "claim:euler_lagrange_iff",
+          "claim:euler_lagrange_pullback",
+          "claim:euler_lagrange_reflect",
+          "claim:free_finite_boost",
+          "claim:jacobian_along",
+          "claim:kinetic_metric_positive",
+          "claim:kinetic_metric_value",
+          "claim:momentum_pullback",
+          "claim:natural_coordinate_euler_lagrange",
+          "claim:natural_euler_lagrange",
+          "claim:natural_finite_rotation",
+          "claim:natural_finite_translation",
+          "claim:natural_pullback_metric",
+          "claim:pullback_differential",
+          "claim:rotation_momentum_conservation",
+          "claim:shear_acceleration",
+          "claim:shear_free_euler_lagrange",
+          "claim:shear_inverse",
+          "claim:shear_jacobian_inverse",
+          "claim:shear_kinetic_metric",
+          "claim:shear_rank",
+          "claim:translation_momentum_conservation",
+          "claim:zero_jacobian_not_injective"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7b67f54d9e0c7af8c2ab145fdea6b8c2cd43500e3643156900633a9cfdc400e2",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:7b67f54d9e0c7af8c2ab145fdea6b8c2cd43500e3643156900633a9cfdc400e2"
+  }
+}

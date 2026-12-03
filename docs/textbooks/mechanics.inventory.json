@@ -1,0 +1,466 @@
+{
+  "schema_version": "0.1",
+  "source_manifest_digest": "sha256:9865235971313db69f933de95e78ebd0ceac9a850b01ed2663e43ced27208729",
+  "review_policy": "完整源范围审阅与逐项数学证明相互独立；closed断言只提供来源完整性，formalized验收必须重建精确安装命题并实际Lean重放；父章节不继承子节完成。",
+  "sections": [
+    {
+      "entry_id": "liang:toc:193",
+      "book_id": "liang",
+      "title": "§12.1.3 当地变化率与实体变化率",
+      "source_file_digest": "sha256:6129e520441214829a76b3a0d98c11889473636acadc712cbdfb0c6b1f6c6443",
+      "source_bounds": {
+        "start_page_id": "liang-394",
+        "start_locator": "§12.1.3标题起",
+        "end_page_id": "liang-395",
+        "end_locator": "式12.1.9之后，§12.2标题之前"
+      },
+      "inventory_status": "closed",
+      "review": {
+        "status": "complete_section_compared",
+        "method": "原扫描394全节及395上部逐段、公式12.1.5–12.1.9、段内引用和稳恒示例分别对照实际定义/类型/证明",
+        "completeness_assertion": "本节全部定义、五个编号公式、推导和定性解释已列入content_items；本节无独立编号例题或习题。来源完整性为显式审阅断言，数学证书不证明扫描转录忠实。",
+        "formalization_conventions": "在全局Cartesian光滑场/二阶Motion这一声明类内形式化；书中r,t改排为t,x，速度为有限分量。稳恒流线按同一自主ODE表达，窄管比较显式引用前节流量条件；原图12-4是解释插图，非独立数值题。条件定理不自动证明现实模型假设。"
+      },
+      "content_items": [
+        {
+          "id": "material-label-and-motion",
+          "kind": "definition",
+          "source_page_ids": [
+            "liang-394"
+          ],
+          "source_locator": "式12.1.5及之前的说明",
+          "formal_scope": "固定材料标签对应一条真实二阶可微Motion；对其速度求导得到加速度。标签是路径族索引，单路径定理对任意选定标签量化。",
+          "obligation_ids": [
+            "liang-12.1.3:lagrangian_acceleration"
+          ]
+        },
+        {
+          "id": "local-rate",
+          "kind": "definition",
+          "source_page_ids": [
+            "liang-394"
+          ],
+          "source_locator": "式12.1.6及之后的说明",
+          "formal_scope": "Euler时空场固定空间点求时间导数；实际差商极限与命名dt一致。",
+          "obligation_ids": [
+            "liang-12.1.3:eulerian_local_derivative",
+            "liang-12.1.3:eulerian_local_limit"
+          ]
+        },
+        {
+          "id": "convective-and-material",
+          "kind": "definition",
+          "source_page_ids": [
+            "liang-394",
+            "liang-395"
+          ],
+          "source_locator": "式12.1.7–9和当地/实体/漂移变化率段",
+          "formal_scope": "material=dt+grad·v，沿满足advection的同一物质路径的真实导数等于material；每个向量分量分别适用。",
+          "obligation_ids": [
+            "liang-12.1.3:material_chain"
+          ]
+        },
+        {
+          "id": "acceleration-components",
+          "kind": "derivation",
+          "source_page_ids": [
+            "liang-394"
+          ],
+          "source_locator": "式12.1.7",
+          "formal_scope": "对速度场每一分量应用实际链式法则；advection由同一流体质点路径提供。",
+          "obligation_ids": [
+            "liang-12.1.3:material_chain",
+            "liang-12.1.3:material_acceleration"
+          ]
+        },
+        {
+          "id": "acceleration-vector",
+          "kind": "derivation",
+          "source_page_ids": [
+            "liang-394"
+          ],
+          "source_locator": "式12.1.8",
+          "formal_scope": "实际加速度向量等于各速度分量的物质导数。",
+          "obligation_ids": [
+            "liang-12.1.3:material_acceleration"
+          ]
+        },
+        {
+          "id": "general-material-operator",
+          "kind": "derivation",
+          "source_page_ids": [
+            "liang-395"
+          ],
+          "source_locator": "式12.1.9至§12.2标题之前",
+          "formal_scope": "任意C1标量场的沿流变化率；向量量按各分量应用。",
+          "obligation_ids": [
+            "liang-12.1.3:material_chain"
+          ]
+        },
+        {
+          "id": "steady-local-versus-material",
+          "kind": "explanatory_claim",
+          "source_page_ids": [
+            "liang-394",
+            "liang-395"
+          ],
+          "source_locator": "稳恒流动示例段",
+          "formal_scope": "dt=0只消去当地变化率；构造真实稳恒旋转场及其物质路径，正半径且非零角速度时加速度非零。",
+          "obligation_ids": [
+            "liang-12.1.3:steady_material",
+            "liang-12.1.3:steady_rotation"
+          ]
+        },
+        {
+          "id": "steady-streamlines",
+          "kind": "explanatory_claim",
+          "source_page_ids": [
+            "liang-394"
+          ],
+          "source_locator": "稳恒流动时流线也是迹线",
+          "formal_scope": "全时间dt=0推出速度场与时间无关；物质路径方程与固定时刻的自主流线方程等价，不声称路径存在或图像最小周期。",
+          "obligation_ids": [
+            "liang-12.1.3:steady_velocity_time",
+            "liang-12.1.3:steady_streamline"
+          ]
+        },
+        {
+          "id": "narrow-tube",
+          "kind": "explanatory_claim",
+          "source_page_ids": [
+            "liang-394",
+            "liang-395"
+          ],
+          "source_locator": "由式12.1.4引用的管截面与流速比较",
+          "formal_scope": "定常正向流且相同截面流量下，正较小截面速度严格较大；引用的连续性作为显式SteadyFluxBalance假设，不在本节重证控制体定理。",
+          "obligation_ids": [
+            "liang-12.1.3:flux_speed_strict"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "id": "liang-12.1.3:lagrangian_acceleration",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "lagrangian_acceleration",
+          "statement_id": "lagrangian_acceleration.universal.v1",
+          "expected_type_digest": "sha256:cb18a2f0c3f7eaedb840363bae3d94a69ae584754c01c8dc06fe69800475e7b0",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:eulerian_local_derivative",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "eulerian_local_derivative",
+          "statement_id": "eulerian_local_derivative.universal.v1",
+          "expected_type_digest": "sha256:dfcf4f76303bb5e5726224e1cefdd974df9df033e2615828c42b7c729354cff9",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:eulerian_local_limit",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "eulerian_local_limit",
+          "statement_id": "eulerian_local_limit.universal.v1",
+          "expected_type_digest": "sha256:31abb45e42c9eb02fde3b975b53a4ec2a697bfa785412cdf1812238a03e7bbc5",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:material_chain",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "material_chain",
+          "statement_id": "material_chain.universal.v1",
+          "expected_type_digest": "sha256:a2dc51ad7b9c82204a6d1f09d066c10408d3fdacac61b6553762f900cbf78c99",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:material_acceleration",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "material_acceleration",
+          "statement_id": "material_acceleration.universal.v1",
+          "expected_type_digest": "sha256:0383915c59cf146314f2b7e5eec883abdd1306eedce28bad768e9b04de5a203f",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:steady_material",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "steady_material",
+          "statement_id": "steady_material.universal.v1",
+          "expected_type_digest": "sha256:17353da32308d4d7b7a52f0058a5f139968176f0a7c35cab883647492734eaed",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:steady_velocity_time",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "steady_velocity_time",
+          "statement_id": "steady_velocity_time.universal.v1",
+          "expected_type_digest": "sha256:05db631c8df98fa1bf3d4157053edeadec65ea8c982a99fa85c6791054d6b0c6",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:steady_streamline",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "steady_streamline",
+          "statement_id": "steady_streamline.universal.v1",
+          "expected_type_digest": "sha256:92d0c11373c3c41c736f3f5b951ff362d134fe66c70582f1306dc2e450d8af91",
+          "mapping_id": "continuum_kinematics"
+        },
+        {
+          "id": "liang-12.1.3:flux_speed_strict",
+          "catalog_id": "mechanics.continuum",
+          "theorem_id": "flux_speed_strict",
+          "statement_id": "flux_speed_strict.universal.v1",
+          "expected_type_digest": "sha256:3c34b19a4adc07db567ec1431aaf02da6b88e5e9353a816b897a83ee033a0b52",
+          "mapping_id": "bernoulli_and_sections"
+        },
+        {
+          "id": "liang-12.1.3:steady_rotation",
+          "catalog_id": "mechanics.textbook_instances",
+          "theorem_id": "steady_rotation",
+          "statement_id": "steady_rotation.universal.v1",
+          "expected_type_digest": "sha256:f449c40cbf757a4cb99dc2147fdfb7c274637841fe9f8740e384fd31294b6184",
+          "mapping_id": "material_derivative_witness"
+        }
+      ]
+    },
+    {
+      "entry_id": "liang:toc:065",
+      "book_id": "liang",
+      "title": "§5.3.2 化平方和",
+      "source_file_digest": "sha256:6129e520441214829a76b3a0d98c11889473636acadc712cbdfb0c6b1f6c6443",
+      "source_bounds": {
+        "start_page_id": "liang-152",
+        "start_locator": "§5.3.2标题",
+        "end_page_id": "liang-152",
+        "end_locator": "§5.3.3标题之前"
+      },
+      "inventory_status": "closed",
+      "review": {
+        "status": "complete_section_compared",
+        "method": "原扫描PDF152/印刷139上部逐段与式5.3.6–7及无编号独立方程对照实际Lean定义、类型与证明",
+        "completeness_assertion": "本小节全部定义、两编号公式、独立运动方程和定性说明均列为content_items；无独立例题/习题。来源完整性为审阅断言，Lean内核检查数学而非扫描忠实度。",
+        "formalization_conventions": "入口为稳定平衡小振动的正定M,K二次模型；书中一般m_l通过坐标缩放归一为1，一般正m_l的独立解亦单独证明。上一节Taylor近似、一般非正定势和下一节特征行列式不并入本节。"
+      },
+      "content_items": [
+        {
+          "id": "quadratic-model",
+          "kind": "definition",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "引用式5.3.2、5.3.4、5.3.5",
+          "formal_scope": "输入为实对称正定质量/刚度的精确二次模型，L具有实际联合Fréchet微分；本节引用的上一节截断并未隐式当作精确原系统。",
+          "obligation_ids": [
+            "liang-5.3.2:quadratic_fderivative",
+            "liang-5.3.2:quadratic_euler_lagrange"
+          ]
+        },
+        {
+          "id": "normal-coordinate-construction",
+          "kind": "derivation",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "第一段：总可以变换到新广义坐标",
+          "formal_scope": "由M的正谱构造质量白化；再对变换后的K取完整谱，返回S,T的双向逆及两项合同。",
+          "obligation_ids": [
+            "liang-5.3.2:mass_whitening",
+            "liang-5.3.2:simultaneous_diagonalization"
+          ]
+        },
+        {
+          "id": "sum-of-squares",
+          "kind": "derivation",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "式5.3.6",
+          "formal_scope": "将q=Sξ、v=Sξdot代入真实T−V，证明等于独立标量L之和；模态质量归一为1。",
+          "obligation_ids": [
+            "liang-5.3.2:diagonal_lagrangian"
+          ]
+        },
+        {
+          "id": "independent-lagrangians",
+          "kind": "explanatory_claim",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "式5.3.6之后：L拆为s部分",
+          "formal_scope": "每项仅依赖同一下标的位置/速度；由实际微分和EL推出原矩阵律，再经可逆坐标变换得到逐分量独立方程。",
+          "obligation_ids": [
+            "liang-5.3.2:quadratic_euler_lagrange",
+            "liang-5.3.2:transformed_law",
+            "liang-5.3.2:decoupled_law"
+          ]
+        },
+        {
+          "id": "independent-equations",
+          "kind": "law",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "m_l ξddot_l+k_l ξ_l=0",
+          "formal_scope": "独立坐标保留一般正模态质量/刚度；真实两级导数满足方程，频率关系k_l=m_l omega_l²显式。",
+          "obligation_ids": [
+            "liang-5.3.2:diagonal_motion_law"
+          ]
+        },
+        {
+          "id": "harmonic-solutions",
+          "kind": "derivation",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "式5.3.7",
+          "formal_scope": "任意cos/sin振幅和不同频率构造全局二阶Motion；正频率恢复任意位置和速度初态。",
+          "obligation_ids": [
+            "liang-5.3.2:diagonal_motion_law",
+            "liang-5.3.2:diagonal_motion_initial",
+            "liang-5.3.2:general_normal_motion"
+          ]
+        },
+        {
+          "id": "amplitude-phase-completeness",
+          "kind": "derivation",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "式5.3.7及频率定义",
+          "formal_scope": "证明cos/sin振幅等价Ccos(omega t+phi)，含零振幅；正定能量推出同初态全局唯一，每个解都具有该表示。",
+          "obligation_ids": [
+            "liang-5.3.2:amplitude_phase",
+            "liang-5.3.2:motion_unique_global",
+            "liang-5.3.2:diagonal_general_solution"
+          ]
+        },
+        {
+          "id": "normal-coordinate-meaning",
+          "kind": "definition",
+          "source_page_ids": [
+            "liang-152"
+          ],
+          "source_locator": "式5.3.7之后至§5.3.3之前",
+          "formal_scope": "同一S,T使T,V同时对角、动力学解耦，并将原系统每条解映为独立振幅/相位运动；未声称一般非线性系统由此精确线性化。",
+          "obligation_ids": [
+            "liang-5.3.2:simultaneous_diagonalization",
+            "liang-5.3.2:general_modal_solution"
+          ]
+        }
+      ],
+      "obligations": [
+        {
+          "id": "liang-5.3.2:mass_whitening",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "mass_whitening",
+          "statement_id": "mass_whitening.universal.v1",
+          "expected_type_digest": "sha256:cf5d58105c1bc50eb1646783722a8aa68d3d7b15623dc83540a2d45e6050520a",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:quadratic_fderivative",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "quadratic_fderivative",
+          "statement_id": "quadratic_fderivative.universal.v1",
+          "expected_type_digest": "sha256:ccec5852df2022e030879c1c79ff25c8e83ce688587adc2acd594861f724c9d7",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:quadratic_euler_lagrange",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "quadratic_euler_lagrange",
+          "statement_id": "quadratic_euler_lagrange.universal.v1",
+          "expected_type_digest": "sha256:1c77580b54b18ec945b5efa10bdec04248b5bc1c456c831f27c86f30d52aa234",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:simultaneous_diagonalization",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "simultaneous_diagonalization",
+          "statement_id": "simultaneous_diagonalization.universal.v1",
+          "expected_type_digest": "sha256:f391fd740199f7fd2359e89f77b18737e1e5e36b336e15cf24978082a3a6f374",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:diagonal_lagrangian",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "diagonal_lagrangian",
+          "statement_id": "diagonal_lagrangian.universal.v1",
+          "expected_type_digest": "sha256:c9bff0a8aa2aa00ea668ed49f96bd06073fb1a77e5f2ba3a4c397737bfc5ec2f",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:transformed_law",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "transformed_law",
+          "statement_id": "transformed_law.universal.v1",
+          "expected_type_digest": "sha256:2204afe1da75aed3ec13dfd5245ac93777b3fedb80adc780929e0606db9d6bba",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:decoupled_law",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "decoupled_law",
+          "statement_id": "decoupled_law.universal.v1",
+          "expected_type_digest": "sha256:0149cabdfb7906d90f32f87038aead1854f27404bc2ee146241549431ec3a87c",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:diagonal_motion_law",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "diagonal_motion_law",
+          "statement_id": "diagonal_motion_law.universal.v1",
+          "expected_type_digest": "sha256:742f26af0aa9ab1ad1b1a5236482e152292a0d516ecf4e640ba9796c9e699c8e",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:diagonal_motion_initial",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "diagonal_motion_initial",
+          "statement_id": "diagonal_motion_initial.universal.v1",
+          "expected_type_digest": "sha256:b851c6c597d73f1070654513fd0effaa4bb7473baff6792471f384935938fa32",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:diagonal_general_solution",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "diagonal_general_solution",
+          "statement_id": "diagonal_general_solution.universal.v1",
+          "expected_type_digest": "sha256:a4fc5b151d39822d75e8b1336c7eb6c6e49b93292af9c020084257cf3882186e",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:general_modal_solution",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "general_modal_solution",
+          "statement_id": "general_modal_solution.universal.v1",
+          "expected_type_digest": "sha256:d4940a5d5fb58b9579ff576231e81464b19c31242ae05b99d0acd015bddd5432",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:amplitude_phase",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "amplitude_phase",
+          "statement_id": "amplitude_phase.universal.v1",
+          "expected_type_digest": "sha256:3f75724bc52497fbfa2cb1600e13ffea2775518cd955f3ce6e563ceed608d1d8",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:motion_unique_global",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "motion_unique_global",
+          "statement_id": "motion_unique_global.universal.v1",
+          "expected_type_digest": "sha256:43f1af15a76efefb3b0bd8540c6c2705465be532223c1d3a0b215fc2d4cb37de",
+          "mapping_id": "normal_coordinates"
+        },
+        {
+          "id": "liang-5.3.2:general_normal_motion",
+          "catalog_id": "mechanics.coupled_oscillations",
+          "theorem_id": "general_normal_motion",
+          "statement_id": "general_normal_motion.universal.v1",
+          "expected_type_digest": "sha256:bd7f13a62e955e1d9768cbcb904d9cccc6119e308addc82448687f408de3cbda",
+          "mapping_id": "normal_coordinates"
+        }
+      ]
+    }
+  ],
+  "inventory_digest": "sha256:f55da32fdfcf78b2447f171cba82ae6973db1dad9f2bdcb665877b14f39b931b"
+}

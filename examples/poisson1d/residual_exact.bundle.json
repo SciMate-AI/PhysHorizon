@@ -1,0 +1,348 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d044b4b216f060e6ce398b2a7e8c1bf1912696275f012700615efc4ae1409a8a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "candidate",
+      "input_refs": [
+        {
+          "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0940b50abf6d25cae025b3773dcffc829aaee9318b912d30096e70a9f2149bac",
+          "id": "problem"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficients": [
+          "0",
+          "1",
+          "0",
+          "-1"
+        ],
+        "context_ref": "context",
+        "problem_ref": "problem",
+        "producer": {
+          "adapter_id": "surrogate.bernstein",
+          "control_values": [
+            "0",
+            "1/3",
+            "2/3",
+            "0"
+          ],
+          "version": "0.1.0"
+        },
+        "representation": "power_polynomial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bffa2b351dae63c2895c80d3549b05e576af70e3eeb848e81e9602c1026090d4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:bffa2b351dae63c2895c80d3549b05e576af70e3eeb848e81e9602c1026090d4",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d326d584b784f70240cf58564da3e458129e51deae6e0f782fa25fad436bf1fa",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:90beb9b53752abfe94c5afb4f13705446ff7e038953939f81679c0dec62a8633",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:0940b50abf6d25cae025b3773dcffc829aaee9318b912d30096e70a9f2149bac",
+          "id": "problem"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.poisson_residual",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "premise_refs": [],
+        "source_view_ref": "problem",
+        "statement_id": "poisson_reference_free_residual_stability.v1",
+        "target_view_ref": "candidate",
+        "theorem_id": "poisson_residual"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d3057d5c4c928314907cecde0d1713df0eb0d8f3e587deb4a51aa8233709b491",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:b0a32cb48005baa54c5ee6c8d3027aca6a4968ef2b7d4793bd8b8d11568b78f6",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:cbe32b2a48b61c4cfb9c0a64c7aed258ec1adf448782e230e93ad61d11ed00c6",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "classical_scalar_poisson",
+          "closed_unit_interval"
+        ],
+        "coordinate": "x",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "dimensionless"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d326d584b784f70240cf58564da3e458129e51deae6e0f782fa25fad436bf1fa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:bffa2b351dae63c2895c80d3549b05e576af70e3eeb848e81e9602c1026090d4",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:d3057d5c4c928314907cecde0d1713df0eb0d8f3e587deb4a51aa8233709b491",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d326d584b784f70240cf58564da3e458129e51deae6e0f782fa25fad436bf1fa",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:90beb9b53752abfe94c5afb4f13705446ff7e038953939f81679c0dec62a8633",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:0940b50abf6d25cae025b3773dcffc829aaee9318b912d30096e70a9f2149bac",
+          "id": "problem"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "plugin_id": "pde.poisson1d.residual_certificate",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:33d6494a009e7b6fbe4cb4f72611f6e34b2502d7fc85633ffed92a04b913c4f5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "candidate": "exact_polynomial_reconstruction",
+        "certification": "residual_stability_without_reference",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "package_id": "pde.poisson1d.residual",
+        "problem": "-u''=f on [0,1]; prescribed Dirichlet endpoints",
+        "space": "classical_C2_dimensionless",
+        "stability_constants": {
+          "gradient": "1",
+          "value": "1"
+        },
+        "statement_id": "poisson_reference_free_residual_stability.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:90beb9b53752abfe94c5afb4f13705446ff7e038953939f81679c0dec62a8633",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "problem",
+      "input_refs": [
+        {
+          "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "boundary": {
+          "kind": "dirichlet",
+          "left": "0",
+          "right": "0"
+        },
+        "context_ref": "context",
+        "domain": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "forcing": [
+          "0",
+          "6"
+        ],
+        "law_id": "negative_second_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0940b50abf6d25cae025b3773dcffc829aaee9318b912d30096e70a9f2149bac",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:d044b4b216f060e6ce398b2a7e8c1bf1912696275f012700615efc4ae1409a8a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:bffa2b351dae63c2895c80d3549b05e576af70e3eeb848e81e9602c1026090d4",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:c1d456bc20ba2b1f866a759b6d4461abe5425ff0978aa1e754ae0b5c8c20f9dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:33d6494a009e7b6fbe4cb4f72611f6e34b2502d7fc85633ffed92a04b913c4f5",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:0940b50abf6d25cae025b3773dcffc829aaee9318b912d30096e70a9f2149bac",
+          "id": "problem"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [
+          "value",
+          "gradient"
+        ],
+        "plugin_id": "pde.poisson1d.residual_certificate",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f0d3b1e64b715c8ef2c3c27ca135e70598d235a89f47060e4093d8b96981fd38",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:cbe32b2a48b61c4cfb9c0a64c7aed258ec1adf448782e230e93ad61d11ed00c6",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "description": "A one-dimensional static field on the unit interval",
+        "parameter_slots": {
+          "dimensional_interpretation": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b0a32cb48005baa54c5ee6c8d3027aca6a4968ef2b7d4793bd8b8d11568b78f6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson_residual/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "Dimensionless Poisson verification experiment with explicitly reconstructed candidates"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cbe32b2a48b61c4cfb9c0a64c7aed258ec1adf448782e230e93ad61d11ed00c6",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:f0d3b1e64b715c8ef2c3c27ca135e70598d235a89f47060e4093d8b96981fd38"
+  }
+}

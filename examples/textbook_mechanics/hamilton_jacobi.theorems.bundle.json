@@ -1,0 +1,212 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:characteristic_hamilton",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed5146e15e95540664f8901b62ba6d0cf13251bf6d6688e01c2b7c83a60a7ec6",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "characteristic_hamilton.universal.v1",
+        "theorem_id": "characteristic_hamilton"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2e7be0b963f334ff72e9f24c6d847b80ab76fd5ab9cb8a40dc761cbfa1306efa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:differentiated_hj",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed5146e15e95540664f8901b62ba6d0cf13251bf6d6688e01c2b7c83a60a7ec6",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "differentiated_hj.universal.v1",
+        "theorem_id": "differentiated_hj"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f6482c324d387960da9314fc4772a7d65e81fbe479c6583e7a3de8ee8b29a418",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:momentum_chain",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed5146e15e95540664f8901b62ba6d0cf13251bf6d6688e01c2b7c83a60a7ec6",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "momentum_chain.universal.v1",
+        "theorem_id": "momentum_chain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6770aa60c819bed671076bd771c060bd7e5851205f040df17092e1067c6300b2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.hamilton_jacobi",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "principal_function",
+            "actual_hessian",
+            "characteristic_graph"
+          ],
+          "laws": [
+            "hamilton_jacobi_pde",
+            "position_characteristic"
+          ],
+          "observables": [],
+          "package_id": "mechanics.hamilton_jacobi",
+          "theorems": [
+            "characteristic_hamilton",
+            "differentiated_hj",
+            "momentum_chain"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:9bb69d000083d5b3af3ea85c82e7bc6b51dd73f522c5c09d30b28f051fa9047e",
+        "templates": {
+          "characteristic_hamilton": "characteristic_hamilton.universal.v1",
+          "differentiated_hj": "differentiated_hj.universal.v1",
+          "momentum_chain": "momentum_chain.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ed5146e15e95540664f8901b62ba6d0cf13251bf6d6688e01c2b7c83a60a7ec6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:2e7be0b963f334ff72e9f24c6d847b80ab76fd5ab9cb8a40dc761cbfa1306efa",
+          "id": "claim:characteristic_hamilton"
+        },
+        {
+          "digest": "sha256:f6482c324d387960da9314fc4772a7d65e81fbe479c6583e7a3de8ee8b29a418",
+          "id": "claim:differentiated_hj"
+        },
+        {
+          "digest": "sha256:6770aa60c819bed671076bd771c060bd7e5851205f040df17092e1067c6300b2",
+          "id": "claim:momentum_chain"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed5146e15e95540664f8901b62ba6d0cf13251bf6d6688e01c2b7c83a60a7ec6",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:characteristic_hamilton",
+          "claim:differentiated_hj",
+          "claim:momentum_chain"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dffce169e865eabeb7a4b6f8cccd8a4cc8e50864b90bb9433fb9945ffacd1ef7",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:dffce169e865eabeb7a4b6f8cccd8a4cc8e50864b90bb9433fb9945ffacd1ef7"
+  }
+}

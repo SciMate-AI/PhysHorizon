@@ -1,0 +1,516 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8aa5828968d66441124c60bf7e3ce09cf5b07ed79973c9fc104d578de1a4f603",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c35bf78d2b648209078d07b93b6f934211d5ad954405b6337bf636d1e53b2c83",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:7960a9991bfef11b86549314f1303949422320c1a29c00a24f7930a8a2b9bd89",
+          "id": "macro"
+        },
+        {
+          "digest": "sha256:d370f36dd7f9fc46e47cceda6a22cae71a60962cad0b2b9e7727f3c318e48922",
+          "id": "micro"
+        },
+        {
+          "digest": "sha256:3a916bd8f3514a6198761b398383ba325db12ecbb9d1c98b133dfb6255bd1e2d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.finite_moment_projection",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "premise_refs": [],
+        "source_view_ref": "micro",
+        "statement_id": "mass_moments_and_quadratic_closure.v1",
+        "target_view_ref": "macro",
+        "theorem_id": "moment_projection"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:88f3793188d64cecbf0e6e9b7081f4f853055c56b97bd377337d1b4dc8b3fc58",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:067c3d1805bfb594645b352bb953931061754917848d81bd7aea1037c056c0db",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:35e3ecd7d9bb5abb0b04708b394ee7d0c5e6ed8ff03755be3e1265ccffa297a4",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "positive_fixed_masses",
+          "inertial_cartesian_1d",
+          "quadratic_external_acceleration"
+        ],
+        "entity_id": "system",
+        "frame": "inertial_cartesian_1d",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b39867ab8bc35a277f881d94df1158a16a085417e862db0df04714315f0ab22c",
+          "id": "state"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "semantics": "specified_microstate",
+        "state_ref": "state"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c35bf78d2b648209078d07b93b6f934211d5ad954405b6337bf636d1e53b2c83",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "field",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        }
+      ],
+      "kind": "physical_field",
+      "payload": {
+        "coefficients": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s^2",
+            "value": "1"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-2",
+            "value": "2"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m^-1*s^-2",
+            "value": "3"
+          }
+        ],
+        "context_ref": "context"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:60c5d08f7d018b2122cc4405565c1b10e1c60bdee8255b89911f05b7ead007a7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:88f3793188d64cecbf0e6e9b7081f4f853055c56b97bd377337d1b4dc8b3fc58",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c35bf78d2b648209078d07b93b6f934211d5ad954405b6337bf636d1e53b2c83",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:7960a9991bfef11b86549314f1303949422320c1a29c00a24f7930a8a2b9bd89",
+          "id": "macro"
+        },
+        {
+          "digest": "sha256:d370f36dd7f9fc46e47cceda6a22cae71a60962cad0b2b9e7727f3c318e48922",
+          "id": "micro"
+        },
+        {
+          "digest": "sha256:3a916bd8f3514a6198761b398383ba325db12ecbb9d1c98b133dfb6255bd1e2d",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "observable_alignment": "same_entity_state_mass_weighted",
+        "package_ref": "package",
+        "plugin_id": "mechanics.finite_moment_projection",
+        "source_view_ref": "micro",
+        "target_view_ref": "macro"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:14c9381825e4b069a522e85f41c5ebec05a6dbd971af9f1fc8ddc20e76844202",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "macro",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:60c5d08f7d018b2122cc4405565c1b10e1c60bdee8255b89911f05b7ead007a7",
+          "id": "field"
+        },
+        {
+          "digest": "sha256:ab8126eca50e34d3551f72be26c0d35f506b59e3e8bbda96cfeb1cc1fdd62820",
+          "id": "macro_horizon"
+        },
+        {
+          "digest": "sha256:b39867ab8bc35a277f881d94df1158a16a085417e862db0df04714315f0ab22c",
+          "id": "state"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "entity_id": "system",
+        "field_ref": "field",
+        "horizon_ref": "macro_horizon",
+        "representation": "mass_center_point",
+        "state_ref": "state"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7960a9991bfef11b86549314f1303949422320c1a29c00a24f7930a8a2b9bd89",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "macro_horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c35bf78d2b648209078d07b93b6f934211d5ad954405b6337bf636d1e53b2c83",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:3a916bd8f3514a6198761b398383ba325db12ecbb9d1c98b133dfb6255bd1e2d",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "retained_state": [
+          "center_position",
+          "center_velocity"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ab8126eca50e34d3551f72be26c0d35f506b59e3e8bbda96cfeb1cc1fdd62820",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "micro",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:60c5d08f7d018b2122cc4405565c1b10e1c60bdee8255b89911f05b7ead007a7",
+          "id": "field"
+        },
+        {
+          "digest": "sha256:d0f6fb241c8fbdb14614d4a3d490172004b2efbc0231d28f590cedc613c73c46",
+          "id": "micro_horizon"
+        },
+        {
+          "digest": "sha256:b39867ab8bc35a277f881d94df1158a16a085417e862db0df04714315f0ab22c",
+          "id": "state"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "entity_id": "system",
+        "field_ref": "field",
+        "horizon_ref": "micro_horizon",
+        "representation": "finite_particles",
+        "state_ref": "state"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d370f36dd7f9fc46e47cceda6a22cae71a60962cad0b2b9e7727f3c318e48922",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "micro_horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c35bf78d2b648209078d07b93b6f934211d5ad954405b6337bf636d1e53b2c83",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:3a916bd8f3514a6198761b398383ba325db12ecbb9d1c98b133dfb6255bd1e2d",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "retained_state": [
+          "all_particle_positions",
+          "all_particle_velocities"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d0f6fb241c8fbdb14614d4a3d490172004b2efbc0231d28f590cedc613c73c46",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "closure": "mean(field)-field(mean)=c*variance(position)",
+        "energy": "micro_kinetic=bulk_kinetic+total_mass*variance(velocity)/2",
+        "field": "a+b*x+c*x^2",
+        "package_id": "mechanics.finite_moment_projection",
+        "projection": "mass_weighted_position_velocity",
+        "semantics": "one_specified_microstate_not_time_evolution",
+        "statement_id": "mass_moments_and_quadratic_closure.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3a916bd8f3514a6198761b398383ba325db12ecbb9d1c98b133dfb6255bd1e2d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:8aa5828968d66441124c60bf7e3ce09cf5b07ed79973c9fc104d578de1a4f603",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:14c9381825e4b069a522e85f41c5ebec05a6dbd971af9f1fc8ddc20e76844202",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:7960a9991bfef11b86549314f1303949422320c1a29c00a24f7930a8a2b9bd89",
+          "id": "macro"
+        },
+        {
+          "digest": "sha256:d370f36dd7f9fc46e47cceda6a22cae71a60962cad0b2b9e7727f3c318e48922",
+          "id": "micro"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [
+          "acceleration",
+          "kinetic_energy"
+        ],
+        "plugin_id": "mechanics.finite_moment_projection",
+        "source_view_ref": "micro",
+        "target_view_ref": "macro"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9593a45cc16e5cc1ca76da28ed2e73cf7b8bced2b79a6912740056fd0e1eeb92",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:35e3ecd7d9bb5abb0b04708b394ee7d0c5e6ed8ff03755be3e1265ccffa297a4",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "system",
+            "sort": "physical_system"
+          }
+        ],
+        "parameter_slots": {
+          "external_field": {
+            "kind": "Unknown"
+          },
+          "masses": {
+            "kind": "Unknown"
+          },
+          "positions": {
+            "kind": "Unknown"
+          },
+          "velocities": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:067c3d1805bfb594645b352bb953931061754917848d81bd7aea1037c056c0db",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "source_kind": "explicit_model_specification",
+        "text": "A finite mechanical system and two moment horizons"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:35e3ecd7d9bb5abb0b04708b394ee7d0c5e6ed8ff03755be3e1265ccffa297a4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.finite_moment_projection/0.1",
+      "id": "state",
+      "input_refs": [
+        {
+          "digest": "sha256:009e0ec70012f78ca144fd8c185caa8e89d71d7d7c611c1e518d345d389505e8",
+          "id": "context"
+        }
+      ],
+      "kind": "physical_state",
+      "payload": {
+        "context_ref": "context",
+        "masses": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg",
+            "value": "1"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg",
+            "value": "3"
+          }
+        ],
+        "positions": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "-1"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "1"
+          }
+        ],
+        "velocities": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "2"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "-2"
+          }
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b39867ab8bc35a277f881d94df1158a16a085417e862db0df04714315f0ab22c",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:9593a45cc16e5cc1ca76da28ed2e73cf7b8bced2b79a6912740056fd0e1eeb92"
+  }
+}

@@ -1,0 +1,45 @@
+#!/usr/bin/env python3
+"""Execute public tutorial Python blocks from a temporary working directory."""
+import argparse
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+
+ROOT=Path(__file__).resolve().parents[1]
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--require-lean',action='store_true')
+    args=parser.parse_args()
+    env=dict(os.environ,PYTHONPATH=str(ROOT/'src'))
+    count=0
+    marker=chr(96)*3
+    for relative in ('getting-started/quickstart.md','tutorials/first-theorem.md',
+                     'tutorials/model-and-horizon.md','tutorials/reuse.md'):
+        path=ROOT/'site_docs'/relative
+        blocks=re.findall(marker+r'python\n(.*?)'+marker,path.read_text(),re.S)
+        for block in blocks:
+            checks=''
+            if args.require_lean:
+                checks='\nfrom physhorizon.lean_backend import LeanBackend\nassert LeanBackend().status()["available"]\n'
+                if not relative.endswith('reuse.md'):
+                    checks += 'assert assessment["overall"]["verdict"] == "pass"\n'
+                if relative.endswith('first-theorem.md'):
+                    checks += 'assert description["reason"] == "checked"\nassert description["rows"]\nassert all(row["kernel_checked"] for row in description["rows"])\n'
+                if relative.endswith('quickstart.md'):
+                    checks += 'assert replay(bundle, assessment)["verdict"] == "pass"\n'
+                if relative.endswith('reuse.md'):
+                    checks += 'assert application["complete"]\nassert application_replay["verdict"] == "pass"\nassert result["complete"] is False\nassert result["remaining_obligations"]\nassert "certificate" not in result\n'
+            with tempfile.TemporaryDirectory(prefix='physhorizon-tutorial-') as temp:
+                script=Path(temp)/'tutorial.py';script.write_text(block+checks)
+                p=subprocess.run([sys.executable,str(script)],cwd=temp,env=env,capture_output=True,text=True)
+                if p.returncode:raise RuntimeError(relative+'\n'+p.stdout+'\n'+p.stderr)
+            count+=1;print(relative+': passed',flush=True)
+    print('Executed',count,'public tutorial blocks outside the repository working directory')
+
+
+if __name__=='__main__':main()

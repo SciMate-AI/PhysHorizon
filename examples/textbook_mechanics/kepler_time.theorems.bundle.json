@@ -1,0 +1,971 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:angular_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "angular_momentum.universal.v1",
+        "theorem_id": "angular_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c7e92b1fbd699c17d602ddca1522313d20a5e5b25f0f848845522074ccd5ebfe",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:anomaly_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "anomaly_derivative.universal.v1",
+        "theorem_id": "anomaly_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b0405da5eb95b631d94836ffbc07b6dcdbc8685afcfad88dcecab5034b0c48f5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:anomaly_return",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "anomaly_return.universal.v1",
+        "theorem_id": "anomaly_return"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5b72e5f600919e84ed2baa96083b33d15ff39533fa99259705d6f56a23ab2a0a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:anomaly_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "anomaly_unique.universal.v1",
+        "theorem_id": "anomaly_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3c9313b257d40251b6477aaaba4fb53a9a5a5668c0bac72ede92e8de4954c384",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:area_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "area_derivative.universal.v1",
+        "theorem_id": "area_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:633ace3922d42df25350e37e21e42894179df706755dc9bc55c5dfc5215ae134",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:area_integral",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "area_integral.universal.v1",
+        "theorem_id": "area_integral"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:71cc1526cf54aac2628b2891aba29f3ac9de4d14a56825758c3a3b748f89419a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:area_time",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "area_time.universal.v1",
+        "theorem_id": "area_time"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a1b906d48a3429041560e5dea2642db6175dd46b51f799538a0307099bbb4d4e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:denominator_pos",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "denominator_pos.universal.v1",
+        "theorem_id": "denominator_pos"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7c915dac04e19042e97ac90d90830d3861cebb63018bad78b4250399f89ff754",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:factor_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "factor_derivative.universal.v1",
+        "theorem_id": "factor_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fb9fdbbc28d91d43c08cb91c09fa8b73acfbfff8167578a12d3fa8511788a121",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:factor_pos",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "factor_pos.universal.v1",
+        "theorem_id": "factor_pos"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fb4f2c62643af6d9b5ff042911c53dd831ffdf682b8a6798424bdfed675ad719",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inverse_residual",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inverse_residual.universal.v1",
+        "theorem_id": "inverse_residual"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:da2c5d48ebd4c395519a9125a4c0bbc7b402ed38a1a666352fb689f58721b88d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kepler_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kepler_equation.universal.v1",
+        "theorem_id": "kepler_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5a2040f538c87a3b0d5f4de911a55390fbfb2cb5fc8bcede8d5dee6faf056797",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kepler_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kepler_law.universal.v1",
+        "theorem_id": "kepler_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e7d5a573b4080ae6e723a653e114b331911208c4a936ffbe4f2af0a01070ec17",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:mean_bounds",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "mean_bounds.universal.v1",
+        "theorem_id": "mean_bounds"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:873f255d6f7da598e5b019a4b6314696180e2b62bec7faaf603406440492fbc0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:mean_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "mean_derivative.universal.v1",
+        "theorem_id": "mean_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:27acced28bdc1f1eb3e77bd0346e25812a6355c9fe27116c825aa3496457905f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:mean_strictMono",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "mean_strictMono.universal.v1",
+        "theorem_id": "mean_strictMono"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:01b40a6eb295bfab6e15fdfea1565d806d8afd2c5f1193aac03a50e0763a98d5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:mean_surjective",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "mean_surjective.universal.v1",
+        "theorem_id": "mean_surjective"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e502a73d6a7ac6ed5e4a8ee31c419dc8f4b35a470740a7575733bc6f1ea4af5a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:minor_pos",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "minor_pos.universal.v1",
+        "theorem_id": "minor_pos"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:24154b26303f7fef133960e2609f3c97dc42abde4955efb859c1b956d8d4833e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:minor_square",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "minor_square.universal.v1",
+        "theorem_id": "minor_square"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:04e64c482af6b0e11477bc2746ff8952d9f1ea25f32004ea1d38e596710c5033",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:orbital_return",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "orbital_return.universal.v1",
+        "theorem_id": "orbital_return"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b266676c0fe98df0b237506611639ba1618e41fe839865f78b3075916e4037f4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:periapsis",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "periapsis.universal.v1",
+        "theorem_id": "periapsis"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:208ce34a781754397172b3ef39e9a90051d815c7d773101565dd977da540578d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:position_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "position_derivative.universal.v1",
+        "theorem_id": "position_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:be54eed78644867ac6af8edf01da2037ea89f81092be2b42c96aac852efe0533",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:radius_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "radius_formula.universal.v1",
+        "theorem_id": "radius_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0fa6bd1bcb5c4767bf2af3a42e954400b8be8eee1ea75e7c3a3f2cb6d947312b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rate_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rate_derivative.universal.v1",
+        "theorem_id": "rate_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1d40f2b222f467eb2ecd8a7fb9eb1d94850a8b3ee80202d43a63b1286e71cb0e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:third_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "third_law.universal.v1",
+        "theorem_id": "third_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0248c1a5755175ad4f1cbdb79d616e497cd718e26569cd9a2e1685a91bbfcb2c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_derivative.universal.v1",
+        "theorem_id": "velocity_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:889a4d6794a0a097503644c2ac2546a719525a775806a303b6bc1ba426ca2f39",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.kepler_time",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "eccentric_anomaly",
+            "elliptic_motion",
+            "swept_area",
+            "inverse_residual"
+          ],
+          "laws": [
+            "inverse_square_acceleration"
+          ],
+          "observables": [],
+          "package_id": "mechanics.kepler_time",
+          "theorems": [
+            "angular_momentum",
+            "anomaly_derivative",
+            "anomaly_return",
+            "anomaly_unique",
+            "area_derivative",
+            "area_integral",
+            "area_time",
+            "denominator_pos",
+            "factor_derivative",
+            "factor_pos",
+            "inverse_residual",
+            "kepler_equation",
+            "kepler_law",
+            "mean_bounds",
+            "mean_derivative",
+            "mean_strictMono",
+            "mean_surjective",
+            "minor_pos",
+            "minor_square",
+            "orbital_return",
+            "periapsis",
+            "position_derivative",
+            "radius_formula",
+            "rate_derivative",
+            "third_law",
+            "velocity_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:3c8dac1ba13854714b31544bff481c9b9d963e97dd978f9a30baa48e3c64d081",
+        "templates": {
+          "angular_momentum": "angular_momentum.universal.v1",
+          "anomaly_derivative": "anomaly_derivative.universal.v1",
+          "anomaly_return": "anomaly_return.universal.v1",
+          "anomaly_unique": "anomaly_unique.universal.v1",
+          "area_derivative": "area_derivative.universal.v1",
+          "area_integral": "area_integral.universal.v1",
+          "area_time": "area_time.universal.v1",
+          "denominator_pos": "denominator_pos.universal.v1",
+          "factor_derivative": "factor_derivative.universal.v1",
+          "factor_pos": "factor_pos.universal.v1",
+          "inverse_residual": "inverse_residual.universal.v1",
+          "kepler_equation": "kepler_equation.universal.v1",
+          "kepler_law": "kepler_law.universal.v1",
+          "mean_bounds": "mean_bounds.universal.v1",
+          "mean_derivative": "mean_derivative.universal.v1",
+          "mean_strictMono": "mean_strictMono.universal.v1",
+          "mean_surjective": "mean_surjective.universal.v1",
+          "minor_pos": "minor_pos.universal.v1",
+          "minor_square": "minor_square.universal.v1",
+          "orbital_return": "orbital_return.universal.v1",
+          "periapsis": "periapsis.universal.v1",
+          "position_derivative": "position_derivative.universal.v1",
+          "radius_formula": "radius_formula.universal.v1",
+          "rate_derivative": "rate_derivative.universal.v1",
+          "third_law": "third_law.universal.v1",
+          "velocity_derivative": "velocity_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:c7e92b1fbd699c17d602ddca1522313d20a5e5b25f0f848845522074ccd5ebfe",
+          "id": "claim:angular_momentum"
+        },
+        {
+          "digest": "sha256:b0405da5eb95b631d94836ffbc07b6dcdbc8685afcfad88dcecab5034b0c48f5",
+          "id": "claim:anomaly_derivative"
+        },
+        {
+          "digest": "sha256:5b72e5f600919e84ed2baa96083b33d15ff39533fa99259705d6f56a23ab2a0a",
+          "id": "claim:anomaly_return"
+        },
+        {
+          "digest": "sha256:3c9313b257d40251b6477aaaba4fb53a9a5a5668c0bac72ede92e8de4954c384",
+          "id": "claim:anomaly_unique"
+        },
+        {
+          "digest": "sha256:633ace3922d42df25350e37e21e42894179df706755dc9bc55c5dfc5215ae134",
+          "id": "claim:area_derivative"
+        },
+        {
+          "digest": "sha256:71cc1526cf54aac2628b2891aba29f3ac9de4d14a56825758c3a3b748f89419a",
+          "id": "claim:area_integral"
+        },
+        {
+          "digest": "sha256:a1b906d48a3429041560e5dea2642db6175dd46b51f799538a0307099bbb4d4e",
+          "id": "claim:area_time"
+        },
+        {
+          "digest": "sha256:7c915dac04e19042e97ac90d90830d3861cebb63018bad78b4250399f89ff754",
+          "id": "claim:denominator_pos"
+        },
+        {
+          "digest": "sha256:fb9fdbbc28d91d43c08cb91c09fa8b73acfbfff8167578a12d3fa8511788a121",
+          "id": "claim:factor_derivative"
+        },
+        {
+          "digest": "sha256:fb4f2c62643af6d9b5ff042911c53dd831ffdf682b8a6798424bdfed675ad719",
+          "id": "claim:factor_pos"
+        },
+        {
+          "digest": "sha256:da2c5d48ebd4c395519a9125a4c0bbc7b402ed38a1a666352fb689f58721b88d",
+          "id": "claim:inverse_residual"
+        },
+        {
+          "digest": "sha256:5a2040f538c87a3b0d5f4de911a55390fbfb2cb5fc8bcede8d5dee6faf056797",
+          "id": "claim:kepler_equation"
+        },
+        {
+          "digest": "sha256:e7d5a573b4080ae6e723a653e114b331911208c4a936ffbe4f2af0a01070ec17",
+          "id": "claim:kepler_law"
+        },
+        {
+          "digest": "sha256:873f255d6f7da598e5b019a4b6314696180e2b62bec7faaf603406440492fbc0",
+          "id": "claim:mean_bounds"
+        },
+        {
+          "digest": "sha256:27acced28bdc1f1eb3e77bd0346e25812a6355c9fe27116c825aa3496457905f",
+          "id": "claim:mean_derivative"
+        },
+        {
+          "digest": "sha256:01b40a6eb295bfab6e15fdfea1565d806d8afd2c5f1193aac03a50e0763a98d5",
+          "id": "claim:mean_strictMono"
+        },
+        {
+          "digest": "sha256:e502a73d6a7ac6ed5e4a8ee31c419dc8f4b35a470740a7575733bc6f1ea4af5a",
+          "id": "claim:mean_surjective"
+        },
+        {
+          "digest": "sha256:24154b26303f7fef133960e2609f3c97dc42abde4955efb859c1b956d8d4833e",
+          "id": "claim:minor_pos"
+        },
+        {
+          "digest": "sha256:04e64c482af6b0e11477bc2746ff8952d9f1ea25f32004ea1d38e596710c5033",
+          "id": "claim:minor_square"
+        },
+        {
+          "digest": "sha256:b266676c0fe98df0b237506611639ba1618e41fe839865f78b3075916e4037f4",
+          "id": "claim:orbital_return"
+        },
+        {
+          "digest": "sha256:208ce34a781754397172b3ef39e9a90051d815c7d773101565dd977da540578d",
+          "id": "claim:periapsis"
+        },
+        {
+          "digest": "sha256:be54eed78644867ac6af8edf01da2037ea89f81092be2b42c96aac852efe0533",
+          "id": "claim:position_derivative"
+        },
+        {
+          "digest": "sha256:0fa6bd1bcb5c4767bf2af3a42e954400b8be8eee1ea75e7c3a3f2cb6d947312b",
+          "id": "claim:radius_formula"
+        },
+        {
+          "digest": "sha256:1d40f2b222f467eb2ecd8a7fb9eb1d94850a8b3ee80202d43a63b1286e71cb0e",
+          "id": "claim:rate_derivative"
+        },
+        {
+          "digest": "sha256:0248c1a5755175ad4f1cbdb79d616e497cd718e26569cd9a2e1685a91bbfcb2c",
+          "id": "claim:third_law"
+        },
+        {
+          "digest": "sha256:889a4d6794a0a097503644c2ac2546a719525a775806a303b6bc1ba426ca2f39",
+          "id": "claim:velocity_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:81205d459b4ce74f70efeabb8cdd26f7670bbb2fe288bef5f2259659dad30200",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:angular_momentum",
+          "claim:anomaly_derivative",
+          "claim:anomaly_return",
+          "claim:anomaly_unique",
+          "claim:area_derivative",
+          "claim:area_integral",
+          "claim:area_time",
+          "claim:denominator_pos",
+          "claim:factor_derivative",
+          "claim:factor_pos",
+          "claim:inverse_residual",
+          "claim:kepler_equation",
+          "claim:kepler_law",
+          "claim:mean_bounds",
+          "claim:mean_derivative",
+          "claim:mean_strictMono",
+          "claim:mean_surjective",
+          "claim:minor_pos",
+          "claim:minor_square",
+          "claim:orbital_return",
+          "claim:periapsis",
+          "claim:position_derivative",
+          "claim:radius_formula",
+          "claim:rate_derivative",
+          "claim:third_law",
+          "claim:velocity_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8daee04e5d531806a1d2b46c61e65717937a037f3a3fadd09db09b1c7a151158",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:8daee04e5d531806a1d2b46c61e65717937a037f3a3fadd09db09b1c7a151158"
+  }
+}

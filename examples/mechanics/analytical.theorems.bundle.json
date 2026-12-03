@@ -1,0 +1,347 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:conservative_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "conservative_energy.universal.v1",
+        "theorem_id": "conservative_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:609c7e92de08a909af4103ae0818551f507b6485e563c747e07d3380887eca9a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hamiltonian_partials",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hamiltonian_partials.universal.v1",
+        "theorem_id": "hamiltonian_partials"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f4908786b691c1d8c8684dac6140010ac02edd86df36c4196da86d4bcaeb0dd1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lagrangian_partials",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lagrangian_partials.universal.v1",
+        "theorem_id": "lagrangian_partials"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:397571e1baad72cca10784ce632e76864fc196be0cf216b1f140a48a8e4c7c9d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:legendre_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "legendre_energy.universal.v1",
+        "theorem_id": "legendre_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:359bd2f2bd1027684101c1727999b96c7213cb7c3f53eb5db6edc7693953d2fb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:newton_euler_lagrange",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "newton_euler_lagrange.universal.v1",
+        "theorem_id": "newton_euler_lagrange"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6d9f6c058db08a0f5d8800805bb029e6188d3d82a0a03faecc31c9378c7d0047",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:newton_hamilton",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "newton_hamilton.universal.v1",
+        "theorem_id": "newton_hamilton"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0c05d6a75d59e9aaca4608e7c10a420189e7f25f6b3946c7c5ac5fa2987b46f4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:potential_chain_rule",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "potential_chain_rule.universal.v1",
+        "theorem_id": "potential_chain_rule"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dbe3e04df3ba4689de46b64c0a12bbb28aa452c858845dae3487726cc8ce0f1f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.analytical_1d",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "natural_lagrangian",
+            "canonical_momentum",
+            "legendre_transform",
+            "hamiltonian"
+          ],
+          "laws": [
+            "second_law",
+            "conservative_force",
+            "euler_lagrange",
+            "hamilton_equations"
+          ],
+          "observables": [],
+          "package_id": "mechanics.analytical_1d",
+          "theorems": [
+            "conservative_energy",
+            "hamiltonian_partials",
+            "lagrangian_partials",
+            "legendre_energy",
+            "newton_euler_lagrange",
+            "newton_hamilton",
+            "potential_chain_rule"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:f91c95c920905595f3d034e2242f56d49de3fe965109f9408435db016aae6eaf",
+        "templates": {
+          "conservative_energy": "conservative_energy.universal.v1",
+          "hamiltonian_partials": "hamiltonian_partials.universal.v1",
+          "lagrangian_partials": "lagrangian_partials.universal.v1",
+          "legendre_energy": "legendre_energy.universal.v1",
+          "newton_euler_lagrange": "newton_euler_lagrange.universal.v1",
+          "newton_hamilton": "newton_hamilton.universal.v1",
+          "potential_chain_rule": "potential_chain_rule.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:609c7e92de08a909af4103ae0818551f507b6485e563c747e07d3380887eca9a",
+          "id": "claim:conservative_energy"
+        },
+        {
+          "digest": "sha256:f4908786b691c1d8c8684dac6140010ac02edd86df36c4196da86d4bcaeb0dd1",
+          "id": "claim:hamiltonian_partials"
+        },
+        {
+          "digest": "sha256:397571e1baad72cca10784ce632e76864fc196be0cf216b1f140a48a8e4c7c9d",
+          "id": "claim:lagrangian_partials"
+        },
+        {
+          "digest": "sha256:359bd2f2bd1027684101c1727999b96c7213cb7c3f53eb5db6edc7693953d2fb",
+          "id": "claim:legendre_energy"
+        },
+        {
+          "digest": "sha256:6d9f6c058db08a0f5d8800805bb029e6188d3d82a0a03faecc31c9378c7d0047",
+          "id": "claim:newton_euler_lagrange"
+        },
+        {
+          "digest": "sha256:0c05d6a75d59e9aaca4608e7c10a420189e7f25f6b3946c7c5ac5fa2987b46f4",
+          "id": "claim:newton_hamilton"
+        },
+        {
+          "digest": "sha256:dbe3e04df3ba4689de46b64c0a12bbb28aa452c858845dae3487726cc8ce0f1f",
+          "id": "claim:potential_chain_rule"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ea3c7f043e011fd5ffc7b53e8d8e85d42cc75ccd56d08406471aa9c4b3774386",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:conservative_energy",
+          "claim:hamiltonian_partials",
+          "claim:lagrangian_partials",
+          "claim:legendre_energy",
+          "claim:newton_euler_lagrange",
+          "claim:newton_hamilton",
+          "claim:potential_chain_rule"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bb66bbb5d9b02796fd364458b0e720c025b8edf719cc76302ebcc9d3f3ab623c",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:bb66bbb5d9b02796fd364458b0e720c025b8edf719cc76302ebcc9d3f3ab623c"
+  }
+}

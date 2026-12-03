@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physhorizon-community-impulse-example"
+version = "0.1.0"
+description = "An explicit external PhysHorizon theorem package example"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["physhorizon>=0.19,<0.20"]
+
+[project.scripts]
+physhorizon-community-impulse = "run:main"
+
+[tool.setuptools]
+py-modules = ["extension", "run"]

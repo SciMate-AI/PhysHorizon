@@ -1,0 +1,77 @@
+name: Validate or publish a Python release
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Validation is the default. Publishing needs a matching version tag and Trusted Publisher.'
+        type: choice
+        options: [validate, testpypi, pypi]
+        default: validate
+        required: true
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[dev,docs]'
+      - name: Check publishing tag matches package version
+        if: inputs.target != 'validate'
+        shell: python
+        run: |
+          import os
+          from physhorizon import __version__
+          assert os.environ['GITHUB_REF'] == 'refs/tags/v' + __version__, 'Publish from matching version tag'
+      - name: Provision the formal backend for publication
+        if: inputs.target != 'validate'
+        run: physhorizon setup-lean
+      - run: python -m unittest discover -s tests -v
+        env:
+          PHYSHORIZON_REQUIRE_LEAN: '${{ inputs.target != ''validate'' && ''1'' || ''0'' }}'
+      - name: Recheck all local Lean declaration modules
+        if: inputs.target != 'validate'
+        run: python tools/check_lean.py
+      - run: mkdocs build --strict
+      - run: python tools/check_design.py
+      - run: python tools/check_release.py
+      - run: python tools/smoke_wheel.py dist/physhorizon-*-py3-none-any.whl
+      - name: Verify the installed wheel against the actual backend
+        if: inputs.target != 'validate'
+        run: python tools/smoke_wheel.py dist/physhorizon-*-py3-none-any.whl --require-lean
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-distributions
+          path: dist/
+          if-no-files-found: error
+  testpypi:
+    if: inputs.target == 'testpypi'
+    needs: build
+    runs-on: ubuntu-latest
+    environment: testpypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: python-distributions
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          repository-url: https://test.pypi.org/legacy/
+  pypi:
+    if: inputs.target == 'pypi'
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: python-distributions
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1

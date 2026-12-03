@@ -1,0 +1,1297 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "acceptance:free_fall",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context:vacuum_radial",
+        "error_limits": {
+          "acceleration": {
+            "epistemic_role": "acceptance_threshold",
+            "kind": "Exact",
+            "unit": "m/s^2",
+            "value": "0.0004"
+          }
+        },
+        "evidence_profile": "scoped_formal_and_numeric",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "model_consistency",
+          "law_instantiation",
+          "derivation",
+          "horizon_link",
+          "numeric_enclosure",
+          "error_budget"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:84a802817e417f1cb526d8ce326d402cc56150dc4c00c5e759127181f93fb1a1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "claim:acceleration_comparison",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+          "id": "domain:radial_comparison"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        },
+        {
+          "digest": "sha256:72f447f81ff87034698eecb1bb8ca84b933808e3c17735355162a9db33b0ca3d",
+          "id": "view:constant_gravity"
+        },
+        {
+          "digest": "sha256:18254ab8330818c0ef2ca5f0fc9be972e9ab18f09ef58bbaf919f9eb8ef77a35",
+          "id": "view:inverse_square"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "binding": {
+          "H": "context.parameters.H",
+          "R": "context.parameters.R",
+          "g0": "context.parameters.g0"
+        },
+        "checker_id": "lean4.free_fall",
+        "context_ref": "context:vacuum_radial",
+        "domain_ref": "domain:radial_comparison",
+        "package_ref": "package:classical.particle",
+        "premise_refs": [],
+        "source_view_ref": "view:inverse_square",
+        "statement_id": "radial_gravity_difference_on_closed_altitude_interval.v1",
+        "target_view_ref": "view:constant_gravity",
+        "theorem_id": "acceleration_comparison"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:530b9c12a36f7d3fb9dd2255d7811b10dba97e08327543aa5310412625d8b048",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "claim:common_preimpact_domain",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+          "id": "domain:radial_comparison"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        },
+        {
+          "digest": "sha256:72f447f81ff87034698eecb1bb8ca84b933808e3c17735355162a9db33b0ca3d",
+          "id": "view:constant_gravity"
+        },
+        {
+          "digest": "sha256:18254ab8330818c0ef2ca5f0fc9be972e9ab18f09ef58bbaf919f9eb8ef77a35",
+          "id": "view:inverse_square"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "binding": {
+          "H": "context.parameters.H",
+          "R": "context.parameters.R",
+          "g0": "context.parameters.g0"
+        },
+        "checker_id": "lean4.free_fall",
+        "context_ref": "context:vacuum_radial",
+        "domain_ref": "domain:radial_comparison",
+        "package_ref": "package:classical.particle",
+        "premise_refs": [],
+        "source_view_ref": "view:inverse_square",
+        "statement_id": "positive_parameters_unique_trajectories_and_common_preimpact_domain.v1",
+        "target_view_ref": "view:constant_gravity",
+        "theorem_id": "common_preimpact_domain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:28584fed7657447bbde1b3ade3ce66973baa5f3de656f9b450a1bf2adc9d802f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "claim:first_crossing_comparison",
+      "input_refs": [
+        {
+          "digest": "sha256:530b9c12a36f7d3fb9dd2255d7811b10dba97e08327543aa5310412625d8b048",
+          "id": "claim:acceleration_comparison"
+        },
+        {
+          "digest": "sha256:28584fed7657447bbde1b3ade3ce66973baa5f3de656f9b450a1bf2adc9d802f",
+          "id": "claim:common_preimpact_domain"
+        },
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+          "id": "domain:radial_comparison"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        },
+        {
+          "digest": "sha256:72f447f81ff87034698eecb1bb8ca84b933808e3c17735355162a9db33b0ca3d",
+          "id": "view:constant_gravity"
+        },
+        {
+          "digest": "sha256:18254ab8330818c0ef2ca5f0fc9be972e9ab18f09ef58bbaf919f9eb8ef77a35",
+          "id": "view:inverse_square"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "binding": {
+          "H": "context.parameters.H",
+          "R": "context.parameters.R",
+          "g0": "context.parameters.g0"
+        },
+        "checker_id": "lean4.free_fall",
+        "context_ref": "context:vacuum_radial",
+        "domain_ref": "domain:radial_comparison",
+        "package_ref": "package:classical.particle",
+        "premise_refs": [
+          "claim:acceleration_comparison",
+          "claim:common_preimpact_domain"
+        ],
+        "source_view_ref": "view:inverse_square",
+        "statement_id": "unique_first_crossing_delay_at_most_T0_times_H_over_R.v1",
+        "target_view_ref": "view:constant_gravity",
+        "theorem_id": "first_crossing_comparison"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2e2913f3c1289856c527a5f7cc5c69d639814439e6408d5cccdf043a9e94d820",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "claim:position_comparison",
+      "input_refs": [
+        {
+          "digest": "sha256:530b9c12a36f7d3fb9dd2255d7811b10dba97e08327543aa5310412625d8b048",
+          "id": "claim:acceleration_comparison"
+        },
+        {
+          "digest": "sha256:28584fed7657447bbde1b3ade3ce66973baa5f3de656f9b450a1bf2adc9d802f",
+          "id": "claim:common_preimpact_domain"
+        },
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+          "id": "domain:radial_comparison"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        },
+        {
+          "digest": "sha256:72f447f81ff87034698eecb1bb8ca84b933808e3c17735355162a9db33b0ca3d",
+          "id": "view:constant_gravity"
+        },
+        {
+          "digest": "sha256:18254ab8330818c0ef2ca5f0fc9be972e9ab18f09ef58bbaf919f9eb8ef77a35",
+          "id": "view:inverse_square"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "binding": {
+          "H": "context.parameters.H",
+          "R": "context.parameters.R",
+          "g0": "context.parameters.g0"
+        },
+        "checker_id": "lean4.free_fall",
+        "context_ref": "context:vacuum_radial",
+        "domain_ref": "domain:radial_comparison",
+        "package_ref": "package:classical.particle",
+        "premise_refs": [
+          "claim:acceleration_comparison",
+          "claim:common_preimpact_domain"
+        ],
+        "source_view_ref": "view:inverse_square",
+        "statement_id": "integrated_acceleration_difference_at_T0.v1",
+        "target_view_ref": "view:constant_gravity",
+        "theorem_id": "position_comparison"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:206aa4035264aa9d557a121a1aa5228568389b73d3d1aeac89b453d6b995c5d7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "context:vacuum_radial",
+      "input_refs": [
+        {
+          "digest": "sha256:c916349abf7fb6ff8a29470ca03f9f24a7d0f97caabf294cf3d3daaff47e0ce3",
+          "id": "scenario:free_fall"
+        },
+        {
+          "digest": "sha256:34e7abe8c315eb28cf6ba29c2654ac23277e1f8cd41e1160094704f0d5abc5c3",
+          "id": "source:illustration"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "vacuum",
+          "fixed_spherical_source",
+          "radial_motion",
+          "test_particle",
+          "rest_release"
+        ],
+        "coordinate": "outward_altitude_above_spherical_surface",
+        "frame": "radial_inertial",
+        "parameters": {
+          "H": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "100"
+          },
+          "R": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "6371000"
+          },
+          "g0": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s^2",
+            "value": "9.80665"
+          }
+        },
+        "scenario_ref": "scenario:free_fall",
+        "source_refs": [
+          "source:illustration"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "domain:radial_comparison",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "altitude": {
+          "lower": "0",
+          "upper_parameter": "H"
+        },
+        "context_ref": "context:vacuum_radial",
+        "parameter_predicates": [
+          "H>0",
+          "R>0",
+          "g0>0"
+        ],
+        "time_window": "common_preimpact_including_T0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "horizon:constant_gravity",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+          "id": "domain:radial_comparison"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context:vacuum_radial",
+        "domain_ref": "domain:radial_comparison",
+        "law_id": "constant_gravity_particle",
+        "package_ref": "package:classical.particle",
+        "retained_state": [
+          "z",
+          "v"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f65b9a2b920cd70d8c784a36290906fa5560d775ad3ea14c7155c5f9e0905a1c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "horizon:inverse_square",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+          "id": "domain:radial_comparison"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context:vacuum_radial",
+        "domain_ref": "domain:radial_comparison",
+        "law_id": "spherical_gravity_particle",
+        "package_ref": "package:classical.particle",
+        "retained_state": [
+          "z",
+          "v"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9efb629c71fd3933e96b8d25c506311150a62207cc6a59bbbd67cdf6b16bddbe",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "link:inverse_to_constant",
+      "input_refs": [
+        {
+          "digest": "sha256:530b9c12a36f7d3fb9dd2255d7811b10dba97e08327543aa5310412625d8b048",
+          "id": "claim:acceleration_comparison"
+        },
+        {
+          "digest": "sha256:28584fed7657447bbde1b3ade3ce66973baa5f3de656f9b450a1bf2adc9d802f",
+          "id": "claim:common_preimpact_domain"
+        },
+        {
+          "digest": "sha256:2e2913f3c1289856c527a5f7cc5c69d639814439e6408d5cccdf043a9e94d820",
+          "id": "claim:first_crossing_comparison"
+        },
+        {
+          "digest": "sha256:206aa4035264aa9d557a121a1aa5228568389b73d3d1aeac89b453d6b995c5d7",
+          "id": "claim:position_comparison"
+        },
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:0b7241fffc47f9d8949db556554252b5c174bea6fce006556deb37e676215273",
+          "id": "domain:radial_comparison"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        },
+        {
+          "digest": "sha256:72f447f81ff87034698eecb1bb8ca84b933808e3c17735355162a9db33b0ca3d",
+          "id": "view:constant_gravity"
+        },
+        {
+          "digest": "sha256:18254ab8330818c0ef2ca5f0fc9be972e9ab18f09ef58bbaf919f9eb8ef77a35",
+          "id": "view:inverse_square"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_refs": [
+          "claim:acceleration_comparison",
+          "claim:common_preimpact_domain",
+          "claim:position_comparison",
+          "claim:first_crossing_comparison"
+        ],
+        "context_ref": "context:vacuum_radial",
+        "domain_ref": "domain:radial_comparison",
+        "observable_alignment": {
+          "impact_time": "same_first_surface_crossing",
+          "position": "same_z_at_T0"
+        },
+        "package_ref": "package:classical.particle",
+        "plugin_id": "newtonian.radial.inverse_to_constant",
+        "source_view_ref": "view:inverse_square",
+        "target_view_ref": "view:constant_gravity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:95e2156165545fa930096af06d9bc67412f79f2bee6fca96c091cc29f8fb7184",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "package:classical.particle",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "assumptions": [
+          "vacuum",
+          "fixed_spherical_source",
+          "radial_motion",
+          "test_particle",
+          "rest_release"
+        ],
+        "bound_expressions": {
+          "T0": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "rational": "2"
+                      },
+                      {
+                        "var": "H"
+                      }
+                    ],
+                    "op": "mul"
+                  },
+                  {
+                    "var": "g0"
+                  }
+                ],
+                "op": "div"
+              }
+            ],
+            "op": "sqrt"
+          },
+          "delta_g": {
+            "args": [
+              {
+                "var": "g0"
+              },
+              {
+                "args": [
+                  {
+                    "rational": "1"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "var": "R"
+                          },
+                          {
+                            "args": [
+                              {
+                                "var": "R"
+                              },
+                              {
+                                "var": "H"
+                              }
+                            ],
+                            "op": "add"
+                          }
+                        ],
+                        "op": "div"
+                      },
+                      {
+                        "rational": "2"
+                      }
+                    ],
+                    "op": "pow"
+                  }
+                ],
+                "op": "sub"
+              }
+            ],
+            "op": "mul"
+          },
+          "impact_time": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "args": [
+                              {
+                                "rational": "2"
+                              },
+                              {
+                                "var": "H"
+                              }
+                            ],
+                            "op": "mul"
+                          },
+                          {
+                            "var": "g0"
+                          }
+                        ],
+                        "op": "div"
+                      }
+                    ],
+                    "op": "sqrt"
+                  },
+                  {
+                    "var": "H"
+                  }
+                ],
+                "op": "mul"
+              },
+              {
+                "var": "R"
+              }
+            ],
+            "op": "div"
+          },
+          "position": {
+            "args": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "var": "g0"
+                      },
+                      {
+                        "args": [
+                          {
+                            "rational": "1"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "var": "R"
+                                  },
+                                  {
+                                    "args": [
+                                      {
+                                        "var": "R"
+                                      },
+                                      {
+                                        "var": "H"
+                                      }
+                                    ],
+                                    "op": "add"
+                                  }
+                                ],
+                                "op": "div"
+                              },
+                              {
+                                "rational": "2"
+                              }
+                            ],
+                            "op": "pow"
+                          }
+                        ],
+                        "op": "sub"
+                      }
+                    ],
+                    "op": "mul"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "rational": "2"
+                          },
+                          {
+                            "var": "H"
+                          }
+                        ],
+                        "op": "mul"
+                      },
+                      {
+                        "var": "g0"
+                      }
+                    ],
+                    "op": "div"
+                  }
+                ],
+                "op": "mul"
+              },
+              {
+                "rational": "2"
+              }
+            ],
+            "op": "div"
+          }
+        },
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "law_templates": {
+          "constant_gravity_particle": {
+            "equations": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "var": "z"
+                      }
+                    ],
+                    "op": "d_dt"
+                  },
+                  {
+                    "var": "v"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "var": "v"
+                      }
+                    ],
+                    "op": "d_dt"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "g0"
+                      }
+                    ],
+                    "op": "neg"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "event": {
+              "direction": "decreasing",
+              "level": "0",
+              "observable": "z",
+              "selection": "first_positive_time"
+            },
+            "initial_conditions": {
+              "v": {
+                "rational": "0"
+              },
+              "z": {
+                "var": "H"
+              }
+            },
+            "parameter_bindings": {}
+          },
+          "spherical_gravity_particle": {
+            "equations": [
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "var": "z"
+                      }
+                    ],
+                    "op": "d_dt"
+                  },
+                  {
+                    "var": "v"
+                  }
+                ],
+                "op": "eq"
+              },
+              {
+                "args": [
+                  {
+                    "args": [
+                      {
+                        "var": "v"
+                      }
+                    ],
+                    "op": "d_dt"
+                  },
+                  {
+                    "args": [
+                      {
+                        "args": [
+                          {
+                            "var": "mu"
+                          },
+                          {
+                            "args": [
+                              {
+                                "args": [
+                                  {
+                                    "var": "R"
+                                  },
+                                  {
+                                    "var": "z"
+                                  }
+                                ],
+                                "op": "add"
+                              },
+                              {
+                                "rational": "2"
+                              }
+                            ],
+                            "op": "pow"
+                          }
+                        ],
+                        "op": "div"
+                      }
+                    ],
+                    "op": "neg"
+                  }
+                ],
+                "op": "eq"
+              }
+            ],
+            "event": {
+              "direction": "decreasing",
+              "level": "0",
+              "observable": "z",
+              "selection": "first_positive_time"
+            },
+            "initial_conditions": {
+              "v": {
+                "rational": "0"
+              },
+              "z": {
+                "var": "H"
+              }
+            },
+            "parameter_bindings": {
+              "mu": {
+                "args": [
+                  {
+                    "var": "g0"
+                  },
+                  {
+                    "args": [
+                      {
+                        "var": "R"
+                      },
+                      {
+                        "rational": "2"
+                      }
+                    ],
+                    "op": "pow"
+                  }
+                ],
+                "op": "mul"
+              }
+            }
+          }
+        },
+        "package_id": "classical.particle",
+        "semantics_id": "newtonian_radial_scalar_ode.v1",
+        "theorem_templates": {
+          "acceleration_comparison": {
+            "checker_id": "lean4.free_fall",
+            "premises": [],
+            "statement_id": "radial_gravity_difference_on_closed_altitude_interval.v1"
+          },
+          "common_preimpact_domain": {
+            "checker_id": "lean4.free_fall",
+            "premises": [],
+            "statement_id": "positive_parameters_unique_trajectories_and_common_preimpact_domain.v1"
+          },
+          "first_crossing_comparison": {
+            "checker_id": "lean4.free_fall",
+            "premises": [
+              "acceleration_comparison",
+              "common_preimpact_domain"
+            ],
+            "statement_id": "unique_first_crossing_delay_at_most_T0_times_H_over_R.v1"
+          },
+          "position_comparison": {
+            "checker_id": "lean4.free_fall",
+            "premises": [
+              "acceleration_comparison",
+              "common_preimpact_domain"
+            ],
+            "statement_id": "integrated_acceleration_difference_at_T0.v1"
+          }
+        },
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "request:free_fall",
+      "input_refs": [
+        {
+          "digest": "sha256:84a802817e417f1cb526d8ce326d402cc56150dc4c00c5e759127181f93fb1a1",
+          "id": "acceptance:free_fall"
+        },
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:95e2156165545fa930096af06d9bc67412f79f2bee6fca96c091cc29f8fb7184",
+          "id": "link:inverse_to_constant"
+        },
+        {
+          "digest": "sha256:72f447f81ff87034698eecb1bb8ca84b933808e3c17735355162a9db33b0ca3d",
+          "id": "view:constant_gravity"
+        },
+        {
+          "digest": "sha256:18254ab8330818c0ef2ca5f0fc9be972e9ab18f09ef58bbaf919f9eb8ef77a35",
+          "id": "view:inverse_square"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance:free_fall",
+        "context_ref": "context:vacuum_radial",
+        "link_ref": "link:inverse_to_constant",
+        "observables": [
+          "acceleration"
+        ],
+        "plugin_id": "newtonian.radial.inverse_to_constant",
+        "source_view_ref": "view:inverse_square",
+        "target_view_ref": "view:constant_gravity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:463a0f4e1c32e233488ec69c71929e99024361a0cde16d37c2452c33b6296f32",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "scenario:free_fall",
+      "input_refs": [
+        {
+          "digest": "sha256:283a5ec9cc5393a62de2b66951248897532244a3f52b90ab7d1b6208e6435076",
+          "id": "source:question"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "assertions": [
+          {
+            "declared_polarity": "positive",
+            "epistemic_role": "user_asserted",
+            "id": "assertion:gravity",
+            "proposition": {
+              "predicate": "subject_to_earth_gravity",
+              "source_entity": "entity:earth",
+              "subject": "entity:body"
+            },
+            "source_refs": [
+              "source:question"
+            ]
+          },
+          {
+            "declared_polarity": "positive",
+            "epistemic_role": "user_asserted",
+            "id": "assertion:particle_term",
+            "interpretation_note": "The particle idealization is instantiated by the selected ModelView.",
+            "proposition": {
+              "predicate": "described_as_point_particle",
+              "subject": "entity:body"
+            },
+            "source_refs": [
+              "source:question"
+            ]
+          }
+        ],
+        "entities": [
+          {
+            "id": "entity:body",
+            "label": "运动物体"
+          },
+          {
+            "id": "entity:earth",
+            "label": "地球"
+          }
+        ],
+        "parameter_slots": {
+          "slot:atmosphere": {
+            "kind": "Unknown"
+          },
+          "slot:initial_velocity": {
+            "kind": "Unknown"
+          },
+          "slot:reference_frame": {
+            "kind": "Unknown"
+          },
+          "slot:release_height": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source:question"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c916349abf7fb6ff8a29470ca03f9f24a7d0f97caabf294cf3d3daaff47e0ce3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "source:illustration",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "description": "Explicit model-context selection for this comparison.",
+        "kind": "design_example"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:34e7abe8c315eb28cf6ba29c2654ac23277e1f8cd41e1160094704f0d5abc5c3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "source:question",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "kind": "user_text",
+        "text": "一个质点在地球重力场中自由下落。"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:283a5ec9cc5393a62de2b66951248897532244a3f52b90ab7d1b6208e6435076",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "view:constant_gravity",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:f65b9a2b920cd70d8c784a36290906fa5560d775ad3ea14c7155c5f9e0905a1c",
+          "id": "horizon:constant_gravity"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        },
+        {
+          "digest": "sha256:c916349abf7fb6ff8a29470ca03f9f24a7d0f97caabf294cf3d3daaff47e0ce3",
+          "id": "scenario:free_fall"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context:vacuum_radial",
+        "horizon_ref": "horizon:constant_gravity",
+        "interpretation": {
+          "particle_entity_id": "entity:body",
+          "source_entity_id": "entity:earth"
+        },
+        "law_id": "constant_gravity_particle",
+        "mathematical_problem": {
+          "equations": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "z"
+                    }
+                  ],
+                  "op": "d_dt"
+                },
+                {
+                  "var": "v"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "v"
+                    }
+                  ],
+                  "op": "d_dt"
+                },
+                {
+                  "args": [
+                    {
+                      "var": "g0"
+                    }
+                  ],
+                  "op": "neg"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "event": {
+            "direction": "decreasing",
+            "level": "0",
+            "observable": "z",
+            "selection": "first_positive_time"
+          },
+          "initial_conditions": {
+            "v": {
+              "rational": "0"
+            },
+            "z": {
+              "var": "H"
+            }
+          },
+          "parameter_bindings": {}
+        },
+        "package_ref": "package:classical.particle",
+        "scenario_ref": "scenario:free_fall",
+        "variables": {
+          "H": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_length",
+            "unit": "m",
+            "value_space": "linear"
+          },
+          "R": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_length",
+            "unit": "m",
+            "value_space": "linear"
+          },
+          "g0": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_acceleration",
+            "unit": "m/s^2",
+            "value_space": "linear"
+          },
+          "mu": {
+            "frame": "radial_inertial",
+            "quantity_kind": "gravitational_parameter",
+            "unit": "m^3/s^2",
+            "value_space": "linear"
+          },
+          "v": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_velocity",
+            "unit": "m/s",
+            "value_space": "linear"
+          },
+          "z": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_length",
+            "unit": "m",
+            "value_space": "linear"
+          }
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:72f447f81ff87034698eecb1bb8ca84b933808e3c17735355162a9db33b0ca3d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.free_fall/0.1",
+      "id": "view:inverse_square",
+      "input_refs": [
+        {
+          "digest": "sha256:10b7ed81f11d936375c14007d693801ca7b2f05417969ca9bf129967c35b1806",
+          "id": "context:vacuum_radial"
+        },
+        {
+          "digest": "sha256:9efb629c71fd3933e96b8d25c506311150a62207cc6a59bbbd67cdf6b16bddbe",
+          "id": "horizon:inverse_square"
+        },
+        {
+          "digest": "sha256:bd01661f0d0cb14c487f481f60e7ef04dc0a279bedaee7ad969e09178b0ff36d",
+          "id": "package:classical.particle"
+        },
+        {
+          "digest": "sha256:c916349abf7fb6ff8a29470ca03f9f24a7d0f97caabf294cf3d3daaff47e0ce3",
+          "id": "scenario:free_fall"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context:vacuum_radial",
+        "horizon_ref": "horizon:inverse_square",
+        "interpretation": {
+          "particle_entity_id": "entity:body",
+          "source_entity_id": "entity:earth"
+        },
+        "law_id": "spherical_gravity_particle",
+        "mathematical_problem": {
+          "equations": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "z"
+                    }
+                  ],
+                  "op": "d_dt"
+                },
+                {
+                  "var": "v"
+                }
+              ],
+              "op": "eq"
+            },
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "var": "v"
+                    }
+                  ],
+                  "op": "d_dt"
+                },
+                {
+                  "args": [
+                    {
+                      "args": [
+                        {
+                          "var": "mu"
+                        },
+                        {
+                          "args": [
+                            {
+                              "args": [
+                                {
+                                  "var": "R"
+                                },
+                                {
+                                  "var": "z"
+                                }
+                              ],
+                              "op": "add"
+                            },
+                            {
+                              "rational": "2"
+                            }
+                          ],
+                          "op": "pow"
+                        }
+                      ],
+                      "op": "div"
+                    }
+                  ],
+                  "op": "neg"
+                }
+              ],
+              "op": "eq"
+            }
+          ],
+          "event": {
+            "direction": "decreasing",
+            "level": "0",
+            "observable": "z",
+            "selection": "first_positive_time"
+          },
+          "initial_conditions": {
+            "v": {
+              "rational": "0"
+            },
+            "z": {
+              "var": "H"
+            }
+          },
+          "parameter_bindings": {
+            "mu": {
+              "args": [
+                {
+                  "var": "g0"
+                },
+                {
+                  "args": [
+                    {
+                      "var": "R"
+                    },
+                    {
+                      "rational": "2"
+                    }
+                  ],
+                  "op": "pow"
+                }
+              ],
+              "op": "mul"
+            }
+          }
+        },
+        "package_ref": "package:classical.particle",
+        "scenario_ref": "scenario:free_fall",
+        "variables": {
+          "H": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_length",
+            "unit": "m",
+            "value_space": "linear"
+          },
+          "R": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_length",
+            "unit": "m",
+            "value_space": "linear"
+          },
+          "g0": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_acceleration",
+            "unit": "m/s^2",
+            "value_space": "linear"
+          },
+          "mu": {
+            "frame": "radial_inertial",
+            "quantity_kind": "gravitational_parameter",
+            "unit": "m^3/s^2",
+            "value_space": "linear"
+          },
+          "v": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_velocity",
+            "unit": "m/s",
+            "value_space": "linear"
+          },
+          "z": {
+            "frame": "radial_inertial",
+            "quantity_kind": "radial_length",
+            "unit": "m",
+            "value_space": "linear"
+          }
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:18254ab8330818c0ef2ca5f0fc9be972e9ab18f09ef58bbaf919f9eb8ef77a35",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request:free_fall",
+    "digest": "sha256:463a0f4e1c32e233488ec69c71929e99024361a0cde16d37c2452c33b6296f32"
+  }
+}

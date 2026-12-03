@@ -1,0 +1,277 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:chart_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:72164ed5a75032c2c3c84153690f60b44a63a7b6c5ba5d5070b654414cb1fd1c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "chart_derivative.universal.v1",
+        "theorem_id": "chart_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:61645488fb9e7e71abe30b06bd900bf4635431aa39da5fc17d1d29c8fa570d80",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:chart_symplectic",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:72164ed5a75032c2c3c84153690f60b44a63a7b6c5ba5d5070b654414cb1fd1c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "chart_symplectic.universal.v1",
+        "theorem_id": "chart_symplectic"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:247ab8e4ec7984edaa9e3efc758b517b3cc2d841a8cafe929efb74298539436e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contour_action",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:72164ed5a75032c2c3c84153690f60b44a63a7b6c5ba5d5070b654414cb1fd1c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contour_action.universal.v1",
+        "theorem_id": "contour_action"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0f866e8a494f0b6a3684510fb48b7ffa48f3730554ed2fc6d9c5a463d761cee4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_action",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:72164ed5a75032c2c3c84153690f60b44a63a7b6c5ba5d5070b654414cb1fd1c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_action.universal.v1",
+        "theorem_id": "energy_action"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:81867f4a0980a8dc02564e0628252c4bf3d3a9192346ae9f9418e6d7f1558f8a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:path_hamilton",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:72164ed5a75032c2c3c84153690f60b44a63a7b6c5ba5d5070b654414cb1fd1c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "path_hamilton.universal.v1",
+        "theorem_id": "path_hamilton"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1e71b76ccac807b6f83c5670d0e91f5cc5687d2e21b9530a5139aa9daa062043",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.action_angle",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "positive_action_chart",
+            "oscillator_hamiltonian",
+            "contour_integral"
+          ],
+          "laws": [
+            "hamilton_on"
+          ],
+          "observables": [],
+          "package_id": "mechanics.action_angle",
+          "theorems": [
+            "chart_derivative",
+            "chart_symplectic",
+            "contour_action",
+            "energy_action",
+            "path_hamilton"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:4bc426e2366caa25180155e143906ffb7e9d0b4888d833565ae2c59e2c53afb6",
+        "templates": {
+          "chart_derivative": "chart_derivative.universal.v1",
+          "chart_symplectic": "chart_symplectic.universal.v1",
+          "contour_action": "contour_action.universal.v1",
+          "energy_action": "energy_action.universal.v1",
+          "path_hamilton": "path_hamilton.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:72164ed5a75032c2c3c84153690f60b44a63a7b6c5ba5d5070b654414cb1fd1c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:61645488fb9e7e71abe30b06bd900bf4635431aa39da5fc17d1d29c8fa570d80",
+          "id": "claim:chart_derivative"
+        },
+        {
+          "digest": "sha256:247ab8e4ec7984edaa9e3efc758b517b3cc2d841a8cafe929efb74298539436e",
+          "id": "claim:chart_symplectic"
+        },
+        {
+          "digest": "sha256:0f866e8a494f0b6a3684510fb48b7ffa48f3730554ed2fc6d9c5a463d761cee4",
+          "id": "claim:contour_action"
+        },
+        {
+          "digest": "sha256:81867f4a0980a8dc02564e0628252c4bf3d3a9192346ae9f9418e6d7f1558f8a",
+          "id": "claim:energy_action"
+        },
+        {
+          "digest": "sha256:1e71b76ccac807b6f83c5670d0e91f5cc5687d2e21b9530a5139aa9daa062043",
+          "id": "claim:path_hamilton"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:72164ed5a75032c2c3c84153690f60b44a63a7b6c5ba5d5070b654414cb1fd1c",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:chart_derivative",
+          "claim:chart_symplectic",
+          "claim:contour_action",
+          "claim:energy_action",
+          "claim:path_hamilton"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1b88b06f03c510487989542214ff277a96cd09d544762a90585d8bb96e570189",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:1b88b06f03c510487989542214ff277a96cd09d544762a90585d8bb96e570189"
+  }
+}

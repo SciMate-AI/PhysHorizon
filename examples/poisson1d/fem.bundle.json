@@ -1,0 +1,338 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_guarantees",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "horizon_link",
+          "law_instantiation",
+          "model_consistency",
+          "numeric_enclosure"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e7eeb8a6b68e6065d972411a8ada3b7b3876e37162af6af438814159e07138fd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "candidate",
+      "input_refs": [
+        {
+          "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f03b44be6396ac1ce64fc92448cb786e0bf3b4a7952eec742f13c9dcdfdbbbba",
+          "id": "problem"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficients": [
+          "0",
+          "3/2",
+          "-3/2"
+        ],
+        "context_ref": "context",
+        "problem_ref": "problem",
+        "producer": {
+          "adapter_id": "fem.quadratic_bubble",
+          "load": "1/2",
+          "stiffness": "1/3",
+          "version": "0.1.0"
+        },
+        "representation": "power_polynomial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e859d96e83a72f64527a2e8924f7bb14b8d59e4a297fd67f3e243e23dcf977a9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:e859d96e83a72f64527a2e8924f7bb14b8d59e4a297fd67f3e243e23dcf977a9",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:eafad055ec15a2993361fe235d25385b0c03980270b2354a2a5a4221a75e53cd",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:f612b3af6bb81684f11f98907913313398769104a7c6167a4d368b49ce4ee2fb",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:f03b44be6396ac1ce64fc92448cb786e0bf3b4a7952eec742f13c9dcdfdbbbba",
+          "id": "problem"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.poisson1d",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "premise_refs": [],
+        "source_view_ref": "problem",
+        "statement_id": "poisson_dirichlet_unique_solution_candidate_bounds.v1",
+        "target_view_ref": "candidate",
+        "theorem_id": "poisson_candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e40faaa71e96941bed5a97e50104d33d7f9b28acf5e22f8825417d782184215e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:a1f9fb1dcecb337e2b2d8f30d0d76454efc1f7ab26f0d2d365046cc2014be75e",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:4f13ccc81ca8b62cb814a667128d507410cab9cd8fc13b3acb3de743b55964a7",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "classical_scalar_poisson",
+          "closed_unit_interval"
+        ],
+        "coordinate": "x",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "dimensionless"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "coordinate": "x",
+        "interval": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "unit": "1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:eafad055ec15a2993361fe235d25385b0c03980270b2354a2a5a4221a75e53cd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "link",
+      "input_refs": [
+        {
+          "digest": "sha256:e859d96e83a72f64527a2e8924f7bb14b8d59e4a297fd67f3e243e23dcf977a9",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:e40faaa71e96941bed5a97e50104d33d7f9b28acf5e22f8825417d782184215e",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:eafad055ec15a2993361fe235d25385b0c03980270b2354a2a5a4221a75e53cd",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:f612b3af6bb81684f11f98907913313398769104a7c6167a4d368b49ce4ee2fb",
+          "id": "package"
+        },
+        {
+          "digest": "sha256:f03b44be6396ac1ce64fc92448cb786e0bf3b4a7952eec742f13c9dcdfdbbbba",
+          "id": "problem"
+        }
+      ],
+      "kind": "horizon_link",
+      "payload": {
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "package_ref": "package",
+        "plugin_id": "pde.poisson1d.polynomial_candidate",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:edc326d3133f28ebf22ba6e664a5fd8434c0d8b4bf0bb1ec3f26d65d80a10f94",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "candidate": "exact_polynomial_reconstruction",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "package_id": "pde.poisson1d",
+        "problem": "-u''=f on [0,1]; prescribed Dirichlet endpoints",
+        "space": "classical_C2_dimensionless",
+        "statement_id": "poisson_dirichlet_unique_solution_candidate_bounds.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f612b3af6bb81684f11f98907913313398769104a7c6167a4d368b49ce4ee2fb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "problem",
+      "input_refs": [
+        {
+          "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+          "id": "context"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "boundary": {
+          "kind": "dirichlet",
+          "left": "0",
+          "right": "0"
+        },
+        "context_ref": "context",
+        "domain": {
+          "lower": "0",
+          "upper": "1"
+        },
+        "forcing": [
+          "0",
+          "6"
+        ],
+        "law_id": "negative_second_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f03b44be6396ac1ce64fc92448cb786e0bf3b4a7952eec742f13c9dcdfdbbbba",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:e7eeb8a6b68e6065d972411a8ada3b7b3876e37162af6af438814159e07138fd",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:e859d96e83a72f64527a2e8924f7bb14b8d59e4a297fd67f3e243e23dcf977a9",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:b9a21bde12c5423e784652a83a7043080641ed996f3b9171f914d82f616f6d3c",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:edc326d3133f28ebf22ba6e664a5fd8434c0d8b4bf0bb1ec3f26d65d80a10f94",
+          "id": "link"
+        },
+        {
+          "digest": "sha256:f03b44be6396ac1ce64fc92448cb786e0bf3b4a7952eec742f13c9dcdfdbbbba",
+          "id": "problem"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "context_ref": "context",
+        "link_ref": "link",
+        "observables": [
+          "value",
+          "gradient"
+        ],
+        "plugin_id": "pde.poisson1d.polynomial_candidate",
+        "source_view_ref": "problem",
+        "target_view_ref": "candidate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e461e73b2593f645473557f6b525736fc98f21e997024432d75536a3990b9b2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:4f13ccc81ca8b62cb814a667128d507410cab9cd8fc13b3acb3de743b55964a7",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "description": "A one-dimensional static field on the unit interval",
+        "parameter_slots": {
+          "dimensional_interpretation": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a1f9fb1dcecb337e2b2d8f30d0d76454efc1f7ab26f0d2d365046cc2014be75e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.poisson1d/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "text": "Dimensionless Poisson verification experiment with explicitly reconstructed candidates"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4f13ccc81ca8b62cb814a667128d507410cab9cd8fc13b3acb3de743b55964a7",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:8e461e73b2593f645473557f6b525736fc98f21e997024432d75536a3990b9b2"
+  }
+}

@@ -1,0 +1,61 @@
+# Formal physics and theorem provers
+https://physlean.com/
+https://github.com/HEPLean/HepLean
+https://github.com/lean-phys-community/PhysLean
+https://github.com/lean-phys-community/Physlib
+https://github.com/physlib/physlib
+https://raw.githubusercontent.com/lecopivo/SciLean/master/README.md
+https://github.com/leanprover-community/mathlib4
+https://github.com/siddhartha-gadgil/LeanAide
+https://github.com/Verified-Scientific-Computing/Coq-Formalized-Physics
+# Diagrammatic, symbolic and heterogeneous modeling
+https://raw.githubusercontent.com/AlgebraicJulia/Decapodes.jl/main/README.md
+https://raw.githubusercontent.com/AlgebraicJulia/Catlab.jl/main/README.md
+https://raw.githubusercontent.com/AlgebraicJulia/AlgebraicDynamics.jl/main/README.md
+https://raw.githubusercontent.com/AlgebraicJulia/AlgebraicPetri.jl/main/README.md
+https://raw.githubusercontent.com/SciML/ModelingToolkit.jl/master/README.md
+https://specification.modelica.org/maint/3.6/
+https://fmi-standard.org/
+https://specification.modelica.org/maint/3.6/interface-or-type-relationships.html
+https://ontologies.metaphacts.com/
+https://github.com/DARPA-ASKEM/Model-Representations
+https://raw.githubusercontent.com/indralab/mira/main/README.md
+https://hets.eu/
+# Ontologies, quantities and provenance
+https://raw.githubusercontent.com/emmo-repo/EMMO/master/README.md
+https://qudt.org/
+https://www.w3.org/TR/prov-overview/
+https://www.w3.org/TR/shacl/
+https://cwltool.readthedocs.io/en/latest/
+https://www.researchobject.org/ro-crate/specification/1.2/
+https://raw.githubusercontent.com/aiidateam/aiida-core/main/README.md
+https://nomad-lab.eu/prod/v1/docs/reference/metainfo.html
+https://pint.readthedocs.io/en/stable/
+# Verification and certified numerics
+https://raw.githubusercontent.com/salsa-davidson/FPTaylor/master/README.md
+https://raw.githubusercontent.com/malyzajko/daisy/master/README.md
+https://gappa.gitlabpages.inria.fr/
+https://flocq.gitlabpages.inria.fr/
+https://www.isa-afp.org/entries/Ordinary_Differential_Equations.html
+https://www.isa-afp.org/entries/Runge_Kutta.html
+https://dreal.github.io/
+https://keymaerax.org/
+https://raw.githubusercontent.com/JuliaIntervals/IntervalArithmetic.jl/master/README.md
+https://capd.ii.uj.edu.pl/
+https://fredrikj.net/arb/
+https://github.com/leanprover-community/interval
+https://github.com/soartech/arguebuf-python
+# Solvers and model management
+https://docs.fenicsproject.org/ufl/main/
+https://docs.fenicsproject.org/dolfinx/main/python/
+https://mfem.org/
+https://www.openfoam.com/documentation/
+https://openmdao.org/newdocs/versions/latest/main.html
+https://www.firedrakeproject.org/
+https://www.dolfin-adjoint.org/
+https://raw.githubusercontent.com/pymor/pymor/main/README.md
+https://www.vasp.at/info/faq.html
+https://www.openmx-square.org/
+https://github.com/deepmodeling/deepmd-kit
+https://github.com/neuraloperator/neuraloperator
+https://raw.githubusercontent.com/sympy/sympy/master/README.md

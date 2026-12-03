@@ -1,0 +1,512 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contracting_cable_impulse_zero",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contracting_cable_impulse_zero.universal.v1",
+        "theorem_id": "contracting_cable_impulse_zero"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:83dce266c94d69a9a7a4af5ad341e446be886ab4ac77cede7b8243d272a0f776",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:elastic_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "elastic_energy.universal.v1",
+        "theorem_id": "elastic_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:faf0baa670862e2338d4cd5e4eba660c56c34f096e30efbc8dfab951e193a091",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_flight_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_flight_initial.universal.v1",
+        "theorem_id": "free_flight_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ba71037a56627a9f0df00906826cee0733b99208f5aff81258c67f24a90204d0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_flight_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_flight_law.universal.v1",
+        "theorem_id": "free_flight_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:78bc3b4cc226d0df7baf33b0aacabcb1297b218803d3f5dc78fc1538b640d533",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:impulse_integral",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "impulse_integral.universal.v1",
+        "theorem_id": "impulse_integral"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6991443b985e6c3fd03d65a2a8c929fa6df3f8fc148184a088eddee47af624b5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:internal_impulse_sum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "internal_impulse_sum.universal.v1",
+        "theorem_id": "internal_impulse_sum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b074edac34d30899b793eb444b5c0e5430e4038866db80a9189311f145140ab0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:network_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "network_momentum.universal.v1",
+        "theorem_id": "network_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:120aa31df2f815aadbcbcbb023a89fbd66b42437c09a5fa17d50d589f35ac473",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pair_energy_loss",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pair_energy_loss.universal.v1",
+        "theorem_id": "pair_energy_loss"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d318df815bf55556d4adead1f6a10816e006e13f2a713508f0e74ada58bbcabb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pair_passive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pair_passive.universal.v1",
+        "theorem_id": "pair_passive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:768dd5251ea6609d53a083139383248941ba9557dbce0fc0f6dfed23cef55510",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pair_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pair_solution.universal.v1",
+        "theorem_id": "pair_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:41bb89c2a01e06af96eefeb0027ced8fbc921e31676c5294cc02755847416d98",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pair_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pair_unique.universal.v1",
+        "theorem_id": "pair_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ce5b50e69c53b1abb25ca8d63e5c22b5d9e108be85bde705271d272e426c223d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:positive_cable_impulse_active",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "positive_cable_impulse_active.universal.v1",
+        "theorem_id": "positive_cable_impulse_active"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6e6aaccc4b7c02ccc4aa64bac3291d486970ec3091e49539e15554bda8ea1fe7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.impacts",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "velocity_jump",
+            "taut_cable",
+            "impulse_network",
+            "restitution",
+            "free_flight"
+          ],
+          "laws": [
+            "impulse_balance",
+            "normal_restitution",
+            "cable_complementarity"
+          ],
+          "observables": [],
+          "package_id": "mechanics.impacts",
+          "theorems": [
+            "contracting_cable_impulse_zero",
+            "elastic_energy",
+            "free_flight_initial",
+            "free_flight_law",
+            "impulse_integral",
+            "internal_impulse_sum",
+            "network_momentum",
+            "pair_energy_loss",
+            "pair_passive",
+            "pair_solution",
+            "pair_unique",
+            "positive_cable_impulse_active"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:4a963523524f23e5c64b8a4f22cb6e6398f4774703c7393497b5be36cc8825ea",
+        "templates": {
+          "contracting_cable_impulse_zero": "contracting_cable_impulse_zero.universal.v1",
+          "elastic_energy": "elastic_energy.universal.v1",
+          "free_flight_initial": "free_flight_initial.universal.v1",
+          "free_flight_law": "free_flight_law.universal.v1",
+          "impulse_integral": "impulse_integral.universal.v1",
+          "internal_impulse_sum": "internal_impulse_sum.universal.v1",
+          "network_momentum": "network_momentum.universal.v1",
+          "pair_energy_loss": "pair_energy_loss.universal.v1",
+          "pair_passive": "pair_passive.universal.v1",
+          "pair_solution": "pair_solution.universal.v1",
+          "pair_unique": "pair_unique.universal.v1",
+          "positive_cable_impulse_active": "positive_cable_impulse_active.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:83dce266c94d69a9a7a4af5ad341e446be886ab4ac77cede7b8243d272a0f776",
+          "id": "claim:contracting_cable_impulse_zero"
+        },
+        {
+          "digest": "sha256:faf0baa670862e2338d4cd5e4eba660c56c34f096e30efbc8dfab951e193a091",
+          "id": "claim:elastic_energy"
+        },
+        {
+          "digest": "sha256:ba71037a56627a9f0df00906826cee0733b99208f5aff81258c67f24a90204d0",
+          "id": "claim:free_flight_initial"
+        },
+        {
+          "digest": "sha256:78bc3b4cc226d0df7baf33b0aacabcb1297b218803d3f5dc78fc1538b640d533",
+          "id": "claim:free_flight_law"
+        },
+        {
+          "digest": "sha256:6991443b985e6c3fd03d65a2a8c929fa6df3f8fc148184a088eddee47af624b5",
+          "id": "claim:impulse_integral"
+        },
+        {
+          "digest": "sha256:b074edac34d30899b793eb444b5c0e5430e4038866db80a9189311f145140ab0",
+          "id": "claim:internal_impulse_sum"
+        },
+        {
+          "digest": "sha256:120aa31df2f815aadbcbcbb023a89fbd66b42437c09a5fa17d50d589f35ac473",
+          "id": "claim:network_momentum"
+        },
+        {
+          "digest": "sha256:d318df815bf55556d4adead1f6a10816e006e13f2a713508f0e74ada58bbcabb",
+          "id": "claim:pair_energy_loss"
+        },
+        {
+          "digest": "sha256:768dd5251ea6609d53a083139383248941ba9557dbce0fc0f6dfed23cef55510",
+          "id": "claim:pair_passive"
+        },
+        {
+          "digest": "sha256:41bb89c2a01e06af96eefeb0027ced8fbc921e31676c5294cc02755847416d98",
+          "id": "claim:pair_solution"
+        },
+        {
+          "digest": "sha256:ce5b50e69c53b1abb25ca8d63e5c22b5d9e108be85bde705271d272e426c223d",
+          "id": "claim:pair_unique"
+        },
+        {
+          "digest": "sha256:6e6aaccc4b7c02ccc4aa64bac3291d486970ec3091e49539e15554bda8ea1fe7",
+          "id": "claim:positive_cable_impulse_active"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b2df7282df8495abbd7517b9492eaa5d415f1ff6372f6422ec9fbfabb6b71981",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:contracting_cable_impulse_zero",
+          "claim:elastic_energy",
+          "claim:free_flight_initial",
+          "claim:free_flight_law",
+          "claim:impulse_integral",
+          "claim:internal_impulse_sum",
+          "claim:network_momentum",
+          "claim:pair_energy_loss",
+          "claim:pair_passive",
+          "claim:pair_solution",
+          "claim:pair_unique",
+          "claim:positive_cable_impulse_active"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:595d4932aba81a4b9f8e44f4454a32a3bfed26efc804e3f4b8853229391f1dce",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:595d4932aba81a4b9f8e44f4454a32a3bfed26efc804e3f4b8853229391f1dce"
+  }
+}

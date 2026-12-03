@@ -1,0 +1,446 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:along_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "along_derivative.universal.v1",
+        "theorem_id": "along_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:841eebf432e0df8a5131280fa3395616a776d29f1f88a5d984056ea61a9275d7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:autonomous_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "autonomous_energy.universal.v1",
+        "theorem_id": "autonomous_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dad413dc513944a7f2d6f6bc0e65eabdf6e08deefda7ff2b698a18093e349ef8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_balance.universal.v1",
+        "theorem_id": "energy_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dced7b825af03e3913e6f4b3fb89933aa7b8aa523e74a441d198013a6cb88b8c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:finite_density_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "finite_density_derivative.universal.v1",
+        "theorem_id": "finite_density_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1899eb995e51fe54602653dcea12f3313d59d92b5423899c986f152ab81c853e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:finite_noether_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "finite_noether_conservation.universal.v1",
+        "theorem_id": "finite_noether_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1371245c032677676180d4cd37ab04d1b0ede7e56fd9e14c3e4361655a064f2f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:finite_time_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "finite_time_energy.universal.v1",
+        "theorem_id": "finite_time_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1c78d68a097ba3d7c165e892f6079f6be8efd899d3afd103f97dfc072c057289",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:finite_to_infinitesimal",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "finite_to_infinitesimal.universal.v1",
+        "theorem_id": "finite_to_infinitesimal"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4fd510c4aa220882db50e0b63e1e77f81cf1ed1f62c37319785bea0dcc6a3d50",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:holonomic_chain",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "holonomic_chain.universal.v1",
+        "theorem_id": "holonomic_chain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:def0cfb42ef56c341c4525ebf42667e1549ff4f9b0752ee2ea2682598133731d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:holonomic_zero_work",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "holonomic_zero_work.universal.v1",
+        "theorem_id": "holonomic_zero_work"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d2c3716303f6dc06b969b7ac9e7c261d99046a1765e25d55e5096a57a9399c6a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:noether_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "noether_conservation.universal.v1",
+        "theorem_id": "noether_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:06fed3096990845b554314ebadf841bbdcbe0e39527cee3ea3e2f32d7d556131",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.lagrangian",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "time_dependent_jet",
+            "nonlinear_holonomic_constraint",
+            "noether_charge",
+            "finite_variation",
+            "gauge_density"
+          ],
+          "laws": [
+            "euler_lagrange_on",
+            "infinitesimal_symmetry",
+            "finite_quasi_invariance"
+          ],
+          "observables": [],
+          "package_id": "mechanics.lagrangian",
+          "theorems": [
+            "along_derivative",
+            "autonomous_energy",
+            "energy_balance",
+            "finite_density_derivative",
+            "finite_noether_conservation",
+            "finite_time_energy",
+            "finite_to_infinitesimal",
+            "holonomic_chain",
+            "holonomic_zero_work",
+            "noether_conservation"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:114357d5f3f9e5f219db507d9586cb06b8d1e739a6571f6aed042b5b869c32af",
+        "templates": {
+          "along_derivative": "along_derivative.universal.v1",
+          "autonomous_energy": "autonomous_energy.universal.v1",
+          "energy_balance": "energy_balance.universal.v1",
+          "finite_density_derivative": "finite_density_derivative.universal.v1",
+          "finite_noether_conservation": "finite_noether_conservation.universal.v1",
+          "finite_time_energy": "finite_time_energy.universal.v1",
+          "finite_to_infinitesimal": "finite_to_infinitesimal.universal.v1",
+          "holonomic_chain": "holonomic_chain.universal.v1",
+          "holonomic_zero_work": "holonomic_zero_work.universal.v1",
+          "noether_conservation": "noether_conservation.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:841eebf432e0df8a5131280fa3395616a776d29f1f88a5d984056ea61a9275d7",
+          "id": "claim:along_derivative"
+        },
+        {
+          "digest": "sha256:dad413dc513944a7f2d6f6bc0e65eabdf6e08deefda7ff2b698a18093e349ef8",
+          "id": "claim:autonomous_energy"
+        },
+        {
+          "digest": "sha256:dced7b825af03e3913e6f4b3fb89933aa7b8aa523e74a441d198013a6cb88b8c",
+          "id": "claim:energy_balance"
+        },
+        {
+          "digest": "sha256:1899eb995e51fe54602653dcea12f3313d59d92b5423899c986f152ab81c853e",
+          "id": "claim:finite_density_derivative"
+        },
+        {
+          "digest": "sha256:1371245c032677676180d4cd37ab04d1b0ede7e56fd9e14c3e4361655a064f2f",
+          "id": "claim:finite_noether_conservation"
+        },
+        {
+          "digest": "sha256:1c78d68a097ba3d7c165e892f6079f6be8efd899d3afd103f97dfc072c057289",
+          "id": "claim:finite_time_energy"
+        },
+        {
+          "digest": "sha256:4fd510c4aa220882db50e0b63e1e77f81cf1ed1f62c37319785bea0dcc6a3d50",
+          "id": "claim:finite_to_infinitesimal"
+        },
+        {
+          "digest": "sha256:def0cfb42ef56c341c4525ebf42667e1549ff4f9b0752ee2ea2682598133731d",
+          "id": "claim:holonomic_chain"
+        },
+        {
+          "digest": "sha256:d2c3716303f6dc06b969b7ac9e7c261d99046a1765e25d55e5096a57a9399c6a",
+          "id": "claim:holonomic_zero_work"
+        },
+        {
+          "digest": "sha256:06fed3096990845b554314ebadf841bbdcbe0e39527cee3ea3e2f32d7d556131",
+          "id": "claim:noether_conservation"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d44612b985f1b5e6677ae20c17cdda35223e2569534b3fc4c8f33a20ff78b7e1",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:along_derivative",
+          "claim:autonomous_energy",
+          "claim:energy_balance",
+          "claim:finite_density_derivative",
+          "claim:finite_noether_conservation",
+          "claim:finite_time_energy",
+          "claim:finite_to_infinitesimal",
+          "claim:holonomic_chain",
+          "claim:holonomic_zero_work",
+          "claim:noether_conservation"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e6ce2109fa627230d82527ced65461e3c0d81a590cdf0df4dbd658cbd9bc626a",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e6ce2109fa627230d82527ced65461e3c0d81a590cdf0df4dbd658cbd9bc626a"
+  }
+}

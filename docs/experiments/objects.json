@@ -1,0 +1,2412 @@
+{
+  "schema_version": "0.1",
+  "runtime": {
+    "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+    "capabilities": [
+      {
+        "plugin_id": "certificate.affine_program",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.certificate_program/0.1"
+        ],
+        "produces": [
+          "evidence_composition",
+          "domain_restriction",
+          "lipschitz_propagation",
+          "conditional_error_contract"
+        ],
+        "trust_dependencies": [
+          "pinned_leaf_requests",
+          "exact_polynomial_reconstruction",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "computation.relu_poisson",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.relu_candidate/0.1"
+        ],
+        "produces": [
+          "solver_output_validation",
+          "run_manifest_validation",
+          "validated_enclosure",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "stored_weight_semantics",
+          "continuous_reconstruction_transfer",
+          "untrusted_candidate_producer"
+        ]
+      },
+      {
+        "plugin_id": "geometry.affine_tensor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.affine_tensor/0.1"
+        ],
+        "produces": [
+          "tensor_type_check",
+          "chart_transition_check",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "exact_rational_components",
+          "global_affine_chart_semantics"
+        ]
+      },
+      {
+        "plugin_id": "horizon.scalar_triangle_chain",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.link_chain/0.1"
+        ],
+        "produces": [
+          "ordered_link_execution",
+          "evidence_composition",
+          "conditional_error_contract"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "pinned_step_plugins",
+          "scalar_triangle_rule"
+        ]
+      },
+      {
+        "plugin_id": "lean4.affine_tensor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:1f8eb32ea89aa04b2804b3155ac25023bfb4f6cb57fd842dec3faa9cadc7cefa",
+        "dialects": [
+          "physhorizon.affine_tensor/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "finite_tensor_decoder",
+          "affine_chart_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.certificate_program",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:99c5721c0195c7e72cca2a48c30664fc1a567fc609e97ee33acab8b6d32bbcb8",
+        "dialects": [
+          "physhorizon.certificate_program/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "fixed_certificate_interpreter",
+          "polynomial_leaf_recheck"
+        ]
+      },
+      {
+        "plugin_id": "lean4.finite_moment_projection",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:873848b967b317abca82ac6a7a9c3b804752812e76c7f18abb1a4cdea72a653e",
+        "dialects": [
+          "physhorizon.finite_moment_projection/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_rational_encoder",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "lean4.finite_probability",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:d61ffbbfec5f84400a488247b9d62bbd32748830b6ef4c0feedcb3d1e3ffe2e7",
+        "dialects": [
+          "physhorizon.finite_probability/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "finite_exact_probability_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.free_fall",
+        "version": "0.3.0",
+        "implementation_digest": "sha256:292c2dfc36d65aae7a4580ac7635a926c09776adc50c5af8de989fdb95e03d20",
+        "dialects": [
+          "physhorizon.free_fall/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "restricted_ast_decoder",
+          "axiom_allowlist"
+        ]
+      },
+      {
+        "plugin_id": "lean4.harmonic_motion",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:05fa2a239799ae7f50d4bc113df2b02062022f345a991a025e1006c32656aaed",
+        "dialects": [
+          "physhorizon.harmonic_motion/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_trigonometric_solution",
+          "conservation_uniqueness",
+          "natural_analytical_views"
+        ]
+      },
+      {
+        "plugin_id": "lean4.installed_theory",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:d3577378dcffe4b061e731e20507f27bf57dd2137883e631adf4b18395a7c132",
+        "dialects": [
+          "physhorizon.theory_catalog/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "typed_theory_catalogue"
+        ]
+      },
+      {
+        "plugin_id": "lean4.library_theorems",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:42413217ff2d501b384ec6950c478276af893aac7ff78b493cfa523fc1b1c007",
+        "dialects": [
+          "physhorizon.theorem_query/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "installed_universal_theorem_templates"
+        ]
+      },
+      {
+        "plugin_id": "lean4.mechanical_objects",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:db67dfb7dda3db90cf106744b9bbc69311283b71318cffba2d1c90ed9f253b9d",
+        "dialects": [
+          "physhorizon.mechanical_objects/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "second_derivative_frames",
+          "rigidity",
+          "mass_center_projection"
+        ]
+      },
+      {
+        "plugin_id": "lean4.newton_particle",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:f448d0db4a345f03cef90a2a3066dcdd61bbd4adde019fc87cda78a5fcf15037",
+        "dialects": [
+          "physhorizon.newton_particle/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "explicit_physical_law_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson1d",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:43900aecb6e02902741d1ae446fb35ef1a1d5d17524c458d23e7c94a66323547",
+        "dialects": [
+          "physhorizon.poisson1d/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "polynomial_decoder",
+          "continuous_poisson_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson_mesh",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:0d15a4200233b48181ba22bb8f6f2d84ade8a70ddce1087fdb40a2207c7cb78a",
+        "dialects": [
+          "physhorizon.interval_mesh/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "poisson_residual_stability",
+          "cell_reconstruction_transfer"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson_residual",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:e63b8bdc7a56339ab0bf0e4aefbde7d122f57f8258db33f5b95681cd5652a6f9",
+        "dialects": [
+          "physhorizon.poisson_residual/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "uniform_residual_stability",
+          "continuous_load_existence"
+        ]
+      },
+      {
+        "plugin_id": "lean4.relu_poisson",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:697d42683fa58a929f37c301936a358dd9cd29e85c9c24837c7d0ea62137ab65",
+        "dialects": [
+          "physhorizon.relu_candidate/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "actual_network_cell_semantics",
+          "continuous_residual_stability"
+        ]
+      },
+      {
+        "plugin_id": "lean4.scalar_chain",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "dialects": [
+          "physhorizon.link_chain/0.1"
+        ],
+        "produces": [
+          "formal_composition"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "scalar_triangle",
+          "fixed_radial_uniform_route"
+        ]
+      },
+      {
+        "plugin_id": "lean4.scalar_polynomial",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:f3d6f7d44b80bd775fc892088c124a249dfeb2053b061a6a79d42c5427a85a2c",
+        "dialects": [
+          "physhorizon.scalar_polynomial/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_polynomial_decoder",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "lean4.textbook_models",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:796e4775e0218a237fc6ba99879670e475c7d402490eef4f64329f0b5c56496e",
+        "dialects": [
+          "physhorizon.textbook_models/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_textbook_models"
+        ]
+      },
+      {
+        "plugin_id": "lean4.typed_model",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:7392d5f471936a6b69608915597b999054ff01cbcd7b40cdbc062600f124de78",
+        "dialects": [
+          "physhorizon.modeling/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "grounded_formula_decoder",
+          "polynomial_reconstruction"
+        ]
+      },
+      {
+        "plugin_id": "lean4.uniform_parameter_change",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "dialects": [
+          "physhorizon.uniform_gravity/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "fixed_uniform_parameter_semantics"
+        ]
+      },
+      {
+        "plugin_id": "library.installed_theory",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.theory_catalog/0.1"
+        ],
+        "produces": [
+          "universal_theorem_plan",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "installed_typed_theorems"
+        ]
+      },
+      {
+        "plugin_id": "library.universal_theorems",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.theorem_query/0.1"
+        ],
+        "produces": [
+          "universal_theorem_plan",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "installed_theorem_templates"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.finite_moment_projection",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.finite_moment_projection/0.1"
+        ],
+        "produces": [
+          "moment_projection",
+          "closure_error",
+          "kinetic_decomposition"
+        ],
+        "trust_dependencies": [
+          "exact_rational_encoder",
+          "lean_kernel"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.harmonic_motion",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.harmonic_motion/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "initial_condition_check",
+          "exact_model_views"
+        ],
+        "trust_dependencies": [
+          "exact_trigonometric_semantics",
+          "explicit_hooke_law",
+          "natural_analytical_mechanics_1d"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.newton_constant_force",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.newton_particle/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "initial_condition_check"
+        ],
+        "trust_dependencies": [
+          "explicit_newton_second_law",
+          "SI_coordinates"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.objects",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.mechanical_objects/0.1"
+        ],
+        "produces": [
+          "mechanical_object_construction",
+          "representation_bridge",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "explicit_system_boundary",
+          "second_derivative_frames",
+          "rigid_kinematics"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.textbook_models",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.textbook_models/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "exact_conservation",
+          "exact_characteristic"
+        ],
+        "trust_dependencies": [
+          "circular_kepler",
+          "coupled_pair",
+          "free_hamilton_jacobi",
+          "noether_oscillator",
+          "symmetric_top"
+        ]
+      },
+      {
+        "plugin_id": "model.typed_constructor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.modeling/0.1"
+        ],
+        "produces": [
+          "typed_scenario",
+          "model_construction",
+          "semantic_compilation",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "typed_relational_decoder",
+          "explicit_context_facts",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "newtonian.radial.inverse_to_constant",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.free_fall/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "rational_arithmetic",
+          "dialect_validator",
+          "law_templates"
+        ]
+      },
+      {
+        "plugin_id": "newtonian.uniform.parameter_change",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.uniform_gravity/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "rational_arithmetic",
+          "ordered_uniform_gravity_dialect"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.mesh_certificate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.interval_mesh/0.1"
+        ],
+        "produces": [
+          "mesh_validation",
+          "discretization_check",
+          "solver_output_validation",
+          "validated_enclosure",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "exact_interval_assembly",
+          "smooth_reconstruction_stability"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.polynomial_candidate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.poisson1d/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure",
+          "solver_output_validation"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_polynomial_reconstruction",
+          "fixed_poisson_semantics"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.residual_certificate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.poisson_residual/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "validated_enclosure",
+          "solver_output_validation",
+          "residual_error_certificate"
+        ],
+        "trust_dependencies": [
+          "exact_candidate_reconstruction",
+          "poisson_stability_theorem"
+        ]
+      },
+      {
+        "plugin_id": "probability.finite_error_path",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.finite_probability/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "validated_enclosure",
+          "probabilistic_error_contract",
+          "union_bound"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_outcome_tables",
+          "declared_probability_space"
+        ]
+      },
+      {
+        "plugin_id": "scalar.polynomial_pipeline",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.scalar_polynomial/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure",
+          "domain_restriction",
+          "lipschitz_propagation"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_polynomial_algebra",
+          "si_quantity_checker"
+        ]
+      }
+    ]
+  },
+  "lean": {
+    "available": true,
+    "reason": "ready",
+    "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068"
+  },
+  "experiments": [
+    {
+      "name": "universal_frames",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:f54d41ab2885aefaed479e2200d046e51e764d636160c8bcfd637790c9a9f6a6"
+      },
+      "bundle_digest": "sha256:6a5fd97f56545602b95e5314c3e71b8ef15dd35c16c952653a03614ab043899d",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:a74ff15e51ce57d0c0d468128a5d508ea82f2c7e29bd6cad095a963529c2d560",
+      "theorem_certificate_digests": [
+        "sha256:6ee86c92bc94bce56a85723ab1edc06193ffaa65abec48a4db578ed1bb773db0",
+        "sha256:3361bd820f656d84a580102849d7bb01d1e676a6093142a38223062289d79788",
+        "sha256:78e0c6938d6ff2e2cfae118c9bf6f2101b1dd38c989ed68054a654fe4b9c5883",
+        "sha256:ee5ecd13f839c0c2a25a29cd8b72703e8e0847db1c6d998c374567c972b563d4",
+        "sha256:15861a7c4c4840c061dffb52311acf53acd62521c5284b3af003b29c137f041a",
+        "sha256:feaa1b25759799a4ff28224ddefb102923875abf0cae953d9a8fe99ba29beebf",
+        "sha256:462dbc974cc904ae5b0aa0faf1b3a1a18622085e1cefc1c03698bb85dfea1823",
+        "sha256:4fee04f321c052781164bba16b9982ab782694a818a3d705fb729bfb126e0c14",
+        "sha256:ac0c7f2f93394f4660e9d0709884ace87d0af3fd6b25b3375f171e43451ffcf3",
+        "sha256:e446aee0b539aab0f317571fe1e2aa3701a2b3cdd65c78f792e91f27479189a0"
+      ]
+    },
+    {
+      "name": "universal_bodies",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:fb5c8df96a09e644565b996b484afb1ba0c3822a6908dba50b26a167bcf95d69"
+      },
+      "bundle_digest": "sha256:b4f1a9949d1e712dced2ed829778231ebd76d84280ac8331afbfa4a3b68ad9b8",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:e5059a4d1ae16d1bba9a86e66755f7ad723b077f704bfb03bf09d8d8b06d932e",
+      "theorem_certificate_digests": [
+        "sha256:8a7ed5f41290aed052bafefd93b58b7ab18ad617459fda32911ad2cfa85e9281",
+        "sha256:229096a76f4efdab52d7008a3cbbf7ea033f48e61c9562f0b5792e844ef6a7ef",
+        "sha256:4bcd874c0c888f62a2912817a200828d7a3e09ff9a46a2072e498c2296d0e52b",
+        "sha256:a850f1ab1230f82859e645f61b932858b5859e3887caf37701f219ebf9c6957b",
+        "sha256:1a90aa81965b773eb9b30e313fa390ce7c8cfdc953253618bcdcd2a56c335519",
+        "sha256:795b4bf20e3c2f45b3ec36f92585a93faa4c55c5274af87d92bf3df228b7de03",
+        "sha256:73e392a869bb3f4b3ae9ba98509fef047f58385cdc8075e29456ebdf6ddeb945",
+        "sha256:a64918fdcf8a2cbf798b92e803d075daf5c814887fb6efa084f02274ffdafb75",
+        "sha256:d2ca018493964bde49fff5b28e0160b5d9c36ac6ffc08a0efc45759ac09b4541",
+        "sha256:f95b8cee6391985c97f544522cd6d562ec9ba62ddc11baf21e6026e19255358c",
+        "sha256:a79046ca829390ed558316646532c4fc2173977978f9ddb64b811c07c7c5b7d1",
+        "sha256:83467d6f04cbd0dda61e2266fb3aec82ef443aa24cb415d05c4500b9cedc259a",
+        "sha256:478cc86a2223cab1f8f6507ba6e5e1d77773fcc630b1b48be562456e7082afa3"
+      ]
+    },
+    {
+      "name": "universal_analytical_nd",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:f39ca85d47be1b0c64f1bee5f09fc1f987a368fdbd88e44881f8b39abbca5690"
+      },
+      "bundle_digest": "sha256:0d8229ba87c5385890d470258276360d676f4605b734e3f574e0c459b3aaa154",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:cbf99fe2e6e40eec586bf797c6fa9eaf9baa927e85c6c46c37646894d0a4efbd",
+      "theorem_certificate_digests": [
+        "sha256:822c3306a45a45ad1fca975c613b017f29b89ab2d059f70dd87b9ab1b16d8e77",
+        "sha256:f4a9e5fecb35a403c8bceabe443862ff00edc0b9934a528ef922e7a5dbb9a378",
+        "sha256:24b2054df10443a1bfd363baf85b2c2152db8df26d27219257d1cba27ca427a7",
+        "sha256:7dc42e7fa120400250da00feadd2608b0f0c22cd4e26919aea2f9a27f86c0792",
+        "sha256:6d746f8970bfb032008ebe89d591811d69d450dca15486cbbe71f5b38b58f5d4",
+        "sha256:52d4e93616e72824e4fbfd95891e8129707e4c1e96832e0fa3f450d057fe3555",
+        "sha256:ebcca826d8e079ec0a51c24a1db2b95da39efb832855460eafdcb9646c388169",
+        "sha256:e3cabf179f2836834d508c69b224968277dc35bac80cde2fba7402d1d2f26735",
+        "sha256:48d61daaf1af6bf9ad0e3125a003da1092f93003c7aace8bbbee614a80aff9b9",
+        "sha256:ebedb21dd564b2b73be58735891053951d906e4d7d124e45320a68570cd9b5bc",
+        "sha256:0bb83b611d46ae9a9d2d094b4dbe11f4aea67c07ebb95eee97a531a6a234c5ec",
+        "sha256:92b101ee95c4186b07742b4301d4dcb91ac66b0ba0e933dca8078f7932fdeebb"
+      ]
+    },
+    {
+      "name": "universal_variational_quadratic",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:3804c872cf983483fa8e0eab1d2ee5a6767410b7e28b5750f940ed3df2991216"
+      },
+      "bundle_digest": "sha256:29fc3d124069c6c3e60528c65b1de342e41db380b7b4fc041a979dd4e25be2eb",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:40c8ad16958d90acd81fa184744ac30ad4d2a9a1b103db04204caf3234d69885",
+      "theorem_certificate_digests": [
+        "sha256:2e561cf77cf200f3e5c90c145cdae28019d352145323617e0d2568935091cb6c",
+        "sha256:4bada87ecf1f1785e5150915a480597a27679f80fc36caffb4299237780b7bc5",
+        "sha256:02ee05c411dcc35c8ec615efd78cc02cd921e24881454a05d4707377aed34ecd"
+      ]
+    },
+    {
+      "name": "same_entity_rigid_point_free",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:8db900e90e7aa28c0583e6f0b692b743757a4247d4c4beabf3c81ba238eee17a"
+      },
+      "bundle_digest": "sha256:e85c69a6c2c3d3ad406bdec1b59d60cbfce4e8914260ba25e97acb1e78795cc5",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:65164e883d2054d4805ad3c16bba18e7cc9994b0d51b53438836eed56c6abb5c",
+      "theorem_certificate_digests": [
+        "sha256:c48db9179e0aa91387f075fe38b5dba4365529e1cbf3fc01e9ee43eac20839fb"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:81f3a1eaa32ac47bad7b3d6891da9ab68d2237b67075992aa830860566f1334c"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:94ac53ebf5d9aed79e5743f0c68a6f8998314f26de808c11de24d726896b6c43"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:69b990d02ae378138a4f800bbddcd2e4c7efc675bd00d9146f6bf22fd4fcd6fc"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "accelerated_observer",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:23aecfe6b61fea0a39e95abae3c29dd0a307cdcddb821b1946f6e5a324dee9d3"
+      },
+      "bundle_digest": "sha256:9d6bdde8edda261562d817fa79870a897f3313de869893070d1810494fa19f50",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:13c28149bfa72b41ede8391a8b3b13d250c17f56d466572aa4efe1f86e3f07b5",
+      "theorem_certificate_digests": [
+        "sha256:b471a1ea7f915bcd16ea21a7cd3ee53953d8ba8a85066771d07403413e73b496"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:81f3a1eaa32ac47bad7b3d6891da9ab68d2237b67075992aa830860566f1334c"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:94ac53ebf5d9aed79e5743f0c68a6f8998314f26de808c11de24d726896b6c43"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:69b990d02ae378138a4f800bbddcd2e4c7efc675bd00d9146f6bf22fd4fcd6fc"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "noninertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "constructive_free_motion_counterexample",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "rotating_observer_and_body",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:a323ca7862c41affb280803b312c5fc2809474d0862bdb8100159f4d6a599b14"
+      },
+      "bundle_digest": "sha256:0ea37a9048c9c6dcc9e6b12e18592c01675cf5c8fb617a0c514a48da3f4c1bf5",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:8b7e4a622d6dcb030055124e6cfa617fc2dab2877c3177131e262dde7a737fa7",
+      "theorem_certificate_digests": [
+        "sha256:ee5a5d799bd37529ec8691f3db06853a45514d5b843b3b25c98bf687f364f756"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:655060d1b5805f7fb42260c93a3493d630d655681d976215e295af61c3404894"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:94ac53ebf5d9aed79e5743f0c68a6f8998314f26de808c11de24d726896b6c43"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:63732caa9ad50541336cfe7c5a622fd952aaa9da7e8416e03dacbe3b5a429603"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "noninertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "constructive_free_motion_counterexample",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "translated_and_boosted_observer",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:c43200bdbca7d96510d6bca03d47ddf24286905289c540fa06cf4aab1364f49e"
+      },
+      "bundle_digest": "sha256:19affddbb42b5747398b337a7d7e1994a142182deaff5f2159253aa704bcd607",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:4143f07d943198c7b3aa5f7944c9fcb3a0b71441bf18f302e61fe99169b9ed65",
+      "theorem_certificate_digests": [
+        "sha256:98f58f945fb15d88c816a760a8e926fec08f8efcfc291d824b11e22ce042f9cb"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:81f3a1eaa32ac47bad7b3d6891da9ab68d2237b67075992aa830860566f1334c"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:94ac53ebf5d9aed79e5743f0c68a6f8998314f26de808c11de24d726896b6c43"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:69b990d02ae378138a4f800bbddcd2e4c7efc675bd00d9146f6bf22fd4fcd6fc"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "rational_rotated_accelerated_forced",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:53ef3b38acb1e29896870f74c3ef26809c41b0fa09bc5e9d0c3465e16102a82a"
+      },
+      "bundle_digest": "sha256:3eb7d427e3578ef505a9bbc2cc60e8b821d6bb70b5506211087b4b00c6625f24",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:5d9927165e29f49727bad17df4c98fcbdbcab0049a5c4ca0fc7483b2f770d4d4",
+      "theorem_certificate_digests": [
+        "sha256:66b54244ef55b28a7f75f91f9026bc70388a7370da3bcae6d633c031565f01b1"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:fe559fb60a8b9d1ca728df6fdc852b262f77ce379625b13889a91e0312478509"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:904eef26fd9e962bb7f444444fcee7d00b0f970222a9b8dba6f9cc057d6b9b20"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:171581b48e014e9d2e310bf9b60c1617284565f8abab85cc758e859876e19aaa"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "noninertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "constructive_free_motion_counterexample",
+        "interaction_knowledge": "complete",
+        "free_particle": false,
+        "zero_net_external_force": false,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "balanced_external_forces_not_free",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:8b4197c16a98a9463860a5b5e1ff1b9354aeac44e1a47fd502714ccfa941360d"
+      },
+      "bundle_digest": "sha256:bf8794cc1af1d7a0aad5dd0f46767f05c3899a9409368eca86f31fdd3b739907",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:2edb7fa1ee4f388801de7740c2b9b6b405ca9062fa7f36174585ce8a0a9c5cb7",
+      "theorem_certificate_digests": [
+        "sha256:399006e05a4ba6768d4de61eebf03170ce2c3623d30a969095b00a11d5a58a7d"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:53b2966dcc3831def1af02b8e65d4d834eff7ab3b2a6997d72a73240d4722767"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:982f5b4372cd5e42fa73fa0cf4a0e524c0439724ccebaa0e13b374f7108bc3b5"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:1f26a4f2573546b3979a1964df4f0aeaa59fa9bdbda8144d7695490f17b33d32"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "complete",
+        "free_particle": false,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "internal_force_not_external",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:a3c98db060c76a998dacc61f8563f61001b2802060692e624b800bc9b409bf65"
+      },
+      "bundle_digest": "sha256:8f4dd27c21458b4ee90f59eca627d6cb6047cd8c3b48b53f45696634ca6cfb46",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:280bb23585d476bcae808cc5a10945488260f07018488b1a6f86444580473d5c",
+      "theorem_certificate_digests": [
+        "sha256:a7f5c63156d01785122b220b649f39ac0ee64a3370e2637396ee7499c7767573"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:81f3a1eaa32ac47bad7b3d6891da9ab68d2237b67075992aa830860566f1334c"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:94ac53ebf5d9aed79e5743f0c68a6f8998314f26de808c11de24d726896b6c43"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:69b990d02ae378138a4f800bbddcd2e4c7efc675bd00d9146f6bf22fd4fcd6fc"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "unknown_inventory_partial_geometry_only",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:084b0fdf38aa48b643d8b5f9846ad1615d5454517e9c102675c1304a1ba3b5d3"
+      },
+      "bundle_digest": "sha256:6076d74bf8de77a03eb1817942bafcb9e64474a1d32f23c43eb2716546d5c679",
+      "overall": {
+        "execution_state": "pending",
+        "verdict": null,
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": false
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "pending",
+        "verdict": null,
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": false
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:fe5053cb3a112671d77682996989c746e6ed970cfbcd68d67518c2b8363cb513",
+      "theorem_certificate_digests": [
+        "sha256:67b9bac402210a2a3becae9919fefbfadbaf342c0dde4cb7f586b3e972f8c23b"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:81f3a1eaa32ac47bad7b3d6891da9ab68d2237b67075992aa830860566f1334c"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:65f4fdc71fe98828330e181b16065f5f28b1f37870f8e7dccf8b468df4685670"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:757b2ae9b5a94996692118be4dd15dae7b2b67c50f17d4c8f1b84ac85a8bfd6f"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "unknown",
+        "free_particle": null,
+        "zero_net_external_force": null,
+        "law_result": {
+          "execution_state": "pending",
+          "verdict": null,
+          "details": {
+            "reason": "interaction_inventory_unknown"
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "unknown_inventory_nonzero_candidate_acceleration",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:908c61baee8ab107071d624c01b5b911983cd43f9916105a8b8bdceecba0c2af"
+      },
+      "bundle_digest": "sha256:8c523bfe9e23291d3245d56fd832a3a47fd85616cee160e172c0250187a033ad",
+      "overall": {
+        "execution_state": "pending",
+        "verdict": null,
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": false
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "pending",
+        "verdict": null,
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": false
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:9bd29f5d20cb78e96b4d90e6a81536566d26c6459fa73f24d2378f0c1b4ae65c",
+      "theorem_certificate_digests": [
+        "sha256:0bfea7b4fd15e606b450d0fc562e13b7d0964c341475b8617d113b438b9c3c6b"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:5b1b28f497a9309318bdf6733a6e7bf1e06caef80052d0e363869ae062519ed8"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:aafe43d5c3c86dc90505e7f7f07fa550e76b443480416c972839490da7693b69"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:2bbc44019d67e854ae88941ba7b3502c09c1a501dd65985bc1bdabb5c6fd0039"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "unknown",
+        "free_particle": null,
+        "zero_net_external_force": null,
+        "law_result": {
+          "execution_state": "pending",
+          "verdict": null,
+          "details": {
+            "reason": "interaction_inventory_unknown"
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "unequal_tetrahedron_exact_inertia",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:b976b7f44b814a712e1025ded5618b88f716738b3cb10a1e2d75abfd10b63ed3"
+      },
+      "bundle_digest": "sha256:a36a75dc561c999242d1d01fab45047aacc1dad7f262f06210acaea05679af55",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:a2c320073293827a779f21d1c5c5045e2a7905aa1c4584c3b3203182d15aff35",
+      "theorem_certificate_digests": [
+        "sha256:1c79e5eb9b9c92b194418e3f8edef80d133e1aa6afe507dcceaf71527edcfcaf"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:d3cca84dc64238eebc7cd731f7bdb34e8a04ae1fa95748f93674a1c58928ea10"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:65b955c156c23a2160e599bb9f8005ef62173cd2a264282fe68d2bbdf972413e"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:9ffa973beb7f15b25700e8668eb8a3131ce290738a921580e6453a8d7ed1f1cb"
+        },
+        "material_count": 4,
+        "total_mass": {
+          "value": "10",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "9/2",
+              "3/5",
+              "4/5"
+            ],
+            [
+              "3/5",
+              "4",
+              "6/5"
+            ],
+            [
+              "4/5",
+              "6/5",
+              "37/10"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "single_material_point",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:0e37efbd9b7d35a3db064215d161ce0028f4c94d48559605861c710e516784cb"
+      },
+      "bundle_digest": "sha256:2d132ff8929a67bd57933d0dcc5e07996d81047fc028da721899177d7ea91bc0",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:8daf2c604f303830b31785bdc09ffb995d006f4f4838dc317ed1becf2ecf20dd",
+      "theorem_certificate_digests": [
+        "sha256:4b72264782cdd60a836c6008b0b56920f3e50437104aa78a28da61b3412806e2"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:adec5c6297b5b0886e05a991f910a1d8e23f287e8be16bc300de42901122ec3e"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:eb9b558e608b90709b176e8ecc482c3a5176198d6013c998dd8527bc74778c7c"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:c22aab426904970dcd60c8aa8ce70b1b1b47ea21812215598888ff0c774958b2"
+        },
+        "material_count": 1,
+        "total_mass": {
+          "value": "3/2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "inertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "all_free_motions",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    },
+    {
+      "name": "singleton_time_domain",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:c1b157dc53bc08c7a77535bbd20242e367f106eb9a82881d07169599aab345d3"
+      },
+      "bundle_digest": "sha256:9f5aecaff34c460a442644bde373dd4b689f697b3e3ac02918d607be5edb0c0c",
+      "overall": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "guarantee": {
+        "execution_state": "completed",
+        "verdict": "pass",
+        "details": {
+          "required_dimensions": [
+            "derivation",
+            "law_instantiation",
+            "model_consistency"
+          ],
+          "accepted": true
+        },
+        "evidence_refs": []
+      },
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:003baa977bb373944a9e84e2df2cb2d61b2749f9c54837478442e66d3d9dcc6c",
+      "theorem_certificate_digests": [
+        "sha256:369f0b476546b3b2127ebc2f6c074b4efa8592530f23fa7180bfedcbdb142305"
+      ],
+      "mechanical_objects": {
+        "entity_id": "body:A",
+        "rigid_ref": {
+          "id": "rigid",
+          "digest": "sha256:a166b99896071f1f9c1af0bee598ba96f61f0d11ac33e961fd66e686d6e10dd6"
+        },
+        "particle_ref": {
+          "id": "particle",
+          "digest": "sha256:33b8cf3e63f51a0dd43e89a250bd61d85e1eeb5f30066f88bdb4afaceccd3946"
+        },
+        "projection_ref": {
+          "id": "projection",
+          "digest": "sha256:c26ad12e7b62257d8534a6a5ada4784d12a6855476757bf277f421795b80312e"
+        },
+        "material_count": 2,
+        "total_mass": {
+          "value": "2",
+          "unit": "kg"
+        },
+        "inertia": {
+          "components": [
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "2",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "2"
+            ]
+          ],
+          "unit": "kg*m^2"
+        },
+        "observer_property": "noninertial",
+        "observer_property_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "observer_property_basis": "constructive_free_motion_counterexample",
+        "interaction_knowledge": "complete",
+        "free_particle": true,
+        "zero_net_external_force": true,
+        "law_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "construction_result": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "claim"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "spin_dynamics": "prescribed_kinematics",
+        "projection_observable": "center_position_velocity"
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "name": "nonorthogonal_observer",
+      "error_code": "frame_rotation_mismatch"
+    },
+    {
+      "name": "missing_orientation",
+      "error_code": "invalid_fields"
+    },
+    {
+      "name": "reflection_not_SO3",
+      "error_code": "frame_rotation_mismatch"
+    },
+    {
+      "name": "wrong_angular_unit",
+      "error_code": "unit_mismatch"
+    },
+    {
+      "name": "wrong_rigid_entity",
+      "error_code": "entity_mapping_mismatch"
+    },
+    {
+      "name": "wrong_particle_entity",
+      "error_code": "entity_mapping_mismatch"
+    },
+    {
+      "name": "changed_original_sort",
+      "error_code": "invalid_entity"
+    },
+    {
+      "name": "wrong_system_boundary",
+      "error_code": "system_boundary_mismatch"
+    },
+    {
+      "name": "negative_mass",
+      "error_code": "invalid_material"
+    },
+    {
+      "name": "wrong_inertia",
+      "error_code": "inertia_mismatch"
+    },
+    {
+      "name": "noninjective_configuration",
+      "error_code": "invalid_material"
+    },
+    {
+      "name": "wrong_total_mass",
+      "error_code": "entity_mapping_mismatch"
+    },
+    {
+      "name": "wrong_net_force",
+      "error_code": "motion_mismatch"
+    },
+    {
+      "name": "wrong_candidate_acceleration",
+      "error_code": "motion_mismatch"
+    },
+    {
+      "name": "unbound_source",
+      "error_code": "missing_provenance"
+    },
+    {
+      "name": "all_observables_projection",
+      "error_code": "representation_mismatch"
+    },
+    {
+      "name": "negative_time_domain",
+      "error_code": "invalid_domain"
+    },
+    {
+      "name": "unknown_as_zero_inventory",
+      "error_code": "interaction_scope_mismatch"
+    },
+    {
+      "name": "unknown_force_overwritten_with_zero",
+      "error_code": "unknown_force_overwrite"
+    },
+    {
+      "name": "kernel_false_inertia",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_missing_local_inertia_position_40",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_missing_local_inertia_position_6",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_missing_conservative_energy_47",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_missing_hamilton_stationary_18",
+      "error_code": "lean_rejected_candidate"
+    }
+  ],
+  "stale_source_replay": "stale",
+  "scope": "Actual physical object constructors and exact observable bridges; prescribed spin has no arbitrary torque claim",
+  "experiment_digest": "sha256:453497c1a7cf169c77599e661a2f0ac5e90e842d8762d6f29091bcb3ac0b14a9"
+}

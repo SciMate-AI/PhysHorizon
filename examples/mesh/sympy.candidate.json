@@ -1,0 +1,40 @@
+{
+  "representation": "P1_nodal",
+  "values": [
+    "0",
+    "24/125",
+    "3/8",
+    "36/125",
+    "0"
+  ],
+  "smooth_reconstruction": [
+    "0",
+    "1",
+    "0",
+    "-1"
+  ],
+  "producer": {
+    "adapter_id": "external.sympy_p1_mesh",
+    "version": "0.1.0",
+    "sympy_version": "1.14.0",
+    "script_digest": "sha256:ab1c7fb8c1c105bade03d31c0343b636ae7f3b4d5c79c9202e6fb20001d52e77",
+    "input": {
+      "nodes": [
+        "0",
+        "1/5",
+        "1/2",
+        "4/5",
+        "1"
+      ],
+      "forcing": [
+        "0",
+        "6"
+      ],
+      "boundary": [
+        "0",
+        "0"
+      ]
+    },
+    "method": "exact_integral_P1_assembly_linear_solve_nodal_interpolation"
+  }
+}

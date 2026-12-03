@@ -1,0 +1,940 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:acceleration_constraint",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "acceleration_constraint.universal.v1",
+        "theorem_id": "acceleration_constraint"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fad539b2eb5a7a6d6832b0d7ab8b9528e58929f2a8e07783fe3e95e35f96f30d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:constrained_newton",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "constrained_newton.universal.v1",
+        "theorem_id": "constrained_newton"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:79af51345fdcd42bb25a3b88552e75e7505e545321978936a8e627bfa89377fc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_acceleration_rhs",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_acceleration_rhs.universal.v1",
+        "theorem_id": "contact_acceleration_rhs"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e3e0c300c09182149d9cd936ef5defcbdc6413149d09fa37ac6d46e85bda1ba9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_bracket",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_bracket.universal.v1",
+        "theorem_id": "contact_bracket"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6d952a0b9f22d450960b840a5cf84bc987430684e01e2b49e27fa4fa0101df9a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_dalembert",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_dalembert.universal.v1",
+        "theorem_id": "contact_dalembert"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2c69f641ce0d00e968ea49ce3a5f032aa297578e7ad81b55df39076b644b68d9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_energy.universal.v1",
+        "theorem_id": "contact_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:babb73ebea1f63e1e376db4d6c9ae2a76ead5243f20c26ab73ba83a18393e0bb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_generators",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_generators.universal.v1",
+        "theorem_id": "contact_generators"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7a92c0b40cac90004c3ab3cefd42b18184c64aaa417e8de4fd77b89eb4ad7437",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_motion_acceleration",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_motion_acceleration.universal.v1",
+        "theorem_id": "contact_motion_acceleration"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:764d5d847392addced897b85a8fc6f6ea569c0366012da69ed130ab0ef8f9e07",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_motion_admissible",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_motion_admissible.universal.v1",
+        "theorem_id": "contact_motion_admissible"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d347c2fb54f2a9bfa8e40db76bf19cd251824a420c74467fa7f81766afe93fb3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_newton",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_newton.universal.v1",
+        "theorem_id": "contact_newton"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6ca1ee277626ec59c648dc16b43a477a2ec3cbcf6d488b6c474c938d003d1c32",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_noninvolutive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_noninvolutive.universal.v1",
+        "theorem_id": "contact_noninvolutive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c699a0e9839697222e77a5a68391c1c591f1745950edf5e857b893bd91b4d2a0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:contact_not_unconstrained",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "contact_not_unconstrained.universal.v1",
+        "theorem_id": "contact_not_unconstrained"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9cd5fc6e8d62b0ccc2e05f2e38ec63ed7543b789dd568bc9038953226d7f84d2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:dalembert_virtual_work",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "dalembert_virtual_work.universal.v1",
+        "theorem_id": "dalembert_virtual_work"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:38fb0445c78451509dd43d2f44c51f8ea31bed42b3d8cc9f4757a0b236207daa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:differentiated_constraint",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "differentiated_constraint.universal.v1",
+        "theorem_id": "differentiated_constraint"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8cf3c189298d1a2c23618e2169f9c36abbb1cb1d80d3d61e2bd5533941cf4ef4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_balance.universal.v1",
+        "theorem_id": "energy_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d5fd4f5c2e45a3d4dd6b572002337f9ac8a12c9a023415ed56fdcf94ab64adbb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:holonomic_velocity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "holonomic_velocity.universal.v1",
+        "theorem_id": "holonomic_velocity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b1760e92042acf58c6125a0af88aa2dcdacf386876d87a2cbceaae56b08f048d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:homogeneous_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "homogeneous_energy.universal.v1",
+        "theorem_id": "homogeneous_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:29518772770c7707acc667d59faf35aaa8fa25486e0b5a4435eefff698d34bc4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:moving_dalembert",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "moving_dalembert.universal.v1",
+        "theorem_id": "moving_dalembert"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b5230992a05e599c829a9eb40f9934ba612851ccca627f1cc5c353110d9ab863",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:moving_energy_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "moving_energy_derivative.universal.v1",
+        "theorem_id": "moving_energy_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2a437254969fed6e96c71697ec9a154571add861f5ad4adae8b893464dbcbcac",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:moving_nonzero_power",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "moving_nonzero_power.universal.v1",
+        "theorem_id": "moving_nonzero_power"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a17ca3787bfa7421f60c33124ee2bf9829b6d8a28996b893bc7b8e255634dad5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:multiplier_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "multiplier_unique.universal.v1",
+        "theorem_id": "multiplier_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:50a62587cf96820bcc3a77e2ba7dd97876228f7d47837a0af303990a918da412",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_dalembert",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_dalembert.universal.v1",
+        "theorem_id": "natural_dalembert"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9921c3d6552b8a75bcf2480068f1f6673ecdf23f6e9c803992e03755f8ab8a7c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reaction_pairing",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reaction_pairing.universal.v1",
+        "theorem_id": "reaction_pairing"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9a52837802bab07af2fdcf9e663c08e0383c72521efdc18ac741932241255c71",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reaction_power",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reaction_power.universal.v1",
+        "theorem_id": "reaction_power"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d295d10e50d6acf7828af3d978db4ab0e831521fbf7ea1e4483e41a00c021adb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reaction_virtual_work",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reaction_virtual_work.universal.v1",
+        "theorem_id": "reaction_virtual_work"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:64c9e72cb5f958b74bfc7d26305158b41f6664b4201e68cb84211413bdf19ed4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.nonholonomic",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "affine_velocity_constraint",
+            "virtual_displacement",
+            "ideal_reaction",
+            "constraint_power",
+            "noninvolutive_distribution"
+          ],
+          "laws": [
+            "lagrange_dalembert",
+            "acceleration_compatibility"
+          ],
+          "observables": [],
+          "package_id": "mechanics.nonholonomic",
+          "theorems": [
+            "acceleration_constraint",
+            "constrained_newton",
+            "contact_acceleration_rhs",
+            "contact_bracket",
+            "contact_dalembert",
+            "contact_energy",
+            "contact_generators",
+            "contact_motion_acceleration",
+            "contact_motion_admissible",
+            "contact_newton",
+            "contact_noninvolutive",
+            "contact_not_unconstrained",
+            "dalembert_virtual_work",
+            "differentiated_constraint",
+            "energy_balance",
+            "holonomic_velocity",
+            "homogeneous_energy",
+            "moving_dalembert",
+            "moving_energy_derivative",
+            "moving_nonzero_power",
+            "multiplier_unique",
+            "natural_dalembert",
+            "reaction_pairing",
+            "reaction_power",
+            "reaction_virtual_work"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:3a5df447079a34bdb2b979518e4a9d815dd00f3f3a40903f298754feebcb4984",
+        "templates": {
+          "acceleration_constraint": "acceleration_constraint.universal.v1",
+          "constrained_newton": "constrained_newton.universal.v1",
+          "contact_acceleration_rhs": "contact_acceleration_rhs.universal.v1",
+          "contact_bracket": "contact_bracket.universal.v1",
+          "contact_dalembert": "contact_dalembert.universal.v1",
+          "contact_energy": "contact_energy.universal.v1",
+          "contact_generators": "contact_generators.universal.v1",
+          "contact_motion_acceleration": "contact_motion_acceleration.universal.v1",
+          "contact_motion_admissible": "contact_motion_admissible.universal.v1",
+          "contact_newton": "contact_newton.universal.v1",
+          "contact_noninvolutive": "contact_noninvolutive.universal.v1",
+          "contact_not_unconstrained": "contact_not_unconstrained.universal.v1",
+          "dalembert_virtual_work": "dalembert_virtual_work.universal.v1",
+          "differentiated_constraint": "differentiated_constraint.universal.v1",
+          "energy_balance": "energy_balance.universal.v1",
+          "holonomic_velocity": "holonomic_velocity.universal.v1",
+          "homogeneous_energy": "homogeneous_energy.universal.v1",
+          "moving_dalembert": "moving_dalembert.universal.v1",
+          "moving_energy_derivative": "moving_energy_derivative.universal.v1",
+          "moving_nonzero_power": "moving_nonzero_power.universal.v1",
+          "multiplier_unique": "multiplier_unique.universal.v1",
+          "natural_dalembert": "natural_dalembert.universal.v1",
+          "reaction_pairing": "reaction_pairing.universal.v1",
+          "reaction_power": "reaction_power.universal.v1",
+          "reaction_virtual_work": "reaction_virtual_work.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:fad539b2eb5a7a6d6832b0d7ab8b9528e58929f2a8e07783fe3e95e35f96f30d",
+          "id": "claim:acceleration_constraint"
+        },
+        {
+          "digest": "sha256:79af51345fdcd42bb25a3b88552e75e7505e545321978936a8e627bfa89377fc",
+          "id": "claim:constrained_newton"
+        },
+        {
+          "digest": "sha256:e3e0c300c09182149d9cd936ef5defcbdc6413149d09fa37ac6d46e85bda1ba9",
+          "id": "claim:contact_acceleration_rhs"
+        },
+        {
+          "digest": "sha256:6d952a0b9f22d450960b840a5cf84bc987430684e01e2b49e27fa4fa0101df9a",
+          "id": "claim:contact_bracket"
+        },
+        {
+          "digest": "sha256:2c69f641ce0d00e968ea49ce3a5f032aa297578e7ad81b55df39076b644b68d9",
+          "id": "claim:contact_dalembert"
+        },
+        {
+          "digest": "sha256:babb73ebea1f63e1e376db4d6c9ae2a76ead5243f20c26ab73ba83a18393e0bb",
+          "id": "claim:contact_energy"
+        },
+        {
+          "digest": "sha256:7a92c0b40cac90004c3ab3cefd42b18184c64aaa417e8de4fd77b89eb4ad7437",
+          "id": "claim:contact_generators"
+        },
+        {
+          "digest": "sha256:764d5d847392addced897b85a8fc6f6ea569c0366012da69ed130ab0ef8f9e07",
+          "id": "claim:contact_motion_acceleration"
+        },
+        {
+          "digest": "sha256:d347c2fb54f2a9bfa8e40db76bf19cd251824a420c74467fa7f81766afe93fb3",
+          "id": "claim:contact_motion_admissible"
+        },
+        {
+          "digest": "sha256:6ca1ee277626ec59c648dc16b43a477a2ec3cbcf6d488b6c474c938d003d1c32",
+          "id": "claim:contact_newton"
+        },
+        {
+          "digest": "sha256:c699a0e9839697222e77a5a68391c1c591f1745950edf5e857b893bd91b4d2a0",
+          "id": "claim:contact_noninvolutive"
+        },
+        {
+          "digest": "sha256:9cd5fc6e8d62b0ccc2e05f2e38ec63ed7543b789dd568bc9038953226d7f84d2",
+          "id": "claim:contact_not_unconstrained"
+        },
+        {
+          "digest": "sha256:38fb0445c78451509dd43d2f44c51f8ea31bed42b3d8cc9f4757a0b236207daa",
+          "id": "claim:dalembert_virtual_work"
+        },
+        {
+          "digest": "sha256:8cf3c189298d1a2c23618e2169f9c36abbb1cb1d80d3d61e2bd5533941cf4ef4",
+          "id": "claim:differentiated_constraint"
+        },
+        {
+          "digest": "sha256:d5fd4f5c2e45a3d4dd6b572002337f9ac8a12c9a023415ed56fdcf94ab64adbb",
+          "id": "claim:energy_balance"
+        },
+        {
+          "digest": "sha256:b1760e92042acf58c6125a0af88aa2dcdacf386876d87a2cbceaae56b08f048d",
+          "id": "claim:holonomic_velocity"
+        },
+        {
+          "digest": "sha256:29518772770c7707acc667d59faf35aaa8fa25486e0b5a4435eefff698d34bc4",
+          "id": "claim:homogeneous_energy"
+        },
+        {
+          "digest": "sha256:b5230992a05e599c829a9eb40f9934ba612851ccca627f1cc5c353110d9ab863",
+          "id": "claim:moving_dalembert"
+        },
+        {
+          "digest": "sha256:2a437254969fed6e96c71697ec9a154571add861f5ad4adae8b893464dbcbcac",
+          "id": "claim:moving_energy_derivative"
+        },
+        {
+          "digest": "sha256:a17ca3787bfa7421f60c33124ee2bf9829b6d8a28996b893bc7b8e255634dad5",
+          "id": "claim:moving_nonzero_power"
+        },
+        {
+          "digest": "sha256:50a62587cf96820bcc3a77e2ba7dd97876228f7d47837a0af303990a918da412",
+          "id": "claim:multiplier_unique"
+        },
+        {
+          "digest": "sha256:9921c3d6552b8a75bcf2480068f1f6673ecdf23f6e9c803992e03755f8ab8a7c",
+          "id": "claim:natural_dalembert"
+        },
+        {
+          "digest": "sha256:9a52837802bab07af2fdcf9e663c08e0383c72521efdc18ac741932241255c71",
+          "id": "claim:reaction_pairing"
+        },
+        {
+          "digest": "sha256:d295d10e50d6acf7828af3d978db4ab0e831521fbf7ea1e4483e41a00c021adb",
+          "id": "claim:reaction_power"
+        },
+        {
+          "digest": "sha256:64c9e72cb5f958b74bfc7d26305158b41f6664b4201e68cb84211413bdf19ed4",
+          "id": "claim:reaction_virtual_work"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a15d3e5d602ae357efb25e9d47ab11e4f14fdcadf6db9219bd61e3e4c0e807bd",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:acceleration_constraint",
+          "claim:constrained_newton",
+          "claim:contact_acceleration_rhs",
+          "claim:contact_bracket",
+          "claim:contact_dalembert",
+          "claim:contact_energy",
+          "claim:contact_generators",
+          "claim:contact_motion_acceleration",
+          "claim:contact_motion_admissible",
+          "claim:contact_newton",
+          "claim:contact_noninvolutive",
+          "claim:contact_not_unconstrained",
+          "claim:dalembert_virtual_work",
+          "claim:differentiated_constraint",
+          "claim:energy_balance",
+          "claim:holonomic_velocity",
+          "claim:homogeneous_energy",
+          "claim:moving_dalembert",
+          "claim:moving_energy_derivative",
+          "claim:moving_nonzero_power",
+          "claim:multiplier_unique",
+          "claim:natural_dalembert",
+          "claim:reaction_pairing",
+          "claim:reaction_power",
+          "claim:reaction_virtual_work"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:91b8cbe4d653d8ce07d26f0e90d6d78993d1ebd0fd9d6141d16419c5075ad6e1",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:91b8cbe4d653d8ce07d26f0e90d6d78993d1ebd0fd9d6141d16419c5075ad6e1"
+  }
+}

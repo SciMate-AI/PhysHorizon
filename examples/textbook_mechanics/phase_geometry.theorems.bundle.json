@@ -1,0 +1,443 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_local_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_local_inverse.universal.v1",
+        "theorem_id": "canonical_local_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:429952d7d6dbb1606db57455f2327332a61e030312c1590c84a97271456a5a70",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:canonical_volume",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "canonical_volume.universal.v1",
+        "theorem_id": "canonical_volume"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b781002cf5aa2e0ac10b5f7612c4d4ae8fadbf115b809500e450a0eb6cb5591f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inverse_kick_measure_preserving",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inverse_kick_measure_preserving.universal.v1",
+        "theorem_id": "inverse_kick_measure_preserving"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:79bf9119fefeddf7f614527ef18131933057155d4d42538b42ca6d0b431d346d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kick_measure_preserving",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kick_measure_preserving.universal.v1",
+        "theorem_id": "kick_measure_preserving"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d6baa0b95a38792c8a712fba7a175b8a124a0f2319d4f3d0d19754ea4ac93563",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:omega_form_nondegenerate",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "omega_form_nondegenerate.universal.v1",
+        "theorem_id": "omega_form_nondegenerate"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:98fa0e5c12e0bcff13c2d0d8ae0e72e4491ef21813948965ce887585efe01abc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:symplectic_abs_det",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "symplectic_abs_det.universal.v1",
+        "theorem_id": "symplectic_abs_det"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:419d6a79572494c65b946900903dd120a5c5050961f11de003d3174bc17cdfd2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:time_hamilton_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "time_hamilton_transport.universal.v1",
+        "theorem_id": "time_hamilton_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:739554fe21c564b846913059c088681ae95a402bb231079b1c9c7241091dab50",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:time_kick_canonical",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "time_kick_canonical.universal.v1",
+        "theorem_id": "time_kick_canonical"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:738fe1c20450966c359b4a51997ee7b33b9ae40bf8de21c750ab80f2e76162fb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:time_kick_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "time_kick_inverse.universal.v1",
+        "theorem_id": "time_kick_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:848aefabce071fed923da32a107c7bc4533e97928d8041a6468b1757d1fe898f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:time_kick_measure",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "time_kick_measure.universal.v1",
+        "theorem_id": "time_kick_measure"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2b7cf1dce96d0d05dd8ad0ce871c343fbf527fafb048ae7d5c328b4c04f5350f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.phase_geometry",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "local_inverse",
+            "time_dependent_kick",
+            "lebesgue_volume",
+            "symplectic_determinant"
+          ],
+          "laws": [
+            "canonical_hamilton_equation"
+          ],
+          "observables": [],
+          "package_id": "mechanics.phase_geometry",
+          "theorems": [
+            "canonical_local_inverse",
+            "canonical_volume",
+            "inverse_kick_measure_preserving",
+            "kick_measure_preserving",
+            "omega_form_nondegenerate",
+            "symplectic_abs_det",
+            "time_hamilton_transport",
+            "time_kick_canonical",
+            "time_kick_inverse",
+            "time_kick_measure"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:db6815a929b7150db0451ce9f6f0746921d4915cf0650c072fd66fc8fe1c32e0",
+        "templates": {
+          "canonical_local_inverse": "canonical_local_inverse.universal.v1",
+          "canonical_volume": "canonical_volume.universal.v1",
+          "inverse_kick_measure_preserving": "inverse_kick_measure_preserving.universal.v1",
+          "kick_measure_preserving": "kick_measure_preserving.universal.v1",
+          "omega_form_nondegenerate": "omega_form_nondegenerate.universal.v1",
+          "symplectic_abs_det": "symplectic_abs_det.universal.v1",
+          "time_hamilton_transport": "time_hamilton_transport.universal.v1",
+          "time_kick_canonical": "time_kick_canonical.universal.v1",
+          "time_kick_inverse": "time_kick_inverse.universal.v1",
+          "time_kick_measure": "time_kick_measure.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:429952d7d6dbb1606db57455f2327332a61e030312c1590c84a97271456a5a70",
+          "id": "claim:canonical_local_inverse"
+        },
+        {
+          "digest": "sha256:b781002cf5aa2e0ac10b5f7612c4d4ae8fadbf115b809500e450a0eb6cb5591f",
+          "id": "claim:canonical_volume"
+        },
+        {
+          "digest": "sha256:79bf9119fefeddf7f614527ef18131933057155d4d42538b42ca6d0b431d346d",
+          "id": "claim:inverse_kick_measure_preserving"
+        },
+        {
+          "digest": "sha256:d6baa0b95a38792c8a712fba7a175b8a124a0f2319d4f3d0d19754ea4ac93563",
+          "id": "claim:kick_measure_preserving"
+        },
+        {
+          "digest": "sha256:98fa0e5c12e0bcff13c2d0d8ae0e72e4491ef21813948965ce887585efe01abc",
+          "id": "claim:omega_form_nondegenerate"
+        },
+        {
+          "digest": "sha256:419d6a79572494c65b946900903dd120a5c5050961f11de003d3174bc17cdfd2",
+          "id": "claim:symplectic_abs_det"
+        },
+        {
+          "digest": "sha256:739554fe21c564b846913059c088681ae95a402bb231079b1c9c7241091dab50",
+          "id": "claim:time_hamilton_transport"
+        },
+        {
+          "digest": "sha256:738fe1c20450966c359b4a51997ee7b33b9ae40bf8de21c750ab80f2e76162fb",
+          "id": "claim:time_kick_canonical"
+        },
+        {
+          "digest": "sha256:848aefabce071fed923da32a107c7bc4533e97928d8041a6468b1757d1fe898f",
+          "id": "claim:time_kick_inverse"
+        },
+        {
+          "digest": "sha256:2b7cf1dce96d0d05dd8ad0ce871c343fbf527fafb048ae7d5c328b4c04f5350f",
+          "id": "claim:time_kick_measure"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:55ce6551a94c0bcf8a05cdc92f3556c9b62ea6dfb59c6ae73b953c6399bf67f3",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:canonical_local_inverse",
+          "claim:canonical_volume",
+          "claim:inverse_kick_measure_preserving",
+          "claim:kick_measure_preserving",
+          "claim:omega_form_nondegenerate",
+          "claim:symplectic_abs_det",
+          "claim:time_hamilton_transport",
+          "claim:time_kick_canonical",
+          "claim:time_kick_inverse",
+          "claim:time_kick_measure"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6dd7ff0186f3685ea1759fe09f957cdb5af59b13704dc6a40e1c8a4a0d95c02f",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:6dd7ff0186f3685ea1759fe09f957cdb5af59b13704dc6a40e1c8a4a0d95c02f"
+  }
+}

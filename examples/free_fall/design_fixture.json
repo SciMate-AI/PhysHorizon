@@ -1,0 +1,201 @@
+{
+  "schema_version": "draft-0.2",
+  "fixture_status": "design_fixture_not_validated_against_a_production_schema",
+  "description": "A selected model-comparison context, explicit theorem dependencies and deterministic acceptance criteria. Numeric enclosures can be checked by recompute.py.",
+  "sources": [
+    {
+      "id": "source:question",
+      "kind": "user_text",
+      "text": "一个质点在地球重力场中自由下落。"
+    },
+    {
+      "id": "source:illustration",
+      "kind": "design_example",
+      "description": "Explicit model-context selection for this comparison."
+    }
+  ],
+  "scenario": {
+    "id": "scenario:free_fall",
+    "entities": [
+      {"id": "entity:body", "label": "运动物体"},
+      {"id": "entity:earth", "label": "地球"}
+    ],
+    "assertions": [
+      {
+        "id": "assertion:gravity",
+        "proposition": {"predicate": "subject_to_earth_gravity", "subject": "entity:body", "source_entity": "entity:earth"},
+        "declared_polarity": "positive",
+        "epistemic_role": "user_asserted",
+        "source_refs": ["source:question"]
+      },
+      {
+        "id": "assertion:particle_term",
+        "proposition": {"predicate": "described_as_point_particle", "subject": "entity:body"},
+        "declared_polarity": "positive",
+        "epistemic_role": "user_asserted",
+        "source_refs": ["source:question"],
+        "interpretation_note": "The particle idealization is instantiated by the selected ModelView."
+      }
+    ],
+    "parameter_slots": [
+      {"id": "slot:release_height", "value": {"kind": "Unknown"}},
+      {"id": "slot:initial_velocity", "value": {"kind": "Unknown"}},
+      {"id": "slot:reference_frame", "value": {"kind": "Unknown"}},
+      {"id": "slot:atmosphere", "value": {"kind": "Unknown"}}
+    ],
+    "open_questions": [
+      {"id": "question:atmosphere", "about": "slot:atmosphere", "state": "unresolved"},
+      {"id": "question:height", "about": "slot:release_height", "state": "unresolved"},
+      {"id": "question:velocity", "about": "slot:initial_velocity", "state": "unresolved"},
+      {"id": "question:frame", "about": "slot:reference_frame", "state": "unresolved"},
+      {"id": "question:observable", "state": "unresolved", "description": "Position, velocity, or first ground-crossing time has not been selected by the original sentence."}
+    ]
+  },
+  "conditional_context": {
+    "id": "context:vacuum_radial",
+    "source_refs": ["source:illustration"],
+    "role": "selected_modeling_context",
+    "assumptions": [
+      {"id": "assumption:vacuum", "statement": "No atmospheric force in the comparison models."},
+      {"id": "assumption:spherical", "statement": "A fixed spherically symmetric source."},
+      {"id": "assumption:radial", "statement": "One-dimensional radial motion; z is altitude above the spherical surface, positive upwards."},
+      {"id": "assumption:test_body", "statement": "Test-particle dynamics in the fixed source field."},
+      {"id": "assumption:release", "statement": "z(0)=H and v(0)=0 in both views."},
+      {"id": "assumption:parameters", "statement": "H>0, R>0, g0>0, mu=g0*R^2."}
+    ],
+    "parameters": {
+      "H": {"kind": "Exact", "decimal": "100", "unit": "m", "epistemic_role": "model_specification"},
+      "R": {"kind": "Exact", "decimal": "6371000", "unit": "m", "epistemic_role": "model_specification"},
+      "g0": {"kind": "Exact", "decimal": "9.80665", "unit": "m/s^2", "epistemic_role": "model_specification"}
+    }
+  },
+  "quantity_types": [
+    {"id": "type:time", "dimension_basis": "ISQ", "dimension": {"time": "1"}, "quantity_kind": "duration", "value_space": "linear"},
+    {"id": "type:length", "dimension_basis": "ISQ", "dimension": {"length": "1"}, "quantity_kind": "radial_height_difference", "value_space": "linear"},
+    {"id": "type:acceleration", "dimension_basis": "ISQ", "dimension": {"length": "1", "time": "-2"}, "quantity_kind": "radial_acceleration", "value_space": "linear"}
+  ],
+  "horizons": [
+    {
+      "id": "horizon:constant_gravity",
+      "context_ref": "context:vacuum_radial",
+      "domain": {"altitude": "0 <= z <= H", "time": "pre_first_ground_crossing"},
+      "effect_decisions": [
+        {"effect": "earth_gravity", "treatment": "approximated", "reason_ref": "claim:acceleration_bound"},
+        {"effect": "air_drag", "treatment": "omitted", "reason": "selected vacuum context", "assumption_refs": ["assumption:vacuum"]}
+      ],
+      "effect_audit_scope": "selected Newtonian model comparison"
+    },
+    {
+      "id": "horizon:inverse_square",
+      "context_ref": "context:vacuum_radial",
+      "domain": {"altitude": "0 <= z <= H", "time": "pre_first_ground_crossing"},
+      "effect_decisions": [
+        {"effect": "earth_gravity", "treatment": "included"},
+        {"effect": "air_drag", "treatment": "omitted", "reason": "selected vacuum context", "assumption_refs": ["assumption:vacuum"]}
+      ],
+      "effect_audit_scope": "selected Newtonian model comparison"
+    }
+  ],
+  "model_views": [
+    {
+      "id": "view:constant_gravity",
+      "scenario_ref": "scenario:free_fall",
+      "horizon_ref": "horizon:constant_gravity",
+      "theory_package": "classical.particle@proposed-0.1",
+      "law_instance": "constant_gravity_particle",
+      "interpretation": {"entity:body": "test_particle", "entity:earth": "gravity_source"},
+      "mathematical_problem": {
+        "equations": [
+          {"op": "eq", "args": [{"op": "d_dt", "arg": {"var": "z"}}, {"var": "v"}]},
+          {"op": "eq", "args": [{"op": "d_dt", "arg": {"var": "v"}}, {"op": "neg", "arg": {"var": "g0"}}]}
+        ],
+        "initial_conditions": ["z(0)=H", "v(0)=0"],
+        "event": "first z(t)=0 at t>0"
+      }
+    },
+    {
+      "id": "view:inverse_square",
+      "scenario_ref": "scenario:free_fall",
+      "horizon_ref": "horizon:inverse_square",
+      "theory_package": "classical.particle@proposed-0.1",
+      "law_instance": "spherical_gravity_particle",
+      "interpretation": {"entity:body": "test_particle", "entity:earth": "fixed_spherical_source"},
+      "mathematical_problem": {
+        "equations": [
+          {"op": "eq", "args": [{"op": "d_dt", "arg": {"var": "z"}}, {"var": "v"}]},
+          {"op": "eq", "args": [{"op": "d_dt", "arg": {"var": "v"}}, {"op": "neg", "arg": {"op": "div", "args": [{"var": "mu"}, {"op": "pow", "args": [{"op": "add", "args": [{"var": "R"}, {"var": "z"}]}, {"rational": "2"}]}]}}]}
+        ],
+        "parameter_constraints": ["mu=g0*R^2"],
+        "initial_conditions": ["z(0)=H", "v(0)=0"],
+        "event": "first z(t)=0 at t>0"
+      }
+    }
+  ],
+  "transformation": {
+    "id": "transform:inverse_to_constant",
+    "source_view_ref": "view:inverse_square",
+    "target_view_ref": "view:constant_gravity",
+    "kind": "approximation",
+    "context_ref": "context:vacuum_radial",
+    "observable_alignment": ["same radial height", "same time parameter", "same initial conditions", "same first surface crossing definition"],
+    "information_loss": "gravity variation with altitude",
+    "claim_refs": ["claim:acceleration_bound", "claim:position_bound", "claim:impact_time_bound"]
+  },
+  "claims": [
+    {
+      "id": "claim:acceleration_bound",
+      "statement": "For 0<=z<=H, 0<=g0-g0*(R/(R+z))^2<=delta_g, with delta_g=g0*(1-(R/(R+H))^2).",
+      "output_type_ref": "type:acceleration",
+      "context_ref": "context:vacuum_radial",
+      "guarantee_kind_requested": "deterministic_bound",
+      "proof_state": "pending"
+    },
+    {
+      "id": "claim:position_bound",
+      "statement": "For the common pre-impact time interval, abs(z_inverse(t)-z_constant(t))<=delta_g*t^2/2.",
+      "output_type_ref": "type:length",
+      "context_ref": "context:vacuum_radial",
+      "requires": ["claim:acceleration_bound", "obligation:common_domain"],
+      "guarantee_kind_requested": "deterministic_bound",
+      "proof_state": "pending"
+    },
+    {
+      "id": "claim:impact_time_bound",
+      "statement": "With T0=sqrt(2*H/g0), 0<=T_inverse-T0<=T0*H/R.",
+      "output_type_ref": "type:time",
+      "context_ref": "context:vacuum_radial",
+      "requires": ["obligation:event_comparison"],
+      "guarantee_kind_requested": "deterministic_bound",
+      "proof_state": "pending"
+    }
+  ],
+  "obligations": [
+    {"id": "obligation:units", "goal": "Check dimensions, coordinate conventions and variable binding.", "state": "pending"},
+    {"id": "obligation:acceleration", "goal_claim_ref": "claim:acceleration_bound", "state": "pending"},
+    {"id": "obligation:common_domain", "goal": "Existence, invariant pre-impact region, shared initial data and common pre-impact time interval.", "state": "pending"},
+    {"id": "obligation:position", "goal_claim_ref": "claim:position_bound", "state": "pending"},
+    {"id": "obligation:event_comparison", "goal": "First crossing existence and uniqueness, monotonicity, and impact-time comparison theorem.", "state": "pending"},
+    {"id": "obligation:numeric_enclosure", "goal": "Exact rational and square-root enclosure of the bound expressions.", "state": "pending"}
+  ],
+  "acceptance_spec": {
+    "id": "acceptance:free_fall",
+    "context_ref": "context:vacuum_radial",
+    "evidence_profile": "scoped_formal_and_numeric",
+    "required_dimensions": ["model_consistency", "law_instantiation", "derivation", "horizon_link", "numeric_enclosure", "error_budget"],
+    "dependency_claim_refs": ["claim:acceleration_bound", "claim:position_bound", "claim:impact_time_bound"],
+    "error_limits": {
+      "position": {"decimal": "0.01", "unit": "m"},
+      "impact_time": {"decimal": "0.0001", "unit": "s"}
+    },
+    "interval_rule": "contained=pass; disjoint=fail; overlapping=inconclusive",
+    "report_policy": "scope reference, per-dimension metrics and overall verdict"
+  },
+  "evidence": [],
+  "assessment": {
+    "execution_state": "pending",
+    "verdict": null,
+    "runtime_numeric_assessment": "recompute.py",
+    "required_remaining_work": "Formal dependency-theorem and Horizon-link checks",
+    "status_policy": "Each completed dimension keeps its verdict; pending dimensions do not erase it."
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:4de8f6cf1a78026659bac946a44710ca9bc1557d1789183aa676e07dc56842dc",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:290e05851a338580f66feaeb1a92635121ebc8550e94f1dee3a7637faa30aef0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:4de8f6cf1a78026659bac946a44710ca9bc1557d1789183aa676e07dc56842dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2b2e40d53f27c773544758dc371f2e69832bb2f5cadf6f6bca1e7ceaa057e034",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:869c398a1637d82256f9579474250a2c7e385daac3cb3ecf935dcc57e2729809",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:590c47851637e28f9b20ad21b1e7ca4b647011b8bd8368376bb830e3b03ab4b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.newton_particle",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "newton_constant_force_model.v1",
+        "theorem_id": "constant_force_instance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:26807d8db251539d7f8cdfa88e4d44d37a02f61ca65428058e569d4d5d1a7bb7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:6d49ec2b90ea653b074b0b23fc6126aeb4385ef8de6eabbe33f4f39b77da9644",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:c12651ca3837f8f2d509042916b273ddfd9bb4b1f153a13db07618d80c9a632b",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "point_particle",
+          "fixed_positive_mass",
+          "constant_net_force"
+        ],
+        "dimension": 3,
+        "frame": "inertial_cartesian",
+        "initial_position": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "1"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "-1"
+          }
+        ],
+        "initial_velocity": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "1"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "2"
+          }
+        ],
+        "mass": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "kg",
+          "value": "2"
+        },
+        "net_force": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "N",
+            "value": "4"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "N",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "N",
+            "value": "-2"
+          }
+        ],
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4de8f6cf1a78026659bac946a44710ca9bc1557d1789183aa676e07dc56842dc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:4de8f6cf1a78026659bac946a44710ca9bc1557d1789183aa676e07dc56842dc",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2b2e40d53f27c773544758dc371f2e69832bb2f5cadf6f6bca1e7ceaa057e034",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:4de8f6cf1a78026659bac946a44710ca9bc1557d1789183aa676e07dc56842dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:2b2e40d53f27c773544758dc371f2e69832bb2f5cadf6f6bca1e7ceaa057e034",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:590c47851637e28f9b20ad21b1e7ca4b647011b8bd8368376bb830e3b03ab4b2",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "law_id": "second_law",
+        "modeling_scope": "fixed_mass_point_particle_inertial_frame",
+        "package_ref": "package",
+        "retained_state": [
+          "position",
+          "velocity",
+          "acceleration"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b6a147bebdb9c71d9aebb035fcbbd11bdbb69ca7368b1b76d4ebb7d91b297c77",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:4de8f6cf1a78026659bac946a44710ca9bc1557d1789183aa676e07dc56842dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b6a147bebdb9c71d9aebb035fcbbd11bdbb69ca7368b1b76d4ebb7d91b297c77",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:590c47851637e28f9b20ad21b1e7ca4b647011b8bd8368376bb830e3b03ab4b2",
+          "id": "package"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "galilean_boost": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "1/2"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "-1"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "0"
+          }
+        ],
+        "galilean_origin": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "0"
+          }
+        ],
+        "horizon_ref": "horizon",
+        "package_ref": "package",
+        "position_coefficients": [
+          [
+            "0",
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "2",
+            "-1/2"
+          ]
+        ],
+        "representation": "constant_force_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:869c398a1637d82256f9579474250a2c7e385daac3cb3ecf935dcc57e2729809",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.newton_particle",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "context": "inertial_cartesian_fixed_mass_SI",
+        "domain": "explicit_closed_time_interval",
+        "interpretation": "SI_numeric_coordinates",
+        "law": "SecondLaw m q force := forall t i, m*q.acceleration t i=force t i",
+        "signature": {
+          "concepts": [
+            "inertial_cartesian_frame",
+            "differentiable_motion",
+            "fixed_mass",
+            "momentum",
+            "energy"
+          ],
+          "laws": [
+            "second_law",
+            "third_law",
+            "conservative_power"
+          ],
+          "observables": [],
+          "package_id": "mechanics.newton_particle",
+          "theorems": [
+            "constant_force",
+            "energy_conservation",
+            "galilean_invariance",
+            "inertial_motion",
+            "initial_state",
+            "kinetic_power",
+            "momentum",
+            "two_body_momentum"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:cd570d2721dc7930dd1b8663b1c96865e9a7e1f62d004665f40fa3cd87367619",
+        "state": "differentiable_position_velocity_acceleration",
+        "statement_id": "newton_constant_force_model.v1",
+        "templates": {
+          "constant_force": "constant_force.universal.v1",
+          "energy_conservation": "energy_conservation.universal.v1",
+          "galilean_invariance": "galilean_invariance.universal.v1",
+          "inertial_motion": "inertial_motion.universal.v1",
+          "initial_state": "initial_state.universal.v1",
+          "kinetic_power": "kinetic_power.universal.v1",
+          "momentum": "momentum.universal.v1",
+          "two_body_momentum": "two_body_momentum.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:590c47851637e28f9b20ad21b1e7ca4b647011b8bd8368376bb830e3b03ab4b2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:290e05851a338580f66feaeb1a92635121ebc8550e94f1dee3a7637faa30aef0",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:26807d8db251539d7f8cdfa88e4d44d37a02f61ca65428058e569d4d5d1a7bb7",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:4de8f6cf1a78026659bac946a44710ca9bc1557d1789183aa676e07dc56842dc",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:869c398a1637d82256f9579474250a2c7e385daac3cb3ecf935dcc57e2729809",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:590c47851637e28f9b20ad21b1e7ca4b647011b8bd8368376bb830e3b03ab4b2",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "mechanics.newton_constant_force"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e99157fc260e7b253679db4a023882f548541cb17038d679f3064c1804bd432d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:c12651ca3837f8f2d509042916b273ddfd9bb4b1f153a13db07618d80c9a632b",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "particle",
+            "sort": "point_particle"
+          }
+        ],
+        "parameter_slots": {
+          "external_force": {
+            "kind": "Unknown"
+          },
+          "initial_state": {
+            "kind": "Unknown"
+          },
+          "mass": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6d49ec2b90ea653b074b0b23fc6126aeb4385ef8de6eabbe33f4f39b77da9644",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.newton_particle/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "source_kind": "explicit_model_specification",
+        "text": "A particle with fixed positive mass and specified constant net force in an inertial Cartesian frame."
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c12651ca3837f8f2d509042916b273ddfd9bb4b1f153a13db07618d80c9a632b",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e99157fc260e7b253679db4a023882f548541cb17038d679f3064c1804bd432d"
+  }
+}

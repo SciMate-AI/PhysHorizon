@@ -1,0 +1,1258 @@
+{
+  "schema_version": "0.1",
+  "runtime": {
+    "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+    "capabilities": [
+      {
+        "plugin_id": "certificate.affine_program",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.certificate_program/0.1"
+        ],
+        "produces": [
+          "evidence_composition",
+          "domain_restriction",
+          "lipschitz_propagation",
+          "conditional_error_contract"
+        ],
+        "trust_dependencies": [
+          "pinned_leaf_requests",
+          "exact_polynomial_reconstruction",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "computation.relu_poisson",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.relu_candidate/0.1"
+        ],
+        "produces": [
+          "solver_output_validation",
+          "run_manifest_validation",
+          "validated_enclosure",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "stored_weight_semantics",
+          "continuous_reconstruction_transfer",
+          "untrusted_candidate_producer"
+        ]
+      },
+      {
+        "plugin_id": "geometry.affine_tensor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.affine_tensor/0.1"
+        ],
+        "produces": [
+          "tensor_type_check",
+          "chart_transition_check",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "exact_rational_components",
+          "global_affine_chart_semantics"
+        ]
+      },
+      {
+        "plugin_id": "horizon.scalar_triangle_chain",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.link_chain/0.1"
+        ],
+        "produces": [
+          "ordered_link_execution",
+          "evidence_composition",
+          "conditional_error_contract"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "pinned_step_plugins",
+          "scalar_triangle_rule"
+        ]
+      },
+      {
+        "plugin_id": "lean4.affine_tensor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:1f8eb32ea89aa04b2804b3155ac25023bfb4f6cb57fd842dec3faa9cadc7cefa",
+        "dialects": [
+          "physhorizon.affine_tensor/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "finite_tensor_decoder",
+          "affine_chart_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.certificate_program",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:99c5721c0195c7e72cca2a48c30664fc1a567fc609e97ee33acab8b6d32bbcb8",
+        "dialects": [
+          "physhorizon.certificate_program/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "fixed_certificate_interpreter",
+          "polynomial_leaf_recheck"
+        ]
+      },
+      {
+        "plugin_id": "lean4.finite_moment_projection",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:873848b967b317abca82ac6a7a9c3b804752812e76c7f18abb1a4cdea72a653e",
+        "dialects": [
+          "physhorizon.finite_moment_projection/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_rational_encoder",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "lean4.finite_probability",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:d61ffbbfec5f84400a488247b9d62bbd32748830b6ef4c0feedcb3d1e3ffe2e7",
+        "dialects": [
+          "physhorizon.finite_probability/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "finite_exact_probability_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.free_fall",
+        "version": "0.3.0",
+        "implementation_digest": "sha256:292c2dfc36d65aae7a4580ac7635a926c09776adc50c5af8de989fdb95e03d20",
+        "dialects": [
+          "physhorizon.free_fall/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "restricted_ast_decoder",
+          "axiom_allowlist"
+        ]
+      },
+      {
+        "plugin_id": "lean4.harmonic_motion",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:05fa2a239799ae7f50d4bc113df2b02062022f345a991a025e1006c32656aaed",
+        "dialects": [
+          "physhorizon.harmonic_motion/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_trigonometric_solution",
+          "conservation_uniqueness",
+          "natural_analytical_views"
+        ]
+      },
+      {
+        "plugin_id": "lean4.installed_theory",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:d3577378dcffe4b061e731e20507f27bf57dd2137883e631adf4b18395a7c132",
+        "dialects": [
+          "physhorizon.theory_catalog/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "typed_theory_catalogue"
+        ]
+      },
+      {
+        "plugin_id": "lean4.library_theorems",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:42413217ff2d501b384ec6950c478276af893aac7ff78b493cfa523fc1b1c007",
+        "dialects": [
+          "physhorizon.theorem_query/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "installed_universal_theorem_templates"
+        ]
+      },
+      {
+        "plugin_id": "lean4.mechanical_objects",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:db67dfb7dda3db90cf106744b9bbc69311283b71318cffba2d1c90ed9f253b9d",
+        "dialects": [
+          "physhorizon.mechanical_objects/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "second_derivative_frames",
+          "rigidity",
+          "mass_center_projection"
+        ]
+      },
+      {
+        "plugin_id": "lean4.newton_particle",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:f448d0db4a345f03cef90a2a3066dcdd61bbd4adde019fc87cda78a5fcf15037",
+        "dialects": [
+          "physhorizon.newton_particle/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "explicit_physical_law_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson1d",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:43900aecb6e02902741d1ae446fb35ef1a1d5d17524c458d23e7c94a66323547",
+        "dialects": [
+          "physhorizon.poisson1d/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "polynomial_decoder",
+          "continuous_poisson_semantics"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson_mesh",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:0d15a4200233b48181ba22bb8f6f2d84ade8a70ddce1087fdb40a2207c7cb78a",
+        "dialects": [
+          "physhorizon.interval_mesh/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "poisson_residual_stability",
+          "cell_reconstruction_transfer"
+        ]
+      },
+      {
+        "plugin_id": "lean4.poisson_residual",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:e63b8bdc7a56339ab0bf0e4aefbde7d122f57f8258db33f5b95681cd5652a6f9",
+        "dialects": [
+          "physhorizon.poisson_residual/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "uniform_residual_stability",
+          "continuous_load_existence"
+        ]
+      },
+      {
+        "plugin_id": "lean4.relu_poisson",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:697d42683fa58a929f37c301936a358dd9cd29e85c9c24837c7d0ea62137ab65",
+        "dialects": [
+          "physhorizon.relu_candidate/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "actual_network_cell_semantics",
+          "continuous_residual_stability"
+        ]
+      },
+      {
+        "plugin_id": "lean4.scalar_chain",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "dialects": [
+          "physhorizon.link_chain/0.1"
+        ],
+        "produces": [
+          "formal_composition"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "scalar_triangle",
+          "fixed_radial_uniform_route"
+        ]
+      },
+      {
+        "plugin_id": "lean4.scalar_polynomial",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:f3d6f7d44b80bd775fc892088c124a249dfeb2053b061a6a79d42c5427a85a2c",
+        "dialects": [
+          "physhorizon.scalar_polynomial/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_polynomial_decoder",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "lean4.textbook_models",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:796e4775e0218a237fc6ba99879670e475c7d402490eef4f64329f0b5c56496e",
+        "dialects": [
+          "physhorizon.textbook_models/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "exact_textbook_models"
+        ]
+      },
+      {
+        "plugin_id": "lean4.typed_model",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:7392d5f471936a6b69608915597b999054ff01cbcd7b40cdbc062600f124de78",
+        "dialects": [
+          "physhorizon.modeling/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "grounded_formula_decoder",
+          "polynomial_reconstruction"
+        ]
+      },
+      {
+        "plugin_id": "lean4.uniform_parameter_change",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "dialects": [
+          "physhorizon.uniform_gravity/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "pinned_mathlib",
+          "fixed_uniform_parameter_semantics"
+        ]
+      },
+      {
+        "plugin_id": "library.installed_theory",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.theory_catalog/0.1"
+        ],
+        "produces": [
+          "universal_theorem_plan",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "installed_typed_theorems"
+        ]
+      },
+      {
+        "plugin_id": "library.universal_theorems",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.theorem_query/0.1"
+        ],
+        "produces": [
+          "universal_theorem_plan",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "installed_theorem_templates"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.finite_moment_projection",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.finite_moment_projection/0.1"
+        ],
+        "produces": [
+          "moment_projection",
+          "closure_error",
+          "kinetic_decomposition"
+        ],
+        "trust_dependencies": [
+          "exact_rational_encoder",
+          "lean_kernel"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.harmonic_motion",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.harmonic_motion/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "initial_condition_check",
+          "exact_model_views"
+        ],
+        "trust_dependencies": [
+          "exact_trigonometric_semantics",
+          "explicit_hooke_law",
+          "natural_analytical_mechanics_1d"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.newton_constant_force",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.newton_particle/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "initial_condition_check"
+        ],
+        "trust_dependencies": [
+          "explicit_newton_second_law",
+          "SI_coordinates"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.objects",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.mechanical_objects/0.1"
+        ],
+        "produces": [
+          "mechanical_object_construction",
+          "representation_bridge",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "explicit_system_boundary",
+          "second_derivative_frames",
+          "rigid_kinematics"
+        ]
+      },
+      {
+        "plugin_id": "mechanics.textbook_models",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.textbook_models/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "law_instance_check",
+          "exact_conservation",
+          "exact_characteristic"
+        ],
+        "trust_dependencies": [
+          "circular_kepler",
+          "coupled_pair",
+          "free_hamilton_jacobi",
+          "noether_oscillator",
+          "symmetric_top"
+        ]
+      },
+      {
+        "plugin_id": "model.typed_constructor",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.modeling/0.1"
+        ],
+        "produces": [
+          "typed_scenario",
+          "model_construction",
+          "semantic_compilation",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "typed_relational_decoder",
+          "explicit_context_facts",
+          "si_quantity_checker"
+        ]
+      },
+      {
+        "plugin_id": "newtonian.radial.inverse_to_constant",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.free_fall/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "rational_arithmetic",
+          "dialect_validator",
+          "law_templates"
+        ]
+      },
+      {
+        "plugin_id": "newtonian.uniform.parameter_change",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.uniform_gravity/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "rational_arithmetic",
+          "ordered_uniform_gravity_dialect"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.mesh_certificate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.interval_mesh/0.1"
+        ],
+        "produces": [
+          "mesh_validation",
+          "discretization_check",
+          "solver_output_validation",
+          "validated_enclosure",
+          "law_instance_check"
+        ],
+        "trust_dependencies": [
+          "exact_interval_assembly",
+          "smooth_reconstruction_stability"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.polynomial_candidate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.poisson1d/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure",
+          "solver_output_validation"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_polynomial_reconstruction",
+          "fixed_poisson_semantics"
+        ]
+      },
+      {
+        "plugin_id": "pde.poisson1d.residual_certificate",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.poisson_residual/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "validated_enclosure",
+          "solver_output_validation",
+          "residual_error_certificate"
+        ],
+        "trust_dependencies": [
+          "exact_candidate_reconstruction",
+          "poisson_stability_theorem"
+        ]
+      },
+      {
+        "plugin_id": "probability.finite_error_path",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.finite_probability/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "validated_enclosure",
+          "probabilistic_error_contract",
+          "union_bound"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_outcome_tables",
+          "declared_probability_space"
+        ]
+      },
+      {
+        "plugin_id": "scalar.polynomial_pipeline",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "dialects": [
+          "physhorizon.scalar_polynomial/0.1"
+        ],
+        "produces": [
+          "law_instance_check",
+          "conditional_error_contract",
+          "validated_enclosure",
+          "domain_restriction",
+          "lipschitz_propagation"
+        ],
+        "trust_dependencies": [
+          "python_runtime",
+          "exact_polynomial_algebra",
+          "si_quantity_checker"
+        ]
+      }
+    ]
+  },
+  "lean": {
+    "available": true,
+    "reason": "ready",
+    "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068"
+  },
+  "experiments": [
+    {
+      "name": "universal_central_force",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:e655b0bd8cb2bb3618eae16eff403294314f5ec95d26054da722ede7244293b3"
+      },
+      "bundle_digest": "sha256:1bdad44857f12e0d99838f60d2ae9d307d2fbe5920be05c8884d38f7c139f2f3",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:19e444076ab442bb96dfade77d63ebef10b533caa2179b20b9c3f7a323cdd027",
+      "theorem_certificate_digests": [
+        "sha256:51a07761e1f3092255580d9760d80fb9e2e3441c73785608ab684919d0ae3d87",
+        "sha256:2e0e25a282028d0fa584f9af70345c8fbe98ae47ef7e8b523b002d99a75ae243",
+        "sha256:1dc78da60db3bf870fa0de9ba18dd413f07c3dc976fb58dc8e90efbc18a3b09d",
+        "sha256:ce162487c7547e08d3e8fc921b03a36168369e25ee741c3c2cc520418a31a78f"
+      ]
+    },
+    {
+      "name": "universal_harmonic_oscillator",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:47af2e10ec4b2083842738d8a90fb376cec914b29c1420cb673a78a6797db1ad"
+      },
+      "bundle_digest": "sha256:2c05fd0a8dc995f42b52e510c8ad7461b4d321794e23a9029fb60d0bdae3d1d1",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:9c958ae6c810e13f8798deb4583ffcef007d441fa938feb63d0a15d52e111327",
+      "theorem_certificate_digests": [
+        "sha256:4e90e0d4fd26f2f00b2f96db912559252c4343e771afbc8c8779661bec0a0f94",
+        "sha256:14c47be4e3dd9014bfb630418b00b4d95dc6eae6ca03b5cbae28d184cc5ee151",
+        "sha256:9ac5c8594548b89aa6cfce5d0cbd13d00d55003e9ae0c9c9780188a9e67ab498",
+        "sha256:5b1a97a1e20a47dd925eca4fe796c6544ef279cbb14c77b48bb6cf9c61f4fe51",
+        "sha256:c6551e9535b03de946d73a2ebd3827cd52898b2670cf96da4c178cdd047a7fd7"
+      ]
+    },
+    {
+      "name": "universal_analytical_1d",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:bb66bbb5d9b02796fd364458b0e720c025b8edf719cc76302ebcc9d3f3ab623c"
+      },
+      "bundle_digest": "sha256:20d1d8db3b2a8d7f6823baf4939ffae9d10cdb11e9fe06b85ed253d6f37986de",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:df5589b2e8d1db126f6b4b251c0708ad63a1df26f58fd626cd5483c4039dbc8e",
+      "theorem_certificate_digests": [
+        "sha256:920163f0d67681eec901372d633740669812d49197c399bd1ccad72a1b54b90e",
+        "sha256:f2165f6888079adf5f6589a3d3a13b7fe04f341efaea428b850aaa33f045b805",
+        "sha256:ae77dd798f47be6a4b7bf48d480e0765ea7b1ea2637283fbb4dc81d59e7b0c03",
+        "sha256:72cb5c9a79ce946d6b0ce4c7b0bf9d3140102c5eba46e6e497a80e1e298e7229",
+        "sha256:6621729ce4e51e0e2e76965744effd58b2eecdd3c2d6017d4a612755e525f01c",
+        "sha256:808c8bb34810244cff02dbcb26388222bfffa736e7bd1f6d77fa0cfa6417cf94",
+        "sha256:ef4d6038fa3afcbfe0d9f2f2e0fc259e68614acbcc0d20d02ce8cac39423fa03"
+      ]
+    },
+    {
+      "name": "oscillator_dimension=1",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:9edc8c1d65a3c4654cee647ec124848d8050e17fb4b6c9de1e880228749f9f34"
+      },
+      "bundle_digest": "sha256:4aa3157b02096a406d9e06e8de1592fc4892681a9a7947ed70f259d814a5b8b7",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:f4716e3df634e8c63e9b14f979088c17f101d272b02022ae3efb43ab3bd7ec0d",
+      "theorem_certificate_digests": [
+        "sha256:eded7adfd5a6dda6b6a8ed0869feb5df58d1de67ac0ef0a27fc78cfdedf64c19"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:804a6a6ecb4abf57555b0a0ac28c731d313bcf21c2ae8cc22db4c3ef296cdaab"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:4bcba31b05c1cf756ab65ba58a2afca14b5706c8e3e5fa31d5aec85efad1aa5b"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:4e1a50609dd9f991bf0ee538e6b7d2f3a197a8c43375d23c94aa83a70cb8e604"
+        },
+        "views": [
+          "newton",
+          "lagrange",
+          "hamilton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "8",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    },
+    {
+      "name": "oscillator_dimension=2",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:6b0e10e1ec29f55963896b5de9718765dd9ed52f1a7058c470ef006dd150bebf"
+      },
+      "bundle_digest": "sha256:76608ee9ceffa16713188d4699bba8916088d99b67752d5541b9879b1d546f03",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:c21252c85c58ab77c81d697e478be10c515e8243df82a6d71e80b2494d159765",
+      "theorem_certificate_digests": [
+        "sha256:f242f2eb169731e72c4702b5ccf784b47221a1c2600b840c0acc578de75339df"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:4a37ee09757f87cea1732b706d30fb25685c70b7d836017bca46c30bd1694b4f"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:ffc4db64552129bb01a44defec9723d02270017db50f057c43ed7e5980ea3a2b"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:8ca9e1a6326a4d820b2d71d46071bd852b219766249b663b8ec9fee88ac6d286"
+        },
+        "views": [
+          "newton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "9",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0",
+            "-2"
+          ],
+          [
+            "2",
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    },
+    {
+      "name": "oscillator_dimension=3",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:1af2e46865a84528de7616ec16c6dc4364ab9b279310209895d9d4fb08c59814"
+      },
+      "bundle_digest": "sha256:5c5a9bfcad16d55bf2d0d6a9c02f15e4e5e13c1872421a025b3bfc8b0332a48f",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:f3a40dd2e8fdea18538ef430fa52285019b91e5bceb51d2cfe66e2664acebf13",
+      "theorem_certificate_digests": [
+        "sha256:e775db0dcc73198b8fa4a72ba5d8adaa9e841b544334dc3c2582240461fe12b7"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:ee47bc83bc7aa9b48ebc3bef91ec16e3421c5c1371876d69c48da5f3e88d0dc1"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:2f0bdaf74231d392c3effbb0ea8f7832093852899a5c52f9c30644a47da3cad5"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:f28c6c56c39694a8db5537b97f2b1aa7f7113194520d34884c371636e159f16c"
+        },
+        "views": [
+          "newton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "13",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0",
+            "-2",
+            "-4"
+          ],
+          [
+            "2",
+            "0",
+            "-2"
+          ],
+          [
+            "4",
+            "2",
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    },
+    {
+      "name": "oscillator_dimension=4",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:e322428c74f6565fc6f935de555c4658d9e1bc51bdbc34e030ac7c2abc2a4ea2"
+      },
+      "bundle_digest": "sha256:7a0c0bab9d89c8aa7e39e1fac71ddbbaaa5a3a45eb5a0ea98a8678b8f3e74e42",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:179072ff69b821aa1c2620ab18d3a1e23c9343227fd96184e63c625c75541e4d",
+      "theorem_certificate_digests": [
+        "sha256:db898dda76015e39c29cf2fd4664f3ac81330ce89e54079cf853d9eba0a6582d"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:e95b741ab37509cc050d7ea32614e98abe6ad495918827c4fe178a71b15366af"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:102bd630702fabc25133f40610b1eb79f6efcbc220b2d51fc1ee2f51ee5f2744"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:8b1192ee38a30ea45e007754cb1a373feabe038cf5af8b3ce6bfc810d8662bbe"
+        },
+        "views": [
+          "newton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "30",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0",
+            "-2",
+            "-4",
+            "-6"
+          ],
+          [
+            "2",
+            "0",
+            "-2",
+            "-4"
+          ],
+          [
+            "4",
+            "2",
+            "0",
+            "-2"
+          ],
+          [
+            "6",
+            "4",
+            "2",
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    },
+    {
+      "name": "fractional_parameters_and_initial_state",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:765f05d91f55173f442cb95e9607972dd13b3bc9b81755304bda64c4dab44a46"
+      },
+      "bundle_digest": "sha256:6781cc3dbec54c955a377fc945baf8cbea73e406854f6e1411dc609efc8c67ee",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:43edf9d7b58261cf24afaf4020ade5a5c3905ec9383c942224aff2d187f9c859",
+      "theorem_certificate_digests": [
+        "sha256:2811e5ad2b855df9d47f59426967e1ca99a1d73524f28b9dddb74506f43b46e1"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:07c83b5c131fb3b09b9c8a05376d483a30f54989780c31389799ec41e5dda737"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:4affaa010c46dff31b7f7c62c8558519ac97bbc149ef60dd1d54d43972954089"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:f5550b9f17341cefd2acc566525da5f1bc0019875ea7970d19573c42b0911820"
+        },
+        "views": [
+          "newton",
+          "lagrange",
+          "hamilton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "2221/5292",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    },
+    {
+      "name": "nonzero_planar_angular_momentum",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:8d26541076a670c0dc859648a408d799fb9f1e017fe883d2bdd55f667c8bd84c"
+      },
+      "bundle_digest": "sha256:fc188c5513ba678ee65d1792e3e88be5c56a084b6325dc9bed0b47e90e578955",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:c4380e43d8f20e886466bc2de9383b9156326760e8ab279526a12ef44aca7fb1",
+      "theorem_certificate_digests": [
+        "sha256:41ca8638eeb86590f55cc8db97710fc62a9e06d5a6f5eae817f174d11c457ae7"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:3258f3f6cfb7d6e6a12112936509fde45e3be4a5d77d9044fe0ebf026a3985b1"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:73e88bfd193346d696f2041be4fd920b823e6289043dc167d8a87506b1c4cb7c"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:0110426bb895fd8775b3dcb2bca236132b4707c95fdb9a60b4a8d272565a806f"
+        },
+        "views": [
+          "newton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "8",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0",
+            "4"
+          ],
+          [
+            "-4",
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    },
+    {
+      "name": "zero_state",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:ae28b9437f61572a2906e2867e27f45f4b0f75b182c8abf9d87b9acef72a1035"
+      },
+      "bundle_digest": "sha256:05e4e76cf5c8c9093c57e125bf74af78d76a6d1e20a7c9d7ad0901ce35947c37",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:d661462930c8c744ee25e6c6fdd3bd0662139a80f31c47b688acff02042d0acc",
+      "theorem_certificate_digests": [
+        "sha256:6b6335a20ed89ab1dce28e05822a5beea01536b52b8f79289837de5d73025a03"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:2265e5a0312ec7ef157c9158cfa691fa5b4d1ca3dcfbd22e92b1f27008df5192"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:f9ed678b46173d0747c1ab7393f714e2f5644c3b1497286e92708cb24ce9dfc9"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:f067ca47da91c22c041e8301e16dfde4a0435419523b9b0ff372497accd631a3"
+        },
+        "views": [
+          "newton",
+          "lagrange",
+          "hamilton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "0",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    },
+    {
+      "name": "singleton_time_domain",
+      "request_ref": {
+        "id": "request",
+        "digest": "sha256:73aee341e9d40c49b3999bfc11c39847a5f2c410e733fe7cb580c29d16fb6a7e"
+      },
+      "bundle_digest": "sha256:71f90433cfd0d81cbd31574ce0e935faa6eb3c053e04b6baf193ec19558632d9",
+      "overall": "pass",
+      "guarantee": "pass",
+      "acceptance": null,
+      "kernel_checked": true,
+      "replay": "pass",
+      "assessment_digest": "sha256:83cf38549be35e9e5fd2f293ec079c9e6134fb0986b6c9c93e3ca507a05f277e",
+      "theorem_certificate_digests": [
+        "sha256:57a63072a37033abe1d82b80da3e1f451964ef9d3417008fb1c0909701beacf9"
+      ],
+      "textbook_model": {
+        "package_id": "mechanics.harmonic_motion",
+        "model_ref": {
+          "id": "model",
+          "digest": "sha256:e23d987b6ba170b68d6fff34dc026427db173019a4f0d06c827a22882f7ac83e"
+        },
+        "horizon_ref": {
+          "id": "horizon",
+          "digest": "sha256:7b920b3a95391bfd7ea66e40b911e2de85125d5e2b5038b6cbc0f9e0984d2d66"
+        },
+        "domain_ref": {
+          "id": "domain",
+          "digest": "sha256:edc07d4683ac6078952a88ecd1790ed0b28aa712ddcf104b370cfafc477ec634"
+        },
+        "views": [
+          "newton",
+          "lagrange",
+          "hamilton"
+        ],
+        "solution_semantics": "exact_real_trigonometric_functions",
+        "initial_energy": {
+          "value": "4",
+          "unit": "J"
+        },
+        "angular_components": [
+          [
+            "0"
+          ]
+        ],
+        "angular_unit": "kg*m^2/s",
+        "certificate_result": {
+          "execution_state": "completed",
+          "verdict": "pass"
+        }
+      }
+    }
+  ],
+  "rejections": [
+    {
+      "name": "nonpositive_mass",
+      "error_code": "invalid_oscillator_parameters"
+    },
+    {
+      "name": "wrong_frequency_law",
+      "error_code": "frequency_law_mismatch"
+    },
+    {
+      "name": "angular_frequency_given_in_hertz",
+      "error_code": "unit_mismatch"
+    },
+    {
+      "name": "missing_initial_velocity",
+      "error_code": "vector_shape_mismatch"
+    },
+    {
+      "name": "wrong_frame",
+      "error_code": "context_mismatch"
+    },
+    {
+      "name": "wrong_cosine_initial_state",
+      "error_code": "trajectory_mismatch"
+    },
+    {
+      "name": "wrong_sine_initial_state",
+      "error_code": "trajectory_mismatch"
+    },
+    {
+      "name": "shifted_phase",
+      "error_code": "model_mismatch"
+    },
+    {
+      "name": "unsupported_views",
+      "error_code": "model_mismatch"
+    },
+    {
+      "name": "negative_time_domain",
+      "error_code": "invalid_domain"
+    },
+    {
+      "name": "different_force_law",
+      "error_code": "horizon_mismatch"
+    },
+    {
+      "name": "changed_package_semantics",
+      "error_code": "package_mismatch"
+    },
+    {
+      "name": "kernel_wrong_coefficients",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_wrong_stiffness",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_wrong_energy",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_wrong_angular",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_missing_premise_harmonic_uniqueness",
+      "error_code": "lean_rejected_candidate"
+    },
+    {
+      "name": "kernel_missing_premise_angular_conservation",
+      "error_code": "lean_rejected_candidate"
+    }
+  ],
+  "scope": "Sixteen complete universal mechanics types; exact harmonic motion, SI, initial data, uniqueness, energy, angular momentum and one-dimensional natural analytical views; no tolerance or floating-point trigonometry",
+  "experiment_digest": "sha256:37f830fba8cf71f3d90d1ddef4340a77f6502b3718488331d2905f77124c01b4"
+}

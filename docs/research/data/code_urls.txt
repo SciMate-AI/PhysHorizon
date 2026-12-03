@@ -1,0 +1,17 @@
+https://raw.githubusercontent.com/gyorilab/mira/main/mira/metamodel/templates.py
+https://raw.githubusercontent.com/gyorilab/mira/main/mira/metamodel/template_model.py
+https://raw.githubusercontent.com/DARPA-ASKEM/Model-Representations/main/base_schema.json
+https://raw.githubusercontent.com/DARPA-ASKEM/Model-Representations/main/petrinet/petrinet_schema.json
+https://raw.githubusercontent.com/AlgebraicJulia/DiagrammaticEquations.jl/main/src/Decapodes.jl
+https://raw.githubusercontent.com/AlgebraicJulia/DiagrammaticEquations.jl/main/src/Decapode.jl
+https://raw.githubusercontent.com/AlgebraicJulia/DiagrammaticEquations.jl/main/src/schemas.jl
+https://raw.githubusercontent.com/AlgebraicJulia/DiagrammaticEquations.jl/main/src/DiagrammaticEquations.jl
+https://raw.githubusercontent.com/leanprover-community/physlib/master/Physlib/Units/Basic.lean
+https://raw.githubusercontent.com/leanprover-community/physlib/master/Physlib/Units/Dimension.lean
+https://raw.githubusercontent.com/ATOMSLab/LeanDimensionalAnalysis/main/README.md
+https://raw.githubusercontent.com/FEniCS/ufl/main/ufl/core/expr.py
+https://raw.githubusercontent.com/lecopivo/SciLean/master/SciLean.lean
+https://github.com/AlgebraicJulia/DiagrammaticEquations.jl/tree/main/src
+https://github.com/leanprover-community/physlib/tree/master/Physlib/Units
+https://raw.githubusercontent.com/ammarhakim/gkylcas/main/README.md
+https://raw.githubusercontent.com/hanningzhang/PhysProver/main/EvaluationKit/LeanChecker.py

@@ -1,0 +1,380 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:constant_force",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "constant_force.universal.v1",
+        "theorem_id": "constant_force"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a9f182969931cd6b460fffed5fa1680ed593b76bbe2fbd2df770bdfe2ab756c9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_conservation.universal.v1",
+        "theorem_id": "energy_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:65251c3226b976521abe76cc80d6417b501e666cdd984ca11609bfcb63469478",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:galilean_invariance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "galilean_invariance.universal.v1",
+        "theorem_id": "galilean_invariance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a71e05da6858cae3e3843932ad83302c7e8400977fbfe2bae6b0e9b1580dc5e5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inertial_motion",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inertial_motion.universal.v1",
+        "theorem_id": "inertial_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fed2f669d9f4093283679eb014a28b58c50e52def53143386236f0bef9c3df2e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:initial_state",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "initial_state.universal.v1",
+        "theorem_id": "initial_state"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9fad5bd31850cb95c30ad1490d14f2327a25e3ed6d0e77a7056136fbe04e5fe1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kinetic_power",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kinetic_power.universal.v1",
+        "theorem_id": "kinetic_power"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:037f96da557734974dfd7408c039401354877f1534cdf46a7450a23ced73a1ef",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "momentum.universal.v1",
+        "theorem_id": "momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f22225604a534c44c2ad56aa6e6cebf8b879b80bfd56e938fbf8ef9e40f22281",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:two_body_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "two_body_momentum.universal.v1",
+        "theorem_id": "two_body_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:30cc8c825e4e862344035ef1202397cb183d995606954805d809c6e1c9e6918c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.newton_particle",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "inertial_cartesian_frame",
+            "differentiable_motion",
+            "fixed_mass",
+            "momentum",
+            "energy"
+          ],
+          "laws": [
+            "second_law",
+            "third_law",
+            "conservative_power"
+          ],
+          "observables": [],
+          "package_id": "mechanics.newton_particle",
+          "theorems": [
+            "constant_force",
+            "energy_conservation",
+            "galilean_invariance",
+            "inertial_motion",
+            "initial_state",
+            "kinetic_power",
+            "momentum",
+            "two_body_momentum"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:cd570d2721dc7930dd1b8663b1c96865e9a7e1f62d004665f40fa3cd87367619",
+        "templates": {
+          "constant_force": "constant_force.universal.v1",
+          "energy_conservation": "energy_conservation.universal.v1",
+          "galilean_invariance": "galilean_invariance.universal.v1",
+          "inertial_motion": "inertial_motion.universal.v1",
+          "initial_state": "initial_state.universal.v1",
+          "kinetic_power": "kinetic_power.universal.v1",
+          "momentum": "momentum.universal.v1",
+          "two_body_momentum": "two_body_momentum.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:a9f182969931cd6b460fffed5fa1680ed593b76bbe2fbd2df770bdfe2ab756c9",
+          "id": "claim:constant_force"
+        },
+        {
+          "digest": "sha256:65251c3226b976521abe76cc80d6417b501e666cdd984ca11609bfcb63469478",
+          "id": "claim:energy_conservation"
+        },
+        {
+          "digest": "sha256:a71e05da6858cae3e3843932ad83302c7e8400977fbfe2bae6b0e9b1580dc5e5",
+          "id": "claim:galilean_invariance"
+        },
+        {
+          "digest": "sha256:fed2f669d9f4093283679eb014a28b58c50e52def53143386236f0bef9c3df2e",
+          "id": "claim:inertial_motion"
+        },
+        {
+          "digest": "sha256:9fad5bd31850cb95c30ad1490d14f2327a25e3ed6d0e77a7056136fbe04e5fe1",
+          "id": "claim:initial_state"
+        },
+        {
+          "digest": "sha256:037f96da557734974dfd7408c039401354877f1534cdf46a7450a23ced73a1ef",
+          "id": "claim:kinetic_power"
+        },
+        {
+          "digest": "sha256:f22225604a534c44c2ad56aa6e6cebf8b879b80bfd56e938fbf8ef9e40f22281",
+          "id": "claim:momentum"
+        },
+        {
+          "digest": "sha256:30cc8c825e4e862344035ef1202397cb183d995606954805d809c6e1c9e6918c",
+          "id": "claim:two_body_momentum"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5d0707cd9ae0dc4d4f2e7e77f7c04996b311a02557680b6a2299c14ab6d6cb0e",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:constant_force",
+          "claim:energy_conservation",
+          "claim:galilean_invariance",
+          "claim:inertial_motion",
+          "claim:initial_state",
+          "claim:kinetic_power",
+          "claim:momentum",
+          "claim:two_body_momentum"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e267edf6594f39fd64444cbe093423813f548683da33595827800e3e21f6e97b",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e267edf6594f39fd64444cbe093423813f548683da33595827800e3e21f6e97b"
+  }
+}

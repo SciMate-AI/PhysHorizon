@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use PhysHorizon, cite this software and the underlying scientific work you build on."
+title: "PhysHorizon: Formal Physical Modeling and Verified Horizon Links"
+type: software
+authors:
+  - name: "PhysHorizon contributors"
+version: 0.19.0
+license: Apache-2.0
+repository-code: "https://github.com/scimate-ai/PhysHorizon"
+url: "https://scimate-ai.github.io/PhysHorizon/"
+abstract: >-
+  A framework for scoped physical models, explicit modeling assumptions,
+  machine-checked derivations, composable approximation contracts,
+  and reproducible evidence. First public release in preparation.

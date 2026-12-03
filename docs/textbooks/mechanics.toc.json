@@ -1,0 +1,1950 @@
+{
+  "liang": {
+    "filename": "力学第四版(理论力学)(梁昆淼) (梁昆淼) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "page_count": 494,
+    "toc": [
+      {
+        "level": 1,
+        "title": "第一章 矢量力学",
+        "pdf_page": 14
+      },
+      {
+        "level": 2,
+        "title": "§1.1 质点运动学",
+        "pdf_page": 15
+      },
+      {
+        "level": 3,
+        "title": "§1.1.1 质点的速度和加速度",
+        "pdf_page": 15
+      },
+      {
+        "level": 3,
+        "title": "§1.1.2 直角坐标系",
+        "pdf_page": 16
+      },
+      {
+        "level": 3,
+        "title": "§1.1.3 平面极坐标系",
+        "pdf_page": 17
+      },
+      {
+        "level": 3,
+        "title": "§1.1.4 柱坐标系",
+        "pdf_page": 19
+      },
+      {
+        "level": 3,
+        "title": "§1.1.5 球坐标系",
+        "pdf_page": 22
+      },
+      {
+        "level": 3,
+        "title": "§1.1.6 自然坐标系",
+        "pdf_page": 25
+      },
+      {
+        "level": 2,
+        "title": "§1.2 质点动力学基本定律",
+        "pdf_page": 25
+      },
+      {
+        "level": 2,
+        "title": "§1.3 非惯性参考系",
+        "pdf_page": 30
+      },
+      {
+        "level": 2,
+        "title": "§1.4 质点动力学运动定理",
+        "pdf_page": 34
+      },
+      {
+        "level": 3,
+        "title": "§1.4.1 动量定理",
+        "pdf_page": 34
+      },
+      {
+        "level": 3,
+        "title": "§1.4.2 角动量定理",
+        "pdf_page": 34
+      },
+      {
+        "level": 3,
+        "title": "§1.4.3 动能定理",
+        "pdf_page": 35
+      },
+      {
+        "level": 2,
+        "title": "§1.5 质点系动力学",
+        "pdf_page": 36
+      },
+      {
+        "level": 3,
+        "title": "§1.5.1 两体问题",
+        "pdf_page": 36
+      },
+      {
+        "level": 3,
+        "title": "§1.5.2 质点系运动定理",
+        "pdf_page": 37
+      },
+      {
+        "level": 3,
+        "title": "§1.5.3 非惯性系 质心系中的运动定理",
+        "pdf_page": 39
+      },
+      {
+        "level": 2,
+        "title": "§1.6 变质量质点动力学",
+        "pdf_page": 42
+      },
+      {
+        "level": 1,
+        "title": "第二章 达朗贝尔原理",
+        "pdf_page": 50
+      },
+      {
+        "level": 2,
+        "title": "§2.1 约束",
+        "pdf_page": 50
+      },
+      {
+        "level": 3,
+        "title": "82.1.1 约束及其分类",
+        "pdf_page": 50
+      },
+      {
+        "level": 3,
+        "title": "§2.1.2 约束力",
+        "pdf_page": 54
+      },
+      {
+        "level": 3,
+        "title": "§2.1.3 约束使问题复杂",
+        "pdf_page": 54
+      },
+      {
+        "level": 2,
+        "title": "§2.2 自由度与广义坐标",
+        "pdf_page": 57
+      },
+      {
+        "level": 2,
+        "title": "§2.3 虚功原理 达朗贝尔原理",
+        "pdf_page": 60
+      },
+      {
+        "level": 3,
+        "title": "§2.3.1 虚位移",
+        "pdf_page": 60
+      },
+      {
+        "level": 3,
+        "title": "§2.3.2 理想约束 虚功原理",
+        "pdf_page": 61
+      },
+      {
+        "level": 3,
+        "title": "§2.3.3 广义坐标下的虚功原理",
+        "pdf_page": 64
+      },
+      {
+        "level": 3,
+        "title": "§2.3.4 主动力全是保守力的系统的平衡方程",
+        "pdf_page": 66
+      },
+      {
+        "level": 3,
+        "title": "§2.3.5 约束力的求解——拉格朗日乘子法",
+        "pdf_page": 67
+      },
+      {
+        "level": 3,
+        "title": "§2.3.6 达朗贝尔原理",
+        "pdf_page": 70
+      },
+      {
+        "level": 1,
+        "title": "第三章 拉格朗日动力学",
+        "pdf_page": 73
+      },
+      {
+        "level": 2,
+        "title": "§3.1 拉格朗日方程",
+        "pdf_page": 73
+      },
+      {
+        "level": 3,
+        "title": "§3.1.1 坐标变换关系与拉格朗日关系",
+        "pdf_page": 73
+      },
+      {
+        "level": 3,
+        "title": "§3.1.2 拉格朗日方程",
+        "pdf_page": 74
+      },
+      {
+        "level": 3,
+        "title": "§3.1.3 主动力全是保守力的系统的拉格朗日方程",
+        "pdf_page": 77
+      },
+      {
+        "level": 2,
+        "title": "§3.2 运动积分 诺特定理",
+        "pdf_page": 81
+      },
+      {
+        "level": 3,
+        "title": "§3.2.1 可遗坐标与广义动量积分",
+        "pdf_page": 82
+      },
+      {
+        "level": 3,
+        "title": "§3.2.2 广义能量积分",
+        "pdf_page": 83
+      },
+      {
+        "level": 3,
+        "title": "§3.2.3 诺特定理",
+        "pdf_page": 90
+      },
+      {
+        "level": 2,
+        "title": "*93.3 非完整系统的动力学",
+        "pdf_page": 93
+      },
+      {
+        "level": 2,
+        "title": "*§3.4 拉格朗日力学的推广",
+        "pdf_page": 99
+      },
+      {
+        "level": 1,
+        "title": "第四章 有心力 散射问题",
+        "pdf_page": 103
+      },
+      {
+        "level": 2,
+        "title": "§4.1 两体问题的简化 动力学方程",
+        "pdf_page": 103
+      },
+      {
+        "level": 2,
+        "title": "§4.2 平方反比引力",
+        "pdf_page": 107
+      },
+      {
+        "level": 3,
+        "title": "§4.2.1 开普勒行星运动定律",
+        "pdf_page": 107
+      },
+      {
+        "level": 3,
+        "title": "§4.2.2 平方反比引力作用下的运动",
+        "pdf_page": 109
+      },
+      {
+        "level": 3,
+        "title": "§4.2.3 椭圆运动的能量",
+        "pdf_page": 112
+      },
+      {
+        "level": 3,
+        "title": "§4.2.4 圆轨道的稳定性",
+        "pdf_page": 113
+      },
+      {
+        "level": 2,
+        "title": "§4.3 人造地球卫星 星际航行",
+        "pdf_page": 117
+      },
+      {
+        "level": 3,
+        "title": "§4.3.1 环绕卫星",
+        "pdf_page": 117
+      },
+      {
+        "level": 3,
+        "title": "§4.3.2 同步卫星",
+        "pdf_page": 118
+      },
+      {
+        "level": 3,
+        "title": "§4.3.3 轨道卫星的自动姿态稳定",
+        "pdf_page": 122
+      },
+      {
+        "level": 3,
+        "title": "§4.3.4 星际航行 引力助推",
+        "pdf_page": 125
+      },
+      {
+        "level": 2,
+        "title": "§4.4 散射问题",
+        "pdf_page": 129
+      },
+      {
+        "level": 3,
+        "title": "§4.4.1 平方反比斥力作用下的运动轨道方程",
+        "pdf_page": 129
+      },
+      {
+        "level": 3,
+        "title": "§4.4.2 α粒子在原子核的库仑场中散射 散射角",
+        "pdf_page": 130
+      },
+      {
+        "level": 3,
+        "title": "§4.4.3 散射截面 卢瑟福公式",
+        "pdf_page": 133
+      },
+      {
+        "level": 1,
+        "title": "第五章 小振动",
+        "pdf_page": 137
+      },
+      {
+        "level": 2,
+        "title": "§5.1 两个自由度的振动",
+        "pdf_page": 137
+      },
+      {
+        "level": 2,
+        "title": "§5.2 分子的振动",
+        "pdf_page": 146
+      },
+      {
+        "level": 2,
+        "title": "§5.3 小振动的一般理论",
+        "pdf_page": 150
+      },
+      {
+        "level": 3,
+        "title": "§5.3.1 拉格朗日函数",
+        "pdf_page": 151
+      },
+      {
+        "level": 3,
+        "title": "§5.3.2 化平方和",
+        "pdf_page": 152
+      },
+      {
+        "level": 3,
+        "title": "§5.3.3 直接求解",
+        "pdf_page": 152
+      },
+      {
+        "level": 3,
+        "title": "§5.3.4 证明 λ²<",
+        "pdf_page": 154
+      },
+      {
+        "level": 3,
+        "title": "*85.3.5 矩阵表述",
+        "pdf_page": 155
+      },
+      {
+        "level": 1,
+        "title": "第六章 刚体力学",
+        "pdf_page": 163
+      },
+      {
+        "level": 2,
+        "title": "$6.1 刚体运动学",
+        "pdf_page": 163
+      },
+      {
+        "level": 3,
+        "title": "§6.1.1 刚体的自由度",
+        "pdf_page": 163
+      },
+      {
+        "level": 3,
+        "title": "§6.1.2 刚体的运动",
+        "pdf_page": 165
+      },
+      {
+        "level": 3,
+        "title": "§6.1.3 刚体里各点的运动",
+        "pdf_page": 167
+      },
+      {
+        "level": 3,
+        "title": "§6.1.4 基点的选取",
+        "pdf_page": 170
+      },
+      {
+        "level": 3,
+        "title": "§6.1.5 角速度矢量",
+        "pdf_page": 171
+      },
+      {
+        "level": 3,
+        "title": "*§6.1.6 转动的矩阵表述",
+        "pdf_page": 171
+      },
+      {
+        "level": 3,
+        "title": "§6.1.7 欧拉角",
+        "pdf_page": 174
+      },
+      {
+        "level": 2,
+        "title": "§6.2 刚体动力学",
+        "pdf_page": 176
+      },
+      {
+        "level": 3,
+        "title": "§6.2.1 运动定理",
+        "pdf_page": 176
+      },
+      {
+        "level": 3,
+        "title": "§6.2.2 刚体的角动量和动能",
+        "pdf_page": 178
+      },
+      {
+        "level": 3,
+        "title": "§6.2.3 惯量张量 惯量椭球",
+        "pdf_page": 180
+      },
+      {
+        "level": 3,
+        "title": "§6.2.4 欧拉动力学方程",
+        "pdf_page": 186
+      },
+      {
+        "level": 3,
+        "title": "§6.2.5 拉格朗日方程",
+        "pdf_page": 191
+      },
+      {
+        "level": 3,
+        "title": "§6.2.6 定点运动的动能定理",
+        "pdf_page": 191
+      },
+      {
+        "level": 2,
+        "title": "§6.3 刚体的平移 定轴转动 平面平行运动的动力学",
+        "pdf_page": 192
+      },
+      {
+        "level": 2,
+        "title": "§6.4 无外力矩的定点运动(欧拉-潘索情况)",
+        "pdf_page": 200
+      },
+      {
+        "level": 3,
+        "title": "§6.4.1 对称刚体",
+        "pdf_page": 200
+      },
+      {
+        "level": 3,
+        "title": "§6.4.2 非对称刚体",
+        "pdf_page": 204
+      },
+      {
+        "level": 3,
+        "title": "§6.4.3 动平衡的稳定性",
+        "pdf_page": 206
+      },
+      {
+        "level": 2,
+        "title": "§6.5 对称重刚体的定点运动(拉格朗日-泊松情况)",
+        "pdf_page": 207
+      },
+      {
+        "level": 3,
+        "title": "§6.5.1 欧拉动力学方程",
+        "pdf_page": 208
+      },
+      {
+        "level": 3,
+        "title": "§6.5.2 拉格朗日方程",
+        "pdf_page": 208
+      },
+      {
+        "level": 3,
+        "title": "§6.5.3 解算与阐释",
+        "pdf_page": 209
+      },
+      {
+        "level": 3,
+        "title": "§6.5.4 简明的解释",
+        "pdf_page": 212
+      },
+      {
+        "level": 2,
+        "title": "*86.6 带电的旋转物体在磁场中的进动(拉莫尔进动)",
+        "pdf_page": 217
+      },
+      {
+        "level": 1,
+        "title": "第七章 哈密顿力学",
+        "pdf_page": 219
+      },
+      {
+        "level": 2,
+        "title": "87.1 哈密顿正则方程",
+        "pdf_page": 219
+      },
+      {
+        "level": 3,
+        "title": "§7.1.1 哈密顿正则方程",
+        "pdf_page": 219
+      },
+      {
+        "level": 3,
+        "title": "§7.1.2 勒让德变换与哈密顿正则方程",
+        "pdf_page": 222
+      },
+      {
+        "level": 3,
+        "title": "87.1.3 运动积分",
+        "pdf_page": 223
+      },
+      {
+        "level": 3,
+        "title": "§7.1.4 例题",
+        "pdf_page": 224
+      },
+      {
+        "level": 2,
+        "title": "§7.2 相空间 刘维尔定理",
+        "pdf_page": 234
+      },
+      {
+        "level": 2,
+        "title": "*87.3 位力定理",
+        "pdf_page": 238
+      },
+      {
+        "level": 2,
+        "title": "87.4 泊松括号",
+        "pdf_page": 241
+      },
+      {
+        "level": 3,
+        "title": "S7.4.1 力学量的时间变化率",
+        "pdf_page": 241
+      },
+      {
+        "level": 3,
+        "title": "§7.4.2 泊松括号",
+        "pdf_page": 242
+      },
+      {
+        "level": 3,
+        "title": "§7.4.3 雅可比恒等式 泊松定理与可积性",
+        "pdf_page": 245
+      },
+      {
+        "level": 3,
+        "title": "§7.4.4 量子力学中的泊松括号",
+        "pdf_page": 247
+      },
+      {
+        "level": 2,
+        "title": "*87.5 关于拉格朗日力学和哈密顿力学的对话",
+        "pdf_page": 248
+      },
+      {
+        "level": 1,
+        "title": "第八章 力学变分原理",
+        "pdf_page": 251
+      },
+      {
+        "level": 2,
+        "title": "§8.1 变分法初步",
+        "pdf_page": 251
+      },
+      {
+        "level": 3,
+        "title": "§8.1.1 泛函",
+        "pdf_page": 252
+      },
+      {
+        "level": 3,
+        "title": "$8.1.2 变分问题",
+        "pdf_page": 252
+      },
+      {
+        "level": 3,
+        "title": "§8.1.3 欧拉方程",
+        "pdf_page": 252
+      },
+      {
+        "level": 3,
+        "title": "§8.1.4 约束条件下的变分问题",
+        "pdf_page": 257
+      },
+      {
+        "level": 2,
+        "title": "§8.2 哈密顿原理",
+        "pdf_page": 259
+      },
+      {
+        "level": 3,
+        "title": "§8.2.1 位形空间的哈密顿原理",
+        "pdf_page": 259
+      },
+      {
+        "level": 3,
+        "title": "§8.2.2 相空间的哈密顿原理",
+        "pdf_page": 261
+      },
+      {
+        "level": 3,
+        "title": "§8.2.3 位形世界的哈密顿原理",
+        "pdf_page": 262
+      },
+      {
+        "level": 2,
+        "title": "*§8.3 最小作用量原理",
+        "pdf_page": 265
+      },
+      {
+        "level": 3,
+        "title": "§8.3.1 可遗坐标和哈密顿原理",
+        "pdf_page": 265
+      },
+      {
+        "level": 3,
+        "title": "§8.3.2 雅可比最小作用量原理",
+        "pdf_page": 267
+      },
+      {
+        "level": 1,
+        "title": "第九章 正则变换 哈密顿-雅可比方程",
+        "pdf_page": 269
+      },
+      {
+        "level": 2,
+        "title": "§9.1 正则变换",
+        "pdf_page": 269
+      },
+      {
+        "level": 3,
+        "title": "89.1.1 正则变换的条件",
+        "pdf_page": 269
+      },
+      {
+        "level": 3,
+        "title": "§9.1.2 母函数",
+        "pdf_page": 270
+      },
+      {
+        "level": 3,
+        "title": "§9.1.3 正则变换举例",
+        "pdf_page": 272
+      },
+      {
+        "level": 3,
+        "title": "§9.1.4 泊松括号的不变性",
+        "pdf_page": 275
+      },
+      {
+        "level": 3,
+        "title": "§9.1.5 无限小正则变换",
+        "pdf_page": 277
+      },
+      {
+        "level": 2,
+        "title": "$9.2 哈密顿-雅可比方程",
+        "pdf_page": 281
+      },
+      {
+        "level": 3,
+        "title": "$9.2.1 哈密顿主函数",
+        "pdf_page": 281
+      },
+      {
+        "level": 3,
+        "title": "$9.2.2 哈密顿特征函数",
+        "pdf_page": 282
+      },
+      {
+        "level": 3,
+        "title": "§9.2.3 可分离系统",
+        "pdf_page": 284
+      },
+      {
+        "level": 3,
+        "title": "$9.2.4 例题",
+        "pdf_page": 285
+      },
+      {
+        "level": 2,
+        "title": "*89.3 作用量变量与角变量",
+        "pdf_page": 289
+      },
+      {
+        "level": 2,
+        "title": "*99.4 浸渐不变量与哈内角",
+        "pdf_page": 295
+      },
+      {
+        "level": 3,
+        "title": "$9.4.1 作用量变量的浸渐不变性",
+        "pdf_page": 295
+      },
+      {
+        "level": 3,
+        "title": "§9.4.2 哈内角",
+        "pdf_page": 298
+      },
+      {
+        "level": 2,
+        "title": "*89.5 正则微扰理论",
+        "pdf_page": 300
+      },
+      {
+        "level": 2,
+        "title": "*89.6 从“几何力学”到波动力学",
+        "pdf_page": 303
+      },
+      {
+        "level": 3,
+        "title": "$9.6.1 从波动光学到几何光学",
+        "pdf_page": 304
+      },
+      {
+        "level": 3,
+        "title": "89.6.2 从“几何力学”到波动力学",
+        "pdf_page": 305
+      },
+      {
+        "level": 1,
+        "title": "第十章 非线性力学初步",
+        "pdf_page": 308
+      },
+      {
+        "level": 2,
+        "title": "§10.1 非线性振动与微扰法",
+        "pdf_page": 308
+      },
+      {
+        "level": 2,
+        "title": "§10.2 参数共振",
+        "pdf_page": 312
+      },
+      {
+        "level": 2,
+        "title": "§10.3 平衡点的类型与性质、极限环和轨道稳定性",
+        "pdf_page": 315
+      },
+      {
+        "level": 3,
+        "title": "§10.3.1 平衡点及其类型",
+        "pdf_page": 315
+      },
+      {
+        "level": 3,
+        "title": "§10.3.2 极限环",
+        "pdf_page": 321
+      },
+      {
+        "level": 3,
+        "title": "§10.3.3 轨道稳定性",
+        "pdf_page": 322
+      },
+      {
+        "level": 2,
+        "title": "§10.4 庞加莱截面",
+        "pdf_page": 324
+      },
+      {
+        "level": 2,
+        "title": "§10.5 近可积系统与 KAM定理",
+        "pdf_page": 326
+      },
+      {
+        "level": 2,
+        "title": "§10.6 保守系统中的混沌",
+        "pdf_page": 327
+      },
+      {
+        "level": 2,
+        "title": "§10.7 耗散系统中的混沌",
+        "pdf_page": 333
+      },
+      {
+        "level": 2,
+        "title": "§10.8 逻辑斯谛映射 倍周期分岔与混沌",
+        "pdf_page": 336
+      },
+      {
+        "level": 2,
+        "title": "§10.9 孤子",
+        "pdf_page": 342
+      },
+      {
+        "level": 3,
+        "title": "§10.9.1 KdV方程 运动积分",
+        "pdf_page": 343
+      },
+      {
+        "level": 3,
+        "title": "§10.9.2 KdV方程的求解",
+        "pdf_page": 345
+      },
+      {
+        "level": 1,
+        "title": "第十一章 弹性体",
+        "pdf_page": 352
+      },
+      {
+        "level": 2,
+        "title": "§11.1 张变(或长变)",
+        "pdf_page": 352
+      },
+      {
+        "level": 3,
+        "title": "§11.1.1 胡克定律 杨氏模量",
+        "pdf_page": 352
+      },
+      {
+        "level": 3,
+        "title": "§11.1.2 泊松比 一般情况下的胡克定律",
+        "pdf_page": 354
+      },
+      {
+        "level": 3,
+        "title": "§11.1.3 体积的改变 体积模量",
+        "pdf_page": 355
+      },
+      {
+        "level": 3,
+        "title": "§11.1.4 弹性限度 极限强度",
+        "pdf_page": 356
+      },
+      {
+        "level": 2,
+        "title": "§11.2 切变(或剪变)",
+        "pdf_page": 357
+      },
+      {
+        "level": 3,
+        "title": "§11.2.1 切变",
+        "pdf_page": 357
+      },
+      {
+        "level": 3,
+        "title": "S11.2.2 纯切变",
+        "pdf_page": 358
+      },
+      {
+        "level": 3,
+        "title": "§11.2.3 切变模量与杨氏模量的关系",
+        "pdf_page": 359
+      },
+      {
+        "level": 3,
+        "title": "§11.2.4 切变弹性势能密度",
+        "pdf_page": 361
+      },
+      {
+        "level": 2,
+        "title": "§11.3 圆杆的扭转",
+        "pdf_page": 361
+      },
+      {
+        "level": 2,
+        "title": "§11.4 杆的弯曲",
+        "pdf_page": 364
+      },
+      {
+        "level": 3,
+        "title": "§11.4.1 单纯弯曲",
+        "pdf_page": 364
+      },
+      {
+        "level": 3,
+        "title": "§11.4.2 关于截面的形状",
+        "pdf_page": 367
+      },
+      {
+        "level": 3,
+        "title": "§11.4.3 带有切变的弯曲",
+        "pdf_page": 368
+      },
+      {
+        "level": 2,
+        "title": "*§11.5 胁变的一般分析",
+        "pdf_page": 370
+      },
+      {
+        "level": 3,
+        "title": "§11.5.1 胁变张量",
+        "pdf_page": 370
+      },
+      {
+        "level": 3,
+        "title": "§11.5.2 胁变主轴",
+        "pdf_page": 374
+      },
+      {
+        "level": 3,
+        "title": "§11.5.3 体胀系数",
+        "pdf_page": 375
+      },
+      {
+        "level": 3,
+        "title": "§11.5.4 相容条件",
+        "pdf_page": 375
+      },
+      {
+        "level": 2,
+        "title": "*§11.6 胁强的一般分析",
+        "pdf_page": 377
+      },
+      {
+        "level": 3,
+        "title": "§11.6.1 胁强张量",
+        "pdf_page": 377
+      },
+      {
+        "level": 3,
+        "title": "§11.6.2 胁强主轴",
+        "pdf_page": 379
+      },
+      {
+        "level": 3,
+        "title": "§11.6.3 胁强与胁变之间的关系",
+        "pdf_page": 380
+      },
+      {
+        "level": 3,
+        "title": "§11.6.4 相容条件",
+        "pdf_page": 381
+      },
+      {
+        "level": 2,
+        "title": "§*11.7 弹性体静力学",
+        "pdf_page": 382
+      },
+      {
+        "level": 2,
+        "title": "§*11.8 弹性体动力学",
+        "pdf_page": 387
+      },
+      {
+        "level": 3,
+        "title": "§11.8.1 动力学基本方程",
+        "pdf_page": 387
+      },
+      {
+        "level": 3,
+        "title": "§11.8.2 哈密顿原理 拉格朗日方程",
+        "pdf_page": 388
+      },
+      {
+        "level": 3,
+        "title": "§11.8.3 弹性体中的波动",
+        "pdf_page": 389
+      },
+      {
+        "level": 1,
+        "title": "第十二章 流体运动学",
+        "pdf_page": 391
+      },
+      {
+        "level": 2,
+        "title": "§12.1 流体运动学的特点",
+        "pdf_page": 391
+      },
+      {
+        "level": 3,
+        "title": "§12.1.1 着重研究速度场",
+        "pdf_page": 391
+      },
+      {
+        "level": 3,
+        "title": "§12.1.2 迹线与流线",
+        "pdf_page": 391
+      },
+      {
+        "level": 3,
+        "title": "§12.1.3 当地变化率与实体变化率",
+        "pdf_page": 394
+      },
+      {
+        "level": 2,
+        "title": "*§12.2 速度场的分析",
+        "pdf_page": 395
+      },
+      {
+        "level": 3,
+        "title": "§12.2.1 速度场的一般分析",
+        "pdf_page": 395
+      },
+      {
+        "level": 3,
+        "title": "§12.2.2 有旋流动与无旋流动",
+        "pdf_page": 399
+      },
+      {
+        "level": 3,
+        "title": "§12.2.3 连续性方程",
+        "pdf_page": 405
+      },
+      {
+        "level": 1,
+        "title": "第十三章 流体动力学",
+        "pdf_page": 407
+      },
+      {
+        "level": 2,
+        "title": "§13.1 流体动力学的特点",
+        "pdf_page": 407
+      },
+      {
+        "level": 2,
+        "title": "§13.2 流体静力学",
+        "pdf_page": 408
+      },
+      {
+        "level": 3,
+        "title": "§13.2.1 流体的平衡方程",
+        "pdf_page": 408
+      },
+      {
+        "level": 3,
+        "title": "§13.2.2 静止液体的自由表面",
+        "pdf_page": 409
+      },
+      {
+        "level": 3,
+        "title": "§13.2.3 不可压缩流体中的静压强分布",
+        "pdf_page": 411
+      },
+      {
+        "level": 3,
+        "title": "§13.2.4 可压缩流体中的静压强分布",
+        "pdf_page": 412
+      },
+      {
+        "level": 2,
+        "title": "§13.3 理想流体稳恒流动的运动定理",
+        "pdf_page": 413
+      },
+      {
+        "level": 3,
+        "title": "§13.3.1 动量定理",
+        "pdf_page": 413
+      },
+      {
+        "level": 3,
+        "title": "§13.3.2 伯努利定理",
+        "pdf_page": 414
+      },
+      {
+        "level": 2,
+        "title": "*813.4 无黏性流体动力学",
+        "pdf_page": 421
+      },
+      {
+        "level": 3,
+        "title": "§13.4.1 欧拉方程",
+        "pdf_page": 421
+      },
+      {
+        "level": 3,
+        "title": "§13.4.2 欧拉方程的第一次积分",
+        "pdf_page": 422
+      },
+      {
+        "level": 3,
+        "title": "§13.4.3 涡旋动力学",
+        "pdf_page": 423
+      },
+      {
+        "level": 3,
+        "title": "§13.4.4 绕流对物体的作用力",
+        "pdf_page": 424
+      },
+      {
+        "level": 3,
+        "title": "§13.4.5 欧拉方程的线性近似",
+        "pdf_page": 426
+      },
+      {
+        "level": 2,
+        "title": "*§13.5 重力场中的表面波",
+        "pdf_page": 427
+      },
+      {
+        "level": 3,
+        "title": "§13.5.1 基本方程与边界条件",
+        "pdf_page": 427
+      },
+      {
+        "level": 3,
+        "title": "§13.5.2 小幅波",
+        "pdf_page": 431
+      },
+      {
+        "level": 3,
+        "title": "§13.5.3 浅水长波 KdV方程",
+        "pdf_page": 434
+      },
+      {
+        "level": 2,
+        "title": "§13.6 黏性流体",
+        "pdf_page": 436
+      },
+      {
+        "level": 3,
+        "title": "§13.6.1 黏性系数",
+        "pdf_page": 436
+      },
+      {
+        "level": 3,
+        "title": "§13.6.2 直圆管的流量公式",
+        "pdf_page": 437
+      },
+      {
+        "level": 3,
+        "title": "§13.6.3 运动定理",
+        "pdf_page": 439
+      },
+      {
+        "level": 2,
+        "title": "*§13.7 黏性流体动力学方程",
+        "pdf_page": 442
+      },
+      {
+        "level": 3,
+        "title": "§13.7.1 纳维尔-斯托克斯方程",
+        "pdf_page": 442
+      },
+      {
+        "level": 3,
+        "title": "§13.7.2 球体所受黏性阻力 斯托克斯公式",
+        "pdf_page": 444
+      },
+      {
+        "level": 3,
+        "title": "§13.7.3 雷诺数",
+        "pdf_page": 447
+      },
+      {
+        "level": 3,
+        "title": "§13.7.4 边界层",
+        "pdf_page": 449
+      },
+      {
+        "level": 1,
+        "title": "附录",
+        "pdf_page": 450
+      },
+      {
+        "level": 1,
+        "title": "习题",
+        "pdf_page": 450
+      },
+      {
+        "level": 1,
+        "title": "答案",
+        "pdf_page": 474
+      },
+      {
+        "level": 1,
+        "title": "参考文献",
+        "pdf_page": 485
+      },
+      {
+        "level": 1,
+        "title": "索引",
+        "pdf_page": 486
+      }
+    ]
+  },
+  "arnold": {
+    "filename": "经典力学的数学方法 (В. И. 阿诺尔德  齐民友) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "page_count": 435,
+    "toc": [
+      {
+        "level": 1,
+        "title": "封面",
+        "pdf_page": 1
+      },
+      {
+        "level": 1,
+        "title": "书名",
+        "pdf_page": 3
+      },
+      {
+        "level": 1,
+        "title": "版权",
+        "pdf_page": 4
+      },
+      {
+        "level": 1,
+        "title": "前言",
+        "pdf_page": 5
+      },
+      {
+        "level": 1,
+        "title": "目录",
+        "pdf_page": 12
+      },
+      {
+        "level": 1,
+        "title": "第一部分  牛顿力学",
+        "pdf_page": 16
+      },
+      {
+        "level": 2,
+        "title": "第一章  实验事实",
+        "pdf_page": 18
+      },
+      {
+        "level": 3,
+        "title": "§1．相对性原理和决定性原理",
+        "pdf_page": 18
+      },
+      {
+        "level": 3,
+        "title": "§2．伽利略群和牛顿方程",
+        "pdf_page": 19
+      },
+      {
+        "level": 3,
+        "title": "§3．力学系的例子",
+        "pdf_page": 23
+      },
+      {
+        "level": 2,
+        "title": "第二章  运动方程的研究",
+        "pdf_page": 26
+      },
+      {
+        "level": 3,
+        "title": "§4．具一自由度的力学系",
+        "pdf_page": 26
+      },
+      {
+        "level": 3,
+        "title": "§5．具二自由度的力学系",
+        "pdf_page": 31
+      },
+      {
+        "level": 3,
+        "title": "§6．保守力场",
+        "pdf_page": 36
+      },
+      {
+        "level": 3,
+        "title": "§7．角动量",
+        "pdf_page": 38
+      },
+      {
+        "level": 3,
+        "title": "§8．在有心力场中的运动的研究",
+        "pdf_page": 40
+      },
+      {
+        "level": 3,
+        "title": "§9．三维空间中质点的运动",
+        "pdf_page": 47
+      },
+      {
+        "level": 3,
+        "title": "§10．n质点力学系的运动",
+        "pdf_page": 48
+      },
+      {
+        "level": 3,
+        "title": "§11．相似性方法",
+        "pdf_page": 54
+      },
+      {
+        "level": 1,
+        "title": "第二部分  拉格朗日力学",
+        "pdf_page": 56
+      },
+      {
+        "level": 2,
+        "title": "第三章  变分原理",
+        "pdf_page": 58
+      },
+      {
+        "level": 3,
+        "title": "§12．变分法",
+        "pdf_page": 58
+      },
+      {
+        "level": 3,
+        "title": "§13．拉格朗日方程组",
+        "pdf_page": 61
+      },
+      {
+        "level": 3,
+        "title": "§14．勒让德变换",
+        "pdf_page": 63
+      },
+      {
+        "level": 3,
+        "title": "§15．哈密顿方程组",
+        "pdf_page": 66
+      },
+      {
+        "level": 3,
+        "title": "§16．刘维尔定理",
+        "pdf_page": 68
+      },
+      {
+        "level": 2,
+        "title": "第四章  流形上的拉格朗日力学",
+        "pdf_page": 74
+      },
+      {
+        "level": 3,
+        "title": "§17．完整约束",
+        "pdf_page": 74
+      },
+      {
+        "level": 3,
+        "title": "§18．微分流形",
+        "pdf_page": 76
+      },
+      {
+        "level": 3,
+        "title": "§19．拉格朗日动力系统",
+        "pdf_page": 80
+      },
+      {
+        "level": 3,
+        "title": "§20．E．诺特定理",
+        "pdf_page": 84
+      },
+      {
+        "level": 3,
+        "title": "§21．达朗贝尔原理",
+        "pdf_page": 87
+      },
+      {
+        "level": 2,
+        "title": "第五章  振动",
+        "pdf_page": 92
+      },
+      {
+        "level": 3,
+        "title": "§22．线性化",
+        "pdf_page": 92
+      },
+      {
+        "level": 3,
+        "title": "§23．小振动",
+        "pdf_page": 96
+      },
+      {
+        "level": 3,
+        "title": "§24．本征频率的性态",
+        "pdf_page": 101
+      },
+      {
+        "level": 3,
+        "title": "§25．参数共振",
+        "pdf_page": 104
+      },
+      {
+        "level": 2,
+        "title": "第六章  刚体",
+        "pdf_page": 112
+      },
+      {
+        "level": 3,
+        "title": "§26．在动参考系中的运动",
+        "pdf_page": 112
+      },
+      {
+        "level": 3,
+        "title": "§27．惯性力与科里奥利力",
+        "pdf_page": 116
+      },
+      {
+        "level": 3,
+        "title": "§28．刚体",
+        "pdf_page": 120
+      },
+      {
+        "level": 3,
+        "title": "§29．欧拉方程·普安索对运动的描述",
+        "pdf_page": 126
+      },
+      {
+        "level": 3,
+        "title": "§30．拉格朗日陀螺",
+        "pdf_page": 130
+      },
+      {
+        "level": 3,
+        "title": "§31．睡陀螺和快陀螺",
+        "pdf_page": 135
+      },
+      {
+        "level": 1,
+        "title": "第三部分  哈密顿力学",
+        "pdf_page": 140
+      },
+      {
+        "level": 2,
+        "title": "第七章  微分形式",
+        "pdf_page": 142
+      },
+      {
+        "level": 3,
+        "title": "§32．外形式",
+        "pdf_page": 142
+      },
+      {
+        "level": 3,
+        "title": "§33．外乘积",
+        "pdf_page": 148
+      },
+      {
+        "level": 3,
+        "title": "§34．微分形式",
+        "pdf_page": 151
+      },
+      {
+        "level": 3,
+        "title": "§35．微分形式的积分",
+        "pdf_page": 157
+      },
+      {
+        "level": 3,
+        "title": "§36．外微分",
+        "pdf_page": 162
+      },
+      {
+        "level": 2,
+        "title": "第八章  辛流形",
+        "pdf_page": 173
+      },
+      {
+        "level": 3,
+        "title": "§37．流形上的辛构造",
+        "pdf_page": 173
+      },
+      {
+        "level": 3,
+        "title": "§38．哈密顿相流及其积分不变量",
+        "pdf_page": 175
+      },
+      {
+        "level": 3,
+        "title": "§39．矢量场的李代数",
+        "pdf_page": 178
+      },
+      {
+        "level": 3,
+        "title": "§40．哈密顿函数的李代数",
+        "pdf_page": 183
+      },
+      {
+        "level": 3,
+        "title": "§41．辛几何",
+        "pdf_page": 187
+      },
+      {
+        "level": 3,
+        "title": "§42．具有多个自由度的力学系中的参数共振",
+        "pdf_page": 192
+      },
+      {
+        "level": 3,
+        "title": "§43．一个辛图册",
+        "pdf_page": 195
+      },
+      {
+        "level": 2,
+        "title": "第九章  典则形式化",
+        "pdf_page": 198
+      },
+      {
+        "level": 3,
+        "title": "§44．庞加莱嘉当积分不变量",
+        "pdf_page": 198
+      },
+      {
+        "level": 3,
+        "title": "§45．庞加莱-嘉当积分不变量的推论",
+        "pdf_page": 203
+      },
+      {
+        "level": 3,
+        "title": "§46．惠更斯原理",
+        "pdf_page": 209
+      },
+      {
+        "level": 3,
+        "title": "§47．求积哈密顿典则方程的哈密顿-雅可比方法",
+        "pdf_page": 215
+      },
+      {
+        "level": 3,
+        "title": "§48．生成函数",
+        "pdf_page": 222
+      },
+      {
+        "level": 2,
+        "title": "第十章  摄动理论介绍",
+        "pdf_page": 226
+      },
+      {
+        "level": 3,
+        "title": "§49．可积方程组",
+        "pdf_page": 226
+      },
+      {
+        "level": 3,
+        "title": "§50．作用量-角变量",
+        "pdf_page": 231
+      },
+      {
+        "level": 3,
+        "title": "§51．平均化",
+        "pdf_page": 236
+      },
+      {
+        "level": 3,
+        "title": "§52．摄动的平均化",
+        "pdf_page": 240
+      },
+      {
+        "level": 1,
+        "title": "附录",
+        "pdf_page": 250
+      },
+      {
+        "level": 2,
+        "title": "附录1  黎曼曲率",
+        "pdf_page": 252
+      },
+      {
+        "level": 2,
+        "title": "附录2  李群上左不变度量的测地线与理想流体的流体动力学",
+        "pdf_page": 265
+      },
+      {
+        "level": 2,
+        "title": "附录3  代数流形上的辛构造",
+        "pdf_page": 284
+      },
+      {
+        "level": 2,
+        "title": "附录4  接触构造",
+        "pdf_page": 289
+      },
+      {
+        "level": 2,
+        "title": "附录5  具有对称性的动力系统",
+        "pdf_page": 307
+      },
+      {
+        "level": 2,
+        "title": "附录6  二次哈密顿函数的标准形式",
+        "pdf_page": 316
+      },
+      {
+        "level": 2,
+        "title": "附录7  哈密顿方程组在驻定点和闭轨附近的标准形式",
+        "pdf_page": 319
+      },
+      {
+        "level": 2,
+        "title": "附录8  条件周期运动的摄动理论和柯尔莫戈洛夫定理",
+        "pdf_page": 330
+      },
+      {
+        "level": 2,
+        "title": "附录9  庞加莱的几何定理，它的推广和应用",
+        "pdf_page": 343
+      },
+      {
+        "level": 2,
+        "title": "附录10  依赖于参数的本征频率的重数以及椭球",
+        "pdf_page": 351
+      },
+      {
+        "level": 2,
+        "title": "附录11  短波渐近",
+        "pdf_page": 361
+      },
+      {
+        "level": 2,
+        "title": "附录12  拉格朗日奇性",
+        "pdf_page": 367
+      },
+      {
+        "level": 2,
+        "title": "附录13  泊松构造",
+        "pdf_page": 372
+      },
+      {
+        "level": 2,
+        "title": "附录14  关于椭圆坐标",
+        "pdf_page": 382
+      },
+      {
+        "level": 2,
+        "title": "附录15  射线族的奇性",
+        "pdf_page": 390
+      },
+      {
+        "level": 2,
+        "title": "附录16  Korteweg-de Vries方程",
+        "pdf_page": 407
+      },
+      {
+        "level": 1,
+        "title": "参考文献",
+        "pdf_page": 410
+      },
+      {
+        "level": 1,
+        "title": "索引",
+        "pdf_page": 422
+      },
+      {
+        "level": 1,
+        "title": "译后记",
+        "pdf_page": 430
+      }
+    ]
+  },
+  "landau": {
+    "filename": "力学 (Mechanics) (L. D. Landau, E. M. Lifshitz 李俊峰, 鞠国兴(译校)) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "page_count": 192,
+    "toc": [
+      {
+        "level": 1,
+        "title": "力学",
+        "pdf_page": 1
+      },
+      {
+        "level": 1,
+        "title": "版权页",
+        "pdf_page": 5
+      },
+      {
+        "level": 1,
+        "title": "序",
+        "pdf_page": 7
+      },
+      {
+        "level": 1,
+        "title": "目录",
+        "pdf_page": 10
+      },
+      {
+        "level": 1,
+        "title": "第一章 运动方程",
+        "pdf_page": 14
+      },
+      {
+        "level": 2,
+        "title": "1 广义坐标",
+        "pdf_page": 14
+      },
+      {
+        "level": 2,
+        "title": "2 最小作用量原理",
+        "pdf_page": 15
+      },
+      {
+        "level": 2,
+        "title": "3 伽利略相对性原理",
+        "pdf_page": 17
+      },
+      {
+        "level": 2,
+        "title": "4 自由质点的拉格朗日函数",
+        "pdf_page": 19
+      },
+      {
+        "level": 2,
+        "title": "5 质点系的拉格朗日函数",
+        "pdf_page": 20
+      },
+      {
+        "level": 1,
+        "title": "第二章 守恒定律",
+        "pdf_page": 26
+      },
+      {
+        "level": 2,
+        "title": "6 能量",
+        "pdf_page": 26
+      },
+      {
+        "level": 2,
+        "title": "7 动量",
+        "pdf_page": 28
+      },
+      {
+        "level": 2,
+        "title": "8 质心",
+        "pdf_page": 29
+      },
+      {
+        "level": 2,
+        "title": "9 动量矩",
+        "pdf_page": 31
+      },
+      {
+        "level": 2,
+        "title": "10 力学相似性",
+        "pdf_page": 35
+      },
+      {
+        "level": 1,
+        "title": "第三章 运动方程的积分",
+        "pdf_page": 38
+      },
+      {
+        "level": 2,
+        "title": "11 一维运动",
+        "pdf_page": 38
+      },
+      {
+        "level": 2,
+        "title": "12 根据振动周期确定势能",
+        "pdf_page": 40
+      },
+      {
+        "level": 2,
+        "title": "13 折合质量",
+        "pdf_page": 42
+      },
+      {
+        "level": 2,
+        "title": "14 有心力场内的运动",
+        "pdf_page": 43
+      },
+      {
+        "level": 2,
+        "title": "15 开普勒问题",
+        "pdf_page": 49
+      },
+      {
+        "level": 1,
+        "title": "第四章 质点碰撞",
+        "pdf_page": 55
+      },
+      {
+        "level": 2,
+        "title": "16 质点分裂",
+        "pdf_page": 55
+      },
+      {
+        "level": 2,
+        "title": "17 质点弹性碰撞",
+        "pdf_page": 58
+      },
+      {
+        "level": 2,
+        "title": "18 质点散射",
+        "pdf_page": 62
+      },
+      {
+        "level": 2,
+        "title": "19 卢瑟福公式",
+        "pdf_page": 67
+      },
+      {
+        "level": 2,
+        "title": "20 小角度散射",
+        "pdf_page": 70
+      },
+      {
+        "level": 1,
+        "title": "第五章 微振动",
+        "pdf_page": 73
+      },
+      {
+        "level": 2,
+        "title": "21 一维自由振动",
+        "pdf_page": 73
+      },
+      {
+        "level": 2,
+        "title": "22 强迫振动",
+        "pdf_page": 76
+      },
+      {
+        "level": 2,
+        "title": "23 多自由度系统振动",
+        "pdf_page": 81
+      },
+      {
+        "level": 2,
+        "title": "24 分子振动",
+        "pdf_page": 86
+      },
+      {
+        "level": 2,
+        "title": "25 阻尼振动",
+        "pdf_page": 91
+      },
+      {
+        "level": 2,
+        "title": "26 有摩擦的强迫振动",
+        "pdf_page": 93
+      },
+      {
+        "level": 2,
+        "title": "27 参数共振",
+        "pdf_page": 96
+      },
+      {
+        "level": 2,
+        "title": "28 非简谐振动",
+        "pdf_page": 101
+      },
+      {
+        "level": 2,
+        "title": "29 非线性振动中的共振",
+        "pdf_page": 103
+      },
+      {
+        "level": 2,
+        "title": "30 快速交变场中的运动",
+        "pdf_page": 109
+      },
+      {
+        "level": 1,
+        "title": "第六章 刚体的运动",
+        "pdf_page": 112
+      },
+      {
+        "level": 2,
+        "title": "31 角速度",
+        "pdf_page": 112
+      },
+      {
+        "level": 2,
+        "title": "32 惯性张量",
+        "pdf_page": 114
+      },
+      {
+        "level": 2,
+        "title": "33 刚体动量矩",
+        "pdf_page": 122
+      },
+      {
+        "level": 2,
+        "title": "34 刚体运动方程",
+        "pdf_page": 124
+      },
+      {
+        "level": 2,
+        "title": "35 欧拉角",
+        "pdf_page": 126
+      },
+      {
+        "level": 2,
+        "title": "36 欧拉方程",
+        "pdf_page": 131
+      },
+      {
+        "level": 2,
+        "title": "37 非对称陀螺",
+        "pdf_page": 133
+      },
+      {
+        "level": 2,
+        "title": "38 刚体接触",
+        "pdf_page": 140
+      },
+      {
+        "level": 2,
+        "title": "39 非惯性参考系中的运动",
+        "pdf_page": 144
+      },
+      {
+        "level": 1,
+        "title": "第七章 正则方程",
+        "pdf_page": 149
+      },
+      {
+        "level": 2,
+        "title": "40 哈密顿方程",
+        "pdf_page": 149
+      },
+      {
+        "level": 2,
+        "title": "41 罗斯函数",
+        "pdf_page": 152
+      },
+      {
+        "level": 2,
+        "title": "42 泊松括号",
+        "pdf_page": 153
+      },
+      {
+        "level": 2,
+        "title": "43 作为坐标函数的作用量",
+        "pdf_page": 157
+      },
+      {
+        "level": 2,
+        "title": "44 莫培督原理",
+        "pdf_page": 159
+      },
+      {
+        "level": 2,
+        "title": "45 正则变换",
+        "pdf_page": 162
+      },
+      {
+        "level": 2,
+        "title": "46 刘维尔定理",
+        "pdf_page": 165
+      },
+      {
+        "level": 2,
+        "title": "47 哈密顿一雅可比方程",
+        "pdf_page": 166
+      },
+      {
+        "level": 2,
+        "title": "48 分离变量",
+        "pdf_page": 168
+      },
+      {
+        "level": 2,
+        "title": "49 绝热不变量",
+        "pdf_page": 169
+      },
+      {
+        "level": 2,
+        "title": "50 正则变量",
+        "pdf_page": 176
+      },
+      {
+        "level": 2,
+        "title": "51 绝热不变量守恒精确性",
+        "pdf_page": 178
+      },
+      {
+        "level": 2,
+        "title": "52 条件周期运动",
+        "pdf_page": 181
+      },
+      {
+        "level": 1,
+        "title": "朗道撰写的第一版序",
+        "pdf_page": 186
+      },
+      {
+        "level": 1,
+        "title": "索引",
+        "pdf_page": 188
+      }
+    ]
+  }
+}

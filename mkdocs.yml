@@ -1,0 +1,51 @@
+site_name: PhysHorizon
+site_description: Formal physical modeling, verified Horizon links, and composable evidence.
+site_url: https://scimate-ai.github.io/PhysHorizon/
+repo_url: https://github.com/scimate-ai/PhysHorizon
+repo_name: scimate-ai/PhysHorizon
+edit_uri: edit/main/site_docs/
+docs_dir: site_docs
+site_dir: site
+strict: true
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.footer
+    - content.code.copy
+    - content.action.edit
+  palette:
+    primary: indigo
+    accent: cyan
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+plugins:
+  - search:
+      lang: en
+nav:
+  - Home: index.md
+  - Get started:
+      - Installation: getting-started/installation.md
+      - Quickstart: getting-started/quickstart.md
+  - Learn:
+      - Your first theorem: tutorials/first-theorem.md
+      - Scenarios, models, and Horizons: tutorials/model-and-horizon.md
+      - Reuse and missing premises: tutorials/reuse.md
+  - Contribute:
+      - Contribution map: contributing/contribution-map.md
+      - Add a theory or theorem: contributing/theory-package.md
+      - Add a Horizon link: contributing/horizon-links.md
+      - Development and review: contributing/development.md
+  - Reference:
+      - Architecture: reference/architecture.md
+      - Python and CLI: reference/interfaces.md
+      - Evidence and trust: reference/evidence.md
+      - Release process: reference/releases.md
+      - Release validation: reference/validation.md
+extra_css:
+  - assets/extra.css

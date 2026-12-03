@@ -1,0 +1,14 @@
+Abstract interpretation a unified lattice model for static analysis of programs by construction or approximation of fixpoints Cousot Cousot 1977
+Institutions abstract model theory for specification and programming Goguen Burstall 1992
+Metric spaces generalized logic and closed categories Lawvere 1973
+Compositional models of open systems Baez Fong passive linear networks
+Foundations of Bidirectional Programming Foster Greenwald Moore Pierce Schmitt 2007
+Goal-oriented a posteriori error estimation in finite element methods Becker Rannacher 2001
+A computational approach to the a posteriori estimation and error control for finite element solutions Oden Prudhomme
+Verification validation uncertainty quantification Oberkampf Roy scientific computing
+Bayesian calibration of computer models Kennedy O'Hagan 2001
+Quantifying truncation errors in effective field theory Furnstahl Klco Phillips Wesolowski 2015
+FPTaylor rigorous estimation floating-point round-off errors symbolic Taylor expansions 2015
+Daisy framework sound accuracy analysis floating-point computations 2018
+The background method theory and computations Fantuzzi Arslan Wynn 2022
+A mathematical framework for deterministic and stochastic hybrid systems Goebel Sanfelice Teel

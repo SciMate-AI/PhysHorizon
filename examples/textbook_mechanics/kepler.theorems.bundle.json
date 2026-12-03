@@ -1,0 +1,509 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:angular_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "angular_conservation.universal.v1",
+        "theorem_id": "angular_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c7dc4c696ea322cc7a5fd7b0f45669b934e87513b38339d552f8dd07246d3416",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:binet_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "binet_equation.universal.v1",
+        "theorem_id": "binet_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:43d22e549c1301eeafa36c45dd801262ed251fcea7610ed7656988d5fde2c8ac",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:conic_binet_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "conic_binet_solution.universal.v1",
+        "theorem_id": "conic_binet_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:361dd5a613449cf91b630fc479d5c340264f66cb56558f100d2da88e1a9a90d6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:conic_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "conic_identity.universal.v1",
+        "theorem_id": "conic_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:189fef6ec35f9afbf29d11e62aec21950208590f912d5292dcda617172872735",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:eccentricity_energy_classification",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "eccentricity_energy_classification.universal.v1",
+        "theorem_id": "eccentricity_energy_classification"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ac5e3aa07bcf143231c78fd3b875485aaf3f1b484edb33950785248152ee7980",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lrl_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lrl_conservation.universal.v1",
+        "theorem_id": "lrl_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:70479d1aa43f3afdfd2336e8217cd5e9043698f8c3bbae6e257cd6c34aaabc92",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lrl_norm_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lrl_norm_energy.universal.v1",
+        "theorem_id": "lrl_norm_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:298941c6c3885865d318576a426029a646d2c33b7e2811e2f53ff20f59880ce3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:polar_angular_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "polar_angular_momentum.universal.v1",
+        "theorem_id": "polar_angular_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8225053695399df75c73baef670d1bf4b3b134d2aae0e12ecb3aaea4bfcda7e5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:polar_kepler_equivalence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "polar_kepler_equivalence.universal.v1",
+        "theorem_id": "polar_kepler_equivalence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dd28e86c9ba6f126c7b725b6f8e02dc8b401f4219a27acaaa2662d240357cab1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:polar_radius",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "polar_radius.universal.v1",
+        "theorem_id": "polar_radius"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:75a93662c6a784e178b532cee0ae0d3b42f04d4f33e82d7af04729eb4ec13667",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:radius_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "radius_derivative.universal.v1",
+        "theorem_id": "radius_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c3028a3664ba8900fb91c69f91da9e5daf0055dea5102c5ea9eaa41da61a17d4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:specific_energy_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "specific_energy_conservation.universal.v1",
+        "theorem_id": "specific_energy_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1f8173e4fffb17fc0ee55a298098adcb78139d1b13e73d659547e820ccbc41b7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.kepler",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "euclidean_radius",
+            "collision_free_domain",
+            "runge_lenz_vector",
+            "conic_identity"
+          ],
+          "laws": [
+            "inverse_square_acceleration"
+          ],
+          "observables": [],
+          "package_id": "mechanics.kepler",
+          "theorems": [
+            "angular_conservation",
+            "binet_equation",
+            "conic_binet_solution",
+            "conic_identity",
+            "eccentricity_energy_classification",
+            "lrl_conservation",
+            "lrl_norm_energy",
+            "polar_angular_momentum",
+            "polar_kepler_equivalence",
+            "polar_radius",
+            "radius_derivative",
+            "specific_energy_conservation"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:dc6c4abfea549b38d878b2c1b4f616a81fc490fb9c10dc54d01fe98298cf2a8c",
+        "templates": {
+          "angular_conservation": "angular_conservation.universal.v1",
+          "binet_equation": "binet_equation.universal.v1",
+          "conic_binet_solution": "conic_binet_solution.universal.v1",
+          "conic_identity": "conic_identity.universal.v1",
+          "eccentricity_energy_classification": "eccentricity_energy_classification.universal.v1",
+          "lrl_conservation": "lrl_conservation.universal.v1",
+          "lrl_norm_energy": "lrl_norm_energy.universal.v1",
+          "polar_angular_momentum": "polar_angular_momentum.universal.v1",
+          "polar_kepler_equivalence": "polar_kepler_equivalence.universal.v1",
+          "polar_radius": "polar_radius.universal.v1",
+          "radius_derivative": "radius_derivative.universal.v1",
+          "specific_energy_conservation": "specific_energy_conservation.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:c7dc4c696ea322cc7a5fd7b0f45669b934e87513b38339d552f8dd07246d3416",
+          "id": "claim:angular_conservation"
+        },
+        {
+          "digest": "sha256:43d22e549c1301eeafa36c45dd801262ed251fcea7610ed7656988d5fde2c8ac",
+          "id": "claim:binet_equation"
+        },
+        {
+          "digest": "sha256:361dd5a613449cf91b630fc479d5c340264f66cb56558f100d2da88e1a9a90d6",
+          "id": "claim:conic_binet_solution"
+        },
+        {
+          "digest": "sha256:189fef6ec35f9afbf29d11e62aec21950208590f912d5292dcda617172872735",
+          "id": "claim:conic_identity"
+        },
+        {
+          "digest": "sha256:ac5e3aa07bcf143231c78fd3b875485aaf3f1b484edb33950785248152ee7980",
+          "id": "claim:eccentricity_energy_classification"
+        },
+        {
+          "digest": "sha256:70479d1aa43f3afdfd2336e8217cd5e9043698f8c3bbae6e257cd6c34aaabc92",
+          "id": "claim:lrl_conservation"
+        },
+        {
+          "digest": "sha256:298941c6c3885865d318576a426029a646d2c33b7e2811e2f53ff20f59880ce3",
+          "id": "claim:lrl_norm_energy"
+        },
+        {
+          "digest": "sha256:8225053695399df75c73baef670d1bf4b3b134d2aae0e12ecb3aaea4bfcda7e5",
+          "id": "claim:polar_angular_momentum"
+        },
+        {
+          "digest": "sha256:dd28e86c9ba6f126c7b725b6f8e02dc8b401f4219a27acaaa2662d240357cab1",
+          "id": "claim:polar_kepler_equivalence"
+        },
+        {
+          "digest": "sha256:75a93662c6a784e178b532cee0ae0d3b42f04d4f33e82d7af04729eb4ec13667",
+          "id": "claim:polar_radius"
+        },
+        {
+          "digest": "sha256:c3028a3664ba8900fb91c69f91da9e5daf0055dea5102c5ea9eaa41da61a17d4",
+          "id": "claim:radius_derivative"
+        },
+        {
+          "digest": "sha256:1f8173e4fffb17fc0ee55a298098adcb78139d1b13e73d659547e820ccbc41b7",
+          "id": "claim:specific_energy_conservation"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b5ee88626e08572622ff0db151b2dc91c463d346e78be2ac38053dc5bd2fd170",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:angular_conservation",
+          "claim:binet_equation",
+          "claim:conic_binet_solution",
+          "claim:conic_identity",
+          "claim:eccentricity_energy_classification",
+          "claim:lrl_conservation",
+          "claim:lrl_norm_energy",
+          "claim:polar_angular_momentum",
+          "claim:polar_kepler_equivalence",
+          "claim:polar_radius",
+          "claim:radius_derivative",
+          "claim:specific_energy_conservation"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:14bae18a6045cd23440b776218af9ef9b4727d03771a61c11f76476b7e8dd94f",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:14bae18a6045cd23440b776218af9ef9b4727d03771a61c11f76476b7e8dd94f"
+  }
+}

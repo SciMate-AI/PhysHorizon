@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_repository": "https://github.com/leanprover-community/mathlib4.git",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "forbidden_examples": ["sorryAx", "Lean.ofReduceBool", "Lean.trustCompiler"]
+}

@@ -1,0 +1,23 @@
+name: Bug report
+description: Report reproducible modeling, verification, installation, or documentation issues.
+labels: [bug]
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include exact input, command, expected behavior, and actual behavior. Exclude private data and credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include Python/platform versions and physhorizon doctor output.
+    validations:
+      required: true
+  - type: textarea
+    id: semantics
+    attributes:
+      label: Physical or formal interpretation
+      description: Identify the Horizon, premises, and affected evidence when relevant.

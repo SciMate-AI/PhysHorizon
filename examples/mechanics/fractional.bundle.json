@@ -1,0 +1,455 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:7e842a5e53730ed3df1dbe41040a09acbc2586bddedf3a955dae83ae37263f80",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2bcb693c9c4a6a150caabbdcbb97d6655b78a42f720863937b20fdfba278847b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:7e842a5e53730ed3df1dbe41040a09acbc2586bddedf3a955dae83ae37263f80",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f5550b9f17341cefd2acc566525da5f1bc0019875ea7970d19573c42b0911820",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:07c83b5c131fb3b09b9c8a05376d483a30f54989780c31389799ec41e5dda737",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:69a236f23709eaa2965ebd2efc43ecdb8646c50c3f8fc6faacec8b9470de8ef5",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.harmonic_motion",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "harmonic_initial_value_conservation_views.v1",
+        "theorem_id": "harmonic_instance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a3e04a2baf8eeafdeef094f09798b07796abdcbd533f3245a32e5b4ce1fcf9de",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:e0961a6efbceee051cc2ba93a73c761a47e64f93aaca808ec59b460220caaf08",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:1819897c12d5e0dba536fb38eb4e07a1bd9a4e581fd37b2434c7fb51f4e77142",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": [
+          "point_particle",
+          "fixed_positive_mass",
+          "isotropic_positive_hooke_stiffness",
+          "fixed_force_center"
+        ],
+        "dimension": 1,
+        "frame": "inertial_cartesian",
+        "frequency": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "s^-1",
+          "value": "2/3"
+        },
+        "initial_position": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "-1/3"
+          }
+        ],
+        "initial_velocity": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "5/7"
+          }
+        ],
+        "mass": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "kg",
+          "value": "3/2"
+        },
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "stiffness": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "N/m",
+          "value": "2/3"
+        },
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7e842a5e53730ed3df1dbe41040a09acbc2586bddedf3a955dae83ae37263f80",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:7e842a5e53730ed3df1dbe41040a09acbc2586bddedf3a955dae83ae37263f80",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "7/3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f5550b9f17341cefd2acc566525da5f1bc0019875ea7970d19573c42b0911820",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:7e842a5e53730ed3df1dbe41040a09acbc2586bddedf3a955dae83ae37263f80",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f5550b9f17341cefd2acc566525da5f1bc0019875ea7970d19573c42b0911820",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:69a236f23709eaa2965ebd2efc43ecdb8646c50c3f8fc6faacec8b9470de8ef5",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "law_id": "isotropic_hooke_force",
+        "modeling_scope": "fixed_origin_isotropic_spring",
+        "package_ref": "package",
+        "retained_state": [
+          "position",
+          "velocity",
+          "acceleration"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4affaa010c46dff31b7f7c62c8558519ac97bbc149ef60dd1d54d43972954089",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:7e842a5e53730ed3df1dbe41040a09acbc2586bddedf3a955dae83ae37263f80",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4affaa010c46dff31b7f7c62c8558519ac97bbc149ef60dd1d54d43972954089",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:69a236f23709eaa2965ebd2efc43ecdb8646c50c3f8fc6faacec8b9470de8ef5",
+          "id": "package"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "coefficient_unit": "m",
+        "context_ref": "context",
+        "frequency_ref": "context",
+        "horizon_ref": "horizon",
+        "package_ref": "package",
+        "phase": "omega_times_SI_time",
+        "position_coefficients": [
+          [
+            "-1/3",
+            "15/14"
+          ]
+        ],
+        "representation": "harmonic_trigonometric",
+        "time_origin": "0",
+        "views": [
+          "newton",
+          "lagrange",
+          "hamilton"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:07c83b5c131fb3b09b9c8a05376d483a30f54989780c31389799ec41e5dda737",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "analytical_package": {
+          "catalog_id": "mechanics.analytical_1d",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "natural_lagrangian",
+              "canonical_momentum",
+              "legendre_transform",
+              "hamiltonian"
+            ],
+            "laws": [
+              "second_law",
+              "conservative_force",
+              "euler_lagrange",
+              "hamilton_equations"
+            ],
+            "observables": [],
+            "package_id": "mechanics.analytical_1d",
+            "theorems": [
+              "conservative_energy",
+              "hamiltonian_partials",
+              "lagrangian_partials",
+              "legendre_energy",
+              "newton_euler_lagrange",
+              "newton_hamilton",
+              "potential_chain_rule"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:f91c95c920905595f3d034e2242f56d49de3fe965109f9408435db016aae6eaf",
+          "templates": {
+            "conservative_energy": "conservative_energy.universal.v1",
+            "hamiltonian_partials": "hamiltonian_partials.universal.v1",
+            "lagrangian_partials": "lagrangian_partials.universal.v1",
+            "legendre_energy": "legendre_energy.universal.v1",
+            "newton_euler_lagrange": "newton_euler_lagrange.universal.v1",
+            "newton_hamilton": "newton_hamilton.universal.v1",
+            "potential_chain_rule": "potential_chain_rule.universal.v1"
+          }
+        },
+        "analytical_scope": "one_cartesian_degree_of_freedom",
+        "angular_package": {
+          "catalog_id": "mechanics.central_force",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "angular_momentum_tensor",
+              "torque",
+              "central_force"
+            ],
+            "laws": [
+              "second_law",
+              "central_force_condition",
+              "third_law"
+            ],
+            "observables": [],
+            "package_id": "mechanics.central_force",
+            "theorems": [
+              "angular_conservation",
+              "central_zero_torque",
+              "torque_balance",
+              "two_body_conservation"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:8ccd43d572373b84455a64d77b4ab4e33357453922c2231565372ecbcb483dd6",
+          "templates": {
+            "angular_conservation": "angular_conservation.universal.v1",
+            "central_zero_torque": "central_zero_torque.universal.v1",
+            "torque_balance": "torque_balance.universal.v1",
+            "two_body_conservation": "two_body_conservation.universal.v1"
+          }
+        },
+        "context": "inertial_cartesian_isotropic_spring_SI",
+        "harmonic_package": {
+          "catalog_id": "mechanics.harmonic_oscillator",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "trigonometric_motion",
+              "spring_potential",
+              "initial_value_problem"
+            ],
+            "laws": [
+              "second_law",
+              "hooke_law"
+            ],
+            "observables": [],
+            "package_id": "mechanics.harmonic_oscillator",
+            "theorems": [
+              "harmonic_energy",
+              "harmonic_initial",
+              "harmonic_law",
+              "harmonic_uniqueness",
+              "spring_potential_derivative"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:3dcc85e559f07eee4c1b163d5cb89ba6075d0c9778f6ec4bbdbd14be712d078d",
+          "templates": {
+            "harmonic_energy": "harmonic_energy.universal.v1",
+            "harmonic_initial": "harmonic_initial.universal.v1",
+            "harmonic_law": "harmonic_law.universal.v1",
+            "harmonic_uniqueness": "harmonic_uniqueness.universal.v1",
+            "spring_potential_derivative": "spring_potential_derivative.universal.v1"
+          }
+        },
+        "interpretation": "SI_numeric_coordinates",
+        "law": "F_i=-k*q_i; k=m*omega^2",
+        "package_id": "mechanics.harmonic_motion",
+        "representation": "A_i*cos(omega*t)+B_i*sin(omega*t)",
+        "statement_id": "harmonic_initial_value_conservation_views.v1",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:69a236f23709eaa2965ebd2efc43ecdb8646c50c3f8fc6faacec8b9470de8ef5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2bcb693c9c4a6a150caabbdcbb97d6655b78a42f720863937b20fdfba278847b",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:a3e04a2baf8eeafdeef094f09798b07796abdcbd533f3245a32e5b4ce1fcf9de",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:7e842a5e53730ed3df1dbe41040a09acbc2586bddedf3a955dae83ae37263f80",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:07c83b5c131fb3b09b9c8a05376d483a30f54989780c31389799ec41e5dda737",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:69a236f23709eaa2965ebd2efc43ecdb8646c50c3f8fc6faacec8b9470de8ef5",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "mechanics.harmonic_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:765f05d91f55173f442cb95e9607972dd13b3bc9b81755304bda64c4dab44a46",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:1819897c12d5e0dba536fb38eb4e07a1bd9a4e581fd37b2434c7fb51f4e77142",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "particle",
+            "sort": "point_particle"
+          }
+        ],
+        "parameter_slots": {
+          "initial_state": {
+            "kind": "Unknown"
+          },
+          "mass": {
+            "kind": "Unknown"
+          },
+          "stiffness": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e0961a6efbceee051cc2ba93a73c761a47e64f93aaca808ec59b460220caaf08",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.harmonic_motion/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "source_kind": "explicit_model_specification",
+        "text": "A fixed-mass particle with isotropic Hooke restoring force about a fixed origin in an inertial SI frame."
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1819897c12d5e0dba536fb38eb4e07a1bd9a4e581fd37b2434c7fb51f4e77142",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:765f05d91f55173f442cb95e9607972dd13b3bc9b81755304bda64c4dab44a46"
+  }
+}

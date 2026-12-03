@@ -1,0 +1,608 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:circular_kepler",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "circular_kepler.universal.v1",
+        "theorem_id": "circular_kepler"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:37ffbc2c18fae92f66168dc233a5b80ef0543125206c3ee253a75ef3b2f8847b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:circular_radius",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "circular_radius.universal.v1",
+        "theorem_id": "circular_radius"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c57a0863a231cfa410c5424c9d9b3c9314592eb8dda4826c4f1255e4f69fad3a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:circular_return",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "circular_return.universal.v1",
+        "theorem_id": "circular_return"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:28014f5bbb7b5040dfec199e2a65d9d6590979e3a8b4831fdb6d20cf24685c3f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:circular_third_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "circular_third_law.universal.v1",
+        "theorem_id": "circular_third_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c4e40dc716c8be169dde3270543060cbbeabb3e4069446b256ead25a8cd00c22",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:coupled_dynamics",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "coupled_dynamics.universal.v1",
+        "theorem_id": "coupled_dynamics"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e670553dbc656dbd187080aee3a56fa0e604ec0548b6317ef22b0f8f83ceba15",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:coupled_modes",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "coupled_modes.universal.v1",
+        "theorem_id": "coupled_modes"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5cad43ca8c6866680e245b31fc777025d600a70b825be9b3e074060539c92335",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_hamilton_jacobi",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_hamilton_jacobi.universal.v1",
+        "theorem_id": "free_hamilton_jacobi"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6127803bb4331eeff3672a9ab523a6cd89e80b4a77a43be13a77962b8d29e9ce",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_euler_lagrange",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_euler_lagrange.universal.v1",
+        "theorem_id": "natural_euler_lagrange"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c7e8ef2da8154d1693dbeed2012c4464246197987a1e89560cc6c578d9c028ff",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:natural_time_symmetry",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "natural_time_symmetry.universal.v1",
+        "theorem_id": "natural_time_symmetry"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5ec889eca50f978675b3290801a98c312951158dccee407189fb15b11e17bad3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nonlinear_canonical_kick",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonlinear_canonical_kick.universal.v1",
+        "theorem_id": "nonlinear_canonical_kick"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f6373116d2e1ed473b3514b8975d5d3e8fc260f746ef2aef1a624677039fd63b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:planar_shear",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "planar_shear.universal.v1",
+        "theorem_id": "planar_shear"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1d7894d55f347341f25c33851a31352c6c84b756784e93d1753ac95f09fbe504",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_gradient",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_gradient.universal.v1",
+        "theorem_id": "shear_gradient"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3b6e5ef47869e035bd90b0bc6d374d0c6bc57c35018f5ff6a5d6c7674c79dfa8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:shear_kinematics",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "shear_kinematics.universal.v1",
+        "theorem_id": "shear_kinematics"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e25950f862cd6a03827a0f58ca280fbb7ff95aa1ff2b833000e72f431ddde5ae",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:steady_rotation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "steady_rotation.universal.v1",
+        "theorem_id": "steady_rotation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e409a5235075e51dc79b7be216b4de493bc64b0fa367fb11489282ad8366fce",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:symmetric_top",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "symmetric_top.universal.v1",
+        "theorem_id": "symmetric_top"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ba4782b3a7ec343861617c0a87447c31efc96e6ae9bd72337200497e815042be",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.textbook_instances",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "coupled_pair",
+            "free_symmetric_top",
+            "circular_kepler_orbit",
+            "free_principal_function"
+          ],
+          "laws": [
+            "model_frequency_relations"
+          ],
+          "observables": [],
+          "package_id": "mechanics.textbook_instances",
+          "theorems": [
+            "circular_kepler",
+            "circular_radius",
+            "circular_return",
+            "circular_third_law",
+            "coupled_dynamics",
+            "coupled_modes",
+            "free_hamilton_jacobi",
+            "natural_euler_lagrange",
+            "natural_time_symmetry",
+            "nonlinear_canonical_kick",
+            "planar_shear",
+            "shear_gradient",
+            "shear_kinematics",
+            "steady_rotation",
+            "symmetric_top"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:c6c8816766b3236925d881de28e042f7aae46ee3dd632ce33a90782da0092202",
+        "templates": {
+          "circular_kepler": "circular_kepler.universal.v1",
+          "circular_radius": "circular_radius.universal.v1",
+          "circular_return": "circular_return.universal.v1",
+          "circular_third_law": "circular_third_law.universal.v1",
+          "coupled_dynamics": "coupled_dynamics.universal.v1",
+          "coupled_modes": "coupled_modes.universal.v1",
+          "free_hamilton_jacobi": "free_hamilton_jacobi.universal.v1",
+          "natural_euler_lagrange": "natural_euler_lagrange.universal.v1",
+          "natural_time_symmetry": "natural_time_symmetry.universal.v1",
+          "nonlinear_canonical_kick": "nonlinear_canonical_kick.universal.v1",
+          "planar_shear": "planar_shear.universal.v1",
+          "shear_gradient": "shear_gradient.universal.v1",
+          "shear_kinematics": "shear_kinematics.universal.v1",
+          "steady_rotation": "steady_rotation.universal.v1",
+          "symmetric_top": "symmetric_top.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:37ffbc2c18fae92f66168dc233a5b80ef0543125206c3ee253a75ef3b2f8847b",
+          "id": "claim:circular_kepler"
+        },
+        {
+          "digest": "sha256:c57a0863a231cfa410c5424c9d9b3c9314592eb8dda4826c4f1255e4f69fad3a",
+          "id": "claim:circular_radius"
+        },
+        {
+          "digest": "sha256:28014f5bbb7b5040dfec199e2a65d9d6590979e3a8b4831fdb6d20cf24685c3f",
+          "id": "claim:circular_return"
+        },
+        {
+          "digest": "sha256:c4e40dc716c8be169dde3270543060cbbeabb3e4069446b256ead25a8cd00c22",
+          "id": "claim:circular_third_law"
+        },
+        {
+          "digest": "sha256:e670553dbc656dbd187080aee3a56fa0e604ec0548b6317ef22b0f8f83ceba15",
+          "id": "claim:coupled_dynamics"
+        },
+        {
+          "digest": "sha256:5cad43ca8c6866680e245b31fc777025d600a70b825be9b3e074060539c92335",
+          "id": "claim:coupled_modes"
+        },
+        {
+          "digest": "sha256:6127803bb4331eeff3672a9ab523a6cd89e80b4a77a43be13a77962b8d29e9ce",
+          "id": "claim:free_hamilton_jacobi"
+        },
+        {
+          "digest": "sha256:c7e8ef2da8154d1693dbeed2012c4464246197987a1e89560cc6c578d9c028ff",
+          "id": "claim:natural_euler_lagrange"
+        },
+        {
+          "digest": "sha256:5ec889eca50f978675b3290801a98c312951158dccee407189fb15b11e17bad3",
+          "id": "claim:natural_time_symmetry"
+        },
+        {
+          "digest": "sha256:f6373116d2e1ed473b3514b8975d5d3e8fc260f746ef2aef1a624677039fd63b",
+          "id": "claim:nonlinear_canonical_kick"
+        },
+        {
+          "digest": "sha256:1d7894d55f347341f25c33851a31352c6c84b756784e93d1753ac95f09fbe504",
+          "id": "claim:planar_shear"
+        },
+        {
+          "digest": "sha256:3b6e5ef47869e035bd90b0bc6d374d0c6bc57c35018f5ff6a5d6c7674c79dfa8",
+          "id": "claim:shear_gradient"
+        },
+        {
+          "digest": "sha256:e25950f862cd6a03827a0f58ca280fbb7ff95aa1ff2b833000e72f431ddde5ae",
+          "id": "claim:shear_kinematics"
+        },
+        {
+          "digest": "sha256:8e409a5235075e51dc79b7be216b4de493bc64b0fa367fb11489282ad8366fce",
+          "id": "claim:steady_rotation"
+        },
+        {
+          "digest": "sha256:ba4782b3a7ec343861617c0a87447c31efc96e6ae9bd72337200497e815042be",
+          "id": "claim:symmetric_top"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:49651d9086d6f5a443335487f04b0f3497c6725fa45eaabab10dd1387937cd7c",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:circular_kepler",
+          "claim:circular_radius",
+          "claim:circular_return",
+          "claim:circular_third_law",
+          "claim:coupled_dynamics",
+          "claim:coupled_modes",
+          "claim:free_hamilton_jacobi",
+          "claim:natural_euler_lagrange",
+          "claim:natural_time_symmetry",
+          "claim:nonlinear_canonical_kick",
+          "claim:planar_shear",
+          "claim:shear_gradient",
+          "claim:shear_kinematics",
+          "claim:steady_rotation",
+          "claim:symmetric_top"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:897339dca27558d3f8f454abd350ab7273f2a50a28abc60e4f111083e1ec9776",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:897339dca27558d3f8f454abd350ab7273f2a50a28abc60e4f111083e1ec9776"
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:3d5376674b8fb49570087a991565c22cb75697fec5a168a9c9cfefda4cb074c8",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5ef3e9f373fc8062409890489bf7633b60f491e270c2e980aadc0d43321b77f9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:3d5376674b8fb49570087a991565c22cb75697fec5a168a9c9cfefda4cb074c8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b94f1579c8377e62564ae681ee8ea66077714981d6d931c25979e58d36b685bc",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:4dc682ba3fcc6855ef5b3aadea73ae0e212fc653ec434d94975e0f3533003ef5",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:c6f087a2b84c39fe1dbdf5fd3c24a4ec5c32db7b3e58cf5f3ea65657dca10a50",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.textbook_models",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theorem_id": "exact_model_instance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:227dc486e2130296cf2c3692f1fc22f2f2f37833612cc294b796708fce61a237",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:6ddcd80a682bcc557be0673ace0f7716eed537d6248978c475b39ce8bf377a08",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:fc7667901d0a011a66f116dd271edee7ac3a052a8cce64b9fe7e155b31884492",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "model_id": "noether_oscillator",
+        "parameters": {
+          "angular_frequency": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "s^-1",
+            "value": "2"
+          },
+          "cos_amplitude": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "1"
+          },
+          "mass": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "kg",
+            "value": "2"
+          },
+          "sin_amplitude": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "1/3"
+          },
+          "stiffness": {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "N/m",
+            "value": "8"
+          }
+        },
+        "reference_structure": "inertial_euclidean_time",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ],
+        "unit_system": "SI"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3d5376674b8fb49570087a991565c22cb75697fec5a168a9c9cfefda4cb074c8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:3d5376674b8fb49570087a991565c22cb75697fec5a168a9c9cfefda4cb074c8",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b94f1579c8377e62564ae681ee8ea66077714981d6d931c25979e58d36b685bc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:3d5376674b8fb49570087a991565c22cb75697fec5a168a9c9cfefda4cb074c8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:b94f1579c8377e62564ae681ee8ea66077714981d6d931c25979e58d36b685bc",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:c6f087a2b84c39fe1dbdf5fd3c24a4ec5c32db7b3e58cf5f3ea65657dca10a50",
+          "id": "package"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "laws": [
+          "L=m*v^2/2-k*q^2/2",
+          "m*w^2=k",
+          "time_generator=1",
+          "space_generator=0",
+          "gauge=0"
+        ],
+        "model_id": "noether_oscillator",
+        "package_ref": "package",
+        "scope": "exact_specified_model"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:97b683c22cec773b221f0d816492ac66923ca2c355326bd874091b36840733a4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:3d5376674b8fb49570087a991565c22cb75697fec5a168a9c9cfefda4cb074c8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:97b683c22cec773b221f0d816492ac66923ca2c355326bd874091b36840733a4",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:c6f087a2b84c39fe1dbdf5fd3c24a4ec5c32db7b3e58cf5f3ea65657dca10a50",
+          "id": "package"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "context_ref": "context",
+        "horizon_ref": "horizon",
+        "package_ref": "package",
+        "parameters_ref": "context",
+        "representation": "natural_jet_and_harmonic_motion",
+        "time_origin": "0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4dc682ba3fcc6855ef5b3aadea73ae0e212fc653ec434d94975e0f3533003ef5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "interpretation": "SI_numeric_coordinates",
+        "laws": [
+          "L=m*v^2/2-k*q^2/2",
+          "m*w^2=k",
+          "time_generator=1",
+          "space_generator=0",
+          "gauge=0"
+        ],
+        "model_id": "noether_oscillator",
+        "package_id": "mechanics.textbook_models",
+        "representation": "natural_jet_and_harmonic_motion",
+        "statement_id": "exact_textbook_law_and_observables.v1",
+        "theory_package": {
+          "catalog_id": "mechanics.lagrangian",
+          "compatible_ir_versions": [
+            "0.1"
+          ],
+          "signature": {
+            "concepts": [
+              "time_dependent_jet",
+              "nonlinear_holonomic_constraint",
+              "noether_charge",
+              "finite_variation",
+              "gauge_density"
+            ],
+            "laws": [
+              "euler_lagrange_on",
+              "infinitesimal_symmetry",
+              "finite_quasi_invariance"
+            ],
+            "observables": [],
+            "package_id": "mechanics.lagrangian",
+            "theorems": [
+              "along_derivative",
+              "autonomous_energy",
+              "energy_balance",
+              "finite_density_derivative",
+              "finite_noether_conservation",
+              "finite_time_energy",
+              "finite_to_infinitesimal",
+              "holonomic_chain",
+              "holonomic_zero_work",
+              "noether_conservation"
+            ],
+            "version": "0.1.0"
+          },
+          "signature_digest": "sha256:114357d5f3f9e5f219db507d9586cb06b8d1e739a6571f6aed042b5b869c32af",
+          "templates": {
+            "along_derivative": "along_derivative.universal.v1",
+            "autonomous_energy": "autonomous_energy.universal.v1",
+            "energy_balance": "energy_balance.universal.v1",
+            "finite_density_derivative": "finite_density_derivative.universal.v1",
+            "finite_noether_conservation": "finite_noether_conservation.universal.v1",
+            "finite_time_energy": "finite_time_energy.universal.v1",
+            "finite_to_infinitesimal": "finite_to_infinitesimal.universal.v1",
+            "holonomic_chain": "holonomic_chain.universal.v1",
+            "holonomic_zero_work": "holonomic_zero_work.universal.v1",
+            "noether_conservation": "noether_conservation.universal.v1"
+          }
+        },
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c6f087a2b84c39fe1dbdf5fd3c24a4ec5c32db7b3e58cf5f3ea65657dca10a50",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:5ef3e9f373fc8062409890489bf7633b60f491e270c2e980aadc0d43321b77f9",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:227dc486e2130296cf2c3692f1fc22f2f2f37833612cc294b796708fce61a237",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:3d5376674b8fb49570087a991565c22cb75697fec5a168a9c9cfefda4cb074c8",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4dc682ba3fcc6855ef5b3aadea73ae0e212fc653ec434d94975e0f3533003ef5",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:c6f087a2b84c39fe1dbdf5fd3c24a4ec5c32db7b3e58cf5f3ea65657dca10a50",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "model_ref": "model",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "mechanics.textbook_models"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:27af8335becbc9295cb45dcb42f7ea9563dcb8910a197cb5e7b46a02486cfd82",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:fc7667901d0a011a66f116dd271edee7ac3a052a8cce64b9fe7e155b31884492",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "entities": [
+          {
+            "id": "system",
+            "sort": "physical_system"
+          }
+        ],
+        "parameter_slots": {
+          "angular_frequency": {
+            "kind": "Unknown"
+          },
+          "cos_amplitude": {
+            "kind": "Unknown"
+          },
+          "mass": {
+            "kind": "Unknown"
+          },
+          "sin_amplitude": {
+            "kind": "Unknown"
+          },
+          "stiffness": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6ddcd80a682bcc557be0673ace0f7716eed537d6248978c475b39ce8bf377a08",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.textbook_models/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "model_id": "noether_oscillator",
+        "source_kind": "explicit_model_specification"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fc7667901d0a011a66f116dd271edee7ac3a052a8cce64b9fe7e155b31884492",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:27af8335becbc9295cb45dcb42f7ea9563dcb8910a197cb5e7b46a02486cfd82"
+  }
+}

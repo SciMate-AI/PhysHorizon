@@ -1,0 +1,246 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:angular_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9861852055d3f10625cb10d19905b7a0528fb3864e7884784c8fe20adeda21bc",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "angular_conservation.universal.v1",
+        "theorem_id": "angular_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:63c986ae7183ac6ef0a0f4b2bcc3705f600b42e0c35ce62aa0916c7df7a6a04f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:central_zero_torque",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9861852055d3f10625cb10d19905b7a0528fb3864e7884784c8fe20adeda21bc",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "central_zero_torque.universal.v1",
+        "theorem_id": "central_zero_torque"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6a914eb2bc45ee74e6e8cdd77317fbc1c2744afb9bfef7e56c0b44cd27bb3694",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:torque_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9861852055d3f10625cb10d19905b7a0528fb3864e7884784c8fe20adeda21bc",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "torque_balance.universal.v1",
+        "theorem_id": "torque_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2d64ca69757d4244fe913bf1e02ae28388cc7cc7bf2764f6d988cc2b56fe4cb4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:two_body_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9861852055d3f10625cb10d19905b7a0528fb3864e7884784c8fe20adeda21bc",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "two_body_conservation.universal.v1",
+        "theorem_id": "two_body_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d9f202189e4fc336e9fc6fbe2112fcf7bf7ee122e4373f64b3cd8ce0a872e418",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.central_force",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "angular_momentum_tensor",
+            "torque",
+            "central_force"
+          ],
+          "laws": [
+            "second_law",
+            "central_force_condition",
+            "third_law"
+          ],
+          "observables": [],
+          "package_id": "mechanics.central_force",
+          "theorems": [
+            "angular_conservation",
+            "central_zero_torque",
+            "torque_balance",
+            "two_body_conservation"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:8ccd43d572373b84455a64d77b4ab4e33357453922c2231565372ecbcb483dd6",
+        "templates": {
+          "angular_conservation": "angular_conservation.universal.v1",
+          "central_zero_torque": "central_zero_torque.universal.v1",
+          "torque_balance": "torque_balance.universal.v1",
+          "two_body_conservation": "two_body_conservation.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9861852055d3f10625cb10d19905b7a0528fb3864e7884784c8fe20adeda21bc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:63c986ae7183ac6ef0a0f4b2bcc3705f600b42e0c35ce62aa0916c7df7a6a04f",
+          "id": "claim:angular_conservation"
+        },
+        {
+          "digest": "sha256:6a914eb2bc45ee74e6e8cdd77317fbc1c2744afb9bfef7e56c0b44cd27bb3694",
+          "id": "claim:central_zero_torque"
+        },
+        {
+          "digest": "sha256:2d64ca69757d4244fe913bf1e02ae28388cc7cc7bf2764f6d988cc2b56fe4cb4",
+          "id": "claim:torque_balance"
+        },
+        {
+          "digest": "sha256:d9f202189e4fc336e9fc6fbe2112fcf7bf7ee122e4373f64b3cd8ce0a872e418",
+          "id": "claim:two_body_conservation"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9861852055d3f10625cb10d19905b7a0528fb3864e7884784c8fe20adeda21bc",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:angular_conservation",
+          "claim:central_zero_torque",
+          "claim:torque_balance",
+          "claim:two_body_conservation"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e655b0bd8cb2bb3618eae16eff403294314f5ec95d26054da722ede7244293b3",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e655b0bd8cb2bb3618eae16eff403294314f5ec95d26054da722ede7244293b3"
+  }
+}
