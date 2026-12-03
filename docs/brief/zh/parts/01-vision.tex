@@ -1,34 +1,16 @@
-\vspace*{5mm}
-{\sffamily\color{teal}\fontsize{12}{18}\selectfont 开源物理形式化框架\quad /\quad 项目理念与实践\par}
-\vspace{10mm}
-{\sffamily\bfseries\color{ink}\fontsize{45}{51}\selectfont PhysHorizon\par}
-\vspace{6mm}
-{\sffamily\bfseries\fontsize{26}{36}\selectfont 让物理建模成为\par 可检查的公共知识\par}
-\vspace{6mm}
-物理推理的可靠性，既来自推导，也来自模型的选择、近似的条件和计算的证据。
-项目希望把这条完整链条表达成可以阅读、复用与检查的代码。
+{\noindent\sffamily\small\color{teal}一个关于理论与计算科学的开源计划\par}
+\vspace{8pt}
+{\noindent\sffamily\bfseries\color{ink}\fontsize{29}{39}\selectfont 物理，为什么不能形式化？\par}
+\vspace{12pt}
 
-\begin{principle}{一个想法，落到一条可检查的联络}
-同一个下落场景，可以采用平方反比引力，也可以采用常重力。
-系统明确两种模型，再证明相同观测量的差异，而后由使用者决定误差是否满足需求。
-\end{principle}
+\noindent 数学定理已经可以写进 Lean，让机器检查每一步证明。我一直想问：物理为什么不行？如果一套理论能够把现实抽象成数学对象，再从基本定律出发推导、计算，那么这套工作为什么不能成为代码，接受同样明确的检查？
 
-\vspace{3mm}
-\begin{center}
-\begin{tikzpicture}
-\node[card,text width=35mm] (scene) {同一场景\\来源与未知信息};
-\node[card,text width=35mm,right=9mm of scene] (models) {不同 Horizon\\模型、定律与适用域};
-\node[card,text width=35mm,right=9mm of models] (evidence) {可检查结论\\误差、证据与验收};
-\draw[flow] (scene)--(models);
-\draw[flow] (models)--(evidence);
-\end{tikzpicture}
-\end{center}
+乍看之下，物理似乎多了一道过不去的坎。数学可以在公理之内谈论严格的结论，物理却总在做选择：把物体当作质点，取某个参考系，保留一部分相互作用，舍去一些自由度，再引入近似。我们甚至会用不同的时空观描述同一次运动。如果要先找出终极理论，再从那里逐层推出全部物理，这个项目恐怕永远无法开始。
 
-\subhead{本册的阅读路线}
-先理解场景、模型和视域的分工，再沿自由落体与粒子质心两个实例看代码、定理和结果。
-最后讨论证据组合、社区协作，以及如何从一个小贡献开始。
+但后来我意识到，形式化未必要等到这些争论结束。物理学家写下方程时，本来就已经选择了一种抽象。我们完全可以把这次选择本身写清楚：对象如何定义，状态由什么组成，采用哪些定律，结论在哪个范围内成立。从这里开始，数学推导、模型简化与数值计算，都有了可以检查的内容。
 
-{\color{muted}\fontsize{11}{17}\selectfont
-面向具备基础力学与 Python 阅读能力的研究者和开发者；无需预先学习 Lean。
-本册对应公开版本 \PackageVersion，示例已经实际执行 Lean 检查与重放。
-完整源码与双语教程由 SciMate-AI 社区共同维护。\par}
+我希望 PhysHorizon 做的，就是把\textbf{物理模型、数学推导、近似过程和计算结果，全部变成具有明确语义和验证条件的代码对象}。一个结果应当连着产生它的模型；一次近似应当带着成立的条件；几个理论之间的转换，也应当留下可以重新核对的关系。读者不必凭一句“显然可以忽略”来接受后面的整篇推导。
+
+这个想法也不限于传统物理学。凡是把现实抽象为数学模型、从基本原理出发推导和计算的理论与计算科学，都可以沿着同一条路探索。困难当然各不相同，但我们有理由把这些工作组织成可定义、可组合、可检验的知识，让后续研究直接复用已有的定义与证明。
+
+这也是我最初的愿望：当我们说“这个结论成立”时，别人能够打开它，看到这句话到底意味着什么，再亲自检查它。

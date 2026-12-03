@@ -36,8 +36,9 @@ objects behind the calls.
 4. Keep [scenarios and models separate](tutorials/model-and-horizon.md).
 5. Contribute a [definition, theorem, link, or tutorial](contributing/contribution-map.md).
 
-The [nine-page Chinese brief](assets/PhysHorizon-zh.pdf) introduces the project's
-motivation, examples, and open-source model. A reusable
+The [nine-page Chinese essay, “Why can't physics be formalized?”](assets/PhysHorizon-zh.pdf)
+explores reality and models, Horizon links, a checked modeling counterexample,
+and scientific judgment and open source in the AI era. A reusable
 [development Skill](contributing/agent-development.md) helps external coding
 assistants follow the same contribution and evidence workflow.
 

@@ -112,5 +112,11 @@ The [nine-page Chinese brief](../assets/PhysHorizon-zh.pdf) has editable Tectoni
 sources in the repository. Its builder runs the examples, generates numeric
 tables and snippets, cross-checks arithmetic, and checks nine pages, embedded
 fonts, text bounds and overflow. Generator checks reject both a fabricated
-numeric result and a manually changed table cell. A layout-only archived-data
+numeric result, an incorrect center acceleration, and a manually changed table cell. A layout-only archived-data
 rebuild is explicitly distinguished from new formal verification.
+
+The second edition adds two states with the same retained mass/center/velocity
+but different acceleration. The builder checks both projections, five existing
+universal propositions (including an all-time stationary witness that violates
+the uncorrected center law), and actual replay. Printed tables are independently
+cross-checked against exact mass-weighted sums. No runtime or formal source changed.

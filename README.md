@@ -147,8 +147,9 @@ citations are optional; input provenance and exact proof-artifact binding are no
 Coding assistants can follow the versioned
 [development Skill](https://github.com/SciMate-AI/PhysHorizon/tree/main/skills/physhorizon-development)
 and its [usage guide](https://scimate-ai.github.io/PhysHorizon/contributing/agent-development/).
-The [nine-page Chinese project brief](https://scimate-ai.github.io/PhysHorizon/assets/PhysHorizon-zh.pdf)
-explains the philosophy, architecture, worked examples, and why the project is open source;
+The [nine-page Chinese essay, “Why can't physics be formalized?”](https://scimate-ai.github.io/PhysHorizon/assets/PhysHorizon-zh.pdf)
+develops the philosophy, observable-based Horizon links, a certified modeling
+counterexample, and why AI makes openly checked scientific knowledge matter;
 its [editable source and build instructions](https://github.com/SciMate-AI/PhysHorizon/tree/main/docs/brief/zh)
 are included in the repository.
 

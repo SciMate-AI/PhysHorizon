@@ -1,32 +1,19 @@
-\pagehead{08 / 从这里开始}{REPRODUCE · CONTRIBUTE · EXTEND}{让想法落到可运行的贡献}
+\pagehead{09}{把它建成一份公共知识}
 
-\subhead{安装，并显式准备形式化后端}
-\begin{minted}{bash}
-python -m pip install physhorizon
-physhorizon setup-lean
-physhorizon doctor
-\end{minted}
-当前包为 \PackageVersion，要求 Python \PythonMinimum{} 或更新版本。
+\noindent 这就是 PhysHorizon 选择开源的原因。物理概念、理论与计算方法不可能由一个团队全部写完。更何况，真正重要的联络常常发生在学科交界处：一边的人了解微观机制，另一边的人知道宏观方程需要什么条件。公开定义与接口，才能让他们的工作接得起来。
 
-\subhead{本册怎样复现}
-\texttt{examples/tutorials/} 保存完整案例。从仓库根目录执行以下命令，
-会重跑案例及重放、生成表格，并排版和检查九页 PDF：
-\begin{minted}{bash}
-python3 docs/brief/zh/build.py --require-lean
-\end{minted}
-依赖与字体说明见 \texttt{docs/brief/zh/README.md}。
-示例数值由程序生成，显示小数与精确包围端点分开保存。
+社区贡献的可以是一个对象定义、一条物理定律、一个有完整前提的定理、一种求解器的认证方法，也可以是一条失败的联络或一个可重现反例。已有组件应当像模块一样能够被找到和调用：先看到准确类型和适用条件，再检查自己的问题能否满足前提，最后复用证明与误差契约。外部 AI 工具也通过这些公开接口参与，提交的结果与所有贡献接受同样的检查。
 
-\subhead{当前能力与后续方向}
-公开库包含 \TheoremCount{} 个全称模板、\ResourceCount{} 个可发现资源、
-\ModuleCount{} 个 Lean 声明模块，覆盖已列明的力学、模型联络与部分计算认证。
-这些数量是接口清单。后续沿依赖完善力学，再扩展电动力学；一般流形、
-更多求解器与微宏联络仍需具体语义和验证。
+开源的意义也包括让人有能力反对。一位贡献者可以指出某个定义表达错了物理含义，也可以提出另一套 Horizon，比较两者在共同观测上的后果。若预测区间彼此分离，就能明确它们不能同时覆盖同一个结果；接下来再由实验和物理判断推进。系统所积累的，将包括定论、条件、联络与尚未解决的问题。
 
-\begin{principle}{继续阅读与参与}
-\href{https://github.com/SciMate-AI/PhysHorizon}{GitHub：SciMate-AI/PhysHorizon}\par
-\href{https://scimate-ai.github.io/PhysHorizon/zh/}{中文教程：安装、具体算例、代码设计与含义}\par
-\href{https://scimate-ai.github.io/PhysHorizon/}{English documentation}\par
-\href{https://pypi.org/project/physhorizon/}{PyPI：physhorizon}\par
-从一个小定理、一条联络或一个反例开始，把可检查的知识留给下一位使用者。
-\end{principle}
+目前，项目已经发布可安装的 Python 包，接入 Lean，具备模型对象、证据检查、视域联络与误差组合的实际样例。本册的两个案例均有真实检查与重放。一般范畴框架、完整相对论和各种大型求解器的普遍接入仍是研究计划。眼下继续按物理依赖扩充力学，再推进电动力学；教材帮助核对理论，收录的成果应当是定义、定理与证明。
+
+我想建设的是一份可以被共同修改、共同检验，也能不断长大的科学知识。未来的研究者打开一个结果，既能读懂它，也能让机器检查它；需要换一个模型时，知道哪些结论能够带过去，哪些必须重新建立。这样的工作值得从今天开始。
+
+\vspace{5pt}
+{\noindent\color{teal}\rule{\linewidth}{.5pt}\par}
+{\noindent\fontsize{11}{17}\selectfont
+\href{https://github.com/SciMate-AI/PhysHorizon}{源码与贡献：github.com/SciMate-AI/PhysHorizon}\par
+\noindent\href{https://scimate-ai.github.io/PhysHorizon/zh/}{中英文教程：scimate-ai.github.io/PhysHorizon/zh/}\par
+\noindent 安装：\texttt{pip install physhorizon}\quad 后端：\texttt{physhorizon setup-lean}\par
+\noindent 本册源码：\texttt{docs/brief/zh/}\quad 第二版 · 2026 年 12 月\par}

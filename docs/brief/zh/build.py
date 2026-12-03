@@ -65,7 +65,7 @@ def main():
         results=HERE/"generated/data.json"
     else:
         results=cache/"results.json"
-        command=[sys.executable,str(ROOT/"tools/run_showcases.py"),"--output",str(results)]
+        command=[sys.executable,str(ROOT/"tools/run_showcases.py"),"--closure-counterexample","--output",str(results)]
         if args.require_lean:command.append("--require-lean")
         subprocess.run(command,cwd=ROOT,check=True)
     generator=[sys.executable,str(HERE/"generate.py"),"--results",str(results)]

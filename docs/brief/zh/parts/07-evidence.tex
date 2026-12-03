@@ -1,35 +1,13 @@
-\pagehead{06 / 证据与近似}{GUARANTEE / ACCEPTANCE}{把“约等于”变成可组合契约}
+\pagehead{07}{建模过程怎样成为代码}
 
-对同一域、单位和观测，若 $|A-B|\le\varepsilon_1$、
-$|B-C|\le\varepsilon_2$，三角不等式给出
-$|A-C|\le\varepsilon_1+\varepsilon_2$。
-若下游映射放大误差，还需要稳定性因子，例如
-$|F(A)-F(B)|\le L|A-B|$。
+\noindent 第五页的两个微观状态，可以用当前接口直接写出。数值采用精确字符串；场的系数按常数、一次、二次项排列，构建器为它们赋予相应的 SI 单位。
 
-\begin{center}
-\begin{tikzpicture}
-\node[card,text width=31mm] (a) {模型 A};
-\node[card,text width=31mm,right=20mm of a] (b) {模型 B};
-\node[card,text width=31mm,right=20mm of b] (c) {模型 C};
-\draw[flow](a)--node[above,font=\small]{$\varepsilon_1$}(b);
-\draw[flow](b)--node[above,font=\small]{$\varepsilon_2$}(c);
-\end{tikzpicture}
-\end{center}
+\inputminted{python}{generated/closure-pair.py}
 
-每个契约记录源与目标、适用域、观测、界和证据依赖。
-组合前必须检查这些信息能否对接；概率传播还需要明确的概率空间和依赖条件。
-系统保留不同证据维度，不将它们混成一个来源不明的“可信度百分比”。
+这些调用背后，保存着场景、建模上下文、微观与宏观视图，以及等待检查的联络命题。原场景中的未知值仍然保留，具体参数在模型中显式给定。\texttt{evaluate} 按这个命题要求的证据执行检查，\texttt{replay} 则能对绑定的输入与检查器重新运行。
 
-\subhead{同一结果，可以证明通过而预算失败}
-把上一页的同一物理状态分别用于两个请求，实际得到：
-\input{generated/policy-table.tex}
+从完整架构看，Physical Ontology 提供实体、场、状态、过程等基本语义，领域理论包扩充自己的概念。Scenario IR 记录场景；Horizon IR 说明视域；Physical Model IR 声明对象、定律与本构关系；Mathematical IR 表达方程和推导；Numerical IR 规定离散化与计算；Evidence IR 保存证明、误差界和实验支持。各层之间的转换也有验证义务。
 
-修正 $\Closure\,\mathrm{m/s^2}$ 与内部动能 $\InternalEnergy\,\mathrm J$
-都已被准确计算并检查。第二行只说明使用者提出的预算不满足；联络定理仍然成立。
-没有提供预算时，系统只报告界，不替用户选择容差。
+例如，声称一个网格解逼近某个 PDE，就应当交付对应的方程、边界条件、离散化解释，以及足以推出目标误差的稳定性和残差信息。系统依照这些义务选择检查方法。数学证明、数值认证、后验估计、经验支持、反例搜索和尚未验证的假设各自记录，再依据使用者明确提出的标准判定。一个义务尚未完成，不会抹掉其他已经证明的结果。
 
-\begin{principle}[amber]{理论分歧可以成为一个明确的检查问题}
-同一实验、观测和条件下，两模型预测带若彼此分离，可以证明它们无法同时覆盖同一结果。
-系统已有相应条件定理。发现值得检验的新模型仍需要物理思想与实验；
-外部 Agent 可以提出候选，确定性检查器负责验收具体命题。
-\end{principle}
+重计算仍由已有的符号工具、FEM、CFD、材料计算程序或科学机器学习模型承担。PhysHorizon 负责让输入的物理含义、输出所声称的结论和验收证据对应起来。一次程序运行结束之后，留下的应当是一份别人能够接着使用和检查的科学结果。

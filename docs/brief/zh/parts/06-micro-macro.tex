@@ -1,23 +1,21 @@
-\pagehead{05 / 实例二}{MICRO → MACRO}{质心相同，预测一定相同吗？}
+\pagehead{06}{把一次次近似连起来}
 
-在一维惯性系中指定两个粒子，外部加速度为 $a(x)=\FieldA+\FieldB x+\FieldC x^2$。
-输入采用 SI 单位。微观保留全部粒子，宏观只保留质心；以下是构建片段：
-
-\inputminted{python}{generated/projection.py}
-
-\input{generated/micro-table.tex}
-
-质量加权平均记作 $\langle f\rangle_m=\sum_i m_i f_i/M$。
-对任意二次场 $a+bx+cx^2$，通用定理给出：
+\noindent 上一页的修正可以写成通用定理。质量加权平均记为 $\langle\cdot\rangle_m$，质心为 $X=\langle x\rangle_m$，则
 \[
-\underbrace{\langle a+bx+cx^2\rangle_m}_{\text{逐粒子平均}}
--\underbrace{(a+bX+cX^2)}_{\text{质心处场值}}
-=c\,\mathrm{Var}_m(x).
+\langle a+bx+cx^2\rangle_m-(a+bX+cX^2)
+=c\,\underbrace{\langle(x-X)^2\rangle_m}_{\sigma_x^2}.
 \]
-本例修正为 $\Closure\,\mathrm{m/s^2}$。同一命题还检查动能分解：
+这条等式把“微观分布会影响宏观运动”变成了准确的关系。若能够证明在所研究的时段内 $\sigma_x^2\le S$，就得到加速度闭合误差不超过 $|c|S$。要进一步控制轨迹差，还需初态对齐、共同演化域与稳定性条件；这些前提同样可以进入定理。
+
+真实计算通常会连续跨过好几个视域：从微观模型到有效方程，从有效方程到离散系统，再到浮点结果。每一步都有自己的误差。对于已经对齐的同一观测，最基本的组合是
 \[
-T_{\rm micro}=\frac{MV^2}{2}+\frac{M\mathrm{Var}_m(v)}{2}
-=\BulkEnergy+\InternalEnergy=\MicroEnergy\ \mathrm J.
+|f-g|\le\varepsilon_1,\quad |g-h|\le\varepsilon_2
+\quad\Longrightarrow\quad |f-h|\le\varepsilon_1+\varepsilon_2.
 \]
-这是一项指定微观状态的精确联络。讨论整段运动时，还要使用逐粒子动力学与
-全时段条件下的轨迹定理；状态恒等式和演化保证各有自己的命题。
+若下游映射 $F$ 满足 Lipschitz 条件，上游误差会被放大到 $L\varepsilon_1$；涉及随机量时，还要说明概率事件、覆盖率与依赖关系。一个确定性的误差界、一个统计置信区间，各有自己的语义，都可以按明确规则计算与验收。
+
+我希望最终得到的是一套可组合的近似证书。每个“约等于”都带着适用域、所比较的观测、误差和证明依赖。这样，更换中间模型时，我们能够检查后面的结论还剩下多少保证，而不必从头相信整条计算流程。
+
+模型网络也需要合适的数学语言。纤维化的范畴结构可以组织各视域内部不同的对象与语义；有序抽象满足相应条件时，可用 Galois 联络表达保守关系；关系或 \mbox{Profunctor} 容纳非唯一对应；Lens 则处理带规则的更新与同步。具体联络选择相应的结构，再为它提供准确的定义和证明。
+
+微观到宏观通常无法唯一逆转。好的联络应当准确说明丢掉了什么，以及剩下的观测还能获得什么保证。这可能正是整套系统最有研究价值的地方。

@@ -31,7 +31,8 @@ PhysHorizon 将物理场景、模型选择、定律、推导和近似契约表�
 4. 理解[场景与模型的区分](tutorials/model-and-horizon.md)。
 5. 贡献一个[定义、定理、联络或教程](contributing/contribution-map.md)。
 
-[九页中文项目说明](assets/PhysHorizon-zh.pdf)介绍动机、实例与开源协作方式。
+[九页中文长文《物理，为什么不能形式化？》](assets/PhysHorizon-zh.pdf)
+从现实与模型的区分、视域联络和一个经过验证的建模反例，谈到 AI 时代的科学判断与开源共同体。
 可复用的[开发 Skill](contributing/agent-development.md)
 帮助外部编程助手遵循同样的贡献和证据流程。
 

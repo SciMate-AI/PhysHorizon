@@ -133,8 +133,8 @@ physhorizon describe mechanics.newton_particle/inertial_motion
 编程助手可以遵循受版本管理的
 [开发 Skill](https://github.com/SciMate-AI/PhysHorizon/tree/main/skills/physhorizon-development)
 及其[使用指南](https://scimate-ai.github.io/PhysHorizon/zh/contributing/agent-development/)。
-[九页中文项目说明](https://scimate-ai.github.io/PhysHorizon/assets/PhysHorizon-zh.pdf)
-阐述理念、架构、具体实例和开源原因，仓库同时提供
+[九页中文长文《物理，为什么不能形式化？》](https://scimate-ai.github.io/PhysHorizon/assets/PhysHorizon-zh.pdf)
+从现实与模型的区分、视域联络和一个经过验证的建模反例，谈到 AI 时代的科学判断与开源共同体。仓库同时提供
 [可编辑源码与构建说明](https://github.com/SciMate-AI/PhysHorizon/tree/main/docs/brief/zh)。
 
 ## 开发与测试

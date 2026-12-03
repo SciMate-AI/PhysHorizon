@@ -77,6 +77,30 @@ def make_outputs(report):
     assert F(moments["closure"]) == 3*F(moments["position_variance"])
     assert F(moments["micro_energy"]) == F(moments["bulk_energy"])+F(moments["internal_energy"])
 
+    counter = report["cases"]["closure_counterexample"]
+    for name in ("cloud", "point", "theorems"):
+        assert counter[name]["guarantee"]["verdict"] == "pass"
+        assert counter[name]["replay"]["verdict"] == "pass"
+        assert counter[name]["certificate_count"] > 0
+    for name in ("cloud", "point"):
+        row = counter[name]
+        m, x, v = ([F(q) for q in row["inputs"][key]] for key in ("masses", "positions", "velocities"))
+        assert row["inputs"]["field"] == ["-1", "0", "1"]
+        total = sum(m)
+        center = sum(mi*xi for mi, xi in zip(m,x))/total
+        variance = sum(mi*(xi-center)**2 for mi,xi in zip(m,x))/total
+        actual = row["moments"]
+        for key, value in dict(total_mass=total, center_position=center,
+            center_velocity=sum(mi*vi for mi,vi in zip(m,v))/total,
+            position_variance=variance, closure=variance,
+            macro_acceleration=center**2-1,
+            micro_acceleration=sum(mi*(xi**2-1) for mi,xi in zip(m,x))/total).items():
+            assert F(actual[key]) == value, (name, key)
+    cloud, point = (counter[n]["moments"] for n in ("cloud", "point"))
+    for key in ("total_mass", "center_position", "center_velocity"):
+        assert F(cloud[key]) == F(point[key])
+    assert F(cloud["micro_acceleration"]) != F(point["micro_acceleration"])
+
     resources=installed_index().snapshot()["resources"]
     theorem_count=sum(row["kind"]=="theorem" for row in resources)
     module_count=len(list((ROOT/"lean/PhysHorizon").glob("*.lean")))
@@ -93,6 +117,9 @@ def make_outputs(report):
               "CenterVelocity":frac(moments["center_velocity"]), "MicroEnergy":frac(moments["micro_energy"]),
               "BulkEnergy":frac(moments["bulk_energy"]),"InternalEnergy":frac(moments["internal_energy"])}
     macros.update({"Field"+letter:frac(value) for letter,value in zip("ABC",micro["inputs"]["field"])})
+    macros.update({prefix+key:frac(row[name]) for prefix,row in (("Cloud",cloud),("Point",point))
+        for key,name in (("Acceleration","micro_acceleration"),("NaiveAcceleration","macro_acceleration"),
+                         ("Variance","position_variance"),("Center","center_position"),("Velocity","center_velocity"))})
     outputs={"generated/numbers.tex":"% Generated from checked examples; do not edit.\n"+
              "\n".join("\\newcommand{\\"+key+"}{"+value+"}" for key,value in macros.items())+"\n"}
     free_rows=[]
@@ -103,6 +130,20 @@ def make_outputs(report):
         value=enclosures[key]["exact_rational_endpoints"][1]
         free_rows.append([title,"$"+number(value)+"$",unit])
     outputs["generated/free-fall-table.tex"]=table(["计算／保证","近似显示","单位"],free_rows,[.49,.29,.14])
+    outputs["generated/gravity-comparison.tex"]=table(["同一次释放，比较什么","得到的保证（近似显示）"],[
+        [r"共同参考时刻 $T_0$", "$"+number(enclosures["constant_gravity_impact_time_s"]["exact_rational_endpoints"][1])+r"\,\mathrm s$"],
+        [r"此刻两个位置相差不超过", "$"+number(F(enclosures["position_bound_expression_at_T0_m"]["exact_rational_endpoints"][1])*1000)+r"\,\mathrm{mm}$"],
+        [r"两次首次落地相隔不超过", "$"+number(F(enclosures["impact_delay_bound_expression_s"]["exact_rational_endpoints"][1])*1000000)+r"\,\mu\mathrm s$"],
+    ],[.52,.41])
+    rows=[]
+    for title,key,unit in [(r"质心位置 $X$","center_position",r"\mathrm m"),
+                           (r"质心速度 $V$","center_velocity",r"\mathrm{m/s}"),
+                           (r"位置方差 $\sigma_x^2$","position_variance",r"\mathrm{m^2}"),
+                           (r"实际质心加速度 $\langle a\rangle_m$","micro_acceleration",r"\mathrm{m/s^2}"),
+                           (r"直接代入质心所得 $a(X)$","macro_acceleration",r"\mathrm{m/s^2}")]:
+        rows.append([title,"$"+frac(cloud[key])+r"\,"+unit+"$","$"+frac(point[key])+r"\,"+unit+"$"])
+    outputs["generated/closure-comparison.tex"]=table(["在给定初始时刻","分散的粒子 A","重合的粒子 B"],rows,[.47,.22,.22])
+    outputs["generated/closure-pair.py"]=snippet(HERE/"counterexample.py","closure-pair")
     micro_rows=[]
     for title,key,unit in [(r"总质量 $M$","total_mass",r"$\mathrm{kg}$"),
                             (r"质心位置 $X$／速度 $V$",None,""),
@@ -154,17 +195,25 @@ def main():
         try:make_outputs(corrupt)
         except AssertionError:pass
         else:raise AssertionError("A fabricated numeric output was not rejected")
+        corrupt=copy.deepcopy(report)
+        corrupt["cases"]["closure_counterexample"]["cloud"]["moments"]["micro_acceleration"]="-1"
+        try:make_outputs(corrupt)
+        except AssertionError:pass
+        else:raise AssertionError("An incorrect center acceleration was not rejected")
         import tempfile
         with tempfile.TemporaryDirectory(prefix="physhorizon-brief-check-") as directory:
             base=Path(directory)
             for relative,content in outputs.items():
                 path=base/relative;path.parent.mkdir(parents=True,exist_ok=True);path.write_text(content)
-            altered=base/"generated/micro-table.tex"
-            altered.write_text(altered.read_text().replace(r"\frac{9}{4}","999",1))
+            altered=base/"generated/closure-comparison.tex"
+            original=altered.read_text()
+            changed=original.replace(r"$0\,\mathrm{m/s^2}$",r"$999\,\mathrm{m/s^2}$",1)
+            assert changed != original
+            altered.write_text(changed)
             try:validate_outputs(outputs,base)
             except ValueError:pass
             else:raise AssertionError("An edited table cell was not rejected")
-        print("Rejected a fabricated result and an edited table cell")
+        print("Rejected a fabricated result, an incorrect center acceleration, and an edited table cell")
     if args.check:
         validate_outputs(outputs,HERE)
     else:

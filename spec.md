@@ -1188,16 +1188,33 @@ Tectonic sources and build instructions are in `docs/brief/zh/`.
 
 ```sh
 python3 tools/run_showcases.py --require-lean
+python3 tools/run_showcases.py --require-lean --closure-counterexample
 python3 docs/brief/zh/build.py --require-lean
 python3 docs/brief/zh/build.py --reuse-results
 ```
 
 The first command executes both examples and actual replay, cross-checks exact
 particle arithmetic, and writes local teaching results and bound assessments.
+The optional `--closure-counterexample` adds the brief's two same-center states
+in a quadratic field and five existing full propositions from
+`mechanics.coarse_graining`: `quadratic_closure`, `center_dynamics`,
+`center_flow_bound`, `nonlinear_closure_not_identifiable`, and
+`equilibrium_cloud_laws`. Both specified-state certificates and the theorem
+request are checked and replayed; mass-weighted arithmetic is recomputed
+independently. The all-time stationary witness is separate from snapshot
+projection, which does not certify trajectories. This documentation helper is
+`docs/brief/zh/counterexample.py`; the flag is opt-in for the standalone showcase
+runner and enabled by the fresh PDF build. The default runner still checks the
+two original public tutorial examples.
+
 The fresh PDF build repeats that work, generates tables and marker-based code
 snippets, independently checks free-fall expressions using exact fractions and
 high-precision square roots, then checks page count, font embedding, text bounds,
-and TeX overflow. The generator rejects fabricated results and edited table cells.
+and TeX overflow. The generator rejects fabricated results, incorrect center
+acceleration, and edited printed table cells. The second edition is a nine-page
+Chinese essay on reality/model distinctions, observable-based Horizons,
+scientific judgment in the AI era, and open scientific knowledge. Editorial
+intent and actual feedback are recorded in `docs/brief/zh/reader.yml`.
 The last command only typesets archived teaching data; it is explicitly not a new
 formal verification. The public teaching summary and PDF do not replace exact
 certificate checking. These are development/documentation interfaces; Python,

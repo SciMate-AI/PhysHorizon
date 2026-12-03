@@ -1,35 +1,48 @@
 audience: prospective_physics_and_software_contributors
-basis: project_discussion_and_requested_public_explanation
+basis: founders_statement_and_explicit_editorial_feedback
 survey_status: not_administered_no_answers_inferred
 assumptions:
   - Can read elementary Newtonian equations and short Python examples.
   - Does not need prior Lean, category theory, or proof-assistant knowledge.
-goal: Explain why explicit models and checked Horizon links enable reusable physics.
+goal: Preserve the founder's philosophy and explain why formal modeling and open checked knowledge matter in the AI era.
+actual_feedback:
+  - The previous examples did not convey the project's purpose or significance.
+  - The previous prose was rigid, formulaic, and sounded AI-written.
+  - The previous brief omitted the founder's central ideas.
+  - Two or three pages of continuous prose are explicitly welcome.
+editorial_decisions:
+  - Use a first-person essay instead of an interface or capability brochure.
+  - Distinguish a real apple from its formalizable mathematical abstractions.
+  - Explain ontological bracketing and observable-based links across Horizons.
+  - Use a certified nonlinear closure failure to show the scientific stakes.
+  - Give the AI economics and shift in scientific authority a full prose page.
+  - Explain open source as a public basis for criticism and reusable knowledge.
+  - State current implementation and research ambitions together near the end.
 dependency_checks:
   - id: scene_model
     prompt: Can you separate a sourced initial datum from a chosen model assumption?
-    treatment: Separate Scenario and model objects on pages 2 and 3.
+    treatment: Separate the actual apple, source description, and selected models on page 2.
   - id: conditional_theorem
     prompt: Can you say what proving B under A establishes?
-    treatment: Explicit conditional statement and domain on pages 2 and 4.
+    treatment: Actual law definition on page 2 and parameterized guarantees on page 4.
   - id: coarse_graining
     prompt: Can two distinct particle states have the same center of mass?
-    treatment: Fully worked particle example on page 6.
+    treatment: Same center and velocity with different acceleration on page 5.
   - id: error_contract
     prompt: Can you compose two observation error bounds?
-    treatment: Triangle inequality and stability factors on page 7.
+    treatment: Closure identity, triangle inequality, and stability factors on page 6.
   - id: evidence_budget
     prompt: Can a proved error estimate exceed a caller's allowed error?
-    treatment: Same-state guarantee-pass and budget-fail comparison on page 7.
+    treatment: Parameter-free tolerance policy and caller-specified precision on page 4.
   - id: exact_numbers
     prompt: Can you distinguish an exact rational endpoint from a displayed decimal?
-    treatment: Numeric enclosure and explicit units on pages 4 and 5.
+    treatment: Generated comparison tables, exact endpoints, and explicit units on pages 4 and 5.
   - id: proof_vs_run
     prompt: Does solver exit status prove the requested proposition?
-    treatment: Expected statement, kernel checks and replay on pages 3 and 5.
+    treatment: Semantic obligations, independent evidence dimensions, and replay on page 7.
   - id: community_extension
     prompt: Can one theorem package contribute without covering all physics?
-    treatment: Reviewable contribution unit and external Skill on pages 8 and 9.
+    treatment: Public definitions, reusable components, and scientific criticism on page 9.
 layout:
   pages: 9
   body_pt: 13

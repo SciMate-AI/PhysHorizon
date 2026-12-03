@@ -434,6 +434,164 @@
         "acceleration": "2",
         "kinetic_energy": "5"
       }
+    },
+    "closure_counterexample": {
+      "cloud": {
+        "moments": {
+          "total_mass": "2",
+          "center_position": "0",
+          "center_velocity": "0",
+          "position_variance": "1",
+          "velocity_variance": "0",
+          "micro_acceleration": "0",
+          "macro_acceleration": "-1",
+          "closure": "1",
+          "micro_energy": "0",
+          "bulk_energy": "0",
+          "internal_energy": "0"
+        },
+        "guarantee": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "derivation",
+              "horizon_link",
+              "law_instantiation",
+              "model_consistency",
+              "numeric_enclosure"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "replay": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "deterministic_reexecution",
+            "assessment_digest": "sha256:2bb14f5b82dca75a4062d43d1ddeb204929affe4b4cecb89528019f04fdd5c35"
+          },
+          "evidence_refs": []
+        },
+        "bundle_digest": "sha256:64735ba07971a8e012b8d3246c26a0f11de9dd8034587eb51652640a6ad897ce",
+        "assessment_digest": "sha256:2bb14f5b82dca75a4062d43d1ddeb204929affe4b4cecb89528019f04fdd5c35",
+        "certificate_count": 1,
+        "inputs": {
+          "masses": [
+            "1",
+            "1"
+          ],
+          "positions": [
+            "-1",
+            "1"
+          ],
+          "velocities": [
+            "0",
+            "0"
+          ],
+          "field": [
+            "-1",
+            "0",
+            "1"
+          ]
+        }
+      },
+      "point": {
+        "moments": {
+          "total_mass": "2",
+          "center_position": "0",
+          "center_velocity": "0",
+          "position_variance": "0",
+          "velocity_variance": "0",
+          "micro_acceleration": "-1",
+          "macro_acceleration": "-1",
+          "closure": "0",
+          "micro_energy": "0",
+          "bulk_energy": "0",
+          "internal_energy": "0"
+        },
+        "guarantee": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "derivation",
+              "horizon_link",
+              "law_instantiation",
+              "model_consistency",
+              "numeric_enclosure"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "replay": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "deterministic_reexecution",
+            "assessment_digest": "sha256:a960df52a9c9e1b34d3f73e5c6daf51466d951337d1b4447a2bd52722e6de926"
+          },
+          "evidence_refs": []
+        },
+        "bundle_digest": "sha256:bc0666558ffae30d154e81a73b2416ead05d00eca6c5fc5115cad7e0ce36a209",
+        "assessment_digest": "sha256:a960df52a9c9e1b34d3f73e5c6daf51466d951337d1b4447a2bd52722e6de926",
+        "certificate_count": 1,
+        "inputs": {
+          "masses": [
+            "1",
+            "1"
+          ],
+          "positions": [
+            "0",
+            "0"
+          ],
+          "velocities": [
+            "0",
+            "0"
+          ],
+          "field": [
+            "-1",
+            "0",
+            "1"
+          ]
+        }
+      },
+      "theorems": {
+        "names": [
+          "quadratic_closure",
+          "center_dynamics",
+          "center_flow_bound",
+          "nonlinear_closure_not_identifiable",
+          "equilibrium_cloud_laws"
+        ],
+        "guarantee": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "required_dimensions": [
+              "derivation",
+              "law_instantiation",
+              "model_consistency"
+            ],
+            "accepted": true
+          },
+          "evidence_refs": []
+        },
+        "replay": {
+          "execution_state": "completed",
+          "verdict": "pass",
+          "details": {
+            "method": "deterministic_reexecution",
+            "assessment_digest": "sha256:7bdff0022e4c67a597e88e5c9d5b09f83fb60c20e543d5bb0c16863f638d2188"
+          },
+          "evidence_refs": []
+        },
+        "bundle_digest": "sha256:9486872c0ff29de5da7a317d2f6b8246558a573d7c60a0c9dca3a20f5bc72958",
+        "assessment_digest": "sha256:7bdff0022e4c67a597e88e5c9d5b09f83fb60c20e543d5bb0c16863f638d2188",
+        "certificate_count": 5
+      }
     }
   },
   "scope": "Re-executed examples; this teaching summary is not a replacement for checking the bound certificates",

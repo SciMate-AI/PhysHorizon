@@ -20,6 +20,8 @@ from physhorizon.lean_backend import LeanBackend
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--require-lean", action="store_true")
+    parser.add_argument("--closure-counterexample", action="store_true",
+                        help="Also check the Chinese brief's non-closed center projection and all-time witness")
     parser.add_argument("--output", type=Path, default=ROOT / ".physhorizon/tutorial-showcases/results.json")
     args = parser.parse_args()
     status = LeanBackend().status()
@@ -69,6 +71,9 @@ def main():
             if "strict_assessment" in case:
                 (archive / "strict-assessment.json").write_text(json.dumps(case["strict_assessment"], ensure_ascii=False, indent=2) + "\n")
             print(name + ": example, replay, and arithmetic cross-check completed", flush=True)
+        if args.closure_counterexample:
+            helper = runpy.run_path(str(ROOT / "docs/brief/zh/counterexample.py"))
+            cases["closure_counterexample"] = helper["run"](args.require_lean)
     finally:
         os.chdir(previous)
     report = dict(schema_version="documentation_examples/0.1", runtime_digest=implementation_digest(),

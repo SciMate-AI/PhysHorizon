@@ -1,33 +1,26 @@
-\pagehead{03 / 实例一}{SAME SCENE · TWO MODELS}{自由落体：近似能差多少？}
+\pagehead{04}{同一次下落，两种描述}
 
-显式选定真空、固定球对称源、径向测试粒子和静止释放。
-模型参数为 $H=\Height\,\mathrm m$、$R=\Radius\,\mathrm m$、
-$g_0=\Gravity\,\mathrm{m/s^2}$；这些数属于建模上下文。
+\noindent 先看一个熟悉的问题：从地表以上高度 $H$ 静止释放一个物体。选定真空、固定球对称引力源与径向质点模型后，仍有两种常用描述。高度 $z$ 向外为正，它们分别是
+\[
+\ddot z_{\mathrm{inv}}=-g_0\frac{R^2}{(R+z_{\mathrm{inv}})^2},
+\qquad
+\ddot z_{\mathrm{uni}}=-g_0.
+\]
+两边共享 $z(0)=H$、$\dot z(0)=0$，并把“落地”定义为首次到达 $z=0$。日常计算常直接采用右边。现在我们可以进一步问：这个替换对所求结果究竟影响多少？
 
+令 $T_0=\sqrt{2H/g_0}$，即常重力模型的落地时刻。形式化联络先建立轨迹、首次落地以及所需的共同域，再证明
 \[
 \begin{aligned}
-\text{平方反比模型：}\quad &\ddot z=-g_0\frac{R^2}{(R+z)^2},\\
-\text{常重力模型：}\quad &\ddot z=-g_0,\qquad z(0)=H,\quad \dot z(0)=0.
+0\le z_{\mathrm{inv}}(T_0)-z_{\mathrm{uni}}(T_0)
+  &\le H\!\left[1-\left(\frac{R}{R+H}\right)^2\right],\\[4pt]
+0\le T_{\mathrm{inv}}-T_0&\le T_0\frac{H}{R}.
 \end{aligned}
 \]
+这两行分别比较\textbf{同一时刻的位置}与\textbf{同一个事件的时间}。它们对任意正的 $H,R,g_0$ 成立，无需预先替问题选定容差。
 
-先定义共同观测时刻 $T_0=\sqrt{2H/g_0}$，以及
-$\Delta g=g_0[1-(R/(R+H))^2]$。系统使用已经形式化的定理，检查轨迹及首次落地存在，
-并在共同适用域内证明：
-\[
-\begin{aligned}
-0&\le z_{\rm inv}(T_0)-z_{\rm uni}(T_0)\le\Delta g\,H/g_0,\\
-0&\le T_{\rm inv}-T_0\le T_0H/R.
-\end{aligned}
-\]
+取 $H=\Height\,\mathrm m$、$R=\Radius\,\mathrm m$、$g_0=\Gravity\,\mathrm{m/s^2}$，实际检查与数值包围给出：
+\input{generated/gravity-comparison.tex}
 
-\subhead{本例实际执行得到的保证}
-\input{generated/free-fall-table.tex}
-{\fontsize{11}{17}\selectfont\color{muted}
-表中是公式值的近似显示；精确有理数包围端点保存在随附数据中。
-“差的上界”并非实际误差的测量值，也并非默认容差。\par}
+这里得到的是两模型之差的保守上界，显示小数经舍入，精确包围端点随源码保存。使用者若要求某个位置或时间精度，便可据此确定这次替换能否被证书接受；没有提出精度要求，系统就报告保证本身。换一个高度，重新实例化同一个定理即可。
 
-\begin{principle}{同一观测，是联络的必要条件}
-位置在两个模型共同的 $T_0$ 比较，时间则比较同一个“首次到达球面”事件。
-证明包含轨迹和事件存在性，避免对一个可能没有解的模型给出空泛保证。
-\end{principle}
+有价值的知识因此不只是一张下落曲线。它还包括一条可复用的理由：在这些定义和条件下，为什么较简单的模型足以回答这个观测问题。

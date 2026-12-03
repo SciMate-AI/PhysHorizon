@@ -1,36 +1,13 @@
-\pagehead{02 / 架构}{MEANING · DEPENDENCY · EVIDENCE}{把建模过程拆成可检查对象}
+\pagehead{03}{我们为什么需要 Horizon}
 
-当前实现围绕不可变的 \texttt{Artifact} 和 \texttt{Bundle}。
-前者保存一种明确语义的对象，后者将对象按依赖连接，并选择一个验证请求。
-内容引用固定输入版本，使结论能够追溯到准确的模型。
+\noindent 既然同一个苹果可以有不同模型，系统就不该要求所有模型排成一棵通向终极理论的树。我们可以暂时悬置对“世界最终由什么构成”的判断，先说明眼前的问题、所用的描述，以及它们之间能够建立的关系。
 
-\begin{center}
-\begin{tikzpicture}[node distance=7mm and 8mm]
-\node[card,text width=42mm] (s) {Scenario\\来源、实体与未知槽位};
-\node[card,text width=42mm,right=of s] (m) {Context + Horizon\\状态、定律与适用域};
-\node[card,text width=42mm,right=of m] (q) {Claim + Request\\观测与验证义务};
-\node[card,text width=42mm,below=of q] (p) {检查器\\预期命题与实际证明};
-\node[card,text width=42mm,left=of p] (e) {Evidence + Contract\\证书、误差与依赖};
-\node[card,text width=42mm,left=of e] (a) {Assessment\\保证与可选验收};
-\draw[flow](s)--(m);\draw[flow](m)--(q);\draw[flow](q)--(p);
-\draw[flow](p)--(e);\draw[flow](e)--(a);
-\end{tikzpicture}
-\end{center}
-{\fontsize{11}{16}\selectfont\color{muted}箭头表示请求处理与证据产生的流程；内容依赖另外由固定引用记录。\par}
+这里的 Horizon，或视域，指的是一套描述得以成立的条件：考虑哪些对象和相互作用，采用什么时空与参考结构，保留哪些自由度，研究什么尺度和参数范围，哪些数来自实验或估计，以及我们希望辨认多大的差异。它让建模者能够说清楚：此刻我从哪个角度看这个系统。
 
-\begin{briefTable}
-\begin{tabular}{@{}p{.29\linewidth}p{.65\linewidth}@{}}
-\toprule
-组件 & 具体职责 \\
-\midrule
-Theory Package & 可复用定义、定律、完整定理类型及受支持的构建器。 \\
-Horizon Link & 对齐同一对象的观测、单位与适用域，提交关系及误差命题。 \\
-Registry / Adapter & 显式分发验证；外部求解器产生候选计算结果。 \\
-Lean Backend & 检查预期类型、内核证明及其传递公理依赖。 \\
-Assessment / replay & 保留独立检查结果，并对绑定请求实际重新执行。 \\
-\bottomrule
-\end{tabular}
-\end{briefTable}
+胡塞尔关于视域与悬置的思考，给了我一种认识论上的启发：不必先替所有描述决定唯一的终极本体。有效场论与重整化群则提供了物理上的经验。不同尺度能够使用不同的有效描述，微观自由度可以被积分掉或粗粒化，其影响通过有效参数和修正项留下。这也提示我们：模型之间的关系本身，值得成为研究与证明的对象。
 
-数学、数值和经验支持具有不同含义。已支持的插件按结构产生验证义务；
-检查器完成对应义务。求解器返回成功、资源检索命中或内容哈希一致，都不能单独承担证明。
+经典力学与相对论尤其能说明这一点。它们关于时间、空间和运动的结构不同，不能仅靠把两个变量都叫作“位置”就认定它们相同。但若明确实验安排、钟尺的含义和所比较的观测，我们可以研究两套描述在某个极限下如何对应，又在哪些条件下给出可分辨的预测。
+
+我把这种关系称为视域之间的“联络”。联络围绕\textbf{同一建模对象的可观测量}建立：两边各自怎样定义它，单位和参考条件如何对齐，预测是精确相等，还是相差不超过一个界。两边的状态空间无需相同，也无需能够互相还原。
+
+于是，物理知识可以成为一张模型网络。牛顿、拉格朗日和哈密顿描述之间可能有等价关系；粒子分布到质心是丢失信息的投影；复杂模型到简化模型需要近似保证。新理论加入时，要写出自己的对象和定律，也要给出它与已有观测、已有理论的联络。网络允许分歧存在，并把分歧变成可以研究的内容。

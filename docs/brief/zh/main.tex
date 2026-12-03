@@ -16,35 +16,36 @@
 \definecolor{amber}{HTML}{BC7128}
 \definecolor{paper}{HTML}{F2F6F6}
 \definecolor{muted}{HTML}{566A76}
-\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={PhysHorizon：让物理建模成为可检查的公共知识},pdfauthor={SciMate-AI / PhysHorizon contributors},pdfsubject={理念、架构、实例、证据与开源协作}}
+\hypersetup{colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={PhysHorizon：物理，为什么不能形式化？},pdfauthor={SciMate-AI / PhysHorizon contributors},pdfsubject={从现实与模型的区分，到视域联络、AI 时代的科学判断与开源共同体}}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\sffamily\small\color{teal}PHYS HORIZON\quad /\quad 可检查的物理建模}
-\fancyhead[R]{\small\color{muted}项目说明\enspace ·\enspace 2026 年 12 月}
+\fancyhead[L]{\sffamily\small\color{teal}PhysHorizon}
+\fancyhead[R]{\small\color{muted}物理形式化\enspace ·\enspace 思想与实践}
 \fancyfoot[L]{\sffamily\small\color{muted}SciMate-AI\quad /\quad PhysHorizon}
 \fancyfoot[R]{\sffamily\color{teal}\thepage\enspace /\enspace 9}
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0pt}
-\setlength{\parindent}{0pt}
+\setlength{\parindent}{2em}
 \setlength{\parskip}{8pt}
 \setlength{\tabcolsep}{5pt}
 \setlength{\extrarowheight}{4pt}
 \setlength{\emergencystretch}{1em}
 \setlist{leftmargin=1.4em,itemsep=5pt,topsep=5pt,parsep=0pt}
-\newcommand{\bodyfont}{\fontsize{13}{21}\selectfont}
-\newcommand{\pagehead}[3]{%
-  {\sffamily\small\color{teal}#1\hfill\color{muted}#2\par}
-  \vspace{5pt}{\sffamily\bfseries\color{ink}\fontsize{25}{32}\selectfont #3\par}
-  \vspace{9pt}}
+% ctex adds a document-wide spread; reset it so the specified 21 pt is actual.
+\newcommand{\bodyfont}{\linespread{1}\fontsize{13}{21}\selectfont}
+\newcommand{\pagehead}[2]{%
+  {\noindent\sffamily\small\color{teal}#1\par}
+  \vspace{4pt}{\noindent\sffamily\bfseries\color{ink}\fontsize{25}{34}\selectfont #2\par}
+  \vspace{10pt}}
 \newcommand{\subhead}[1]{\par\vspace{7pt}{\sffamily\bfseries\color{teal}\fontsize{14}{21}\selectfont #1\par}\vspace{3pt}}
-\newenvironment{briefTable}{\par\begingroup\fontsize{11.2}{16}\selectfont\renewcommand{\arraystretch}{1.08}}{\endgroup\par}
+\newenvironment{briefTable}{\par\begingroup\setlength{\parindent}{0pt}\fontsize{11.2}{16}\selectfont\renewcommand{\arraystretch}{1.08}}{\endgroup\par}
 \newtcolorbox{principle}[2][teal]{enhanced,colback=#1!5,colframe=#1!35,
   boxrule=0pt,leftrule=2.6pt,arc=2mm,left=10pt,right=10pt,top=8pt,bottom=8pt,
   before upper={\fontsize{12}{19}\selectfont\textbf{\color{#1}#2}\enspace},
   before skip=10pt,after skip=10pt}
 \setminted{fontsize=\fontsize{9.5}{13}\selectfont,bgcolor=paper,breaklines=true,
   linenos=true,numbersep=7pt,framesep=7pt,frame=leftline,rulecolor=\color{teal!50},
-  baselinestretch=1,tabsize=4,style=friendly}
+  baselinestretch=1,tabsize=4,style=friendly,autogobble=true}
 \setminted[bash]{linenos=false}
 \tikzset{flow/.style={-{Stealth[length=2.5mm]},line width=.8pt,draw=teal},
   card/.style={draw=teal!35,fill=paper,rounded corners=2mm,align=center,
