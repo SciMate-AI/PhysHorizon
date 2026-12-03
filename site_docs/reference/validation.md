@@ -58,8 +58,29 @@ required-backend local formal regression recorded above.
 
 [The documentation deployment](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47001682939)
 completed successfully. The hosted site and public source metadata were
-independently fetched over HTTPS with status 200. PyPI publication remains
-pending; source installation is available now.
+independently fetched over HTTPS with status 200.
+
+## PyPI 0.19.0
+
+[PhysHorizon 0.19.0](https://pypi.org/project/physhorizon/0.19.0/) was published
+from source commit `bc450ffd4ad4354aeecd58c41be726866e9a440f`, tagged `v0.19.0`.
+The release wheel is 325,920 bytes and the source archive is 318,613 bytes;
+the earlier sizes above refer to the initial prepublication build. Updated
+README metadata accounts for the difference; Python and Lean sources are
+unchanged. The [release manifest](../assets/releases/0.19.0.json) records both
+published SHA-256 digests and the verification scope.
+
+PyPI returned both uploaded files with digests matching the checked local
+artifacts. A fresh virtual environment installed `physhorizon==0.19.0` directly
+from `https://pypi.org/simple/` with cache disabled and no checkout import path.
+The installed package discovered 625 resources and 45 Lean source modules;
+independent checks retained their results without a checker. An actual theorem
+and its replay passed against an explicitly selected existing pinned local
+Lean project. This was not a fresh-machine toolchain installation.
+
+Linux Python 3.9/3.12/3.13 CI and English Pages deployment also passed for the
+release source commit. Publication used the existing OS-keyring credential;
+no credential was committed or included in either distribution.
 
 See the [release process](releases.md) for publication steps and
 [evidence and trust](evidence.md) for certificate semantics.

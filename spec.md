@@ -1126,3 +1126,17 @@ prepared for the release. No runtime, Lean, JSON, or plugin interface changes
 are introduced; the release must preserve the previously checked runtime
 and formal-environment bindings. Upload and public-index installation results
 are recorded only after actual completion.
+
+PyPI accepted both 0.19.0 files and created the public physhorizon project.
+The uploaded wheel SHA-256 is
+bc09a899b642fb003d894b42dbdcc6dfc3ac33ad173e0582954de1810ef79da8;
+the source archive SHA-256 is
+32645c1b3906537dfd98407fac62f415586f87129827a7bbeefe1e5736936acd.
+Both remote digests match the inspected artifacts. Source commit
+bc450ffd4ad4354aeecd58c41be726866e9a440f is the release-tag target.
+A clean-environment public-index installation passed, including actual
+theorem verification and replay using the explicitly configured existing
+pinned backend. Runtime and formal-environment bindings are unchanged.
+The public manifest is site_docs/assets/releases/0.19.0.json; it includes
+no credential or local machine path. PyPI supports the documented pip install
+command now; no test-index or unconfigured Trusted Publisher is implied.

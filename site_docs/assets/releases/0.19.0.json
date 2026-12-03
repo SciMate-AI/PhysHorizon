@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.1",
+  "project": "physhorizon",
+  "version": "0.19.0",
+  "project_url": "https://pypi.org/project/physhorizon/0.19.0/",
+  "repository": "https://github.com/SciMate-AI/PhysHorizon",
+  "source_commit": "bc450ffd4ad4354aeecd58c41be726866e9a440f",
+  "source_tag": "v0.19.0",
+  "uploaded_at_utc": "2026-12-03T00:32:11.423295Z",
+  "files": [
+    {
+      "filename": "physhorizon-0.19.0-py3-none-any.whl",
+      "size": 325920,
+      "sha256": "bc09a899b642fb003d894b42dbdcc6dfc3ac33ad173e0582954de1810ef79da8",
+      "packagetype": "bdist_wheel",
+      "yanked": false
+    },
+    {
+      "filename": "physhorizon-0.19.0.tar.gz",
+      "size": 318613,
+      "sha256": "32645c1b3906537dfd98407fac62f415586f87129827a7bbeefe1e5736936acd",
+      "packagetype": "sdist",
+      "yanked": false
+    }
+  ],
+  "verification": {
+    "remote_hashes_match_local": true,
+    "public_index_install": "pass",
+    "isolated_installed_wheel": "pass",
+    "actual_lean_theorem": "pass",
+    "actual_replay": "pass",
+    "resource_count": 625,
+    "lean_source_modules": 45,
+    "formal_backend": "Explicitly configured existing pinned local Lean project; not a cold network installation",
+    "source_changes": "Release documentation and metadata only; Python and Lean sources unchanged"
+  },
+  "credential_storage": "Existing OS keyring; no credential in repository or artifacts"
+}
