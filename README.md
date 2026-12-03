@@ -17,6 +17,8 @@ clear tutorial. A complete textbook is never a prerequisite.
 > Version 0.19.0 is being prepared for its first PyPI release. The package-index
 > installation command below becomes available after that release is published.
 
+Read the [English tutorials and documentation](https://scimate-ai.github.io/PhysHorizon/).
+
 ## Install
 
 After the first PyPI release:

@@ -47,5 +47,19 @@ Artifact checks compare packaged Python, Lean, lock, and schema bytes against
 the current source tree. Counts describe executed checks; hashes, resource
 metadata, and ordinary software tests are not mathematical proofs.
 
+## Public source and hosted documentation
+
+The source was pushed to the public SciMate-AI/PhysHorizon main branch.
+[GitHub CI](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47001982214)
+passed on Ubuntu 22.04 with Python 3.9, 3.12, and 3.13; its documentation job
+also passed. These jobs check Python behavior, examples, packaging, and
+installation without a provisioned Lean backend. They do not replace the
+required-backend local formal regression recorded above.
+
+[The documentation deployment](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47001682939)
+completed successfully. The hosted site and public source metadata were
+independently fetched over HTTPS with status 200. PyPI publication remains
+pending; source installation is available now.
+
 See the [release process](releases.md) for publication steps and
 [evidence and trust](evidence.md) for certificate semantics.

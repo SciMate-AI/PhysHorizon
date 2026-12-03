@@ -2,10 +2,10 @@
 
 The public source repository is
 [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
-The intended package command is
-`python -m pip install physhorizon`, and the documentation target is
-`https://scimate-ai.github.io/PhysHorizon/`. These become available only after
-maintainers create and publish the corresponding resources.
+The English documentation is hosted at
+[scimate-ai.github.io/PhysHorizon](https://scimate-ai.github.io/PhysHorizon/).
+The intended package command, `python -m pip install physhorizon`, becomes
+available after maintainers publish the first PyPI release.
 
 ## Validate locally
 
@@ -29,7 +29,7 @@ build/dependency caches.
 1. Review the exact release artifact and version. Confirm repository rights,
    license, package-name availability, and a passing CI run.
 2. Push the reviewed sources to the public SciMate-AI/PhysHorizon repository.
-   Enable GitHub Pages using GitHub Actions for hosted documentation.
+   Keep GitHub Pages configured to use GitHub Actions for hosted documentation.
 3. Configure a PyPI Trusted Publisher for the repository, workflow
    `release.yml`, and GitHub environment `pypi`. Configure TestPyPI separately
    using environment `testpypi` if desired. These are account settings, not

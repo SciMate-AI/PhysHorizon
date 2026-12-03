@@ -1108,3 +1108,10 @@ matrix because Ubuntu 26.04 lacks the required Python 3.9 setup artifact;
 fail-fast is disabled so each version retains its own result. GitHub Pages
 is configured to use the documentation workflow. Package-index upload remains
 pending and is independent of source publication.
+
+Remote validation of source commit cab6f6a266ca2712612c95b848cabe88cd231bf6
+passed the Python 3.9/3.12/3.13 matrix and documentation job. The English Pages
+deployment completed, and https://scimate-ai.github.io/PhysHorizon/ was verified
+over unauthenticated HTTPS with status 200. These remote software/package
+checks did not provision Lean and do not replace the actual-backend local
+formal validation in section 11.4.
