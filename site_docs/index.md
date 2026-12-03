@@ -9,9 +9,10 @@ observations used by a model. Different Horizons describe the same system.
 A verified link explains which observations agree, under what conditions, and
 with what error.
 
-!!! info "Source available; first PyPI release in preparation"
-    Clone [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon)
-    and install from source. The public package-index release is still pending.
+!!! info "Install from PyPI"
+    Run `python -m pip install physhorizon` to install
+    [version 0.19.0](https://pypi.org/project/physhorizon/0.19.0/).
+    Source is available at [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
 
 ## Start here
 

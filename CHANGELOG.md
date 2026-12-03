@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.19.0 — unreleased
+## 0.19.0 — 2026-12-03
 
 ### Distribution and installation
 
@@ -23,5 +23,5 @@
 
 - Python package version is 0.19.0. Existing IR envelopes and dialects are unchanged.
 - Runtime changes invalidate old assessments; actual experiments are rerun.
-- Source publication targets the public SciMate-AI/PhysHorizon repository.
-  Package-index upload remains a separate, pending release step.
+- First PyPI release, with public source at SciMate-AI/PhysHorizon and hosted
+  English tutorials at scimate-ai.github.io/PhysHorizon.

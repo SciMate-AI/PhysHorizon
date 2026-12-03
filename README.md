@@ -12,16 +12,13 @@ The project is developed for the **scimate-ai** community. Contributions can be
 small: one definition, one theorem, one model link, one solver adapter, or one
 clear tutorial. A complete textbook is never a prerequisite.
 
-> **Release status:** the source is available at
+> **Release:** [PhysHorizon 0.19.0](https://pypi.org/project/physhorizon/0.19.0/)
+> is available on PyPI. Source code is available at
 > [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
-> Version 0.19.0 is being prepared for its first PyPI release. The package-index
-> installation command below becomes available after that release is published.
 
 Read the [English tutorials and documentation](https://scimate-ai.github.io/PhysHorizon/).
 
 ## Install
-
-After the first PyPI release:
 
 ```sh
 python -m pip install physhorizon
@@ -49,7 +46,7 @@ physhorizon doctor
 Setup downloads and builds the locked toolchain and dependencies. Evaluation
 never installs software automatically. Without a ready backend, proof-dependent
 results remain pending while independent checks retain their results. See the
-[installation guide](site_docs/getting-started/installation.md) for source,
+[installation guide](https://scimate-ai.github.io/PhysHorizon/getting-started/installation/) for source,
 wheel, platform, cache, and troubleshooting instructions.
 
 ## Your first checked theorem
@@ -76,9 +73,9 @@ physhorizon resources "quadratic closure" --kind theorem
 physhorizon describe mechanics.newton_particle/inertial_motion
 ```
 
-Continue with [your first theorem](site_docs/tutorials/first-theorem.md),
-[models and Horizons](site_docs/tutorials/model-and-horizon.md), and
-[missing premises](site_docs/tutorials/reuse.md).
+Continue with [your first theorem](https://scimate-ai.github.io/PhysHorizon/tutorials/first-theorem/),
+[models and Horizons](https://scimate-ai.github.io/PhysHorizon/tutorials/model-and-horizon/), and
+[missing premises](https://scimate-ai.github.io/PhysHorizon/tutorials/reuse/).
 
 ## What is implemented
 
@@ -99,9 +96,9 @@ implemented. PhysHorizon does not include an agent or autonomous planning loop.
 
 ## Build with the community
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md), the
-[contribution map](site_docs/contributing/contribution-map.md), and the
-[external extension example](examples/community_package/README.md).
+Start with [CONTRIBUTING.md](https://github.com/SciMate-AI/PhysHorizon/blob/main/CONTRIBUTING.md), the
+[contribution map](https://scimate-ai.github.io/PhysHorizon/contributing/contribution-map/), and the
+[external extension example](https://github.com/SciMate-AI/PhysHorizon/tree/main/examples/community_package).
 Contribute a reviewable semantic component rather than waiting for an entire
 textbook or discipline to be formalized.
 
@@ -127,14 +124,14 @@ PHYSHORIZON_REQUIRE_LEAN=1 python -m unittest discover -s tests -v
 python tools/check_lean.py
 ```
 
-The [English documentation](site_docs/index.md) and
-[public architecture guide](site_docs/reference/architecture.md) describe current
-interfaces. Historical specifications remain in [spec.md](spec.md) and
-[architecture.md](architecture.md); progress entries are historical records.
+The [English documentation](https://scimate-ai.github.io/PhysHorizon/) and
+[public architecture guide](https://scimate-ai.github.io/PhysHorizon/reference/architecture/) describe current
+interfaces. Historical specifications remain in [spec.md](https://github.com/SciMate-AI/PhysHorizon/blob/main/spec.md) and
+[architecture.md](https://github.com/SciMate-AI/PhysHorizon/blob/main/architecture.md); progress entries are historical records.
 
 ## License and citation
 
-Original contributions use [Apache-2.0](LICENSE). Dependencies retain their own
+Original contributions use [Apache-2.0](https://github.com/SciMate-AI/PhysHorizon/blob/main/LICENSE). Dependencies retain their own
 licenses. Textbook scans and caches are excluded from release artifacts. See
-[NOTICE](NOTICE), [GOVERNANCE.md](GOVERNANCE.md), and [CITATION.cff](CITATION.cff).
+[NOTICE](https://github.com/SciMate-AI/PhysHorizon/blob/main/NOTICE), [GOVERNANCE.md](https://github.com/SciMate-AI/PhysHorizon/blob/main/GOVERNANCE.md), and [CITATION.cff](https://github.com/SciMate-AI/PhysHorizon/blob/main/CITATION.cff).
 No paper or DOI is claimed before publication.

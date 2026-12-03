@@ -1115,3 +1115,14 @@ deployment completed, and https://scimate-ai.github.io/PhysHorizon/ was verified
 over unauthenticated HTTPS with status 200. These remote software/package
 checks did not provision Lean and do not replace the actual-backend local
 formal validation in section 11.4.
+
+### 11.6 First PyPI release preparation
+
+Version 0.19.0 is selected for the first public PyPI upload. The existing
+macOS keyring holds the upload-service credential; no credential is stored
+in the repository or package. Twine's first accepted upload creates the
+physhorizon project. Public install instructions and release metadata are
+prepared for the release. No runtime, Lean, JSON, or plugin interface changes
+are introduced; the release must preserve the previously checked runtime
+and formal-environment bindings. Upload and public-index installation results
+are recorded only after actual completion.

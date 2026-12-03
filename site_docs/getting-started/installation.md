@@ -6,7 +6,7 @@ Python 3.9 or newer is required. The Python core has no third-party runtime
 dependencies. Linux and macOS are initial Lean setup targets. The Python core
 can run on Windows; use WSL for the documented full verification setup.
 
-The first PyPI release is being prepared. Once published:
+Install the published package from [PyPI](https://pypi.org/project/physhorizon/):
 
 ```sh
 python -m venv .venv

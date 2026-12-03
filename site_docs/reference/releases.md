@@ -4,8 +4,8 @@ The public source repository is
 [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
 The English documentation is hosted at
 [scimate-ai.github.io/PhysHorizon](https://scimate-ai.github.io/PhysHorizon/).
-The intended package command, `python -m pip install physhorizon`, becomes
-available after maintainers publish the first PyPI release.
+Install the published package with `python -m pip install physhorizon`.
+Release metadata is available on [PyPI](https://pypi.org/project/physhorizon/).
 
 ## Validate locally
 
@@ -52,3 +52,25 @@ Lean/Mathlib dependencies are provisioned separately. Source distributions use
 an explicit allowlist and exclusions. Keep third-party licenses with the code
 that requires them. Update `CITATION.cff` after an actual release; do not invent
 a paper identifier or DOI.
+
+## Local publication with an existing token
+
+An authorized maintainer can publish the same checked wheel and source
+distribution with Twine. Use an existing OS-keyring credential for
+`https://upload.pypi.org/legacy/`, username `__token__`, or supply the credential
+through a local secret mechanism. Never put a token in source, logs, command
+arguments, or a release archive.
+
+```sh
+python tools/check_release.py
+python tools/smoke_wheel.py dist/physhorizon-0.19.0-py3-none-any.whl --require-lean
+python -m twine upload --non-interactive --username __token__ \
+  --repository-url https://upload.pypi.org/legacy/ \
+  dist/physhorizon-0.19.0-py3-none-any.whl dist/physhorizon-0.19.0.tar.gz
+```
+
+The first accepted upload creates a new PyPI project; no separate project
+creation request is needed. Confirm remote file hashes, then install from the
+public index in a clean environment. A source tag should identify the exact
+release commit. Trusted Publishing is an alternative once configured; the
+existence of a workflow alone does not configure PyPI account permissions.
