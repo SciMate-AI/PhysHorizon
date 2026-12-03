@@ -1,5 +1,7 @@
 # PhysHorizon
 
+**English** | [简体中文](https://github.com/SciMate-AI/PhysHorizon/blob/main/README.zh-CN.md)
+
 **Physical models with explicit scope. Derivations with checkable evidence.**
 
 PhysHorizon is an open-source framework for formal physical modeling, physical
@@ -8,7 +10,7 @@ scenario to a chosen **Horizon**: its state space, laws, assumptions, domain, an
 requested observations. Lean checks supported mathematical claims; explicit
 contracts carry approximation and computational error across model boundaries.
 
-The project is developed for the **scimate-ai** community. Contributions can be
+The project is developed for the **SciMate-AI** community. Contributions can be
 small: one definition, one theorem, one model link, one solver adapter, or one
 clear tutorial. A complete textbook is never a prerequisite.
 
@@ -16,7 +18,8 @@ clear tutorial. A complete textbook is never a prerequisite.
 > is available on PyPI. Source code is available at
 > [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
 
-Read the [English tutorials and documentation](https://scimate-ai.github.io/PhysHorizon/).
+Read the [English tutorials and documentation](https://scimate-ai.github.io/PhysHorizon/)
+or the [简体中文 documentation](https://scimate-ai.github.io/PhysHorizon/zh/).
 
 ## Install
 

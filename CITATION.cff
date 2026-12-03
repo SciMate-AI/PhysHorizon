@@ -7,7 +7,7 @@ authors:
 version: 0.19.0
 date-released: 2026-12-03
 license: Apache-2.0
-repository-code: "https://github.com/scimate-ai/PhysHorizon"
+repository-code: "https://github.com/SciMate-AI/PhysHorizon"
 url: "https://scimate-ai.github.io/PhysHorizon/"
 abstract: >-
   A framework for scoped physical models, explicit modeling assumptions,

@@ -31,10 +31,16 @@ for old claimed proofs. Do not rewrite unrelated historical progress entries.
 
 ## Public documentation
 
-The English website lives in `site_docs/`. Use short runnable tutorials and state
-unsupported cases. `mkdocs build --strict` checks navigation and links. The root
+The bilingual website lives in `site_docs/`. English pages use `name.md` and
+Simplified Chinese pages use `name.zh.md`. Keep headings, scope and code examples
+in sync. The language menu opens the corresponding page; existing English URLs
+stay unchanged and Chinese pages live under `/zh/`.
+
+Use short runnable tutorials and state unsupported cases. `mkdocs build --strict`
+checks navigation and links; `python tools/check_translations.py` checks page
+coverage, shared code, repository labels and generated language links. The root
 engineering specifications retain historical development detail; public API
-changes must update both the specification and relevant English pages.
+changes must update the specification and both public language versions.
 
 ## Contribution review
 

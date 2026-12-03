@@ -18,9 +18,11 @@ def main():
     env=dict(os.environ,PYTHONPATH=str(ROOT/'src'))
     count=0
     marker=chr(96)*3
-    for relative in ('getting-started/quickstart.md','tutorials/first-theorem.md',
-                     'tutorials/model-and-horizon.md','tutorials/reuse.md'):
-        path=ROOT/'site_docs'/relative
+    tutorials=('getting-started/quickstart.md','tutorials/first-theorem.md',
+               'tutorials/model-and-horizon.md','tutorials/reuse.md')
+    for relative, localized in ((relative, relative.replace('.md', suffix))
+                                for suffix in ('.md', '.zh.md') for relative in tutorials):
+        path=ROOT/'site_docs'/localized
         blocks=re.findall(marker+r'python\n(.*?)'+marker,path.read_text(),re.S)
         for block in blocks:
             checks=''
@@ -37,8 +39,8 @@ def main():
             with tempfile.TemporaryDirectory(prefix='physhorizon-tutorial-') as temp:
                 script=Path(temp)/'tutorial.py';script.write_text(block+checks)
                 p=subprocess.run([sys.executable,str(script)],cwd=temp,env=env,capture_output=True,text=True)
-                if p.returncode:raise RuntimeError(relative+'\n'+p.stdout+'\n'+p.stderr)
-            count+=1;print(relative+': passed',flush=True)
+                if p.returncode:raise RuntimeError(localized+'\n'+p.stdout+'\n'+p.stderr)
+            count+=1;print(localized+': passed',flush=True)
     print('Executed',count,'public tutorial blocks outside the repository working directory')
 
 

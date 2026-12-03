@@ -1,9 +1,13 @@
 # Contributing to PhysHorizon
 
+**English** | [简体中文](CONTRIBUTING.zh-CN.md)
+
 Thank you for helping build a shared, checkable physics library. A useful
 contribution can be one definition, theorem, model builder, Horizon link,
 solver adapter, counterexample, or tutorial. Do not wait to formalize an entire
-textbook. Please use English for public documentation, issues, and new comments.
+textbook. Public documentation supports English and Simplified Chinese. Keep
+paired pages in sync; discussion and contributions are welcome in either language.
+Use stable English identifiers in code and document the physical meaning clearly.
 
 ## Get a working development environment
 

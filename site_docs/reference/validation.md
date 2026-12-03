@@ -84,3 +84,18 @@ no credential was committed or included in either distribution.
 
 See the [release process](releases.md) for publication steps and
 [evidence and trust](evidence.md) for certificate semantics.
+
+## Bilingual documentation
+
+The site has 15 English/Chinese page pairs, with English at the original URLs
+and Simplified Chinese under `/zh/`. The source repository has paired READMEs
+and contribution guides. Generated-page checks verify the canonical
+`SciMate-AI/PhysHorizon` label, page-specific language links, translated
+navigation, local links, bilingual search content and Chinese segmentation.
+Translation coverage and identical fenced code are checked before deployment.
+
+Use `python tools/check_translations.py` after `mkdocs build --strict` to check
+these properties. `python tools/check_tutorials.py --require-lean` executes
+all eight English/Chinese tutorial blocks with actual-backend assertions.
+This documentation update does not change the runtime, formal source,
+0.19.0 release artifacts or release tag.

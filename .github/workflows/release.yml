@@ -36,6 +36,7 @@ jobs:
         if: inputs.target != 'validate'
         run: python tools/check_lean.py
       - run: mkdocs build --strict
+      - run: python tools/check_translations.py
       - run: python tools/check_design.py
       - run: python tools/check_release.py
       - run: python tools/smoke_wheel.py dist/physhorizon-*-py3-none-any.whl

@@ -1,8 +1,8 @@
 site_name: PhysHorizon
 site_description: Formal physical modeling, verified Horizon links, and composable evidence.
 site_url: https://scimate-ai.github.io/PhysHorizon/
-repo_url: https://github.com/scimate-ai/PhysHorizon
-repo_name: scimate-ai/PhysHorizon
+repo_url: https://github.com/SciMate-AI/PhysHorizon
+repo_name: SciMate-AI/PhysHorizon
 edit_uri: edit/main/site_docs/
 docs_dir: site_docs
 site_dir: site
@@ -25,6 +25,38 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
 plugins:
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: zh
+          name: 简体中文
+          build: true
+          site_description: 物理建模形式化、可验证的视域联络与可组合证据。
+          nav_translations:
+            Home: 首页
+            Get started: 开始使用
+            Installation: 安装
+            Quickstart: 快速上手
+            Learn: 教程
+            Your first theorem: 第一个定理
+            Scenarios, models, and Horizons: 场景、模型与视域
+            Reuse and missing premises: 复用与缺失前提
+            Contribute: 参与贡献
+            Contribution map: 贡献方向
+            Add a theory or theorem: 添加理论或定理
+            Add a Horizon link: 添加视域联络
+            Development and review: 开发与评审
+            Reference: 参考
+            Architecture: 架构
+            Python and CLI: Python 与命令行
+            Evidence and trust: 证据与信任
+            Release process: 发布流程
+            Release validation: 发布验证
   - search:
       lang: en
 nav:

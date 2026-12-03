@@ -24,14 +24,14 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-docs = ["mkdocs>=1.6,<2", "mkdocs-material>=9.6,<10"]
+docs = ["mkdocs>=1.6,<2", "mkdocs-material>=9.6,<10", "mkdocs-static-i18n>=1.3,<2", "jieba>=0.42.1,<1"]
 dev = ["build>=1.2,<2", "twine>=6,<7"]
 
 [project.urls]
 Homepage = "https://scimate-ai.github.io/PhysHorizon/"
 Documentation = "https://scimate-ai.github.io/PhysHorizon/"
-Repository = "https://github.com/scimate-ai/PhysHorizon"
-Issues = "https://github.com/scimate-ai/PhysHorizon/issues"
+Repository = "https://github.com/SciMate-AI/PhysHorizon"
+Issues = "https://github.com/SciMate-AI/PhysHorizon/issues"
 
 [project.scripts]
 physhorizon = "physhorizon.cli:main"

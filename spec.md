@@ -1140,3 +1140,26 @@ pinned backend. Runtime and formal-environment bindings are unchanged.
 The public manifest is site_docs/assets/releases/0.19.0.json; it includes
 no credential or local machine path. PyPI supports the documented pip install
 command now; no test-index or unconfigured Trusted Publisher is implied.
+
+### 11.7 Bilingual documentation
+
+Repository labels use the canonical SciMate-AI/PhysHorizon casing. The English
+README links to README.zh-CN.md and both READMEs link to the hosted English and
+Simplified Chinese tutorials. CONTRIBUTING.md has a paired Chinese version;
+community documentation and discussion may use either language.
+
+The MkDocs site keeps existing English routes and adds /zh/ for Simplified
+Chinese. Each of the 15 English pages has a complete name.zh.md counterpart.
+mkdocs-static-i18n generates page-specific language links, translated navigation,
+localized UI language and alternate-language metadata. Shared release assets
+remain language independent. Chinese search uses jieba segmentation; i18n and
+jieba are optional documentation-build dependencies only.
+
+tools/check_translations.py requires complete page pairing, equal fenced code,
+the canonical repository label, reciprocal page language links, local output
+links, bilingual search content and paired repository READMEs/contribution
+guides. tools/check_tutorials.py executes all eight English/Chinese tutorial
+blocks and retains actual-backend assertions with --require-lean. CI, Pages
+and release validation run the bilingual structure check after strict build.
+No Python runtime, Lean, JSON or plugin interface changes are introduced.
+The published 0.19.0 files and release tag are unchanged.

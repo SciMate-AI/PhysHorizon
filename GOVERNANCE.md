@@ -1,6 +1,6 @@
 # Governance
 
-PhysHorizon is an open scientific infrastructure project in the scimate-ai
+PhysHorizon is an open scientific infrastructure project in the SciMate-AI
 namespace. Its purpose is to make physical modeling, derivations, and Horizon
 relationships explicit and checkable. It is not an agent product.
 

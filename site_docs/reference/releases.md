@@ -2,7 +2,7 @@
 
 The public source repository is
 [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
-The English documentation is hosted at
+The bilingual documentation is hosted at
 [scimate-ai.github.io/PhysHorizon](https://scimate-ai.github.io/PhysHorizon/).
 Install the published package with `python -m pip install physhorizon`.
 Release metadata is available on [PyPI](https://pypi.org/project/physhorizon/).
