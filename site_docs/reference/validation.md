@@ -480,3 +480,20 @@ contest evidence are recorded separately.
 These results come from the completed development validation. Publication-only
 documentation edits do not change Python or Lean semantics. Public artifact
 hashes and installation results are recorded after upload.
+
+
+### Public package and source publication
+
+[PhysHorizon 0.24.0](https://pypi.org/project/physhorizon/0.24.0/) was uploaded
+on December 4, 2026 from commit `25bfaf26941a3e2232bfe3997be08d0a4d9a92d3`,
+tagged `v0.24.0`. Both public file sizes and SHA-256 hashes match the checked
+local wheel and source archive. The [release manifest](../assets/releases/0.24.0.json)
+records those hashes and the verification scope.
+
+A fresh environment installed the package without a cache from public PyPI.
+It discovered 1280 resources and 98 packaged Lean modules, and actually proved
+and freshly replayed charge continuity, induction approximation and the
+plane-wave resource. This explicitly used the existing pinned local backend;
+it was not a cold-network setup test. GitHub CI 47336398925 passed
+Python 3.9/3.12/3.13 and documentation checks; Pages run 47336398933 deployed
+both languages. Ordinary CI does not replace the local formal checks.

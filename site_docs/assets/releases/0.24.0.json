@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1",
+  "project": "physhorizon",
+  "version": "0.24.0",
+  "project_url": "https://pypi.org/project/physhorizon/0.24.0/",
+  "repository": "https://github.com/SciMate-AI/PhysHorizon",
+  "source_commit": "25bfaf26941a3e2232bfe3997be08d0a4d9a92d3",
+  "source_tag": "v0.24.0",
+  "uploaded_at_utc": "2026-12-04T12:42:20.419618Z",
+  "files": [
+    {
+      "filename": "physhorizon-0.24.0-py3-none-any.whl",
+      "size": 498518,
+      "sha256": "3e634bf78d4cf92e3f3e9fb47a3b586a2611253e8a33665fea6c6da1e27891dd",
+      "packagetype": "bdist_wheel",
+      "yanked": false
+    },
+    {
+      "filename": "physhorizon-0.24.0.tar.gz",
+      "size": 465884,
+      "sha256": "78dff2beb26436be3012b48ca26c0564997c926fe10b1c40ba2dbaf51b320e20",
+      "packagetype": "sdist",
+      "yanked": false
+    }
+  ],
+  "verification": {
+    "remote_hashes_match_local": true,
+    "public_index_install": "pass",
+    "isolated_installed_wheel": "pass",
+    "actual_lean_theorems": [
+      {
+        "resource": "electromagnetism.maxwell/charge_conservation",
+        "kernel_checked": true,
+        "fresh_replay": "pass"
+      },
+      {
+        "resource": "electromagnetism.horizon_links/induction_approximation",
+        "kernel_checked": true,
+        "fresh_replay": "pass"
+      },
+      {
+        "resource": "electromagnetism.examples/plane_wave",
+        "kernel_checked": true,
+        "fresh_replay": "pass"
+      }
+    ],
+    "resource_count": 1280,
+    "lean_source_modules": 98,
+    "theorem_templates": 805,
+    "required_backend_test_methods": 272,
+    "independent_leanchecker_modules": 98,
+    "formal_backend": "Explicitly configured existing pinned local Lean project; not a cold network installation",
+    "github_ci_run": 47336398925,
+    "pages_run": 47336398933,
+    "regression_method": "63 completed standard-discovery methods plus 209 explicit shard/checkpoint continuations; exact method-ID coverage; no failures or skips"
+  },
+  "credential_storage": "Existing OS keyring; no credential in repository or artifacts"
+}
