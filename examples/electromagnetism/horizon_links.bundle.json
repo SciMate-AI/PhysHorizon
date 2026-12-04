@@ -1,0 +1,309 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:induction_approximation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "induction_approximation.universal.v1",
+        "theorem_id": "induction_approximation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:aaa95e8741df38ae786509c1578f1e5674d36cb31c3cff56fbe298fbdbac82b5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:induction_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "induction_bound.universal.v1",
+        "theorem_id": "induction_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a98aef19ac253dbf85e3683bd343ca4f6f883cdc421f08accfe86d4ed3de807f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:induction_error",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "induction_error.universal.v1",
+        "theorem_id": "induction_error"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:995f72cd8aa4cc072885c88da6b59d8b2ae8347ffbdca76194c6466a8dd710bf",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:static_equivalence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "static_equivalence.universal.v1",
+        "theorem_id": "static_equivalence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:49e4bf200280a760b34cc3a94ac1d1dcd9d1afb9b09ed89565a960655144106e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:static_to_steady",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "static_to_steady.universal.v1",
+        "theorem_id": "static_to_steady"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dc9f09eec527065cd47f5305870554df41eccb31ab0c2dc18361e33be9a5542e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:steady_to_static",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "steady_to_static.universal.v1",
+        "theorem_id": "steady_to_static"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7ea6aa082eddf533c0b6402b7352a2b1fe96c4df5dff00df53388f5b7009f4ca",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "electromagnetism.horizon_links",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "aligned_field_observation",
+            "static_horizon",
+            "controlled_induction",
+            "composable_model_refinement"
+          ],
+          "laws": [],
+          "observables": [],
+          "package_id": "electromagnetism.horizon_links",
+          "theorems": [
+            "induction_approximation",
+            "induction_bound",
+            "induction_error",
+            "static_equivalence",
+            "static_to_steady",
+            "steady_to_static"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:be57bde39140c84e00591b7a10ff7dd317f74c943e9d4a32d8d6082adec45426",
+        "templates": {
+          "induction_approximation": "induction_approximation.universal.v1",
+          "induction_bound": "induction_bound.universal.v1",
+          "induction_error": "induction_error.universal.v1",
+          "static_equivalence": "static_equivalence.universal.v1",
+          "static_to_steady": "static_to_steady.universal.v1",
+          "steady_to_static": "steady_to_static.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:aaa95e8741df38ae786509c1578f1e5674d36cb31c3cff56fbe298fbdbac82b5",
+          "id": "claim:induction_approximation"
+        },
+        {
+          "digest": "sha256:a98aef19ac253dbf85e3683bd343ca4f6f883cdc421f08accfe86d4ed3de807f",
+          "id": "claim:induction_bound"
+        },
+        {
+          "digest": "sha256:995f72cd8aa4cc072885c88da6b59d8b2ae8347ffbdca76194c6466a8dd710bf",
+          "id": "claim:induction_error"
+        },
+        {
+          "digest": "sha256:49e4bf200280a760b34cc3a94ac1d1dcd9d1afb9b09ed89565a960655144106e",
+          "id": "claim:static_equivalence"
+        },
+        {
+          "digest": "sha256:dc9f09eec527065cd47f5305870554df41eccb31ab0c2dc18361e33be9a5542e",
+          "id": "claim:static_to_steady"
+        },
+        {
+          "digest": "sha256:7ea6aa082eddf533c0b6402b7352a2b1fe96c4df5dff00df53388f5b7009f4ca",
+          "id": "claim:steady_to_static"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:f3b61e8a13737e236cbabdacfe1f3a9786581010ef16aa9d58b24d57219ffc9f",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:induction_approximation",
+          "claim:induction_bound",
+          "claim:induction_error",
+          "claim:static_equivalence",
+          "claim:static_to_steady",
+          "claim:steady_to_static"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5c7c05d5469736ef34617dbd87a0cbad7ef7ac1a01cf815da5e73e59ed29cffd",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:5c7c05d5469736ef34617dbd87a0cbad7ef7ac1a01cf815da5e73e59ed29cffd"
+  }
+}

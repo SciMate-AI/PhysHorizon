@@ -66,6 +66,8 @@ CATALOGS = {
 }
 from .mechanics_catalog import CATALOGS as MECHANICS_CATALOGS
 CATALOGS.update(MECHANICS_CATALOGS)
+from .electromagnetism_catalog import CATALOGS as ELECTROMAGNETISM_CATALOGS
+CATALOGS.update(ELECTROMAGNETISM_CATALOGS)
 CATALOGS["semantics.admissible_observations"] = ({
     "state_unique_sufficient": ("∀ (S O : Type) (A : S → Prop) (obs : S → O) (s : S), A s → (∀ t, A t → t=s) → PhysHorizon.Behavior.Identifies A obs (obs s)", "fun _ _ => PhysHorizon.Behavior.from_state_unique"),
     "candidate_laws": ("∀ (L S O : Type) (allowed : L → Prop) (A : L → S → Prop) (obs : S → O) (P : O → Prop), (∃ l, allowed l) → (∀ l, allowed l → PhysHorizon.Behavior.CertifiedObservation (A l) obs P) → PhysHorizon.Behavior.CertifiedObservation (fun s => ∃ l, allowed l ∧ A l s) obs P", "fun _ _ _ => PhysHorizon.Behavior.across_candidate_laws"),

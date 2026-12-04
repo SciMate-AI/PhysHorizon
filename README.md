@@ -14,16 +14,18 @@ The project is developed for the **SciMate-AI** community. Contributions can be
 small: one definition, one theorem, one model link, one solver adapter, or one
 clear tutorial. A complete textbook is never a prerequisite.
 
-> **Release:** [PhysHorizon 0.19.0](https://pypi.org/project/physhorizon/0.19.0/)
+> **Release:** [PhysHorizon 0.24.0](https://pypi.org/project/physhorizon/0.24.0/)
 > is available on PyPI. Source code is available at
 > [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
 
 Read the [English tutorials and documentation](https://scimate-ai.github.io/PhysHorizon/)
 or the [简体中文 documentation](https://scimate-ai.github.io/PhysHorizon/zh/).
 
-The development checkout adds [composable bodies, constraints and observers](https://scimate-ai.github.io/PhysHorizon/tutorials/composable-mechanics/).
+The package provides [composable bodies, constraints and observers](https://scimate-ai.github.io/PhysHorizon/tutorials/composable-mechanics/).
 Its principle is to keep core definitions small and grow models and theorems through composition.
-The public PyPI package remains 0.19.0.
+Version 0.24.0 adds reusable electromagnetic fields, Maxwell laws,
+Lorentz coupling and verified static/induction Horizon links. See the
+[electromagnetism tutorial](https://scimate-ai.github.io/PhysHorizon/tutorials/electromagnetism/).
 
 ## Install
 
@@ -125,21 +127,21 @@ Continue with [your first theorem](https://scimate-ai.github.io/PhysHorizon/tuto
 - Exact rational inputs and explicit units; unknown values stay unknown.
 - Multi-step Horizon links with checked domains, observations, and error contracts.
 - Actual Lean type, kernel, and transitive-axiom checks for supported statements.
-- Development checkout: 777 universal theorem templates, including 741 mechanics
-  templates; the published 0.19.0 package contains 406 and 370, respectively.
+- Version 0.24.0: 805 universal theorem templates, including 741 mechanics
+  templates and 28 electromagnetic propositions; 1280 discoverable resources.
 - Newtonian particles, frames, rigid bodies, analytical mechanics, finite-particle
   moment projection, and several exact model builders.
 - Supported Poisson candidates, meshes, residual estimates, and stored ReLU
   candidates with continuous error guarantees.
 - Explicit resource discovery and premise matching for programmatic reuse.
 
-The development library adds actual Hamilton-flow proofs, nonlinear
+The library includes actual Hamilton-flow proofs, nonlinear
 middle-axis escape, orbital time solutions, elastic boundary problems, and
 microscopic-to-macroscopic trajectory bounds and exact memory laws. Try the
 [dynamic Horizon example](https://github.com/SciMate-AI/PhysHorizon/blob/main/examples/tutorials/dynamic_horizon.py)
-with a built development checkout. The public PyPI release remains 0.19.0.
+with version 0.24.0 and the built pinned Lean project.
 
-The 0.21.0 checkout also provides a [shared model interface](site_docs/tutorials/mechanical-models.md):
+The package also provides a [shared model interface](site_docs/tutorials/mechanical-models.md):
 choose `newtonian(dimension=2)`, define a particle with mass, initial conditions
 and a force law, then call `model.request(duration="3")` to create a separate
 candidate. The worked spring example checks an exact irrational frequency,

@@ -1,8 +1,7 @@
 # Use the mechanics theorem library
 
-This example requires the **0.23.0 development checkout** with its pinned Lean
-project built. The public PyPI package remains 0.19.0. Follow the
-[source installation guide](../getting-started/installation.md).
+Use **PhysHorizon 0.24.0 or later** and its built pinned Lean project.
+See [installation](../getting-started/installation.md) for PyPI and source setup.
 
 The library combines shared motion, field, derivative, law and model objects.
 A theorem is reusable through a Lean import or the deterministic resource API;

@@ -24,7 +24,7 @@ checker verifies supported candidates and actual refinement links. See the
 [composition tutorial](../tutorials/composable-mechanics.md) for parameters,
 meaning and supported families.
 
-## Mechanics theorem catalogs (development 0.23.0)
+## Mechanics theorem catalogs (0.24.0)
 
 The same `build_catalog(catalog_id, names=None)` and resource APIs now expose
 22 additional catalogs for complete linear flows, collision histories, rolling,
@@ -38,8 +38,21 @@ Two further catalogs, `mechanics.hyperbolic_scattering` and `mechanics.korn`,
 add 26 full statements. They expose actual orbit asymptotes and observed
 deflection, plus the Korn identity and Lamé gradient bound on smooth fields
 and their L² gradient closure. Existing resource preparation, expected-type
-checking and fresh replay apply unchanged. The full development index has
-777 theorem templates and 1228 resources.
+checking and fresh replay apply unchanged. The full index has
+805 theorem templates and 1280 resources.
+
+## Electrodynamics foundations (0.24.0)
+
+Five catalogs under `electromagnetism.*` expose 28 independently specified full
+propositions. Use `build_catalog`, `installed_index().prepare`, `describe_theorems`
+and the existing installed-theory checker. No new executable-source JSON field
+is introduced. See [the runnable tutorial](../tutorials/electromagnetism.md).
+
+Lean objects separate smooth fields, sources, constitutive response, potentials,
+interface data and law predicates. Static model refinements preserve prior laws,
+assumptions and observations. Induction observation bounds use the generic
+approximation interface in a fixed potential representation; they do not assert
+that a dropped-induction field satisfies all static Maxwell laws.
 
 ## CLI
 

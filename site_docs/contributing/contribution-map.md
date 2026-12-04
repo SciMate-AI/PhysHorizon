@@ -19,7 +19,16 @@ adding a missing-premise example, improving an error message, or formalizing a
 short lemma used by an existing model. Larger domains can live in external
 packages using the same registration contracts.
 
-Current mechanics coverage is substantial but incomplete. Electrodynamics,
-statistical mechanics, relativity, global manifold dynamics, and higher-dimensional
+Core work prioritizes reusable spacetime/object/model/law definitions, verified
+Horizon links and evidence composition. A complete textbook or a catalogue of
+special solutions is not required. General KAM, complete arbitrary-initial-data
+rigid-body/conic reconstruction and general bounded-domain weak elasticity are
+optional domain contributions, not current core milestones. Choose a deeper
+result when a concrete model, claimed guarantee or reusable link needs it.
+See the [current architectural scope](../reference/architecture.md#core-development-scope).
+
+Current mechanics coverage is substantial but incomplete. Electrodynamics now has
+smooth field, Maxwell, potential, Lorentz and Horizon-link foundations. Statistical mechanics,
+relativity, global manifold dynamics, and higher-dimensional
 solver certification need their own semantics and review; listing a desired
 topic is not a claim that it has been implemented.

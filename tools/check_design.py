@@ -267,6 +267,92 @@ def check_composed_models_archive(expected_environment):
     return dict(experiments=6,actual_rejections=10)
 
 
+def check_electromagnetism_archive(expected_environment):
+    """Inspect recorded exact inputs; fresh mathematical replay is separate."""
+    from physhorizon.canonical import digest
+    from physhorizon.discovery import installed_index
+    from physhorizon.electromagnetism_catalog import CATALOGS
+    from physhorizon.engine import implementation_digest
+    from physhorizon.lean_scalar import HEADER, audit
+    from physhorizon.theory_catalog import build_catalog, CHECKER_ID
+    from physhorizon.lean_backend import _file_digest
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    from electromagnetism_probes import probes
+    report = json.loads((ROOT / "docs/experiments/electromagnetism.json").read_text())
+    if (report["experiment_digest"] != digest({k:v for k,v in report.items() if k != "experiment_digest"})
+            or report["runtime_digest"] != implementation_digest()
+            or report["lean"]["environment_digest"] != expected_environment
+            or report["experiment_digest"] not in (ROOT / "docs/experiments/electromagnetism.md").read_text()):
+        raise ValueError("Electromagnetic archive changed; rerun actual experiments")
+    expected_checker = digest({"source": _file_digest(ROOT / "src/physhorizon/theory_catalog.py"),
+                               "environment": report["lean"]})
+    def checked(result):
+        details = result["details"]
+        if (result["execution_state"] != "completed" or result["verdict"] != "pass"
+                or not details.get("audit", {}).get("kernel_checked")
+                or set(details["audit"]["axioms"]) - {"propext", "Classical.choice", "Quot.sound"}
+                or details.get("environment_digest") != expected_environment):
+            raise ValueError("Electromagnetic kernel evidence differs")
+    if [r["catalog"] for r in report["catalogs"]] != list(CATALOGS):
+        raise ValueError("Electromagnetic catalog coverage differs")
+    for row in report["catalogs"]:
+        bundle = build_catalog(row["catalog"])
+        assessment = row["assessment"]
+        if (row["bundle"] != bundle.to_dict()
+                or assessment["assessment_digest"] != digest({k:v for k,v in assessment.items() if k != "assessment_digest"})
+                or assessment["runtime"]["implementation_digest"] != implementation_digest()
+                or assessment["request_ref"] != bundle.request_ref.to_dict()
+                or assessment["input_refs"] != [bundle.get(k).ref.to_dict() for k in bundle.closure(bundle.request_ref.id)]
+                or assessment["guarantee"]["verdict"] != "pass"
+                or assessment["acceptance"] is not None or row["replay"]["verdict"] != "pass"):
+            raise ValueError("Electromagnetic request/assessment binding differs")
+        certs = assessment["theorem_certificates"]
+        claims = bundle.get("request").payload["claim_refs"]
+        if len(certs) != len(claims) or {c["claim"]["id"] for c in certs} != set(claims):
+            raise ValueError("Electromagnetic theorem certificates incomplete")
+        for cert in certs:
+            claim = bundle.get(cert["claim"]["id"]); payload = claim.payload
+            expected, proof = CATALOGS[row["catalog"]][0][payload["theorem_id"]]
+            source = audit(HEADER, expected, proof, claim.digest)
+            checked(cert["result"])
+            if (cert["certificate_digest"] != digest({k:v for k,v in cert.items() if k != "certificate_digest"})
+                    or cert["claim"] != claim.ref.to_dict()
+                    or cert["input_refs"] != [r.to_dict() for r in claim.input_refs]
+                    or cert["checker"]["plugin_id"] != CHECKER_ID
+                    or cert["checker"]["implementation_digest"] != expected_checker
+                    or cert["result"]["details"]["wrapper_source"] != source
+                    or cert["result"]["details"]["wrapper_source_digest"] != digest(dict(source=source))):
+                raise ValueError("Electromagnetic theorem source/checker binding differs")
+    if len(report["concrete_probes"]) != len(probes()):
+        raise ValueError("Electromagnetic probe coverage differs")
+    for row, (name, header, statement, proof, positive) in zip(report["concrete_probes"], probes()):
+        binding = digest(dict(experiment=name, statement=statement, proof=proof))
+        source = audit(header, statement, proof, binding)
+        if (row["name"] != name or row["statement"] != statement or row["proof"] != proof
+                or row["source"] != source or row["binding"] != binding
+                or row["expected_proof_success"] != positive):
+            raise ValueError("Electromagnetic probe source differs")
+        if positive:
+            checked(row["result"])
+            if row["result"]["details"]["wrapper_source"] != source:
+                raise ValueError("Electromagnetic concrete proof binding differs")
+        elif (row["result"]["execution_state"] != "completed"
+                or row["result"]["details"].get("reason") != "lean_rejected_candidate"):
+            raise ValueError("Electromagnetic invalid proof was not rejected")
+    exported = report["type_export"]; index = installed_index()
+    keys = [catalog+"/"+name for catalog,(items,_,_) in CATALOGS.items() for name in items]
+    if (exported["reason"] != "checked" or exported["environment_digest"] != expected_environment
+            or exported["export_digest"] != digest({k:v for k,v in exported.items() if k != "export_digest"})
+            or [r["key"] for r in exported["rows"]] != keys):
+        raise ValueError("Electromagnetic type export binding differs")
+    for row in exported["rows"]:
+        if (not row["kernel_checked"] or row["resource_digest"] != index.get(row["key"]).digest
+                or set(row["axioms"]) - {"propext", "Classical.choice", "Quot.sound"}):
+            raise ValueError("Electromagnetic actual type audit differs")
+    return dict(theorems=len(keys), concrete_probes=len(probes()))
+
+
 def main():
     for path in project_files("*.json"):
         json.loads(path.read_text())
@@ -438,6 +524,9 @@ def main():
     })
     from physhorizon.theory_catalog import build_catalog
     from physhorizon.newton import build_newton
+    electromagnetic_builder = example_builder("electromagnetism")
+    builders.update({"electromagnetism/" + name: bundle
+                     for name, bundle in electromagnetic_builder.examples().items()})
     computation_builder=example_builder("computation")
     builders.update({
         "computation/bundle.json":computation_builder.build_computation(),
@@ -782,11 +871,13 @@ def main():
     reuse_counts = check_reuse_archive(contest_report["lean"]["environment_digest"], contest)
     core_model_counts=check_core_models_archive(contest_report["lean"]["environment_digest"])
     composition_counts=check_composed_models_archive(contest_report["lean"]["environment_digest"])
+    electromagnetic_counts=check_electromagnetism_archive(contest_report["lean"]["environment_digest"])
     catalog = json.loads((ROOT / "docs/research/catalog.json").read_text())
     if len(catalog["entries"]) != catalog["curated_entry_count"]:
         raise ValueError("Catalog count mismatch")
     print(json.dumps({
         "result": "documentation_and_fixture_checks_passed",
+        "electromagnetism": electromagnetic_counts,
         "local_links_checked": checked_links,
         "fixture_ids": len(ids),
         "executable_artifacts": len(stored.artifacts),

@@ -11,7 +11,7 @@ with what error.
 
 !!! info "Install from PyPI"
     Run `python -m pip install physhorizon` to install
-    [version 0.19.0](https://pypi.org/project/physhorizon/0.19.0/).
+    [version 0.24.0](https://pypi.org/project/physhorizon/0.24.0/).
     Source is available at [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon).
 
 ## See a concrete physical result
@@ -49,9 +49,8 @@ semantic component, not an entire discipline or textbook. Extensions use
 explicit registration, stable resource IDs, versioned contracts, and actual
 checker results. Independent packages can use the Python and Lean interfaces.
 
-The public 0.19.0 distribution contains 406 universal theorem templates,
-19 built-in adapters and checkers, and 45 Lean declaration modules. The 0.23.0
-development checkout contains 777 templates and 96 declaration modules,
+Version 0.24.0 contains 805 universal theorem templates, 20 built-in adapters
+and checkers, 98 Lean declaration modules, and 1280 discoverable resources,
 including [dynamic Horizon links](tutorials/dynamic-horizon.md) and
 [shared mechanics models and profiles](tutorials/mechanical-models.md), and
 [composable bodies, constraints and observers](tutorials/composable-mechanics.md). The [mechanics library tutorial](tutorials/mechanics-library.md) checks a viscous flow with both walls and exact flux. These counts

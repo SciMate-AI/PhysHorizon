@@ -42,4 +42,4 @@ Poisson 当前用精确多项式重构与参考解对比认证整区间误差；
 
 完整精确参数、界、证书摘要和环境见 [foundations.json](foundations.json)。
 
-实验摘要：`sha256:bec29549d547f8c90b05b55796917a20eb3da77df3636d588052c757d8366404`
+实验摘要：`sha256:ea47bbed6e5cb693b26364910b9a0f1fe0669460454f8c1fd030e7071a3fc715`

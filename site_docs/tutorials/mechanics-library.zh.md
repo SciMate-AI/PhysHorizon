@@ -1,7 +1,7 @@
 # 使用力学定理库
 
-本例需要 **0.23.0 开发版源码**和已构建的锁定 Lean 项目。
-公开 PyPI 包仍为0.19.0，环境准备见[源码安装指南](../getting-started/installation.md)。
+使用 **PhysHorizon 0.24.0 或更高版本**及已构建的锁定Lean项目。
+PyPI与源码环境准备见[安装指南](../getting-started/installation.md)。
 
 力学库组合已有运动、场、导数、定律和模型对象。定理可以通过 Lean import 或确定性的
 资源接口复用，其前提仍是命题的一部分。使用者也可以自行编写推导，不必等待教材例题入库。

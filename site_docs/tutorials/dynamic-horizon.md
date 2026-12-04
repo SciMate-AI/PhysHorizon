@@ -5,10 +5,9 @@ It proves a bound for every time in an interval, rather than projecting just
 one specified state. The microscopic and macroscopic views share the same
 initial center position and velocity.
 
-This tutorial needs the **0.20.0 development checkout** and its built pinned
-Lean project. PyPI 0.19.0 does not contain these new catalogs. Follow the
-[source installation](../getting-started/installation.md) instructions in the
-checkout; evaluation does not install or build a backend implicitly.
+Use **PhysHorizon 0.24.0 or later** and its built pinned Lean project. Follow
+[installation](../getting-started/installation.md) for PyPI or source setup;
+evaluation does not install or build a backend implicitly.
 
 ## Specify the two models
 

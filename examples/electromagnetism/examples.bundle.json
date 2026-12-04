@@ -1,0 +1,308 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:charged_plane_boundary",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "charged_plane_boundary.universal.v1",
+        "theorem_id": "charged_plane_boundary"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ef5dce5670d13d8f05378b866a00431537b1fe8fc7bfccfc4245c719808f5261",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:magnetic_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "magnetic_energy.universal.v1",
+        "theorem_id": "magnetic_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9192514716d01527efe7d30723da77be66a9208c75bd8bcd4d73daf1f33eea08",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:plane_wave",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "plane_wave.universal.v1",
+        "theorem_id": "plane_wave"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a3bfb946baa87f7e9c7aea427b95e40f3bfaf4c7bb464a563387264287c9d24f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:plane_wave_origin",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "plane_wave_origin.universal.v1",
+        "theorem_id": "plane_wave_origin"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ef7ca5b2122edbe564addf0dd17c8983c30830f7c3c33a2e0fcf5799b5594222",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:ramp_induction",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "ramp_induction.universal.v1",
+        "theorem_id": "ramp_induction"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4a48327d7c7d199afe1b119997a990629f2012eaed7b718e1fc1fa3ad8675f7f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:uniform_electric_motion",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "uniform_electric_motion.universal.v1",
+        "theorem_id": "uniform_electric_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:04ced39774c93509aa9ab062d07318eeace1422e1973f34d5d98fa1103691a7c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "electromagnetism.examples",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "nonempty_field_witness",
+            "exact_plane_wave",
+            "induction_counterexample"
+          ],
+          "laws": [],
+          "observables": [],
+          "package_id": "electromagnetism.examples",
+          "theorems": [
+            "charged_plane_boundary",
+            "magnetic_energy",
+            "plane_wave",
+            "plane_wave_origin",
+            "ramp_induction",
+            "uniform_electric_motion"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:4e30d0e46cd57ac07a748557d0b453daa6ebb581e25af2b1d414d9f8bf844a23",
+        "templates": {
+          "charged_plane_boundary": "charged_plane_boundary.universal.v1",
+          "magnetic_energy": "magnetic_energy.universal.v1",
+          "plane_wave": "plane_wave.universal.v1",
+          "plane_wave_origin": "plane_wave_origin.universal.v1",
+          "ramp_induction": "ramp_induction.universal.v1",
+          "uniform_electric_motion": "uniform_electric_motion.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:ef5dce5670d13d8f05378b866a00431537b1fe8fc7bfccfc4245c719808f5261",
+          "id": "claim:charged_plane_boundary"
+        },
+        {
+          "digest": "sha256:9192514716d01527efe7d30723da77be66a9208c75bd8bcd4d73daf1f33eea08",
+          "id": "claim:magnetic_energy"
+        },
+        {
+          "digest": "sha256:a3bfb946baa87f7e9c7aea427b95e40f3bfaf4c7bb464a563387264287c9d24f",
+          "id": "claim:plane_wave"
+        },
+        {
+          "digest": "sha256:ef7ca5b2122edbe564addf0dd17c8983c30830f7c3c33a2e0fcf5799b5594222",
+          "id": "claim:plane_wave_origin"
+        },
+        {
+          "digest": "sha256:4a48327d7c7d199afe1b119997a990629f2012eaed7b718e1fc1fa3ad8675f7f",
+          "id": "claim:ramp_induction"
+        },
+        {
+          "digest": "sha256:04ced39774c93509aa9ab062d07318eeace1422e1973f34d5d98fa1103691a7c",
+          "id": "claim:uniform_electric_motion"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6278d4d29cf4583bb11ae95e5852ad8ac4f2c7847cf9297759b86f822d3743f8",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:charged_plane_boundary",
+          "claim:magnetic_energy",
+          "claim:plane_wave",
+          "claim:plane_wave_origin",
+          "claim:ramp_induction",
+          "claim:uniform_electric_motion"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:002c94a074f94978f75471f5f727f4963bb5f2918596bb30c4930a6a8a195e9f",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:002c94a074f94978f75471f5f727f4963bb5f2918596bb30c4930a6a8a195e9f"
+  }
+}

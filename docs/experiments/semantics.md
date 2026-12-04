@@ -36,4 +36,4 @@
 
 [完整实验数据](semantics.json) · [候选生成器](../../tools/candidates/sympy_galerkin.py)
 
-实验摘要：`sha256:dce7a1114505d8125c476fc90046c76731c22dc511c42cc6f185891d5f430dab`
+实验摘要：`sha256:8e5ba4acf35b377b1d769eb553afa08cbd16a1f145e476d19ea0864378248c0b`

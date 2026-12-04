@@ -1,7 +1,7 @@
 # Build models from shared mechanics
 
-This tutorial requires the **0.22.0 or later development checkout** and its built pinned
-Lean project. The public PyPI release remains 0.19.0.
+Use **PhysHorizon 0.24.0 or later** and its built pinned Lean project.
+See [installation](../getting-started/installation.md) for PyPI and source setup.
 
 A model describes all permitted motions before a solution has been found.
 Choose a theory, select the modeled objects, and supply the problem's conditions.

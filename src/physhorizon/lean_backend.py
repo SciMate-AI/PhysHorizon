@@ -125,7 +125,7 @@ class LeanBackend:
                            "LinearDynamics", "LinearHamilton", "GlobalDynamics", "RollingDisk", "RigidQuadrature",
                            "KeplerInitial", "RadialCollision", "Scattering", "CollisionHistory", "HJComplete",
                            "IntegrableDynamics", "InvariantTorus", "ContactGeometry", "NonlinearOrbits",
-                           "CompatibleStrain", "FluidTransport", "ViscousChannel", "MaterialTransport", "DilationTransport", "RotatingFluid", "ConjugateDynamics", "CauchyTransport", "HyperbolicScattering", "Korn"):
+                           "CompatibleStrain", "FluidTransport", "ViscousChannel", "MaterialTransport", "DilationTransport", "RotatingFluid", "ConjugateDynamics", "CauchyTransport", "HyperbolicScattering", "Korn", "Electromagnetism", "ElectromagneticExamples"):
                 if not (self.project / f".lake/build/lib/lean/PhysHorizon/{module}.olean").is_file():
                     status["reason"] = "lean_project_not_built"
                     return status

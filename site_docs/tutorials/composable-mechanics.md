@@ -1,7 +1,7 @@
 # Compose bodies, constraints, and observers
 
-This example requires the **0.22.0 or later development checkout** and its built pinned
-Lean backend. The public PyPI package remains 0.19.0.
+Use **PhysHorizon 0.24.0 or later** and its built pinned Lean project.
+See [installation](../getting-started/installation.md) for PyPI and source setup.
 
 **Keep core definitions small; grow models and theorems through composition.**
 A force law, a constraint and an observer are separate modeling choices. They

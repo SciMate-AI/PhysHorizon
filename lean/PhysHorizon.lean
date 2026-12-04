@@ -97,3 +97,5 @@ public import PhysHorizon.CauchyTransport
 
 public import PhysHorizon.HyperbolicScattering
 public import PhysHorizon.Korn
+public import PhysHorizon.Electromagnetism
+public import PhysHorizon.ElectromagneticExamples

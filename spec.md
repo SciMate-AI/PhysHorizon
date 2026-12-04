@@ -1,8 +1,15 @@
 # PhysHorizon 接口规格
 
-版本：0.23 / 2026-12-04。本文记录实际接口；架构与后续计划见 [architecture.md](architecture.md)。本地开发版本为 `physhorizon==0.23.0`，公开 PyPI 仍为 0.19.0。运行要求 Python ≥3.9，无第三方 Python 运行依赖；形式化后端使用锁定的 Lean 4.36.0/Mathlib。交换 envelope 及原方言保持 0.1；70 个扩展力学目录现有 679 项，另有五类精确教材模型和有限粒子—矩联络方言。全系统 777 个全称模板，其中力学 741 项；20 插件／20 Lean checker、96 声明模块、1228 项可发现资源。前批新增22个目录／149个完整命题，见第4.24节；本批新增2个目录／26个分析命题，见第4.25节；公共模型与组合入口见第4.22–4.23节。旧例子的容差仅属于其请求，不属于系统或物理定理。
+版本：0.24 / 2026-12-04。本文记录实际接口；架构与后续计划见 [architecture.md](architecture.md)。本地开发版本为 `physhorizon==0.24.0`，公开 PyPI 仍为 0.19.0。运行要求 Python ≥3.9，无第三方 Python 运行依赖；形式化后端使用锁定的 Lean 4.36.0/Mathlib。交换 envelope 及原方言保持 0.1；70 个扩展力学目录现有 679 项，另有五类精确教材模型和有限粒子—矩联络方言。全系统805个全称模板，其中力学741项；20插件／20 Lean checker、98声明模块、1280项可发现资源。本批电动力学新增5个目录／28个完整命题，见第4.26节；此前力学与分析扩展见第4.24–4.25节，公共模型与组合入口见第4.22–4.23节。旧例子的容差仅属于其请求，不属于系统或物理定理。
 
 ## 1. 范围与维护约定
+
+当前开发优先级以 [architecture第18.3节](architecture.md#183-核心职责领域扩展与停止条件) 为准：
+核心团队优先通用语义、各理论基础时空／对象／模型／定律、Horizon联络与证据组合，以及可扩展接口。
+教材择取可复用基础，专项深定理为可选理论包；一般KAM、任意初态完整刚体／圆锥全局重构和
+一般带边界弱弹性当前不排期，也不作为核心完成条件。下文未支持接口与未证数学边界是能力说明，
+不是自动承诺的待办清单。模型定义不要求所有初态的闭式求解；具体请求使用的保证仍须满足其完整证明义务。
+上述范围调整未改变当时接口；本轮电动力学新增接口见第4.26节。
 
 当前实现：不可变 IR、固定版本依赖 DAG、SI 七维标量类型；多类型关系场景的语法/指称/类型判定与保语义实体解释；模型实现/行为、构造和精确/非精确关系元定理；统一证书演算与可靠性、标量多项式运行时、有限步动力学及概率传播；实仿射空间坐标图与有限维张量；参考解/残差 Poisson、P1 网格和真实训练 ReLU 的全域认证；一般强制弱形式定理；Newton、参考系／刚体与质心联络、自然 L/H、多维含时 Lagrangian／有限与无穷小 Noether、真实非线性坐标与动能度量、非完整速度约束／d’Alembert、一般作用量驻值充分及必要方向、非线性完整约束、耦合振子及正定质量／任意对称刚度的完整谱模态、SO(3) 主轴／Euler 刚体动力学、正则动力学对应、Kepler／HJ／Poisson Jacobi、连续介质及非线性证书；无容差保证、显式验收和重放。方言及实际边界见第 4 节。
 
@@ -843,6 +850,54 @@ replay(bundle, assessment, registry=None) -> dict
 错误速度方向、错误半角、负Lamé系数冒充正系数、任意L²矩阵冒充位移梯度及删除必要前提均独立提交检查。
 错误证明被拒绝的状态为completed／inconclusive，不解释为反命题已证。
 
+### 4.26 电动力学基础与可组合联络（开发版0.24.0）
+
+新增 `Electromagnetism.lean` 与 `ElectromagneticExamples.lean`，沿用
+`physhorizon.theory_catalog/0.1`、`library.installed_theory` 与
+`lean4.installed_theory`，不增加JSON可执行源码、Agent或新求解器。
+五个 `electromagnetism.*` 目录合计28个独立完整命题；全库805模板／741力学、
+98声明模块、1280项可发现资源。开发包0.24.0；公开PyPI仍为0.19.0。
+
+| Lean对象／入口 | 实际语义 |
+|---|---|
+| `Event` | 复用 `Continuum.SpaceTime 3 = ℝ × Vec 3`，固定右手笛卡尔图中的时间／空间坐标 |
+| `Scalar`, `Vector` | `value : Event → ℝ`及实际`ContDiff ℝ ∞`证明；向量为三个标量场 |
+| `directional/dt/dx/grad/div/curl` | 从实际Fréchet导数构造并闭合于光滑场；混合偏导交换、旋度散度和梯度旋度已证 |
+| `Field/Source/Excitation` | E、B／电荷密度rho、电流J／D、H独立对象；没有把未知场／源补成零 |
+| `Medium` | 正的常数epsilon、mu，显式本构D=epsilon E、H=B/mu；一般本构可直接给Excitation |
+| `MaxwellOn F G S D` | div D=rho、div B=0、curl E=-dt B、curl H=J+dt D四个定义域上的定律谓词 |
+| `model` | Scenario、assumptions、horizon、source、medium、domain与observe构造已有`Model Field O`，不包含候选解 |
+| `Potential.field/gauge` | E=-grad phi-dt A、B=curl A；phi'=phi-dt chi、A'=A+grad chi，实际E/B不变 |
+| `SteadyOn/StaticOn` | 显式定常条件与静态四方程；没有从模型名称自动删除位移电流 |
+| `steadyModel/staticModel` | 保留base的场景、假设、Horizon、原定律、观测，再合取定常及相应电磁定律 |
+| `steadyToStatic/staticToSteady` | 两个实际`Modeling.Refinement`，复用原有联络组合与行为包含定理 |
+| `inductionView/inductionApproximation` | 同一Potential状态、同一分量和事件，Horizon显式含`abs(dt A_i) ≤ eps`；返回已有`Modeling.Approximation` |
+| `laplacian/PoissonOn` | 静电Gauss与`-epsilon*laplacian(phi)=rho`的实际等价；不替代既有1D Poisson数值方言 |
+| `lorentz/lorentzLaw/lorentzParticle` | q(E+v×B)及质点定律；复用公共`MechanicalModels.Particle 3`；ChargedParticle装饰已有PointParticle |
+| `Interface.BoundaryOn` | 显式单位法向和两侧迹上的D/B法向、E/H切向跳跃；面电荷／面电流独立 |
+
+`maxwell_charge_conservation` 在**开域**的Maxwell前提下证明`dt rho+div J=0`，
+没有把守恒结论当作输入。`poynting_balance` 对常数各向同性介质证明
+`dt u+div(E×H)+J·E=0`。`lorentz_power/charged_kinetic_power`复用Newton能量导数，
+证明磁力不做功及带电质点的电场功率。静态与动态模型联络保留原定律。
+
+感应近似是**固定势／规范表示下的观测近似**：电场分量误差精确为`abs(dt A_i)`，
+电场力误差精确为`abs(q)*abs(dt A_i)`；eps为调用者的符号界，没有预设容差。
+近似目标没有自动满足完整静态Maxwell的保证；势拆分误差不宣称规范不变。
+磁场力改变时须另给相应误差联络。
+
+五个目录为 `electromagnetism.maxwell/potentials/horizon_links/charged_particle/examples`；
+沿用`build_catalog`、`installed_index().prepare`、实际类型导出、验收及新后端重放。
+具体例子含任意幅值／波数且满足epsilon*mu*c²=1的非零平面波、匀强场、
+带面电荷平面、匀强电场中的Newton轨迹、纯磁场能量守恒和非零感应误差。
+独立期望命题、证明候选和缺前提／错误候选检查见
+[电动力学测试](tests/test_electromagnetism.py)及[可运行教程](examples/tutorials/electromagnetism.py)。
+
+本批边界：光滑场、固定坐标和显式SI解释；Lean实数本身不携带量纲，JSON目录只验
+全称命题，不接受任意场网格输入。界面两侧迹显式给出，未证明分布Maxwell到跳跃定律
+或一般迹存在；没有一般边值解／数值Maxwell后端、任意介质能量定理、自洽奇异点电荷、
+辐射反作用、相对论协变、一般流形或规范束。上述为按需求扩展边界，不列为必须穷尽的模板。
+
 ## 5. 验收与状态
 
 ```text
@@ -1549,3 +1604,21 @@ method count is unchanged. The public PyPI 0.19.0 artifacts have not been change
 新增目录缺后端检查另按最终测试源码复跑通过。此前运行中状态到此关闭，验证及剩余数学义务见architecture本轮记录。
 已验证源码提交711f2c6060f82a4d1cad36c116376179e86b0bce已推送main，Python多版本／文档CI及双语Pages部署成功；
 普通CI不替代本地真实Lean验收。公开PyPI工件仍为0.19.0。
+
+2026-12-04 / 范围调整：核心职责与停止条件改按architecture第18.3节执行；上述三类专项深定理
+保留为未实现的可选理论包，当前不排期，不作为通用框架完成条件。没有接口／运行时／证书变更。
+本轮设计与归档绑定、23对／46页严格双语构建／切换，以及20段缺后端教程检查通过；
+未重跑实际Lean全库，既有数学保证及各请求证明义务保持。
+
+2026-12-04 / 电动力学基础验收：第4.26节新增5目录／28个完整命题、2个Lean模块，
+开发版0.24.0；现有805模板／741力学／98模块／1280资源，交换envelope和目录方言保持0.1。
+28项命题的独立期望类型、内核／传递公理及新后端重放通过；11项具体探针含8项证明与3项错误提交拒绝，
+另有6项必要前提删除检查。完整discovery集合272项全部通过、无跳过，以63项标准运行完成记录与209项
+分片／检查点续跑逐项核对，无遗漏或重复；98模块独立leanchecker、805项实际类型导出通过。
+历史八组矩阵183项实验／198项拒绝／76项额外具体命题及公共模型、组合与四球证据已在当前环境重执行。
+设计检查通过138个可重建bundle／585个本地链接及当前证据绑定；22段中英文教程分别在真实Lean和
+刻意缺后端时从仓库外执行通过，24对／48页严格双语站点、wheel／sdist源码核对与隔离wheel证明重放通过。
+实际范围与完整进度见architecture的本轮记录；未提交、推送或公开发布，PyPI仍为0.19.0。
+
+2026-12-04 / 发布准备：用户授权推送并发布已验收的0.24.0，本轮无接口变更。
+中英文教程门槛和发布说明同步到0.24.0；最终公开状态与工件核对见architecture发布记录。

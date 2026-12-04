@@ -12,15 +12,18 @@ PhysHorizon 是一个面向物理建模、物理定律、模型联络与计算�
 项目面向 **SciMate-AI** 社区开发。一个定义、一条定理、一项模型联络、一个求解器
 适配器或一篇清楚的教程，都可以成为独立贡献，无需先形式化整本教材。
 
-> **发布版本：**[PhysHorizon 0.19.0](https://pypi.org/project/physhorizon/0.19.0/)
+> **发布版本：**[PhysHorizon 0.24.0](https://pypi.org/project/physhorizon/0.24.0/)
 > 已发布到 PyPI。源码位于
 > [SciMate-AI/PhysHorizon](https://github.com/SciMate-AI/PhysHorizon)。
 
 阅读[中文教程与文档](https://scimate-ai.github.io/PhysHorizon/zh/)，
 或切换到 [English documentation](https://scimate-ai.github.io/PhysHorizon/)。
 
-开发源码新增[物体、约束与观察系的组合](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/composable-mechanics/)。
-项目遵循“核心定义尽量少一点，模型和定理通过组合不断生长”的原则。公开PyPI包仍为0.19.0。
+包内提供[物体、约束与观察系的组合](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/composable-mechanics/)。
+项目遵循“核心定义尽量少一点，模型和定理通过组合不断生长”的原则。
+
+0.24.0新增可复用电磁场、Maxwell定律、Lorentz耦合及已验证静态／感应Horizon联络，
+见[电动力学教程](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/electromagnetism/)。
 
 ## 安装
 
@@ -115,17 +118,16 @@ physhorizon describe mechanics.newton_particle/inertial_motion
 - 精确有理数输入与显式单位；未知值保持未知。
 - 带有适用域、观测量和误差契约检查的多步视域联络。
 - 对受支持命题进行实际 Lean 类型检查、内核检查和传递公理审计。
-- 开发版源码包含 777 个全称定理模板，其中 741 个属于力学；公开 0.19.0 包分别为406和370个。
+- 0.24.0包含805个全称定理模板，其中力学741项、电动力学28项；共有1280项可发现资源。
 - 牛顿质点、参考系、刚体、分析力学、有限粒子矩投影，以及多种精确模型构造器。
 - 对受支持的 Poisson 候选解、网格、残差估计和已存储 ReLU 候选提供连续误差保证。
 - 面向程序复用的显式资源发现与前提匹配。
 
-开发版新增实际 Hamilton 流证明、中间轴非线性失稳、轨道时间解、弹性边界问题，
-以及微宏真实轨迹误差与精确记忆联络。可以在已构建的开发版源码中运行
+库内提供实际 Hamilton 流证明、中间轴非线性失稳、轨道时间解、弹性边界问题，
+以及微宏真实轨迹误差与精确记忆联络。安装0.24.0并构建锁定Lean项目后，可以运行
 [动态视域示例](https://github.com/SciMate-AI/PhysHorizon/blob/main/examples/tutorials/dynamic_horizon.py)。
-公开 PyPI 发行版仍为 0.19.0。
 
-0.21.0 源码还提供[公共模型接口](site_docs/tutorials/mechanical-models.zh.md)：选择
+包内还提供[公共模型接口](site_docs/tutorials/mechanical-models.zh.md)：选择
 `newtonian(dimension=2)`，用质量、初态和力律定义质点，再调用
 `model.request(duration="3")` 创建独立候选。弹簧案例检查精确无理频率、解存在、
 所有合法轨迹、能量及 Newton／Lagrange／Hamilton 表示对应。信息不足时可以先保存定义，

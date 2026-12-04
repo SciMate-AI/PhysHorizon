@@ -105,4 +105,4 @@
 
 [完整记录](textbooks.json) · [收录范围](../textbooks/textbook-mechanics.md)
 
-实验摘要：`sha256:05339c8c395f2e83576baa4804276e6ce4f227ac2102e3c9e241f41613decb80`
+实验摘要：`sha256:8b7c096d69e4d1862033e4f3619c83f7d2df4cabc2fab732e0c228a15c50ab0b`

@@ -450,3 +450,33 @@ GitHub run 47317175966 passed Python 3.9/3.12/3.13 and documentation CI; run
 47317176081 successfully deployed the bilingual Pages site. Those ordinary CI
 jobs do not install Lean; actual formal verification is the local evidence
 described above. The public PyPI package remains 0.19.0.
+
+
+## Electrodynamics and version 0.24.0
+
+The 0.24.0 release candidate contains 805 universal theorem templates, including
+741 mechanics and 28 electromagnetic statements, 98 Lean modules, 20 adapters
+and checkers, and 1280 discoverable resources. Electromagnetic laws, potentials,
+constitutive response and charged particles reuse the shared model interfaces.
+
+All 272 discovered test methods passed with the real backend required and no
+skips: 63 completed in standard discovery and 209 in explicit independent
+shard/checkpoint continuations. Exact method IDs confirm no omissions or
+duplicates; this is not one uninterrupted serial run. All 98 modules passed
+independent leanchecker replay. All 805 complete types and transitive axioms
+were exported and checked. The electromagnetic archive contains 28 statements
+and 11 concrete probes: eight proofs and three rejected invalid submissions.
+Six missing-premise cases are checked separately; rejecting a proof does not
+prove its negation.
+
+All 22 English/Chinese tutorial blocks passed actual-backend assertions and
+replay outside the checkout, and also ran with the backend deliberately absent.
+The strict bilingual build covers 24 pairs / 48 pages. Design checks cover
+138 rebuildable bundles and 585 local links with exact evidence bindings.
+Eight historical matrices were regenerated: 183 experiments, 198 rejections
+and 76 additional concrete Lean statements. Shared models, compositions and
+contest evidence are recorded separately.
+
+These results come from the completed development validation. Publication-only
+documentation edits do not change Python or Lean semantics. Public artifact
+hashes and installation results are recorded after upload.

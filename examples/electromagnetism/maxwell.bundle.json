@@ -1,0 +1,349 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:charge_conservation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "charge_conservation.universal.v1",
+        "theorem_id": "charge_conservation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:df5578792580befaa7d73e3a7e588850eeb7c44493270e5dc681c65cd8a44d4a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:curl_grad",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "curl_grad.universal.v1",
+        "theorem_id": "curl_grad"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:733710ad2a46145044d5828a80732edc9c7e11f5975fcc4dce8897e254179715",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:div_curl",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "div_curl.universal.v1",
+        "theorem_id": "div_curl"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:151afa112f9f362930c01bd6a97e3a91a94ba2545c9ae1bdc48feb0512f6f89e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:mixed_derivatives",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "mixed_derivatives.universal.v1",
+        "theorem_id": "mixed_derivatives"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:682696a9e9d6f1d6e27caaa37319eadcc7e54a77792e4d606366659eacb0837a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nonempty_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonempty_solution.universal.v1",
+        "theorem_id": "nonempty_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:53fc2afd1034d94d7e835c4bfa28ecc473af31671bfef236f88c6e7074c14c88",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:poynting_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "poynting_balance.universal.v1",
+        "theorem_id": "poynting_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:07e9d995206d1aa86da36fe78c30ff36ffe05e9640f85489fbeff914a5ecf6f2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:uniform_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "uniform_solution.universal.v1",
+        "theorem_id": "uniform_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6355c413fb79a656f69afd47f7d5ac6a8ec91553a088fc53bc04c57afedac6b4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "electromagnetism.maxwell",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "smooth_cartesian_spacetime",
+            "electric_magnetic_fields",
+            "charge_current",
+            "constitutive_response",
+            "surface_jump_conditions",
+            "poynting_flux"
+          ],
+          "laws": [
+            "maxwell_gauss",
+            "no_magnetic_monopoles",
+            "faraday_induction",
+            "ampere_maxwell"
+          ],
+          "observables": [],
+          "package_id": "electromagnetism.maxwell",
+          "theorems": [
+            "charge_conservation",
+            "curl_grad",
+            "div_curl",
+            "mixed_derivatives",
+            "nonempty_solution",
+            "poynting_balance",
+            "uniform_solution"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:f1c2ab6034a52ecdc1bed3bd70cb9f9d8f1180648e7edb9badca4785ec7d1c8b",
+        "templates": {
+          "charge_conservation": "charge_conservation.universal.v1",
+          "curl_grad": "curl_grad.universal.v1",
+          "div_curl": "div_curl.universal.v1",
+          "mixed_derivatives": "mixed_derivatives.universal.v1",
+          "nonempty_solution": "nonempty_solution.universal.v1",
+          "poynting_balance": "poynting_balance.universal.v1",
+          "uniform_solution": "uniform_solution.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:df5578792580befaa7d73e3a7e588850eeb7c44493270e5dc681c65cd8a44d4a",
+          "id": "claim:charge_conservation"
+        },
+        {
+          "digest": "sha256:733710ad2a46145044d5828a80732edc9c7e11f5975fcc4dce8897e254179715",
+          "id": "claim:curl_grad"
+        },
+        {
+          "digest": "sha256:151afa112f9f362930c01bd6a97e3a91a94ba2545c9ae1bdc48feb0512f6f89e",
+          "id": "claim:div_curl"
+        },
+        {
+          "digest": "sha256:682696a9e9d6f1d6e27caaa37319eadcc7e54a77792e4d606366659eacb0837a",
+          "id": "claim:mixed_derivatives"
+        },
+        {
+          "digest": "sha256:53fc2afd1034d94d7e835c4bfa28ecc473af31671bfef236f88c6e7074c14c88",
+          "id": "claim:nonempty_solution"
+        },
+        {
+          "digest": "sha256:07e9d995206d1aa86da36fe78c30ff36ffe05e9640f85489fbeff914a5ecf6f2",
+          "id": "claim:poynting_balance"
+        },
+        {
+          "digest": "sha256:6355c413fb79a656f69afd47f7d5ac6a8ec91553a088fc53bc04c57afedac6b4",
+          "id": "claim:uniform_solution"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5b0ff047998bdd1642b256105e1179b4facf4b31d775812fab363e13b43841bf",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:charge_conservation",
+          "claim:curl_grad",
+          "claim:div_curl",
+          "claim:mixed_derivatives",
+          "claim:nonempty_solution",
+          "claim:poynting_balance",
+          "claim:uniform_solution"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7a81dd2503548421d1871118c388e4d8322edfe6e6d8935ec8088805fcefe4e6",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:7a81dd2503548421d1871118c388e4d8322edfe6e6d8935ec8088805fcefe4e6"
+  }
+}

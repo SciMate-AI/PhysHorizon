@@ -22,7 +22,7 @@ from physhorizon.plugins import Registry, HorizonLinkPlugin, TheoremChecker
 同一检查器验证受支持候选及实际联络。参数、含义和支持范围见
 [组合教程](../tutorials/composable-mechanics.md)。
 
-## 力学定理目录（开发版0.23.0）
+## 力学定理目录（0.24.0）
 
 同一 `build_catalog(catalog_id, names=None)` 和资源接口新增22个目录，覆盖完整线性流、
 碰撞历史、滚动、HJ完全积分、相容应变及连续体／材料输运。
@@ -32,7 +32,17 @@ from physhorizon.plugins import Registry, HorizonLinkPlugin, TheoremChecker
 后续两个目录 `mechanics.hyperbolic_scattering` 与 `mechanics.korn` 增加26个完整命题，
 公开真实轨道渐近与观测散射角，以及光滑位移／梯度L²闭包上的Korn恒等式与Lamé梯度下界。
 继续使用原资源构造、完整期望类型检查和新后端重放。
-当前开发索引共有777个定理模板、1228项资源。
+当前索引共有805个定理模板、1280项资源。
+
+## 电动力学基础（0.24.0）
+
+五个 `electromagnetism.*` 目录提供28个独立完整命题，沿用 `build_catalog`、
+`installed_index().prepare`、`describe_theorems` 及已有定理检查器，
+没有新增JSON可执行源码字段，见[可运行教程](../tutorials/electromagnetism.md)。
+
+Lean对象分开保存光滑场、源、本构响应、势、界面数据和定律谓词。静态模型联络
+保留原定律、假设和观测。感应误差通过已有通用近似接口，在固定势表示中比较
+观测，不声称舍去感应后的场自动满足全部静态Maxwell定律。
 
 ## 命令行
 

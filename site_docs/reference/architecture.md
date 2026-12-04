@@ -9,6 +9,28 @@ Reuse is established by actual definition and proof dependencies. Add a new core
 structure when the physical semantics require one; new examples can instantiate
 or compose existing structures.
 
+## Core development scope
+
+Core maintainers prioritize reusable modeling foundations and verified Horizon
+links: theory-specific spacetime structures, objects and fields, states, laws,
+model composition, observables, validity domains, and evidence/error composition.
+Different theories may retain different state spaces and mathematical semantics.
+Textbooks guide the choice of foundations and examples; exhaustive theorem or
+template coverage is not a core completion criterion.
+
+General nonlinear KAM, complete global rigid-body/conic reconstruction from
+arbitrary initial data, and general bounded-domain weak elasticity are optional
+domain extensions with no current implementation commitment. Existing proofs
+remain reusable. A model can define admissible behavior without a closed-form
+solution for every initial state. A request that claims existence, uniqueness,
+global validity or a certified numerical error must still discharge the relevant
+obligations; an abstract assumption is not a proof for a concrete domain.
+
+Prioritize additions that supply reusable semantics, establish or compose a
+Horizon link, improve verification reliability, or complete the minimum
+dependencies of a representative end-to-end example. Specialized results can
+grow through theory packages under the same verification standards.
+
 ## Data flow
 
 ```text
@@ -92,3 +114,13 @@ parameter before reusing the cross-section Jacobian. A separate Korn module
 derives the energy identity from actual smooth derivatives and integration by
 parts, then extends it to the L² closure of smooth gradients. Neither step
 changes the candidate language or adds a numerical tolerance.
+
+## Electrodynamics foundations
+
+The 0.24.0 package adds smooth fields, sources, constitutive response,
+Maxwell laws, potentials and gauge transformations, interface data and charged
+particles on a fixed Cartesian chart. Genuine derivatives establish continuity
+and Poynting balance. Static refinements preserve existing laws; controlled
+induction observations and electric-force errors use generic approximation
+composition in a fixed potential representation. Five catalogs expose 28 full
+propositions through existing checking and replay. See the [runnable tutorial](../tutorials/electromagnetism.md).
