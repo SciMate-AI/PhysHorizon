@@ -1,0 +1,379 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:affine_multiplier_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "affine_multiplier_unique.universal.v1",
+        "theorem_id": "affine_multiplier_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:199ec3f4b81e2dadfda8c923e4643b849d9be5fc6439709fc9e58eb3da0d98f0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:affine_position",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "affine_position.universal.v1",
+        "theorem_id": "affine_position"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0fe171f2aa764bb45722f257a28b0163b3e5d66b772d5f8a69062f573a3d58e6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:constrained_frame_law_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "constrained_frame_law_iff.universal.v1",
+        "theorem_id": "constrained_frame_law_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:13984fe0ed746935978cdaea1a15fb534ff4d6250e7b7d0fbdeef5312d938499",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:constraint_frame_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "constraint_frame_iff.universal.v1",
+        "theorem_id": "constraint_frame_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f6d1e6a5391707720a429f37cfbff43682081569d98c7bcd784af3cf5322269b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:frame_law_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "frame_law_iff.universal.v1",
+        "theorem_id": "frame_law_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e08505a7c0d99aceba32aafa72c6ff7755492464d383566bc372ba9c19c1054e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:observe_lift",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "observe_lift.universal.v1",
+        "theorem_id": "observe_lift"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4a7dd7386bb8919f8d06eba3ead4a581f037f3f9da6274e83a589be2f843de76",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reaction_frame",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reaction_frame.universal.v1",
+        "theorem_id": "reaction_frame"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ddabf032891542f1103bfd885989dbc6348a66d3d96f3c4b5f1a3454b1a97eda",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rigid_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rigid_balance.universal.v1",
+        "theorem_id": "rigid_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0fe257bd7f0ce9aa1a06d0139e51dcb396c914de489390bdf774a12337d95596",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.composition",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "composable_model",
+            "observer",
+            "constraint",
+            "rigid_model"
+          ],
+          "laws": [
+            "force_transport",
+            "reaction_balance",
+            "rigid_euler"
+          ],
+          "observables": [],
+          "package_id": "mechanics.composition",
+          "theorems": [
+            "affine_multiplier_unique",
+            "affine_position",
+            "constrained_frame_law_iff",
+            "constraint_frame_iff",
+            "frame_law_iff",
+            "observe_lift",
+            "reaction_frame",
+            "rigid_balance"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:4167cfa837b150e117094c691ba6a614c2289b62139abc24938d894aee4cc1e1",
+        "templates": {
+          "affine_multiplier_unique": "affine_multiplier_unique.universal.v1",
+          "affine_position": "affine_position.universal.v1",
+          "constrained_frame_law_iff": "constrained_frame_law_iff.universal.v1",
+          "constraint_frame_iff": "constraint_frame_iff.universal.v1",
+          "frame_law_iff": "frame_law_iff.universal.v1",
+          "observe_lift": "observe_lift.universal.v1",
+          "reaction_frame": "reaction_frame.universal.v1",
+          "rigid_balance": "rigid_balance.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:199ec3f4b81e2dadfda8c923e4643b849d9be5fc6439709fc9e58eb3da0d98f0",
+          "id": "claim:affine_multiplier_unique"
+        },
+        {
+          "digest": "sha256:0fe171f2aa764bb45722f257a28b0163b3e5d66b772d5f8a69062f573a3d58e6",
+          "id": "claim:affine_position"
+        },
+        {
+          "digest": "sha256:13984fe0ed746935978cdaea1a15fb534ff4d6250e7b7d0fbdeef5312d938499",
+          "id": "claim:constrained_frame_law_iff"
+        },
+        {
+          "digest": "sha256:f6d1e6a5391707720a429f37cfbff43682081569d98c7bcd784af3cf5322269b",
+          "id": "claim:constraint_frame_iff"
+        },
+        {
+          "digest": "sha256:e08505a7c0d99aceba32aafa72c6ff7755492464d383566bc372ba9c19c1054e",
+          "id": "claim:frame_law_iff"
+        },
+        {
+          "digest": "sha256:4a7dd7386bb8919f8d06eba3ead4a581f037f3f9da6274e83a589be2f843de76",
+          "id": "claim:observe_lift"
+        },
+        {
+          "digest": "sha256:ddabf032891542f1103bfd885989dbc6348a66d3d96f3c4b5f1a3454b1a97eda",
+          "id": "claim:reaction_frame"
+        },
+        {
+          "digest": "sha256:0fe257bd7f0ce9aa1a06d0139e51dcb396c914de489390bdf774a12337d95596",
+          "id": "claim:rigid_balance"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e463bab78dc142f15a1889de3d027568a1e4d5d5216348ad370e72c7fdb77413",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:affine_multiplier_unique",
+          "claim:affine_position",
+          "claim:constrained_frame_law_iff",
+          "claim:constraint_frame_iff",
+          "claim:frame_law_iff",
+          "claim:observe_lift",
+          "claim:reaction_frame",
+          "claim:rigid_balance"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:12bc95380ef0db6c3acbc9cacfb8e82f9ffe6b2bdfeeced08e0b0e9342438d7d",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:12bc95380ef0db6c3acbc9cacfb8e82f9ffe6b2bdfeeced08e0b0e9342438d7d"
+  }
+}

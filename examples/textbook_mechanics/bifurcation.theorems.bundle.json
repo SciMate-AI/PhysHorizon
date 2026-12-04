@@ -1,0 +1,376 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:branch_rates",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "branch_rates.universal.v1",
+        "theorem_id": "branch_rates"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dc48d0c57e1af290d38245b2347539a43793a5d7b0d45e6e2a0b31d9b8fad379",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_derivative.universal.v1",
+        "theorem_id": "energy_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:733a03d0333fb6e311f8366371c9de4c1e6bb8f4f61d92fdfaa55ad493c5e9c3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:equilibrium_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "equilibrium_iff.universal.v1",
+        "theorem_id": "equilibrium_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:07e4860b4120b26ff91e6785244f9a76a3fb56d52923deda882ad397b1ba0449",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:field_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "field_derivative.universal.v1",
+        "theorem_id": "field_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7be9d1c51b8f540c2ec3863724d0223fb52b7cac6a40050333473b9a1e039e05",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lyapunov_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lyapunov_derivative.universal.v1",
+        "theorem_id": "lyapunov_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:02e83eb80f009952dc9a04bc1da30fc6bb7d201a1ff75f9d62d2c49c4ee9b251",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nonpositive_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonpositive_unique.universal.v1",
+        "theorem_id": "nonpositive_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a6ff80758a7f00a821da2bde4b6da542801a1980406399dfff73b5b9a185a113",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:positive_equilibria",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "positive_equilibria.universal.v1",
+        "theorem_id": "positive_equilibria"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9aecb5356b5ef0a71c7e0387844e7ac60bff95d603fd88402d40943bc18d5e55",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:vector_field_inward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "vector_field_inward.universal.v1",
+        "theorem_id": "vector_field_inward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:25757d39eb6933abe73cb41c0171a2db0506e6d9d6618efc9d1fbd0d6ec72624",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.bifurcation",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "pitchfork_equilibrium",
+            "branch_linearization",
+            "lyapunov_potential"
+          ],
+          "laws": [
+            "pitchfork_dynamics"
+          ],
+          "observables": [],
+          "package_id": "mechanics.bifurcation",
+          "theorems": [
+            "branch_rates",
+            "energy_derivative",
+            "equilibrium_iff",
+            "field_derivative",
+            "lyapunov_derivative",
+            "nonpositive_unique",
+            "positive_equilibria",
+            "vector_field_inward"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:3ae36c36b1244e174ac5bc1e041c3d426ec18991eb4b10a8231db69396e4f660",
+        "templates": {
+          "branch_rates": "branch_rates.universal.v1",
+          "energy_derivative": "energy_derivative.universal.v1",
+          "equilibrium_iff": "equilibrium_iff.universal.v1",
+          "field_derivative": "field_derivative.universal.v1",
+          "lyapunov_derivative": "lyapunov_derivative.universal.v1",
+          "nonpositive_unique": "nonpositive_unique.universal.v1",
+          "positive_equilibria": "positive_equilibria.universal.v1",
+          "vector_field_inward": "vector_field_inward.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:dc48d0c57e1af290d38245b2347539a43793a5d7b0d45e6e2a0b31d9b8fad379",
+          "id": "claim:branch_rates"
+        },
+        {
+          "digest": "sha256:733a03d0333fb6e311f8366371c9de4c1e6bb8f4f61d92fdfaa55ad493c5e9c3",
+          "id": "claim:energy_derivative"
+        },
+        {
+          "digest": "sha256:07e4860b4120b26ff91e6785244f9a76a3fb56d52923deda882ad397b1ba0449",
+          "id": "claim:equilibrium_iff"
+        },
+        {
+          "digest": "sha256:7be9d1c51b8f540c2ec3863724d0223fb52b7cac6a40050333473b9a1e039e05",
+          "id": "claim:field_derivative"
+        },
+        {
+          "digest": "sha256:02e83eb80f009952dc9a04bc1da30fc6bb7d201a1ff75f9d62d2c49c4ee9b251",
+          "id": "claim:lyapunov_derivative"
+        },
+        {
+          "digest": "sha256:a6ff80758a7f00a821da2bde4b6da542801a1980406399dfff73b5b9a185a113",
+          "id": "claim:nonpositive_unique"
+        },
+        {
+          "digest": "sha256:9aecb5356b5ef0a71c7e0387844e7ac60bff95d603fd88402d40943bc18d5e55",
+          "id": "claim:positive_equilibria"
+        },
+        {
+          "digest": "sha256:25757d39eb6933abe73cb41c0171a2db0506e6d9d6618efc9d1fbd0d6ec72624",
+          "id": "claim:vector_field_inward"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1096e19df5e7a78496e4daf1d98c1a2c8cc2b9e084e53b5972f16c6a7d126bce",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:branch_rates",
+          "claim:energy_derivative",
+          "claim:equilibrium_iff",
+          "claim:field_derivative",
+          "claim:lyapunov_derivative",
+          "claim:nonpositive_unique",
+          "claim:positive_equilibria",
+          "claim:vector_field_inward"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c598a0bf488ef51bc224b15ae8791f0ef38d54ba2d51fbd67fbfac5b0f478efd",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:c598a0bf488ef51bc224b15ae8791f0ef38d54ba2d51fbd67fbfac5b0f478efd"
+  }
+}

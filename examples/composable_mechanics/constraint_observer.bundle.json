@@ -1,0 +1,707 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e50e95fbc20e9a2d1c36f42922f05dd25c16366c03e7e113574d6fa66701c904",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "candidate",
+      "input_refs": [
+        {
+          "digest": "sha256:cc98a96b57756199ca4866a8a4ab81b256ee62940bd0b80efdf99d9ee3e9bbbd",
+          "id": "model"
+        }
+      ],
+      "kind": "candidate_solution",
+      "payload": {
+        "bodies": [
+          {
+            "acceleration": [
+              "0",
+              "0",
+              "2"
+            ],
+            "kind": "constant_acceleration",
+            "position": [
+              "1",
+              "1",
+              "1"
+            ],
+            "velocity": [
+              "2",
+              "2",
+              "2"
+            ]
+          }
+        ],
+        "gram_inverse": [
+          [
+            "1/2"
+          ]
+        ],
+        "model_ref": "model",
+        "multipliers": [
+          "-4"
+        ],
+        "observer_acceleration_at_zero": [
+          "4",
+          "-12",
+          "2"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0c59f00cf0cd77c4c212c3af2ca530768af37f843aced9e786132207cb40c71a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "claim",
+      "input_refs": [
+        {
+          "digest": "sha256:0c59f00cf0cd77c4c212c3af2ca530768af37f843aced9e786132207cb40c71a",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:73db6174da2e42862221460b3426871534bfdcffe8ee657d83e8f6c03ab63f18",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:cc98a96b57756199ca4866a8a4ab81b256ee62940bd0b80efdf99d9ee3e9bbbd",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:fd3859aa0ef0124acacd5ca8b9d035c53e3d4c214867a607a2adf7427b3ec5f9",
+          "id": "profile"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "candidate_ref": "candidate",
+        "checker_id": "lean4.mechanical_model",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "premise_refs": [],
+        "profile_ref": "profile",
+        "statement_id": "composed_mechanics_realization_refinements.v1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ac4e9bc20c09a59e39edfcff69f5083073673e0906b6a38d660137b932e0a2bd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "constraint",
+      "input_refs": [
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        }
+      ],
+      "kind": "constraint",
+      "payload": {
+        "coefficients": [
+          [
+            "1",
+            "1",
+            "0"
+          ]
+        ],
+        "dimension": 3,
+        "kind": "affine",
+        "position": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "2"
+          }
+        ],
+        "velocity": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "4"
+          }
+        ],
+        "version": "0.1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:41ec01681d49825a5706516e0799830b7345a1e52193e6dd4b72c721173ceb21",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "context",
+      "input_refs": [
+        {
+          "digest": "sha256:fd3859aa0ef0124acacd5ca8b9d035c53e3d4c214867a607a2adf7427b3ec5f9",
+          "id": "profile"
+        },
+        {
+          "digest": "sha256:9fe28621e823bccbf6d78e6f3aed3bc307d05c2a9678a1a6d7c8283e8e359c73",
+          "id": "scenario"
+        },
+        {
+          "digest": "sha256:1f3e6c3cf0ed82fe04ae47bf4ac83707901ae1e67b3af8b672f1e4d5f04e54d1",
+          "id": "source"
+        }
+      ],
+      "kind": "model_context",
+      "payload": {
+        "definition": {
+          "base": {
+            "particles": [
+              {
+                "binding_origins": {
+                  "mass": "model_specification",
+                  "position": "model_specification",
+                  "velocity": "model_specification"
+                },
+                "entity_id": "body",
+                "law": {
+                  "force": [
+                    {
+                      "epistemic_role": "model_specification",
+                      "kind": "Exact",
+                      "unit": "N",
+                      "value": "4"
+                    },
+                    {
+                      "epistemic_role": "model_specification",
+                      "kind": "Exact",
+                      "unit": "N",
+                      "value": "4"
+                    },
+                    {
+                      "epistemic_role": "model_specification",
+                      "kind": "Exact",
+                      "unit": "N",
+                      "value": "4"
+                    }
+                  ],
+                  "kind": "constant"
+                },
+                "mass": {
+                  "epistemic_role": "model_specification",
+                  "kind": "Exact",
+                  "unit": "kg",
+                  "value": "2"
+                },
+                "position": [
+                  {
+                    "epistemic_role": "model_specification",
+                    "kind": "Exact",
+                    "unit": "m",
+                    "value": "1"
+                  },
+                  {
+                    "epistemic_role": "model_specification",
+                    "kind": "Exact",
+                    "unit": "m",
+                    "value": "1"
+                  },
+                  {
+                    "epistemic_role": "model_specification",
+                    "kind": "Exact",
+                    "unit": "m",
+                    "value": "1"
+                  }
+                ],
+                "velocity": [
+                  {
+                    "epistemic_role": "model_specification",
+                    "kind": "Exact",
+                    "unit": "m/s",
+                    "value": "2"
+                  },
+                  {
+                    "epistemic_role": "model_specification",
+                    "kind": "Exact",
+                    "unit": "m/s",
+                    "value": "2"
+                  },
+                  {
+                    "epistemic_role": "model_specification",
+                    "kind": "Exact",
+                    "unit": "m/s",
+                    "value": "2"
+                  }
+                ]
+              }
+            ],
+            "profile": {
+              "adoption": "explicit_modeling_choice",
+              "choices": {
+                "dimension": 3,
+                "frame": "inertial_cartesian",
+                "reference_frame_id": "laboratory",
+                "spacetime": "galilean",
+                "unit_system": "SI"
+              },
+              "defaults": {
+                "dimension": 3,
+                "frame": "inertial_cartesian",
+                "reference_frame_id": "laboratory",
+                "spacetime": "galilean",
+                "unit_system": "SI"
+              },
+              "overrides": {
+                "dimension": 3
+              },
+              "profile_id": "mechanics.newtonian",
+              "version": "0.1.0"
+            },
+            "representation": "particle",
+            "schema_version": "0.1"
+          },
+          "constraint": {
+            "coefficients": [
+              [
+                "1",
+                "1",
+                "0"
+              ]
+            ],
+            "dimension": 3,
+            "kind": "affine",
+            "position": [
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m",
+                "value": "2"
+              }
+            ],
+            "velocity": [
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m/s",
+                "value": "4"
+              }
+            ],
+            "version": "0.1"
+          },
+          "observer": {
+            "acceleration": [
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m/s^2",
+                "value": "0"
+              },
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m/s^2",
+                "value": "0"
+              },
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m/s^2",
+                "value": "0"
+              }
+            ],
+            "angular_rate": {
+              "epistemic_role": "model_specification",
+              "kind": "Exact",
+              "unit": "s^-1",
+              "value": "2"
+            },
+            "dimension": 3,
+            "kind": "axial",
+            "origin": [
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m",
+                "value": "0"
+              },
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m",
+                "value": "0"
+              },
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m",
+                "value": "0"
+              }
+            ],
+            "velocity": [
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m/s",
+                "value": "0"
+              },
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m/s",
+                "value": "0"
+              },
+              {
+                "epistemic_role": "model_specification",
+                "kind": "Exact",
+                "unit": "m/s",
+                "value": "0"
+              }
+            ],
+            "version": "0.1"
+          },
+          "representation": "composition",
+          "schema_version": "0.1"
+        },
+        "profile_ref": "profile",
+        "scenario_ref": "scenario",
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "domain",
+      "input_refs": [
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        }
+      ],
+      "kind": "domain",
+      "payload": {
+        "context_ref": "context",
+        "time": {
+          "lower": "0",
+          "unit": "s",
+          "upper": "3"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:73db6174da2e42862221460b3426871534bfdcffe8ee657d83e8f6c03ab63f18",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "horizon",
+      "input_refs": [
+        {
+          "digest": "sha256:41ec01681d49825a5706516e0799830b7345a1e52193e6dd4b72c721173ceb21",
+          "id": "constraint"
+        },
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:94ff8422d033df55a75e04cb76c1da0ee0ecda8576aecaaf7f7b257c1c99a119",
+          "id": "observer"
+        }
+      ],
+      "kind": "horizon",
+      "payload": {
+        "context_ref": "context",
+        "law_domain": "all_real_time",
+        "modeling_scope": "composed_particle",
+        "retained_state": [
+          "position",
+          "velocity",
+          "reaction_multipliers"
+        ],
+        "time_origin": "0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0b359f1fb1bbd13e8adeadfef7034c753d8a9435bf9b6248d0cc317953c6ef51",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "model",
+      "input_refs": [
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:0b359f1fb1bbd13e8adeadfef7034c753d8a9435bf9b6248d0cc317953c6ef51",
+          "id": "horizon"
+        },
+        {
+          "digest": "sha256:9fe28621e823bccbf6d78e6f3aed3bc307d05c2a9678a1a6d7c8283e8e359c73",
+          "id": "scenario"
+        }
+      ],
+      "kind": "model_view",
+      "payload": {
+        "candidate_required": false,
+        "context_ref": "context",
+        "horizon_ref": "horizon",
+        "representation": "composition",
+        "scenario_ref": "scenario",
+        "state_semantics": "all_lawful_motions_and_unknown_multipliers_or_poses"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cc98a96b57756199ca4866a8a4ab81b256ee62940bd0b80efdf99d9ee3e9bbbd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "observer",
+      "input_refs": [
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        }
+      ],
+      "kind": "reference_frame",
+      "payload": {
+        "acceleration": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s^2",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s^2",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s^2",
+            "value": "0"
+          }
+        ],
+        "angular_rate": {
+          "epistemic_role": "model_specification",
+          "kind": "Exact",
+          "unit": "s^-1",
+          "value": "2"
+        },
+        "dimension": 3,
+        "kind": "axial",
+        "origin": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m",
+            "value": "0"
+          }
+        ],
+        "velocity": [
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "0"
+          },
+          {
+            "epistemic_role": "model_specification",
+            "kind": "Exact",
+            "unit": "m/s",
+            "value": "0"
+          }
+        ],
+        "version": "0.1"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:94ff8422d033df55a75e04cb76c1da0ee0ecda8576aecaaf7f7b257c1c99a119",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "profile",
+      "input_refs": [],
+      "kind": "theory_profile",
+      "payload": {
+        "adoption": "explicit_modeling_choice",
+        "choices": {
+          "dimension": 3,
+          "frame": "inertial_cartesian",
+          "reference_frame_id": "laboratory",
+          "spacetime": "galilean",
+          "unit_system": "SI"
+        },
+        "defaults": {
+          "dimension": 3,
+          "frame": "inertial_cartesian",
+          "reference_frame_id": "laboratory",
+          "spacetime": "galilean",
+          "unit_system": "SI"
+        },
+        "overrides": {
+          "dimension": 3
+        },
+        "profile_id": "mechanics.newtonian",
+        "version": "0.1.0"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fd3859aa0ef0124acacd5ca8b9d035c53e3d4c214867a607a2adf7427b3ec5f9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_composition/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:e50e95fbc20e9a2d1c36f42922f05dd25c16366c03e7e113574d6fa66701c904",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:0c59f00cf0cd77c4c212c3af2ca530768af37f843aced9e786132207cb40c71a",
+          "id": "candidate"
+        },
+        {
+          "digest": "sha256:ac4e9bc20c09a59e39edfcff69f5083073673e0906b6a38d660137b932e0a2bd",
+          "id": "claim"
+        },
+        {
+          "digest": "sha256:6be210123850e7e73cf3a392aa149a18643a2d73f3eba31711c14df8102fd42e",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:73db6174da2e42862221460b3426871534bfdcffe8ee657d83e8f6c03ab63f18",
+          "id": "domain"
+        },
+        {
+          "digest": "sha256:cc98a96b57756199ca4866a8a4ab81b256ee62940bd0b80efdf99d9ee3e9bbbd",
+          "id": "model"
+        },
+        {
+          "digest": "sha256:fd3859aa0ef0124acacd5ca8b9d035c53e3d4c214867a607a2adf7427b3ec5f9",
+          "id": "profile"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "candidate_ref": "candidate",
+        "claim_ref": "claim",
+        "context_ref": "context",
+        "domain_ref": "domain",
+        "model_ref": "model",
+        "observables": [],
+        "plugin_id": "mechanics.core_models",
+        "profile_ref": "profile"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:399c2d3c511b07814cef81d3d658dc1982bd0027cb7f9e4282c1cb4588e36b8b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_model/0.1",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:1f3e6c3cf0ed82fe04ae47bf4ac83707901ae1e67b3af8b672f1e4d5f04e54d1",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "payload": {
+        "assertions": [],
+        "entities": [
+          {
+            "id": "body",
+            "sort": "physical_body"
+          }
+        ],
+        "parameter_slots": {
+          "body.force": {
+            "kind": "Unknown"
+          },
+          "body.mass": {
+            "kind": "Unknown"
+          },
+          "body.position": {
+            "kind": "Unknown"
+          },
+          "body.velocity": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9fe28621e823bccbf6d78e6f3aed3bc307d05c2a9678a1a6d7c8283e8e359c73",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.mechanical_model/0.1",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "payload": {
+        "source_type": "user_description",
+        "text": "One body, interpreted by explicitly chosen Newtonian laws."
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1f3e6c3cf0ed82fe04ae47bf4ac83707901ae1e67b3af8b672f1e4d5f04e54d1",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:399c2d3c511b07814cef81d3d658dc1982bd0027cb7f9e4282c1cb4588e36b8b"
+  }
+}

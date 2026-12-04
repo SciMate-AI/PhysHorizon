@@ -87,7 +87,7 @@ See the [release process](releases.md) for publication steps and
 
 ## Bilingual documentation
 
-The site has 19 English/Chinese page pairs, with English at the original URLs
+The 0.19 documentation update provided 19 English/Chinese page pairs, with English at the original URLs
 and Simplified Chinese under `/zh/`. The source repository has paired READMEs
 and contribution guides. Generated-page checks verify the canonical
 `SciMate-AI/PhysHorizon` label, page-specific language links, translated
@@ -96,8 +96,8 @@ Translation coverage and identical fenced code are checked before deployment.
 
 Use `python tools/check_translations.py` after `mkdocs build --strict` to check
 these properties. `python tools/check_tutorials.py --require-lean` executes
-all twelve English/Chinese tutorial blocks with actual-backend assertions.
-This documentation update does not change the runtime, formal source,
+the twelve English/Chinese tutorial blocks from that update with actual-backend assertions.
+That documentation update did not change the runtime, formal source,
 0.19.0 release artifacts or release tag.
 
 ## Worked physics examples and project brief
@@ -119,4 +119,189 @@ The second edition adds two states with the same retained mass/center/velocity
 but different acceleration. The builder checks both projections, five existing
 universal propositions (including an all-time stationary witness that violates
 the uncorrected center law), and actual replay. Printed tables are independently
-cross-checked against exact mass-weighted sums. No runtime or formal source changed.
+cross-checked against exact mass-weighted sums. The brief update changed no runtime or formal source.
+
+## Development 0.20.0: mechanics dynamics
+
+The first dynamics stage added eight Lean modules and 72 complete propositions.
+That stage contained 478 theorem templates (442 mechanics), 53 declaration modules,
+and 735 discoverable resources. The public PyPI package and release tag remain
+0.19.0. The mechanics library still has documented gaps; counts measure the
+catalogue rather than completeness of the subject.
+
+All 53 modules passed independent leanchecker replay. All 478 full types were
+exported and checked; the new catalogues passed expected-type, kernel,
+transitive-axiom and replay checks. The eight experiment matrices were actually
+rerun: 142 experiments, 171 rejection checks and 33 extra concrete Lean kernel
+instances. Contest certificates, refutation, rejections and fresh-backend
+replay were regenerated under the same final runtime.
+
+The bilingual site now has 20 page pairs. All fourteen tutorial blocks passed
+actual-backend assertions outside the checkout working directory, including
+the [dynamic Horizon example](../tutorials/dynamic-horizon.md). Strict site
+build and language-switch checks passed. Local wheel and source-distribution
+builds passed metadata, licence, source-content and twine checks; the wheel
+includes all 53 Lean source modules and matches the checkout source bytes.
+An isolated wheel installation was imported from outside the checkout, discovered
+735 resources, and checked and replayed the new dynamic-link propositions using
+an explicitly selected existing pinned Lean project. This was not a cold
+toolchain installation. These development artifacts have not been published.
+
+The final stable-runtime full regression passed all **229 tests, with no skips**,
+in 1962.954 seconds, using
+`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v`.
+It includes the new catalogue and concrete dynamics subtests. Design checks
+passed for 83 rebuildable bundles and 496 local links. The architecture log
+records implementation scope and remaining mechanics work.
+
+## Development 0.20.0: further mechanics proofs
+
+The next stage adds 16 modules and 116 full propositions. The checkout now
+contains **594 theorem templates, including 558 mechanics templates**, 69 Lean
+declaration modules and 927 discoverable resources. All 16 new catalogs passed
+actual expected-type, kernel, transitive-axiom and replay checks; all 69 modules
+passed independent leanchecker replay.
+
+The added statements cover local manifold/Hamilton solutions, constraint rank
+domains, implicit generating functions, differential forms, nonlinear
+middle-axis escape, orbital periods and parabolic/hyperbolic trajectories,
+regular heavy-top quadrature, conditional Floquet factorization, control-volume
+flux, elastic boundaries, nonlinear decay and exact memory links. Independent
+examples include both valid instances and rejected incorrect candidates.
+
+All 116 new statements were proved and replayed again with fresh backends.
+All 594 theorem types, premises, conclusions and axioms were actually exported
+and checked. Eight experiment matrices were regenerated under the current
+runtime and Lean environment: **158 experiments, 178 rejection checks and 51
+extra concrete Lean instances**. The new standalone probes contribute 18 valid
+instances and seven completed proof rejections. Contest certificates,
+independent refutation, six rejection cases and fresh replay were regenerated.
+Design checks passed for **99 rebuildable bundles and 501 local links**.
+
+All fourteen bilingual tutorial blocks passed actual-backend assertions and
+replay outside the checkout. The strict bilingual site build and language-switch
+checks passed for 20 page pairs. Local wheel and source-distribution checks
+passed with all 69 Lean modules; an isolated wheel installation discovered
+927 resources, proved the particle-memory theorem and replayed it with a fresh
+backend. These checks explicitly selected an existing pinned Lean project;
+they do not claim a cold toolchain installation.
+
+The final stable-runtime command
+`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v`
+passed all **229 tests, with no skips**, in **2569.612 seconds**. The new
+catalogs and concrete valid/invalid probes are subtests of existing methods;
+the top-level method count is unchanged. This is a new run, separate from
+the first dynamics stage. No new public package has been published. The
+library still does not cover all mechanics topics.
+
+## Development 0.21.0: shared mechanics models
+
+This stage extracts common kinematics and adds law-based particle/finite-system
+constructors, explicit Newtonian profiles, and separate candidate requests.
+The checkout has **71 Lean declaration modules, 20 adapters/checkers and 929
+discoverable resources**. The theorem catalog remains at 594 templates.
+
+The full Lake build passed 6468 jobs, and all 71 modules passed independent
+leanchecker replay. All **17 new tests** passed with a required actual Lean
+backend, with no skips, in 21.593 seconds. Generated exact-input checks cover
+supported dimensions and fractions, source/model consistency, immutable
+profile expansion, unresolved inputs and legacy bundle compatibility.
+
+The [shared-model experiments](https://github.com/SciMate-AI/PhysHorizon/blob/main/docs/experiments/core_models.md)
+checked a 3D constant-force particle, a 2D spring with squared frequency 3/2,
+and a three-particle center-of-mass refinement. All three passed proof and
+replay; the finite system also passed replay using a fresh backend.
+Four incorrect trajectories were completed Lean proof rejections. Further
+tests rejected certification without force closure or nonempty lawful behavior.
+Representation proofs preserve arbitrary modeling contexts in Lean.
+
+All sixteen bilingual tutorial blocks passed actual-backend assertions and
+replay outside the checkout; a deliberately unavailable-backend run also passed.
+Strict site build and language-switch checks passed for **21 page pairs / 42 pages**.
+Local wheel/source-distribution checks passed. The isolated installed wheel
+discovered all 929 resources and 71 source modules, built models through the
+public API, and actually proved and replayed spring and finite-system claims
+using fresh backends. These checks selected the existing pinned Lean project;
+they do not claim a cold toolchain installation or a new public release.
+
+The Python compiler currently supports constant forces, positive isotropic
+Hooke forces, and finite systems with constant external forces. The Lean
+constructors allow general forces, domains, potentials and observations under
+their explicit premises. Rigid-body/constraint adapters and other profiles
+have not all been migrated to this public construction interface.
+
+The eight historical matrices were actually regenerated under this runtime and
+Lean environment: **158 experiments, 178 rejection checks and 51 extra concrete
+Lean instances**. All 594 full theorem types, premises, conclusions and axioms
+were exported and kernel-checked again; the resource snapshot contains 929
+entries. Contest certificates, the independent refutation, six rejection cases
+and fresh-backend replay were regenerated as well.
+
+The final stable-runtime command
+`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v`
+passed all **246 tests, with no skips**, in **2373.584 seconds**. Design checks
+passed for **102 rebuildable bundles and 526 local links**, including the new
+model evidence bindings. Python 3.9 syntax checks and `git diff --check` passed.
+The public package remains 0.19.0; this development stage has not been pushed
+or published.
+
+
+## Development 0.22.0: composed mechanics
+
+The shared model interface now accepts rigid-body, constraint and observer
+components. There are **602 complete theorem templates (566 mechanics), 72 Lean
+declaration modules, 20 adapters/checkers and 944 discoverable resources**.
+Eight general link propositions are exposed through the existing theorem and
+resource protocol. The public package remains 0.19.0.
+
+The Lake build passed **6470 jobs**. All **72 declaration modules** passed
+independent `leanchecker` replay. The twelve new tests passed with a required
+actual backend, without skips, in 56.843 seconds. They cover immutable component
+roundtrips, composition order, exact matrix inverse invariants, sourced quantities,
+unknowns, domain/rank/unit errors, real proof rejection and evidence invalidation.
+
+Six [composed-model experiments](https://github.com/SciMate-AI/PhysHorizon/blob/main/docs/experiments/composed_mechanics.md)
+passed actual proof and replay: an accelerating-frame spring, a rotating-frame
+particle, a moving affine constraint, a constraint plus rotating observer, a
+rigid model with nonzero steady torque, and rigid-to-center-to-observer composition.
+Ten wrong proposals were completed Lean rejections. These include omitted
+inertial terms, false multipliers/inverses, incompatible position/velocity
+constraints, wrong spin and missing torque. Structural pass results are retained.
+
+The finite compiler checks candidate existence and actual refinement statements.
+It proves all lawful particle trajectories agree over the requested interval;
+for rigid models the observable link concerns center position and velocity,
+without claiming full pose uniqueness. General smooth constraints and rigid
+motions remain available in Lean; arbitrary rigid ODE solving and rigid contact
+constraints are outside this Python candidate compiler.
+
+The final stable-runtime command
+`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v`
+passed all **258 tests, with no skips**, in **2500.696 seconds**. This includes
+the twelve added composition tests and all preceding interfaces. Python 3.9
+syntax checks and `git diff --check` also passed.
+
+The historical archives have now been re-executed: **159 experiments, 178
+rejection checks and 51 extra concrete Lean instances** across eight matrices.
+The shared-model matrix adds three checked models and four rejected candidates;
+the six-model composition matrix above is recorded separately. All **602 full
+theorem types, premises, conclusions and axioms** were exported and kernel-checked
+again, with a matching 944-resource snapshot. Contest certificates, the independent
+refutation, six rejection cases and fresh-backend replay were regenerated.
+Design checks passed for **109 rebuildable bundles and 546 local links**, including
+current input, generated-source and evidence bindings.
+
+Three additional universal checks passed for arbitrary contexts: observer-model
+behavior equivalence, constrained observer-model behavior equivalence, and the
+rigid-to-center-to-observer refinement with an explicit force-closure premise.
+The public example's reaction, base and rotating accelerations, and reaction
+power were independently checked with exact rational arithmetic.
+
+All **18 bilingual tutorial blocks** passed actual-backend assertions outside the
+checkout; deliberately missing backends retained pending checks. Strict builds
+and language-switch checks passed for **22 pairs / 44 pages**. The 0.22.0 wheel
+and source distribution passed metadata, licence, source-content and twine checks.
+An isolated wheel installation discovered 944 resources and 72 Lean modules,
+proved the spring, particle-system and observer-composition examples, and replayed
+them with fresh backends. This used an explicitly selected existing pinned Lean
+project; these development artifacts remain local.

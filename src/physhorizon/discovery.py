@@ -165,6 +165,17 @@ def installed_index():
             summary="Explicit exact model builder; requires all physical parameters.",tags=["model",model],
             input_contract="All parameters required by the installed "+model+" model; no default tolerance",
             output_contract="Bundle for separate evaluation and replay",entrypoint=dict(mode="python",name="physhorizon.textbook_models.build_textbook_model"))))
+    from .profiles import newtonian
+    profile_package=dict(id="mechanics.newtonian",digest=newtonian().digest)
+    index.register(ResourceDescriptor.from_dict(dict(resource_id="mechanics.newtonian/profile",kind="concept",package=profile_package,
+        title="Newtonian theory profile",summary="Versioned explicit modeling conventions; not a theorem or source fact.",
+        tags=["profile","newtonian"],input_contract="Galilean inertial Cartesian SI choices; dimensions 1..4 and a reference identity",
+        output_contract="Deterministic profile expansion",entrypoint=dict(mode="python",name="physhorizon.newtonian"))))
+    index.register(ResourceDescriptor.from_dict(dict(resource_id="mechanics.core_models/adapter",kind="model_builder",package=profile_package,
+        title="Shared mechanics model builder",summary="Separate sourced scene, model definition, analytic candidate and checked result.",
+        tags=["model","profile","newtonian","center_of_mass","rigid_body","constraint","observer"],input_contract="Pinned MechanicalModel, RigidModel or ComposedModel definition and explicit observation duration; optional independent candidate",
+        output_contract="Bundle for actual Lean realization, nonempty behavior and supported representation/constraint/frame/center refinements",
+        entrypoint=dict(mode="python",name="physhorizon.composed_mechanics.definition_from_dict"))))
     from .engine import default_registry
     from .lean_backend import _file_digest
     caps=default_registry(lean=False).capabilities()
@@ -226,6 +237,11 @@ def installed_index():
         require_fields(args,("masses","positions","velocities","field"),("limits",))
         return build_projection(**args)
     index.register_builder("mechanics.finite_moment_projection/adapter",moment_request)
+    def core_model_request(args):
+        from .composed_mechanics import definition_from_dict
+        require_fields(args,("definition","duration"),("candidate",))
+        return definition_from_dict(args["definition"]).request(duration=args["duration"],**({"candidate":args["candidate"]}if"candidate"in args else{}))
+    index.register_builder("mechanics.core_models/adapter",core_model_request)
     return index
 
 

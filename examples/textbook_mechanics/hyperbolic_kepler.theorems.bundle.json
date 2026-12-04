@@ -1,0 +1,607 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:anomaly_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "anomaly_derivative.universal.v1",
+        "theorem_id": "anomaly_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:da3eb5c8cac9736e635d53c5ed410e7909849a0f04c976cb2573298fe101948f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:clock_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "clock_derivative.universal.v1",
+        "theorem_id": "clock_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cb617b41066e1ff52fea4911b71dc324ff64aabde0626b1b50200a57e10ac2f7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:clock_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "clock_equation.universal.v1",
+        "theorem_id": "clock_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:78993c1695b7d402d428fd26c9d1f55e0ef12f3bfa84e671ed8609c60d042d2d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:clock_strictMono",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "clock_strictMono.universal.v1",
+        "theorem_id": "clock_strictMono"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:714aa87cc01c68dcb2b26a8f2803f7e1b51aaa511156943be6e575f8f3ff8f03",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:clock_surjective",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "clock_surjective.universal.v1",
+        "theorem_id": "clock_surjective"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5273541c89c24e4b8b69b1ce1491672270830cad6ea6e583fc7d42619bbc5bc4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:denominator_positive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "denominator_positive.universal.v1",
+        "theorem_id": "denominator_positive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:52e126f7e3245c1d438d8ed8f46527aa247532ea50dfaaf6750e1ed3497048cd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:factor_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "factor_derivative.universal.v1",
+        "theorem_id": "factor_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b9e5d85353a90e3921a873c1bab45017dd187ebd63715d110994ccdf8d7a47de",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:factor_positive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "factor_positive.universal.v1",
+        "theorem_id": "factor_positive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b8dce98d0795e12efa99f4b4d18ea6d42fca3bab62bac3674dbc73ce2ddadb35",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hyperbolic_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hyperbolic_law.universal.v1",
+        "theorem_id": "hyperbolic_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b52e2e578503060138f0d0f864ae1cf652bee2bfa52b1140331007d691aae5e7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:minor_square",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "minor_square.universal.v1",
+        "theorem_id": "minor_square"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6b3ecc8ad183c253c5aafecbdef273fe7d753f65914742d5ea07224fabb182e6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:position_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "position_derivative.universal.v1",
+        "theorem_id": "position_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0823fa68ea3ab5690a89825e9acf7ba3acd77ca6bca770dcde6914e96a5e3be4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:positive_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "positive_energy.universal.v1",
+        "theorem_id": "positive_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:da91dddf52e45bc58bc13abcb787bec4c97e63e71df0d7a8cb2d5aabe6358ab9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:radius_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "radius_formula.universal.v1",
+        "theorem_id": "radius_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:499d4b0b5ace5941a8e5d6a00242db81f5fa01f66e60fa0cf085ab8d5b4b8337",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rate_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rate_derivative.universal.v1",
+        "theorem_id": "rate_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1097b2d19bd7c9770a35291b3bf9c9ec86bb312fea4ef0c9bd1228d9eef01c39",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_derivative.universal.v1",
+        "theorem_id": "velocity_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e956acaf3e0a46621afd9cb9f7d0da9cbbf8dbf5839742fd8b74890744a67923",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.hyperbolic_kepler",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "hyperbolic_clock",
+            "positive_energy_motion",
+            "collision_free_trajectory"
+          ],
+          "laws": [
+            "inverse_square_acceleration"
+          ],
+          "observables": [],
+          "package_id": "mechanics.hyperbolic_kepler",
+          "theorems": [
+            "anomaly_derivative",
+            "clock_derivative",
+            "clock_equation",
+            "clock_strictMono",
+            "clock_surjective",
+            "denominator_positive",
+            "factor_derivative",
+            "factor_positive",
+            "hyperbolic_law",
+            "minor_square",
+            "position_derivative",
+            "positive_energy",
+            "radius_formula",
+            "rate_derivative",
+            "velocity_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:c8c6bfbc3ae12baf3d41e9846aacf6e023699126b63db851cf9ee67cf986fe3f",
+        "templates": {
+          "anomaly_derivative": "anomaly_derivative.universal.v1",
+          "clock_derivative": "clock_derivative.universal.v1",
+          "clock_equation": "clock_equation.universal.v1",
+          "clock_strictMono": "clock_strictMono.universal.v1",
+          "clock_surjective": "clock_surjective.universal.v1",
+          "denominator_positive": "denominator_positive.universal.v1",
+          "factor_derivative": "factor_derivative.universal.v1",
+          "factor_positive": "factor_positive.universal.v1",
+          "hyperbolic_law": "hyperbolic_law.universal.v1",
+          "minor_square": "minor_square.universal.v1",
+          "position_derivative": "position_derivative.universal.v1",
+          "positive_energy": "positive_energy.universal.v1",
+          "radius_formula": "radius_formula.universal.v1",
+          "rate_derivative": "rate_derivative.universal.v1",
+          "velocity_derivative": "velocity_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:da3eb5c8cac9736e635d53c5ed410e7909849a0f04c976cb2573298fe101948f",
+          "id": "claim:anomaly_derivative"
+        },
+        {
+          "digest": "sha256:cb617b41066e1ff52fea4911b71dc324ff64aabde0626b1b50200a57e10ac2f7",
+          "id": "claim:clock_derivative"
+        },
+        {
+          "digest": "sha256:78993c1695b7d402d428fd26c9d1f55e0ef12f3bfa84e671ed8609c60d042d2d",
+          "id": "claim:clock_equation"
+        },
+        {
+          "digest": "sha256:714aa87cc01c68dcb2b26a8f2803f7e1b51aaa511156943be6e575f8f3ff8f03",
+          "id": "claim:clock_strictMono"
+        },
+        {
+          "digest": "sha256:5273541c89c24e4b8b69b1ce1491672270830cad6ea6e583fc7d42619bbc5bc4",
+          "id": "claim:clock_surjective"
+        },
+        {
+          "digest": "sha256:52e126f7e3245c1d438d8ed8f46527aa247532ea50dfaaf6750e1ed3497048cd",
+          "id": "claim:denominator_positive"
+        },
+        {
+          "digest": "sha256:b9e5d85353a90e3921a873c1bab45017dd187ebd63715d110994ccdf8d7a47de",
+          "id": "claim:factor_derivative"
+        },
+        {
+          "digest": "sha256:b8dce98d0795e12efa99f4b4d18ea6d42fca3bab62bac3674dbc73ce2ddadb35",
+          "id": "claim:factor_positive"
+        },
+        {
+          "digest": "sha256:b52e2e578503060138f0d0f864ae1cf652bee2bfa52b1140331007d691aae5e7",
+          "id": "claim:hyperbolic_law"
+        },
+        {
+          "digest": "sha256:6b3ecc8ad183c253c5aafecbdef273fe7d753f65914742d5ea07224fabb182e6",
+          "id": "claim:minor_square"
+        },
+        {
+          "digest": "sha256:0823fa68ea3ab5690a89825e9acf7ba3acd77ca6bca770dcde6914e96a5e3be4",
+          "id": "claim:position_derivative"
+        },
+        {
+          "digest": "sha256:da91dddf52e45bc58bc13abcb787bec4c97e63e71df0d7a8cb2d5aabe6358ab9",
+          "id": "claim:positive_energy"
+        },
+        {
+          "digest": "sha256:499d4b0b5ace5941a8e5d6a00242db81f5fa01f66e60fa0cf085ab8d5b4b8337",
+          "id": "claim:radius_formula"
+        },
+        {
+          "digest": "sha256:1097b2d19bd7c9770a35291b3bf9c9ec86bb312fea4ef0c9bd1228d9eef01c39",
+          "id": "claim:rate_derivative"
+        },
+        {
+          "digest": "sha256:e956acaf3e0a46621afd9cb9f7d0da9cbbf8dbf5839742fd8b74890744a67923",
+          "id": "claim:velocity_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5328fb475a634425720c05a3e44378cbca5c0273da97b1669295f3f216080dd7",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:anomaly_derivative",
+          "claim:clock_derivative",
+          "claim:clock_equation",
+          "claim:clock_strictMono",
+          "claim:clock_surjective",
+          "claim:denominator_positive",
+          "claim:factor_derivative",
+          "claim:factor_positive",
+          "claim:hyperbolic_law",
+          "claim:minor_square",
+          "claim:position_derivative",
+          "claim:positive_energy",
+          "claim:radius_formula",
+          "claim:rate_derivative",
+          "claim:velocity_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:70256e60a27c8af7e4fc6fb34a4aae4261ddfff71f6ffa5366d4d3dceee41647",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:70256e60a27c8af7e4fc6fb34a4aae4261ddfff71f6ffa5366d4d3dceee41647"
+  }
+}

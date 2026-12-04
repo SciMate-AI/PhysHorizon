@@ -1,0 +1,377 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:averaging_flow_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "averaging_flow_bound.universal.v1",
+        "theorem_id": "averaging_flow_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ccfc7367de45cd8cfd538d3d79bd89376de43ad5650939386688319b082a2c20",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:averaging_residual",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "averaging_residual.universal.v1",
+        "theorem_id": "averaging_residual"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:954ef0656e87b092e7dc91aebe2a45dddce0316895038962b168e2264427b6e0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:corrector_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "corrector_derivative.universal.v1",
+        "theorem_id": "corrector_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:784fd922096b3a7a8448b4c7364708f6f1d8b572a4dbb924801cb39f021f85d0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:linear_lipschitz",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "linear_lipschitz.universal.v1",
+        "theorem_id": "linear_lipschitz"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:274004f1134674c78eaa0620c05bd1b8685d646e5b7983261f078c83609c3431",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pendulum_linear_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pendulum_linear_bound.universal.v1",
+        "theorem_id": "pendulum_linear_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f8c269c9d0587c65f6bee3a9c905c44b7b24714364d7cba1371f12400c3c4797",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:sine_residual",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "sine_residual.universal.v1",
+        "theorem_id": "sine_residual"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0c632d477ec92a91a2aadb88d03c497ecb4f7be7118e6a05b7be05abddcc7ee9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:sinusoidal_averaging_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "sinusoidal_averaging_bound.universal.v1",
+        "theorem_id": "sinusoidal_averaging_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7d170430fa1a1d3085c8477aef25defdaf53a77d367ac0fda1a2362093dbb75a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:sinusoidal_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "sinusoidal_solution.universal.v1",
+        "theorem_id": "sinusoidal_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f75258ab888a8068140fde2eab62af23fcd3e6525123430d61259c96260f535f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.perturbation",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "pendulum_residual",
+            "averaging_corrector",
+            "trajectory_bound"
+          ],
+          "laws": [
+            "lipschitz_flow",
+            "corrector_derivative"
+          ],
+          "observables": [],
+          "package_id": "mechanics.perturbation",
+          "theorems": [
+            "averaging_flow_bound",
+            "averaging_residual",
+            "corrector_derivative",
+            "linear_lipschitz",
+            "pendulum_linear_bound",
+            "sine_residual",
+            "sinusoidal_averaging_bound",
+            "sinusoidal_solution"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:8197673e20f9aef5e3a4fa301e0c3b32e1fe81e768709c263715994427c30905",
+        "templates": {
+          "averaging_flow_bound": "averaging_flow_bound.universal.v1",
+          "averaging_residual": "averaging_residual.universal.v1",
+          "corrector_derivative": "corrector_derivative.universal.v1",
+          "linear_lipschitz": "linear_lipschitz.universal.v1",
+          "pendulum_linear_bound": "pendulum_linear_bound.universal.v1",
+          "sine_residual": "sine_residual.universal.v1",
+          "sinusoidal_averaging_bound": "sinusoidal_averaging_bound.universal.v1",
+          "sinusoidal_solution": "sinusoidal_solution.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:ccfc7367de45cd8cfd538d3d79bd89376de43ad5650939386688319b082a2c20",
+          "id": "claim:averaging_flow_bound"
+        },
+        {
+          "digest": "sha256:954ef0656e87b092e7dc91aebe2a45dddce0316895038962b168e2264427b6e0",
+          "id": "claim:averaging_residual"
+        },
+        {
+          "digest": "sha256:784fd922096b3a7a8448b4c7364708f6f1d8b572a4dbb924801cb39f021f85d0",
+          "id": "claim:corrector_derivative"
+        },
+        {
+          "digest": "sha256:274004f1134674c78eaa0620c05bd1b8685d646e5b7983261f078c83609c3431",
+          "id": "claim:linear_lipschitz"
+        },
+        {
+          "digest": "sha256:f8c269c9d0587c65f6bee3a9c905c44b7b24714364d7cba1371f12400c3c4797",
+          "id": "claim:pendulum_linear_bound"
+        },
+        {
+          "digest": "sha256:0c632d477ec92a91a2aadb88d03c497ecb4f7be7118e6a05b7be05abddcc7ee9",
+          "id": "claim:sine_residual"
+        },
+        {
+          "digest": "sha256:7d170430fa1a1d3085c8477aef25defdaf53a77d367ac0fda1a2362093dbb75a",
+          "id": "claim:sinusoidal_averaging_bound"
+        },
+        {
+          "digest": "sha256:f75258ab888a8068140fde2eab62af23fcd3e6525123430d61259c96260f535f",
+          "id": "claim:sinusoidal_solution"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:6bb7b656b5abd31b3c00627dba5e8313fee697814d86d7ec06bdbe558370f692",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:averaging_flow_bound",
+          "claim:averaging_residual",
+          "claim:corrector_derivative",
+          "claim:linear_lipschitz",
+          "claim:pendulum_linear_bound",
+          "claim:sine_residual",
+          "claim:sinusoidal_averaging_bound",
+          "claim:sinusoidal_solution"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:23e2a0663e2448683a74849ee70db614862623d68a63b8d6e1041f58b66c5178",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:23e2a0663e2448683a74849ee70db614862623d68a63b8d6e1041f58b66c5178"
+  }
+}

@@ -49,6 +49,9 @@ plugins:
             Scenarios, models, and Horizons: 场景、模型与视域
             Reuse and missing premises: 复用与缺失前提
             Particles and the center of mass: 粒子系统与质心
+            Dynamic Horizon links: 动态视域联络
+            Build models from shared mechanics: 用公共力学核心建立模型
+            Compose bodies, constraints, and observers: 组合物体、约束和观察系
             Two gravity models: 两种重力模型
             Code design and meaning: 代码设计与含义
             Contribute: 参与贡献
@@ -75,6 +78,9 @@ nav:
       - Scenarios, models, and Horizons: tutorials/model-and-horizon.md
       - Reuse and missing premises: tutorials/reuse.md
       - Particles and the center of mass: tutorials/micro-macro.md
+      - Dynamic Horizon links: tutorials/dynamic-horizon.md
+      - Build models from shared mechanics: tutorials/mechanical-models.md
+      - Compose bodies, constraints, and observers: tutorials/composable-mechanics.md
       - Two gravity models: tutorials/free-fall.md
       - Code design and meaning: tutorials/reading-the-code.md
   - Contribute:

@@ -104,6 +104,8 @@ M=\sum_i m_i,\qquad \langle f\rangle_m=\frac{1}{M}\sum_i m_i f_i,
 
 ## 如果还要研究时间演化
 
+0.20.0开发版中的完整动态例子见[两种实际运动及其误差界](dynamic-horizon.md)。
+
 这个 JSON 方言检查指定状态。独立的通用定理 `center_dynamics` 和 `center_flow_bound`
 研究实际运动，需要逐粒子 Newton 定律、内力抵消及明确的全时段条件。
 单状态恒等式不能替代这些前提。一个真实反例是：在 \(a(x)=x^2-1\) 中，

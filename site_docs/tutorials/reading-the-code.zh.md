@@ -42,7 +42,8 @@
 
 ## 物理定律本身也是有类型的命题
 
-下面是 [Newton.lean](https://github.com/SciMate-AI/PhysHorizon/blob/main/lean/PhysHorizon/Newton.lean)
+下面是 [Kinematics.lean](https://github.com/SciMate-AI/PhysHorizon/blob/main/lean/PhysHorizon/Kinematics.lean)
+和 [Newton.lean](https://github.com/SciMate-AI/PhysHorizon/blob/main/lean/PhysHorizon/Newton.lean)
 在已声明的牛顿惯性笛卡尔结构中使用的实际定义：
 
 ```lean

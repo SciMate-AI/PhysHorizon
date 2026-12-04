@@ -5,6 +5,8 @@
 ```python
 from physhorizon import Artifact, ArtifactRef, Bundle, evaluate, replay
 from physhorizon import installed_index, ResourceDescriptor, ResourceIndex, StatementLedger
+from physhorizon import newtonian, TheoryProfile, MechanicalScene, MechanicalModel
+from physhorizon import Observer, AffineConstraint, RigidModel, ComposedModel
 from physhorizon.discovery import describe_theorems, match_theorem, replay_application
 from physhorizon.discovery import find_contract_paths
 from physhorizon.plugins import Registry, HorizonLinkPlugin, TheoremChecker
@@ -13,6 +15,12 @@ from physhorizon.plugins import Registry, HorizonLinkPlugin, TheoremChecker
 独立注册的扩展使用显式 `registry=` 参数。
 `ResourceIndex.prepare` 只构造 Bundle，不执行它。
 构造器必须显式注册；没有构造器的资源返回 `resource_no_builder`。
+
+0.22开发源码通过 `model.constrained(constraint)` 和 `model.observed_by(observer)`
+组合不可变定义，牛顿配置还提供 `rigid_body(...)`。
+已有 `mechanics.core_models/adapter` 的 `prepare` 接受这些定义并构造请求，
+同一检查器验证受支持候选及实际联络。参数、含义和支持范围见
+[组合教程](../tutorials/composable-mechanics.md)。
 
 ## 命令行
 

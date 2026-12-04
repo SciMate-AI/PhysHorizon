@@ -96,12 +96,15 @@ def check():
         assert translated in (ROOT / original).read_text(), original
         assert original in (ROOT / translated).read_text(), translated
         assert code_blocks(ROOT / original) == code_blocks(ROOT / translated), original
-    actual_motion=re.search(r"^structure Motion .*?^  ∀ t i, m\*q.acceleration t i = force t i\n",
-                            (ROOT/"lean/PhysHorizon/Newton.lean").read_text(), re.M|re.S)
-    assert actual_motion is not None
+    actual_motion=re.search(r"^structure Motion .*?^  velocity_derivative : [^\n]*\n",
+                            (ROOT/"lean/PhysHorizon/Kinematics.lean").read_text(), re.M|re.S)
+    actual_law=re.search(r"^def SecondLaw .*?^  ∀ t i, m\*q.acceleration t i = force t i\n",
+                         (ROOT/"lean/PhysHorizon/Newton.lean").read_text(), re.M|re.S)
+    assert actual_motion is not None and actual_law is not None
+    actual_excerpt=actual_motion.group(0)+"\n"+actual_law.group(0)
     for suffix in (".md", ".zh.md"):
         law_blocks=[body for language,body in code_blocks(DOCS/("tutorials/reading-the-code"+suffix)) if language=="lean"]
-        assert law_blocks==[actual_motion.group(0)], "Law excerpt differs from actual source"
+        assert law_blocks==[actual_excerpt], "Law excerpt differs from actual source"
     search = json.loads((SITE / "search/search_index.json").read_text())
     assert {"en", "zh"}.issubset(search["config"]["lang"]), search["config"]
     assert any(doc["title"].replace("\u200b", "") == "复用与缺失前提" for doc in search["docs"])

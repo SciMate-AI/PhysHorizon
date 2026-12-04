@@ -282,3 +282,12 @@ CATALOGS = {
 
 from .mechanics_advanced_catalog import CATALOGS as ADVANCED_CATALOGS
 CATALOGS.update(ADVANCED_CATALOGS)
+
+from .mechanics_dynamics_catalog import CATALOGS as DYNAMICS_CATALOGS
+CATALOGS.update(DYNAMICS_CATALOGS)
+
+from .mechanics_completion_catalog import CATALOGS as COMPLETION_CATALOGS
+CATALOGS.update(COMPLETION_CATALOGS)
+
+from .mechanics_composition_catalog import CATALOGS as COMPOSITION_CATALOGS
+CATALOGS.update(COMPOSITION_CATALOGS)

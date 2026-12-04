@@ -29,4 +29,4 @@
 
 [完整记录](objects.json)
 
-实验摘要：`sha256:453497c1a7cf169c77599e661a2f0ac5e90e842d8762d6f29091bcb3ac0b14a9`
+实验摘要：`sha256:d4d9bf6175ab4b947cf30294846daa995f8db9c9ada565d6ad376b5813e97b4c`

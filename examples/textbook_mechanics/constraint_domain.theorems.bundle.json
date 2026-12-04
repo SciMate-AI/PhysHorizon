@@ -1,0 +1,245 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:gram_inverse_laws",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1f7115d0507efdbb7c1575ca131a3da69017c684de35c8e9cf4306ee0abe2797",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "gram_inverse_laws.universal.v1",
+        "theorem_id": "gram_inverse_laws"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4606bb34331e32e11753b08bf6a0c5c4a6af555abd588e93c15ae0e1b9591622",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:gram_positive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1f7115d0507efdbb7c1575ca131a3da69017c684de35c8e9cf4306ee0abe2797",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "gram_positive.universal.v1",
+        "theorem_id": "gram_positive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e5520ca9ab2d4a77ba9650b3b290f6f504f8f0745fba8f007ed50d45ba4477b4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:preserved_on_rank_domain",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1f7115d0507efdbb7c1575ca131a3da69017c684de35c8e9cf4306ee0abe2797",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "preserved_on_rank_domain.universal.v1",
+        "theorem_id": "preserved_on_rank_domain"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:47c8cede2d56a01fbeaf3c3a71360e098145bc72dbc8e9ec8ba0fcba90a083d4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rank_acceleration",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1f7115d0507efdbb7c1575ca131a3da69017c684de35c8e9cf4306ee0abe2797",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rank_acceleration.universal.v1",
+        "theorem_id": "rank_acceleration"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ba6ed396bce0c1882db335d250a41970dc4e5a0b7e08af7624171d33827e8c2b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.constraint_domain",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "full_row_rank",
+            "gram_inverse",
+            "trajectory_rank_domain"
+          ],
+          "laws": [
+            "constrained_newton",
+            "constraint_preservation"
+          ],
+          "observables": [],
+          "package_id": "mechanics.constraint_domain",
+          "theorems": [
+            "gram_inverse_laws",
+            "gram_positive",
+            "preserved_on_rank_domain",
+            "rank_acceleration"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:98dc05c65d16f1b58986885406943b4759bbecb2268829de99974a1d842ec000",
+        "templates": {
+          "gram_inverse_laws": "gram_inverse_laws.universal.v1",
+          "gram_positive": "gram_positive.universal.v1",
+          "preserved_on_rank_domain": "preserved_on_rank_domain.universal.v1",
+          "rank_acceleration": "rank_acceleration.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1f7115d0507efdbb7c1575ca131a3da69017c684de35c8e9cf4306ee0abe2797",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:4606bb34331e32e11753b08bf6a0c5c4a6af555abd588e93c15ae0e1b9591622",
+          "id": "claim:gram_inverse_laws"
+        },
+        {
+          "digest": "sha256:e5520ca9ab2d4a77ba9650b3b290f6f504f8f0745fba8f007ed50d45ba4477b4",
+          "id": "claim:gram_positive"
+        },
+        {
+          "digest": "sha256:47c8cede2d56a01fbeaf3c3a71360e098145bc72dbc8e9ec8ba0fcba90a083d4",
+          "id": "claim:preserved_on_rank_domain"
+        },
+        {
+          "digest": "sha256:ba6ed396bce0c1882db335d250a41970dc4e5a0b7e08af7624171d33827e8c2b",
+          "id": "claim:rank_acceleration"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1f7115d0507efdbb7c1575ca131a3da69017c684de35c8e9cf4306ee0abe2797",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:gram_inverse_laws",
+          "claim:gram_positive",
+          "claim:preserved_on_rank_domain",
+          "claim:rank_acceleration"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c93f9599ccef559d7779ddf5f47fe799b8e01d87b16b15ae776eaafe49d64f0a",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:c93f9599ccef559d7779ddf5f47fe799b8e01d87b16b15ae776eaafe49d64f0a"
+  }
+}

@@ -39,6 +39,7 @@ def default_registry(lean=True):
     from .bodies import MechanicalObjectsLink
     from .textbook_models import TextbookModelsLink
     from .coarse_graining import FiniteMomentLink
+    from .mechanical_models import CoreModelsLink
     core = implementation_digest()
     registry.register_link(FreeFallLink(core))
     registry.register_link(UniformGravityLink(core))
@@ -59,6 +60,7 @@ def default_registry(lean=True):
     registry.register_link(MechanicalObjectsLink(core))
     registry.register_link(TextbookModelsLink(core))
     registry.register_link(FiniteMomentLink(core))
+    registry.register_link(CoreModelsLink(core))
     if lean:
         from .lean_backend import LeanFreeFallChecker
         from .lean_composition import LeanScalarChainChecker, LeanUniformChecker
@@ -98,6 +100,8 @@ def default_registry(lean=True):
         registry.register_checker(LeanTextbookModelsChecker(checker.backend))
         from .coarse_graining import LeanFiniteMomentChecker
         registry.register_checker(LeanFiniteMomentChecker(checker.backend))
+        from .mechanical_models import LeanMechanicalModelChecker
+        registry.register_checker(LeanMechanicalModelChecker(checker.backend))
     return registry
 
 

@@ -165,6 +165,108 @@ def check_reuse_archive(expected_environment, contest):
                 behavior_certificates=len(a["theorem_certificates"]),mathematical_probes=len(r["mathematical_probes"]))
 
 
+def check_core_models_archive(expected_environment):
+    """Check recorded shared-model evidence bindings; never infer proofs from hashes."""
+    from physhorizon.canonical import digest
+    from physhorizon.engine import implementation_digest
+    from physhorizon.ir import Bundle
+    from physhorizon.mechanical_models import MechanicalModel,CoreModelsLink,mechanical_source
+    path=ROOT/"docs/experiments/core_models.json"
+    report=json.loads(path.read_text())
+    if (report["experiment_digest"]!=digest({k:v for k,v in report.items()if k!="experiment_digest"})
+            or report["runtime_digest"]!=implementation_digest()
+            or report["lean"]["environment_digest"]!=expected_environment
+            or report["experiment_digest"]not in(ROOT/"docs/experiments/core_models.md").read_text()):
+        raise ValueError("Shared-model archive changed; re-execute the actual experiments")
+    if len(report["experiments"])!=3 or len(report["rejections"])!=4:
+        raise ValueError("Shared-model experiment coverage changed")
+    for row in report["experiments"]+report["rejections"]:
+        bundle=Bundle.from_dict(row["bundle"])
+        o=CoreModelsLink("design_check").validate(bundle)
+        a=row["assessment"]
+        if (a["assessment_digest"]!=digest({k:v for k,v in a.items()if k!="assessment_digest"})
+                or a["runtime"]["implementation_digest"]!=implementation_digest()
+                or a["request_ref"]!=bundle.request_ref.to_dict()
+                or a["input_refs"]!=[bundle.get(k).ref.to_dict()for k in bundle.closure(bundle.request_ref.id)]
+                or a["dimensions"]["model_consistency"]["verdict"]!="pass"
+                or a["acceptance"]is not None or len(a["theorem_certificates"])!=1):
+            raise ValueError("Shared-model assessment differs from its exact inputs")
+        certificate=a["theorem_certificates"][0];details=certificate["result"]["details"]
+        if (certificate["certificate_digest"]!=digest({k:v for k,v in certificate.items()if k!="certificate_digest"})
+                or certificate["claim"]!=o["claim"].ref.to_dict()
+                or certificate["input_refs"]!=[r.to_dict()for r in o["claim"].input_refs]):
+            raise ValueError("Shared-model certificate binding changed")
+        if row in report["experiments"]:
+            definition=MechanicalModel.from_dict(row["definition"])
+            wrapper=mechanical_source(o,o["claim"].digest)
+            if (definition.request(duration="3").to_dict()!=bundle.to_dict()
+                    or a["overall"]["verdict"]!="pass" or row["replay"]["verdict"]!="pass"
+                    or not details["audit"]["kernel_checked"]
+                    or set(details["audit"]["axioms"])-{"propext","Classical.choice","Quot.sound"}
+                    or details["wrapper_source"]!=wrapper
+                    or details["wrapper_source_digest"]!=digest(dict(source=wrapper))
+                    or details["environment_digest"]!=expected_environment):
+                raise ValueError("Shared-model proof source, environment or replay changed")
+        elif (certificate["result"]["execution_state"]!="completed"
+                or details.get("reason")!="lean_rejected_candidate"
+                or certificate["result"]["verdict"]=="pass"):
+            raise ValueError("Shared-model wrong candidate was not an actual completed rejection")
+    unknown=MechanicalModel.from_dict(report["unknown_definition"])
+    stored=json.loads((ROOT/"examples/mechanical_models/unknown.definition.json").read_text())
+    if (unknown.to_dict()!=stored or list(unknown.missing_parameters)!=report["missing_parameters"]
+            or any(a.kind=="candidate_solution"for a in unknown.artifacts)
+            or report["fresh_replay"]["verdict"]!="pass"
+            or report["changed_profile_replay"]["execution_state"]!="stale"):
+        raise ValueError("Shared-model unresolved definition or replay semantics changed")
+    return dict(experiments=3,actual_rejections=4)
+
+
+def check_composed_models_archive(expected_environment):
+    """Inspect exact archived composition inputs and actual-check bindings."""
+    from physhorizon.canonical import digest
+    from physhorizon.engine import implementation_digest
+    from physhorizon.ir import Bundle
+    from physhorizon.composed_mechanics import definition_from_dict
+    from physhorizon.mechanical_models import CoreModelsLink,mechanical_source
+    report=json.loads((ROOT/"docs/experiments/composed_mechanics.json").read_text())
+    if (report["experiment_digest"]!=digest({k:v for k,v in report.items() if k!="experiment_digest"})
+            or report["runtime_digest"]!=implementation_digest()
+            or report["lean"]["environment_digest"]!=expected_environment
+            or report["experiment_digest"]not in(ROOT/"docs/experiments/composed_mechanics.md").read_text()):
+        raise ValueError("Composition archive changed; re-execute actual experiments")
+    if len(report["experiments"])!=6 or len(report["rejections"])!=10:
+        raise ValueError("Composition experiment coverage changed")
+    for good,rows in ((True,report["experiments"]),(False,report["rejections"])):
+        for row in rows:
+            b=Bundle.from_dict(row["bundle"]);o=CoreModelsLink("design_check").validate(b);a=row["assessment"]
+            if (a["assessment_digest"]!=digest({k:v for k,v in a.items() if k!="assessment_digest"})
+                    or a["runtime"]["implementation_digest"]!=implementation_digest()
+                    or a["request_ref"]!=b.request_ref.to_dict()
+                    or a["input_refs"]!=[b.get(k).ref.to_dict() for k in b.closure(b.request_ref.id)]
+                    or a["dimensions"]["model_consistency"]["verdict"]!="pass"
+                    or a["acceptance"]is not None or len(a["theorem_certificates"])!=1):
+                raise ValueError("Composition assessment lost exact inputs or independent results")
+            cert=a["theorem_certificates"][0];result=cert["result"];d=result["details"]
+            if (cert["certificate_digest"]!=digest({k:v for k,v in cert.items() if k!="certificate_digest"})
+                    or cert["claim"]!=o["claim"].ref.to_dict()
+                    or cert["input_refs"]!=[r.to_dict() for r in o["claim"].input_refs]):
+                raise ValueError("Composition certificate binding changed")
+            if good:
+                wrapper=mechanical_source(o,o["claim"].digest)
+                if (definition_from_dict(row["definition"]).request(duration="3").to_dict()!=b.to_dict()
+                        or a["overall"]["verdict"]!="pass" or row["replay"]["verdict"]!="pass"
+                        or not d["audit"]["kernel_checked"] or d["audit"]["binding_digest"]!=o["claim"].digest
+                        or set(d["audit"]["axioms"])-{"propext","Classical.choice","Quot.sound"}
+                        or d["wrapper_source"]!=wrapper or d["wrapper_source_digest"]!=digest(dict(source=wrapper))
+                        or d["environment_digest"]!=expected_environment):
+                    raise ValueError("Composition proof source, environment or replay differs")
+            elif result["execution_state"]!="completed" or d.get("reason")!="lean_rejected_candidate" or result["verdict"]=="pass":
+                raise ValueError("Incorrect composition candidate lacks an actual completed rejection")
+    if report["fresh_replay"]["verdict"]!="pass" or report["changed_observer_replay"]["execution_state"]!="stale":
+        raise ValueError("Composition replay semantics changed")
+    return dict(experiments=6,actual_rejections=10)
+
+
 def main():
     for path in project_files("*.json"):
         json.loads(path.read_text())
@@ -351,6 +453,14 @@ def main():
     builders.update({"textbook_mechanics/" + name: bundle for name, bundle in textbooks_builder.examples().items()})
     moment_builder = example_builder("coarse_graining")
     builders.update({"coarse_graining/" + name: bundle for name, bundle in moment_builder.examples().items()})
+    core_models_builder=example_builder("mechanical_models")
+    builders.update({"mechanical_models/"+name+".bundle.json":build()
+        for name,build in (("uniform",core_models_builder.build_uniform),("spring",core_models_builder.build_spring),("particles",core_models_builder.build_particles))})
+    if json.loads((ROOT/"examples/mechanical_models/unknown.definition.json").read_text())!=core_models_builder.unknown_model().to_dict():
+        raise ValueError("Stored unknown mechanical definition differs from builder")
+    composed_builder=example_builder("composable_mechanics")
+    builders.update({"composable_mechanics/"+name+".bundle.json":definition.request(duration="3")
+        for name,definition in composed_builder.definitions().items()})
     reuse_builder = example_builder("reuse")
     builders["reuse/behavior.bundle.json"] = reuse_builder.build()
     if json.loads((ROOT / "examples/reuse/statement-ledger.json").read_text()) != reuse_builder.ledger_payload():
@@ -670,6 +780,8 @@ def main():
                     digest({k:v for k,v in cert.items() if k != "certificate_digest"}) != cert["certificate_digest"]):
                 raise ValueError("Cross-horizon theorem evidence differs from its actual statement")
     reuse_counts = check_reuse_archive(contest_report["lean"]["environment_digest"], contest)
+    core_model_counts=check_core_models_archive(contest_report["lean"]["environment_digest"])
+    composition_counts=check_composed_models_archive(contest_report["lean"]["environment_digest"])
     catalog = json.loads((ROOT / "docs/research/catalog.json").read_text())
     if len(catalog["entries"]) != catalog["curated_entry_count"]:
         raise ValueError("Catalog count mismatch")
@@ -704,6 +816,8 @@ def main():
         "recorded_contest_proof_rejections":len(contest_report["proof_rejections"]),
         "curated_entries": catalog["curated_entry_count"],
         "recorded_reuse_audit": reuse_counts,
+        "recorded_core_models":core_model_counts,
+        "recorded_compositions":composition_counts,
         "scope": "Documentation, rebuildable bundles, exact guarantees/policies, evidence integrity, independent candidate source and actual-experiment source freshness; archived digests are not proofs",
     }, ensure_ascii=False, indent=2))
 

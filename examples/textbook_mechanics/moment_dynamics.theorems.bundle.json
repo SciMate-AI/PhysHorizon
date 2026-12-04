@@ -1,0 +1,608 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:center_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "center_formula.universal.v1",
+        "theorem_id": "center_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:982684e339acf32f030bd0f8bb75e348406cd67bb2b384c6b73eec4376b716f3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:exact_limit",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exact_limit.universal.v1",
+        "theorem_id": "exact_limit"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:33696467e4977db68b9f08c3f9f0de4ecf5e491ac32b3f6a3c8b0d1742849f93",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:extended_closure",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "extended_closure.universal.v1",
+        "theorem_id": "extended_closure"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8d39bcfc87dc76925a66253f4556bfc6cc44b42a173d6036e8f1f58a3f8f5466",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hidden_dynamics",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hidden_dynamics.universal.v1",
+        "theorem_id": "hidden_dynamics"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8f2c44042fa4c13128b6f15b6ec15d01186fccb7ec19fffafea7e4a878e4a912",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hidden_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hidden_formula.universal.v1",
+        "theorem_id": "hidden_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4737d2540e8c21470ad302674c91c8c10254535371b14dafd3a54cbd75c76643",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:horizon_interval",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "horizon_interval.universal.v1",
+        "theorem_id": "horizon_interval"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9d88e183d8fa52b0a21f52a0393aa44b1543d8288b364451f0ea55785fbcada8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:initial_alignment",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "initial_alignment.universal.v1",
+        "theorem_id": "initial_alignment"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9ec345051be8e5d3991622e7d73280d4d28a68e91f4467aa5818f4eb899ffa1b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:microscopic_laws",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "microscopic_laws.universal.v1",
+        "theorem_id": "microscopic_laws"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a65b53b12f821017a0377a6250d999e27e2ced3b897498b243741e86dfc07c1c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:omitted_force_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "omitted_force_bound.universal.v1",
+        "theorem_id": "omitted_force_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:10cdaa6dfd0557ea0f9b60c4e93c8c782ca0e6e17e0bb3c5f1107b16bab7e4fe",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:position_error",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "position_error.universal.v1",
+        "theorem_id": "position_error"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ced3d6828ec4522f9f1604a13f90610862c55b619024e99eb04c575542006059",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:unresolved_frequency_changes_acceleration",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "unresolved_frequency_changes_acceleration.universal.v1",
+        "theorem_id": "unresolved_frequency_changes_acceleration"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d973f65198e6982ef12fae3c51166778841165a1ca33d3ab6b05723c2936dcfd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:variance_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "variance_formula.universal.v1",
+        "theorem_id": "variance_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a24be0806c73c683fea64c4b3d52a839172e5a2d13aab6d2e4a04f883253d0ba",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:variance_uniform",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "variance_uniform.universal.v1",
+        "theorem_id": "variance_uniform"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0a76ee1a36613f7085e5dbc9c44a77a0ba4a7a7d8c2058ede0f53a38cf05afff",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_error",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_error.universal.v1",
+        "theorem_id": "velocity_error"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e0a83b625e6e74356be61f5bee67d329a9ce97fae29d1b079d1d2a240b7ae5d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_formula.universal.v1",
+        "theorem_id": "velocity_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dad5c56ce831971a6054acd6b0c4e79ca561c14a1d384111a604b69449f18e45",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.moment_dynamics",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "center_projection",
+            "hidden_separation",
+            "dynamic_closure",
+            "all_time_error"
+          ],
+          "laws": [
+            "microscopic_hooke_laws"
+          ],
+          "observables": [],
+          "package_id": "mechanics.moment_dynamics",
+          "theorems": [
+            "center_formula",
+            "exact_limit",
+            "extended_closure",
+            "hidden_dynamics",
+            "hidden_formula",
+            "horizon_interval",
+            "initial_alignment",
+            "microscopic_laws",
+            "omitted_force_bound",
+            "position_error",
+            "unresolved_frequency_changes_acceleration",
+            "variance_formula",
+            "variance_uniform",
+            "velocity_error",
+            "velocity_formula"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:15d00d91197c22912e9a98e8bf59ef5c03a30e248cdf7c4ba7fbd39e1c69c14d",
+        "templates": {
+          "center_formula": "center_formula.universal.v1",
+          "exact_limit": "exact_limit.universal.v1",
+          "extended_closure": "extended_closure.universal.v1",
+          "hidden_dynamics": "hidden_dynamics.universal.v1",
+          "hidden_formula": "hidden_formula.universal.v1",
+          "horizon_interval": "horizon_interval.universal.v1",
+          "initial_alignment": "initial_alignment.universal.v1",
+          "microscopic_laws": "microscopic_laws.universal.v1",
+          "omitted_force_bound": "omitted_force_bound.universal.v1",
+          "position_error": "position_error.universal.v1",
+          "unresolved_frequency_changes_acceleration": "unresolved_frequency_changes_acceleration.universal.v1",
+          "variance_formula": "variance_formula.universal.v1",
+          "variance_uniform": "variance_uniform.universal.v1",
+          "velocity_error": "velocity_error.universal.v1",
+          "velocity_formula": "velocity_formula.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:982684e339acf32f030bd0f8bb75e348406cd67bb2b384c6b73eec4376b716f3",
+          "id": "claim:center_formula"
+        },
+        {
+          "digest": "sha256:33696467e4977db68b9f08c3f9f0de4ecf5e491ac32b3f6a3c8b0d1742849f93",
+          "id": "claim:exact_limit"
+        },
+        {
+          "digest": "sha256:8d39bcfc87dc76925a66253f4556bfc6cc44b42a173d6036e8f1f58a3f8f5466",
+          "id": "claim:extended_closure"
+        },
+        {
+          "digest": "sha256:8f2c44042fa4c13128b6f15b6ec15d01186fccb7ec19fffafea7e4a878e4a912",
+          "id": "claim:hidden_dynamics"
+        },
+        {
+          "digest": "sha256:4737d2540e8c21470ad302674c91c8c10254535371b14dafd3a54cbd75c76643",
+          "id": "claim:hidden_formula"
+        },
+        {
+          "digest": "sha256:9d88e183d8fa52b0a21f52a0393aa44b1543d8288b364451f0ea55785fbcada8",
+          "id": "claim:horizon_interval"
+        },
+        {
+          "digest": "sha256:9ec345051be8e5d3991622e7d73280d4d28a68e91f4467aa5818f4eb899ffa1b",
+          "id": "claim:initial_alignment"
+        },
+        {
+          "digest": "sha256:a65b53b12f821017a0377a6250d999e27e2ced3b897498b243741e86dfc07c1c",
+          "id": "claim:microscopic_laws"
+        },
+        {
+          "digest": "sha256:10cdaa6dfd0557ea0f9b60c4e93c8c782ca0e6e17e0bb3c5f1107b16bab7e4fe",
+          "id": "claim:omitted_force_bound"
+        },
+        {
+          "digest": "sha256:ced3d6828ec4522f9f1604a13f90610862c55b619024e99eb04c575542006059",
+          "id": "claim:position_error"
+        },
+        {
+          "digest": "sha256:d973f65198e6982ef12fae3c51166778841165a1ca33d3ab6b05723c2936dcfd",
+          "id": "claim:unresolved_frequency_changes_acceleration"
+        },
+        {
+          "digest": "sha256:a24be0806c73c683fea64c4b3d52a839172e5a2d13aab6d2e4a04f883253d0ba",
+          "id": "claim:variance_formula"
+        },
+        {
+          "digest": "sha256:0a76ee1a36613f7085e5dbc9c44a77a0ba4a7a7d8c2058ede0f53a38cf05afff",
+          "id": "claim:variance_uniform"
+        },
+        {
+          "digest": "sha256:8e0a83b625e6e74356be61f5bee67d329a9ce97fae29d1b079d1d2a240b7ae5d",
+          "id": "claim:velocity_error"
+        },
+        {
+          "digest": "sha256:dad5c56ce831971a6054acd6b0c4e79ca561c14a1d384111a604b69449f18e45",
+          "id": "claim:velocity_formula"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:c69406d3adab0cf25230091c8c210951a7b9054af63de5a4366eed87b7106c87",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:center_formula",
+          "claim:exact_limit",
+          "claim:extended_closure",
+          "claim:hidden_dynamics",
+          "claim:hidden_formula",
+          "claim:horizon_interval",
+          "claim:initial_alignment",
+          "claim:microscopic_laws",
+          "claim:omitted_force_bound",
+          "claim:position_error",
+          "claim:unresolved_frequency_changes_acceleration",
+          "claim:variance_formula",
+          "claim:variance_uniform",
+          "claim:velocity_error",
+          "claim:velocity_formula"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:54ef5e6074b4be163db3f78e2474693d1f2b1f3f773dfc5335142d411474dc10",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:54ef5e6074b4be163db3f78e2474693d1f2b1f3f773dfc5335142d411474dc10"
+  }
+}

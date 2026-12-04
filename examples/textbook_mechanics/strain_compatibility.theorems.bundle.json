@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:saint_venant",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7de0a2a8875d86ca5442445c451e6efb8fb6115bf578b2ab36122446a5314e30",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "saint_venant.universal.v1",
+        "theorem_id": "saint_venant"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:129bc58cc99d654767c2b76c2e952dae1d6481724e6821389f7bb2076291bdca",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:strain_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7de0a2a8875d86ca5442445c451e6efb8fb6115bf578b2ab36122446a5314e30",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "strain_derivative.universal.v1",
+        "theorem_id": "strain_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dc6fe854c2061f017a09ab1b5113506f81d191189a3bf8a9dceac0de39ffd4b1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:strain_second_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7de0a2a8875d86ca5442445c451e6efb8fb6115bf578b2ab36122446a5314e30",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "strain_second_derivative.universal.v1",
+        "theorem_id": "strain_second_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f1639b34215772c75515c507dabb389e7500544973d4519540f12cbb5e0568e8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.strain_compatibility",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "third_order_displacement",
+            "infinitesimal_strain",
+            "saint_venant_compatibility"
+          ],
+          "laws": [
+            "displacement_strain"
+          ],
+          "observables": [],
+          "package_id": "mechanics.strain_compatibility",
+          "theorems": [
+            "saint_venant",
+            "strain_derivative",
+            "strain_second_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:a103728261075d4c979c98343288bba9be2340558aa106a812a31b9bc50f304f",
+        "templates": {
+          "saint_venant": "saint_venant.universal.v1",
+          "strain_derivative": "strain_derivative.universal.v1",
+          "strain_second_derivative": "strain_second_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7de0a2a8875d86ca5442445c451e6efb8fb6115bf578b2ab36122446a5314e30",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:129bc58cc99d654767c2b76c2e952dae1d6481724e6821389f7bb2076291bdca",
+          "id": "claim:saint_venant"
+        },
+        {
+          "digest": "sha256:dc6fe854c2061f017a09ab1b5113506f81d191189a3bf8a9dceac0de39ffd4b1",
+          "id": "claim:strain_derivative"
+        },
+        {
+          "digest": "sha256:f1639b34215772c75515c507dabb389e7500544973d4519540f12cbb5e0568e8",
+          "id": "claim:strain_second_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7de0a2a8875d86ca5442445c451e6efb8fb6115bf578b2ab36122446a5314e30",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:saint_venant",
+          "claim:strain_derivative",
+          "claim:strain_second_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0fbe51635dd1d1c555be0fef718d6f032b9f8c748e6f8c2b2f366781c5ab8839",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:0fbe51635dd1d1c555be0fef718d6f032b9f8c748e6f8c2b2f366781c5ab8839"
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:denominator_positive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "denominator_positive.universal.v1",
+        "theorem_id": "denominator_positive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bff35426112c0a0285d406c6463ba64e41e11bfbba7dd7bc6742c2e7e8a2df27",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:escape_at",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "escape_at.universal.v1",
+        "theorem_id": "escape_at"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f79c79bea83c20cbd91fb98c127b9fbd9ea7425f35b4d405c593fdec8aa4025f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:full_euler_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "full_euler_law.universal.v1",
+        "theorem_id": "full_euler_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:09b4bae3679aebeac324a8d202276f040549b61eec481f0c814031e9cd9a324f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:initial_bounds",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "initial_bounds.universal.v1",
+        "theorem_id": "initial_bounds"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bd550f25fb4cc43217b369c042c570de59bff40e1d8146dcea9949f1088ad5e6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:near_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "near_initial.universal.v1",
+        "theorem_id": "near_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:76967ef96b9e6d2933e29593489baba2e9ef09d06192e10bd3d9656de4fe6557",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nonlinear_escape",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonlinear_escape.universal.v1",
+        "theorem_id": "nonlinear_escape"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8384b808483613d5138fcb7ff91361ec15ed54c0e702f0482a3fa89131d1c02c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:ordered_middle_axis_unstable",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "ordered_middle_axis_unstable.universal.v1",
+        "theorem_id": "ordered_middle_axis_unstable"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:06dc299850838553cf9a8f182677a38811052774aee3c7f5326dd9a637333311",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulse_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulse_derivative.universal.v1",
+        "theorem_id": "pulse_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:996f57cd6e997b914b421e76cbb020c29e10965c3d96e02ff4f34166fbc69d45",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulse_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulse_identity.universal.v1",
+        "theorem_id": "pulse_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:45849e2fecad7dc3bc5acf7c02ae096c59ddb806028cf1f5b638ecae015c8105",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:switch_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "switch_derivative.universal.v1",
+        "theorem_id": "switch_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c624be28c0a5025b761ac3683c520f4d4067edd8dab5a0795cd7c162aa69d0a8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.rigid_nonlinear_escape",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "full_euler_escape_family",
+            "ordered_inertia",
+            "arbitrarily_small_perturbation"
+          ],
+          "laws": [
+            "euler_body_dynamics",
+            "nonlinear_middle_axis_instability"
+          ],
+          "observables": [],
+          "package_id": "mechanics.rigid_nonlinear_escape",
+          "theorems": [
+            "denominator_positive",
+            "escape_at",
+            "full_euler_law",
+            "initial_bounds",
+            "near_initial",
+            "nonlinear_escape",
+            "ordered_middle_axis_unstable",
+            "pulse_derivative",
+            "pulse_identity",
+            "switch_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:2b23d4b479bd5a69c06e7b8c944869d6e9678a8e846dada21d0c6c2343b195f0",
+        "templates": {
+          "denominator_positive": "denominator_positive.universal.v1",
+          "escape_at": "escape_at.universal.v1",
+          "full_euler_law": "full_euler_law.universal.v1",
+          "initial_bounds": "initial_bounds.universal.v1",
+          "near_initial": "near_initial.universal.v1",
+          "nonlinear_escape": "nonlinear_escape.universal.v1",
+          "ordered_middle_axis_unstable": "ordered_middle_axis_unstable.universal.v1",
+          "pulse_derivative": "pulse_derivative.universal.v1",
+          "pulse_identity": "pulse_identity.universal.v1",
+          "switch_derivative": "switch_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:bff35426112c0a0285d406c6463ba64e41e11bfbba7dd7bc6742c2e7e8a2df27",
+          "id": "claim:denominator_positive"
+        },
+        {
+          "digest": "sha256:f79c79bea83c20cbd91fb98c127b9fbd9ea7425f35b4d405c593fdec8aa4025f",
+          "id": "claim:escape_at"
+        },
+        {
+          "digest": "sha256:09b4bae3679aebeac324a8d202276f040549b61eec481f0c814031e9cd9a324f",
+          "id": "claim:full_euler_law"
+        },
+        {
+          "digest": "sha256:bd550f25fb4cc43217b369c042c570de59bff40e1d8146dcea9949f1088ad5e6",
+          "id": "claim:initial_bounds"
+        },
+        {
+          "digest": "sha256:76967ef96b9e6d2933e29593489baba2e9ef09d06192e10bd3d9656de4fe6557",
+          "id": "claim:near_initial"
+        },
+        {
+          "digest": "sha256:8384b808483613d5138fcb7ff91361ec15ed54c0e702f0482a3fa89131d1c02c",
+          "id": "claim:nonlinear_escape"
+        },
+        {
+          "digest": "sha256:06dc299850838553cf9a8f182677a38811052774aee3c7f5326dd9a637333311",
+          "id": "claim:ordered_middle_axis_unstable"
+        },
+        {
+          "digest": "sha256:996f57cd6e997b914b421e76cbb020c29e10965c3d96e02ff4f34166fbc69d45",
+          "id": "claim:pulse_derivative"
+        },
+        {
+          "digest": "sha256:45849e2fecad7dc3bc5acf7c02ae096c59ddb806028cf1f5b638ecae015c8105",
+          "id": "claim:pulse_identity"
+        },
+        {
+          "digest": "sha256:c624be28c0a5025b761ac3683c520f4d4067edd8dab5a0795cd7c162aa69d0a8",
+          "id": "claim:switch_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8d198997d27154a7defbc2b8f7b2de5c0919a3fd98914aa9521416315436091d",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:denominator_positive",
+          "claim:escape_at",
+          "claim:full_euler_law",
+          "claim:initial_bounds",
+          "claim:near_initial",
+          "claim:nonlinear_escape",
+          "claim:ordered_middle_axis_unstable",
+          "claim:pulse_derivative",
+          "claim:pulse_identity",
+          "claim:switch_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d39745277212113001fb04eccaf75a63492848835dfe7077f67b140cd922e460",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:d39745277212113001fb04eccaf75a63492848835dfe7077f67b140cd922e460"
+  }
+}

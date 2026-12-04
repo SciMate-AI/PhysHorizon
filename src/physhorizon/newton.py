@@ -14,6 +14,7 @@ from .plugins import Capability, check_claims
 from .quantities import QuantityValue, unit_dimension
 from .intervals import rational
 from .theory_catalog import package_payload as catalog_package
+from .profiles import newtonian_conventions
 
 DIALECT = "physhorizon.newton_particle/0.1"
 PLUGIN_ID = "mechanics.newton_constant_force"
@@ -33,6 +34,7 @@ def quantities(values,unit):
 
 
 def build_newton(mass="2",position=("0","1","-1"),velocity=("1","0","2"),force=("4","0","-2"),duration="3",boost=("1/2","-1","0")):
+    conventions = newtonian_conventions(len(position))
     items={}
     def add(key,kind,p,refs=()):
         items[key]=Artifact.create(key,kind,DIALECT,p,[items[r].ref for r in refs]);return items[key]
@@ -41,7 +43,7 @@ def build_newton(mass="2",position=("0","1","-1"),velocity=("1","0","2"),force=(
     add("scenario","scenario",dict(source_refs=["source"],entities=[{"id":"particle","sort":"point_particle"}],
         parameter_slots={"mass":{"kind":"Unknown"},"initial_state":{"kind":"Unknown"},"external_force":{"kind":"Unknown"}}),["source"])
     add("context","model_context",dict(scenario_ref="scenario",source_refs=["source"],dimension=len(position),
-        frame="inertial_cartesian",unit_system="SI",assumptions=["point_particle","fixed_positive_mass","constant_net_force"],
+        frame=conventions["frame"],unit_system=conventions["unit_system"],assumptions=["point_particle","fixed_positive_mass","constant_net_force"],
         mass=quantities([mass],"kg")[0],initial_position=quantities(position,"m"),initial_velocity=quantities(velocity,"m/s"),
         net_force=quantities(force,"N")),["scenario","source"])
     add("package","theory_package",package_payload())
@@ -166,6 +168,9 @@ def newton_source(o,binding):
     proofs += ["momentum_derivative mass motion (fun _ => force) law","kinetic_derivative mass motion (fun _ => force) law",
         f"energy_conservation mass motion (fun _ => force) law potential {literal(o['T'])} (fun t _ => conservative t)",
         "(galilean_invariance mass motion (fun _ => force) origin boost).mpr law"]
+    source+="def sharedProblem : PhysHorizon.MechanicalModels.Particle "+str(n)+" := ⟨mass,positive,Set.univ,fun _ _ => force⟩\ndef sharedContext := PhysHorizon.MechanicalModels.initialContext q0 v0\n"
+    expected.append("(sharedProblem.model sharedContext).realizes motion")
+    proofs.append("⟨trivial,constant_force_initial mass q0 v0 force,trivial,fun t _ i => law t i⟩")
     return audit(source," ∧ ".join("("+x+")"for x in expected),"⟨"+",".join(proofs)+"⟩",binding)
 
 

@@ -1,0 +1,343 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:forced_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "forced_unique.universal.v1",
+        "theorem_id": "forced_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5b88ffe76893991cf23d2cd519f993f49ce2f998f0d891c543fb4107bc39be31",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nonresonant_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonresonant_initial.universal.v1",
+        "theorem_id": "nonresonant_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3326f6e979c004fb5526e5696e41ed078a061777f368fd1c207b66469b8d7f9d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nonresonant_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nonresonant_law.universal.v1",
+        "theorem_id": "nonresonant_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9984d47180097ca62fac7d1921a5833b00a09476de2cdd686ffbe81834dae3f5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:resonant_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "resonant_initial.universal.v1",
+        "theorem_id": "resonant_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:47ec540db34b60d069ea264fff50be6c9fb099cadc9fd80dd74e36eb82011e8e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:resonant_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "resonant_law.universal.v1",
+        "theorem_id": "resonant_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:17dc0bb3dd4234efdb27d58c30771187ed6c6e6e031dc1e0f26ce44ada54f3c3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:resonant_nonzero",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "resonant_nonzero.universal.v1",
+        "theorem_id": "resonant_nonzero"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dd2182bd2423c15cf9ea3250bcd29e40c567cdcf7d906fcde3fd7ed5f4c31f57",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:secular_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "secular_equation.universal.v1",
+        "theorem_id": "secular_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:16749172132273eec3b13e87eafcbb0f049c3b63fde51415386ff9382406c042",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.resonance",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "resonant_secular_motion",
+            "nonresonant_response",
+            "forced_initial_value"
+          ],
+          "laws": [
+            "forced_oscillator"
+          ],
+          "observables": [],
+          "package_id": "mechanics.resonance",
+          "theorems": [
+            "forced_unique",
+            "nonresonant_initial",
+            "nonresonant_law",
+            "resonant_initial",
+            "resonant_law",
+            "resonant_nonzero",
+            "secular_equation"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:4f26d1b40525ea9766ddbf01b557e534d3189c6ff28ec1db9e95d422cb1523df",
+        "templates": {
+          "forced_unique": "forced_unique.universal.v1",
+          "nonresonant_initial": "nonresonant_initial.universal.v1",
+          "nonresonant_law": "nonresonant_law.universal.v1",
+          "resonant_initial": "resonant_initial.universal.v1",
+          "resonant_law": "resonant_law.universal.v1",
+          "resonant_nonzero": "resonant_nonzero.universal.v1",
+          "secular_equation": "secular_equation.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:5b88ffe76893991cf23d2cd519f993f49ce2f998f0d891c543fb4107bc39be31",
+          "id": "claim:forced_unique"
+        },
+        {
+          "digest": "sha256:3326f6e979c004fb5526e5696e41ed078a061777f368fd1c207b66469b8d7f9d",
+          "id": "claim:nonresonant_initial"
+        },
+        {
+          "digest": "sha256:9984d47180097ca62fac7d1921a5833b00a09476de2cdd686ffbe81834dae3f5",
+          "id": "claim:nonresonant_law"
+        },
+        {
+          "digest": "sha256:47ec540db34b60d069ea264fff50be6c9fb099cadc9fd80dd74e36eb82011e8e",
+          "id": "claim:resonant_initial"
+        },
+        {
+          "digest": "sha256:17dc0bb3dd4234efdb27d58c30771187ed6c6e6e031dc1e0f26ce44ada54f3c3",
+          "id": "claim:resonant_law"
+        },
+        {
+          "digest": "sha256:dd2182bd2423c15cf9ea3250bcd29e40c567cdcf7d906fcde3fd7ed5f4c31f57",
+          "id": "claim:resonant_nonzero"
+        },
+        {
+          "digest": "sha256:16749172132273eec3b13e87eafcbb0f049c3b63fde51415386ff9382406c042",
+          "id": "claim:secular_equation"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:053d3f6de9c38982925ba5ff7d8ea3969ab7e01e6ea77deb265291fa5b9d23ee",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:forced_unique",
+          "claim:nonresonant_initial",
+          "claim:nonresonant_law",
+          "claim:resonant_initial",
+          "claim:resonant_law",
+          "claim:resonant_nonzero",
+          "claim:secular_equation"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c9d140a9a84161077b055f5baa0b735e834d705afef28dc10a2060ba5de61c11",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:c9d140a9a84161077b055f5baa0b735e834d705afef28dc10a2060ba5de61c11"
+  }
+}

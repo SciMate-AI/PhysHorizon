@@ -1,0 +1,411 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:centered_average",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "centered_average.universal.v1",
+        "theorem_id": "centered_average"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:243715229948e5d39a4de8695156455d06eea7644582a6fc16ef702079611e19",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:cubic_closure",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "cubic_closure.universal.v1",
+        "theorem_id": "cubic_closure"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:528e01475b37f6693a7b5af7673f0090912526285d24404ef7f2a7954aeaec28",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:equal_variance_different_skewness",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "equal_variance_different_skewness.universal.v1",
+        "theorem_id": "equal_variance_different_skewness"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6100e3519952c26c977c82c292b51b0e6951e0f9dab9474d5b33c62da521b9c3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:exact_memory_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exact_memory_equation.universal.v1",
+        "theorem_id": "exact_memory_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2b4297d22c0fd4b92fd38821b4db2dfba416194d91358788756f55d03151b085",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:forced_representation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "forced_representation.universal.v1",
+        "theorem_id": "forced_representation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e8b2a93303f83ab49e8ac78b16a55e8095a11d40709d43fd99aad82bd095a680",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hidden_elimination",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hidden_elimination.universal.v1",
+        "theorem_id": "hidden_elimination"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8b4f61d14a96aae2bc81c4b0afdb59d0ed418686b153fe5dd38cc604e82aadcf",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:memory_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "memory_bound.universal.v1",
+        "theorem_id": "memory_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3f8fee76be1bb23e55e8ce6d51b4e067184a971320676f50deb3660a35e874df",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:particle_projection_memory",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "particle_projection_memory.universal.v1",
+        "theorem_id": "particle_projection_memory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:50b2927bc5b2b7a41b67c1f59aee87f44c6a0cb0b58f66c3b1ae0495ddc5ae34",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:third_moment_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "third_moment_identity.universal.v1",
+        "theorem_id": "third_moment_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0fa45147109771ae7a4e9463f14807d54efed3e436f974cfcdd5aede7b9092ea",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.memory_link",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "hidden_oscillator",
+            "retained_motion",
+            "memory_integral",
+            "third_mass_moment"
+          ],
+          "laws": [
+            "exact_memory_equation",
+            "cubic_moment_closure"
+          ],
+          "observables": [],
+          "package_id": "mechanics.memory_link",
+          "theorems": [
+            "centered_average",
+            "cubic_closure",
+            "equal_variance_different_skewness",
+            "exact_memory_equation",
+            "forced_representation",
+            "hidden_elimination",
+            "memory_bound",
+            "particle_projection_memory",
+            "third_moment_identity"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:596c2735819042beb3d8ec7572529e8caa2f4907cfbb3f5c9598799369ca1e44",
+        "templates": {
+          "centered_average": "centered_average.universal.v1",
+          "cubic_closure": "cubic_closure.universal.v1",
+          "equal_variance_different_skewness": "equal_variance_different_skewness.universal.v1",
+          "exact_memory_equation": "exact_memory_equation.universal.v1",
+          "forced_representation": "forced_representation.universal.v1",
+          "hidden_elimination": "hidden_elimination.universal.v1",
+          "memory_bound": "memory_bound.universal.v1",
+          "particle_projection_memory": "particle_projection_memory.universal.v1",
+          "third_moment_identity": "third_moment_identity.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:243715229948e5d39a4de8695156455d06eea7644582a6fc16ef702079611e19",
+          "id": "claim:centered_average"
+        },
+        {
+          "digest": "sha256:528e01475b37f6693a7b5af7673f0090912526285d24404ef7f2a7954aeaec28",
+          "id": "claim:cubic_closure"
+        },
+        {
+          "digest": "sha256:6100e3519952c26c977c82c292b51b0e6951e0f9dab9474d5b33c62da521b9c3",
+          "id": "claim:equal_variance_different_skewness"
+        },
+        {
+          "digest": "sha256:2b4297d22c0fd4b92fd38821b4db2dfba416194d91358788756f55d03151b085",
+          "id": "claim:exact_memory_equation"
+        },
+        {
+          "digest": "sha256:e8b2a93303f83ab49e8ac78b16a55e8095a11d40709d43fd99aad82bd095a680",
+          "id": "claim:forced_representation"
+        },
+        {
+          "digest": "sha256:8b4f61d14a96aae2bc81c4b0afdb59d0ed418686b153fe5dd38cc604e82aadcf",
+          "id": "claim:hidden_elimination"
+        },
+        {
+          "digest": "sha256:3f8fee76be1bb23e55e8ce6d51b4e067184a971320676f50deb3660a35e874df",
+          "id": "claim:memory_bound"
+        },
+        {
+          "digest": "sha256:50b2927bc5b2b7a41b67c1f59aee87f44c6a0cb0b58f66c3b1ae0495ddc5ae34",
+          "id": "claim:particle_projection_memory"
+        },
+        {
+          "digest": "sha256:0fa45147109771ae7a4e9463f14807d54efed3e436f974cfcdd5aede7b9092ea",
+          "id": "claim:third_moment_identity"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4201c0da271e454e084e18ec5876015e183547083f5e0d446b26a8dd64184808",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:centered_average",
+          "claim:cubic_closure",
+          "claim:equal_variance_different_skewness",
+          "claim:exact_memory_equation",
+          "claim:forced_representation",
+          "claim:hidden_elimination",
+          "claim:memory_bound",
+          "claim:particle_projection_memory",
+          "claim:third_moment_identity"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f0a313aacf4b14780d74c477215d1a8b746bbbea6c58b968873272c9aa21e47e",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:f0a313aacf4b14780d74c477215d1a8b746bbbea6c58b968873272c9aa21e47e"
+  }
+}

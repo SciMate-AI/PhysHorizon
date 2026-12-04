@@ -116,7 +116,12 @@ class LeanBackend:
                            "WeakComputation", "Relu", "Newton", "Mechanics", "Frames", "Bodies", "Analytical",
                            "Lagrangian", "Coordinates", "Nonholonomic", "Oscillations", "RigidDynamics", "Canonical", "Continuum",
                            "Variational", "Orbits", "HamiltonJacobi", "Nonlinear", "MechanicsInstances",
-                           "KeplerTime", "TimeCoordinates", "ConstrainedFlow", "Impacts", "OpenSystems", "RigidStability", "PhaseGeometry", "ActionAngle", "CoarseGraining", "Behavior", "Discovery"):
+                           "KeplerTime", "TimeCoordinates", "ConstrainedFlow", "Impacts", "OpenSystems", "RigidStability", "PhaseGeometry", "ActionAngle", "CoarseGraining", "Behavior", "Discovery",
+                           "HamiltonFlow", "EulerAngles", "HeavyTop", "ContinuumIntegral", "MomentDynamics", "Perturbation", "Resonance", "Bifurcation",
+                           "ConstraintDomain", "ControlVolumes", "DifferentialGeometry", "ElasticBoundary", "GeneratingImplicit",
+                           "HamiltonExistence", "ManifoldDynamics", "MemoryLink", "NonlinearEscape", "NonlinearStability",
+                           "OrbitPeriod", "ParabolicKepler", "SpectralFloquet", "StrainCompatibility", "TopQuadrature", "HyperbolicKepler",
+                           "Kinematics", "MechanicalModels", "MechanicalComposition"):
                 if not (self.project / f".lake/build/lib/lean/PhysHorizon/{module}.olean").is_file():
                     status["reason"] = "lean_project_not_built"
                     return status

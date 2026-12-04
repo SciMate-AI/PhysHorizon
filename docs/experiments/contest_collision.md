@@ -41,10 +41,14 @@ t_*=\frac{\sqrt3\,l}{4v_0},\qquad d_{\min}=\frac l6,
 
 完整存档：[实际实验与反证证书](contest_collision.json)、[正确交卷 Assessment](../../examples/contest_collision/assessment.json)、[错误答案 Assessment](../../examples/contest_collision/wrong-answer.assessment.json)。实际重放会重做 Lean 检查，存档的摘要仅用于检查内容和版本一致。
 
-实验摘要：`sha256:fa878dfd1daf75050c25e4b6a7fd330e758d3265fdb4d4d32c9bd83ef1280996`。
+实验摘要：`sha256:4188b727c9637c59bc78c5ea6096e343a2f2df61d74933b7413be29e4b441408`。
 
 首次交卷阶段完整回归（历史记录）：`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v` 的 **194 项全部通过、无跳过**（1287.494 秒），其中新增 8 项。`python3 tools/check_design.py` 通过，覆盖 62 个可重建 bundle 和本题存档的源码／输入／证据绑定；原自由落体样例重新构建后摘要不变。完整回归日志保存在本地 `.physhorizon/contest-collision/full-regression.log`。
 
 2026-12-03／v0.18运行时及新Lean环境下，已重新执行正确交卷、独立反证、错误答案分维保留、六项拒绝与新后端重放，并更新全部存档。答案主证书同时检查SubmissionSpec、一般ObservationSpec及报告表达式；Scenario／Model／Problem／Submission四层源码和provenance账本均绑定。本地方言0.2、共12工件。完整系统回归见architecture.md的v0.20记录。
 
 2026-12-03 / v0.19 runtime distribution update: the two submission certificates, independent mathematical refutation, three semantic rejections, three proof rejections, wrong-answer independent results, and fresh-backend replay were actually rerun and archived. The source/model/submission semantics are unchanged. See architecture v0.21 for release validation.
+
+2026-12-03 / 0.20.0 development mechanics expansion: actually regenerated both certificates, the independent refutation, six rejection checks and fresh-backend replay under the 69-module environment. The question, laws, proposed submission and acceptance statement are unchanged.
+
+2026-12-04 / 0.21.0 公共力学核心：实际重跑两项主证书、独立反证、六项拒绝检查及新后端重放，并归档本次原始输出。采用71模块环境，题目和交卷语义保持。

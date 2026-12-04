@@ -27,7 +27,7 @@ def main():
         script = r'''
 import json, os
 from pathlib import Path
-from physhorizon import installed_index, evaluate
+from physhorizon import installed_index, evaluate, MechanicalScene, newtonian, Observer
 from physhorizon.engine import default_registry
 from physhorizon.installation import doctor, source_project, source_fingerprint, materialize_project
 from physhorizon.lean_backend import LeanBackend
@@ -45,16 +45,40 @@ b = index.prepare("core.certified_theorems/scalar_triangle",{})
 a = evaluate(b,default_registry(lean=False))
 assert a["overall"]["execution_state"] == "pending"
 assert a["dimensions"]["model_consistency"]["verdict"] == "pass"
+scene = MechanicalScene.create("An explicitly chosen spring representation.")
+definition = newtonian(dimension=2).particle(scene,"body",mass="2",
+    position=["1","-1"],velocity=["0","2"],law=dict(kind="hooke",stiffness="3"))
+assert not any(item.kind == "candidate_solution" for item in definition.artifacts)
+spring = index.prepare("mechanics.core_models/adapter",dict(definition=definition.to_dict(),duration="3"))
+assert spring.get("scenario").ref == scene.artifacts[1].ref
+pending = evaluate(spring,default_registry(lean=False))
+assert pending["dimensions"]["model_consistency"]["verdict"] == "pass"
+assert pending["overall"]["execution_state"] == "pending"
 ready = LeanBackend().status()["available"]
+models_checked = 0
 if ready:
     from physhorizon import replay
     checked = evaluate(b)
     assert checked["overall"]["verdict"] == "pass", checked["overall"]
     assert replay(b,checked)["verdict"] == "pass"
+    system_scene = MechanicalScene.create("Two particles.",entity_ids=("a","b"))
+    system = newtonian(dimension=1).particles(system_scene,[
+        dict(entity_id="a",mass="1",position=["0"],velocity=["1"],law=dict(kind="constant",force=["2"])),
+        dict(entity_id="b",mass="2",position=["2"],velocity=["-1"],law=dict(kind="constant",force=["-1"]))])
+    registry = default_registry()
+    observer = Observer.cartesian(dimension=2,origin=["0","0"],velocity=["0","0"],acceleration=["1","0"])
+    composed = index.prepare("mechanics.core_models/adapter",dict(definition=definition.observed_by(observer).to_dict(),duration="3"))
+    for bundle in (spring,system.request(duration="3"),composed):
+        assessment = evaluate(bundle,registry)
+        assert assessment["overall"]["verdict"] == "pass", assessment["overall"]
+        assert assessment["acceptance"] is None
+        assert assessment["theorem_certificates"][0]["result"]["details"]["audit"]["kernel_checked"]
+        assert replay(bundle,assessment,default_registry())["verdict"] == "pass"
+        models_checked += 1
 elif os.environ.get("PHYSHORIZON_SMOKE_REQUIRE_LEAN") == "1":
     raise AssertionError(doctor())
 print(json.dumps(dict(result="isolated_wheel_passed",resources=len(index.snapshot()["resources"]),
-    source_modules=module_count,actual_lean_checked=ready,doctor=doctor())))
+    source_modules=module_count,actual_lean_checked=ready,shared_models_checked=models_checked,doctor=doctor())))
 '''
         # Selecting the source project's backend is explicit and never implicit setup.
         if args.require_lean and "PHYSHORIZON_LEAN_PROJECT" not in env:

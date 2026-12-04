@@ -1,0 +1,344 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:closed_interval_mass",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "closed_interval_mass.universal.v1",
+        "theorem_id": "closed_interval_mass"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:82d3f9d34052773e3bb846b3b9fd5c3a1db8e6f779c1cb2dd0161c3f27fdb3cc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:control_interval_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "control_interval_balance.universal.v1",
+        "theorem_id": "control_interval_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dabfd98bbbb585d3d23220060c07af6a276fd28e83c83db5f3d9fd5067d0e4b4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:fixed_end_boundary",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "fixed_end_boundary.universal.v1",
+        "theorem_id": "fixed_end_boundary"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1eb96a45e13c8b464b7142b640e736d6fe13577a5db66ec4b6fccfb45b2050e2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:mass_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "mass_derivative.universal.v1",
+        "theorem_id": "mass_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:26b964134409cf9c6392bbf41e64b92114e717386b1a6c847ff6022e3cc470e8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:spatial_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "spatial_derivative.universal.v1",
+        "theorem_id": "spatial_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8c516b2aa174b8f8e8da5f8192b5a1853b41f090d0d50d224a0ab483826ca669",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:standing_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "standing_initial.universal.v1",
+        "theorem_id": "standing_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:702a480f0f2da5a5c7570c47f0fcdc71b7a443645069b52c03b60d8e3896a9af",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:standing_wave_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "standing_wave_law.universal.v1",
+        "theorem_id": "standing_wave_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3633241191837acbcf4987960fcc1f7f5454165799d9a262a73a821363e576d4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.continuum_integral",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "control_interval_mass",
+            "boundary_mass_flux",
+            "elastic_standing_wave"
+          ],
+          "laws": [
+            "continuity",
+            "wave_equation"
+          ],
+          "observables": [],
+          "package_id": "mechanics.continuum_integral",
+          "theorems": [
+            "closed_interval_mass",
+            "control_interval_balance",
+            "fixed_end_boundary",
+            "mass_derivative",
+            "spatial_derivative",
+            "standing_initial",
+            "standing_wave_law"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:fa689f6a81639657e9c51f41660d8389fc3442b8579e07342bac0290638df48a",
+        "templates": {
+          "closed_interval_mass": "closed_interval_mass.universal.v1",
+          "control_interval_balance": "control_interval_balance.universal.v1",
+          "fixed_end_boundary": "fixed_end_boundary.universal.v1",
+          "mass_derivative": "mass_derivative.universal.v1",
+          "spatial_derivative": "spatial_derivative.universal.v1",
+          "standing_initial": "standing_initial.universal.v1",
+          "standing_wave_law": "standing_wave_law.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:82d3f9d34052773e3bb846b3b9fd5c3a1db8e6f779c1cb2dd0161c3f27fdb3cc",
+          "id": "claim:closed_interval_mass"
+        },
+        {
+          "digest": "sha256:dabfd98bbbb585d3d23220060c07af6a276fd28e83c83db5f3d9fd5067d0e4b4",
+          "id": "claim:control_interval_balance"
+        },
+        {
+          "digest": "sha256:1eb96a45e13c8b464b7142b640e736d6fe13577a5db66ec4b6fccfb45b2050e2",
+          "id": "claim:fixed_end_boundary"
+        },
+        {
+          "digest": "sha256:26b964134409cf9c6392bbf41e64b92114e717386b1a6c847ff6022e3cc470e8",
+          "id": "claim:mass_derivative"
+        },
+        {
+          "digest": "sha256:8c516b2aa174b8f8e8da5f8192b5a1853b41f090d0d50d224a0ab483826ca669",
+          "id": "claim:spatial_derivative"
+        },
+        {
+          "digest": "sha256:702a480f0f2da5a5c7570c47f0fcdc71b7a443645069b52c03b60d8e3896a9af",
+          "id": "claim:standing_initial"
+        },
+        {
+          "digest": "sha256:3633241191837acbcf4987960fcc1f7f5454165799d9a262a73a821363e576d4",
+          "id": "claim:standing_wave_law"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7eaaeee21840d91196c8ecc2da609404506880de9f391dcdad3d212197836da3",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:closed_interval_mass",
+          "claim:control_interval_balance",
+          "claim:fixed_end_boundary",
+          "claim:mass_derivative",
+          "claim:spatial_derivative",
+          "claim:standing_initial",
+          "claim:standing_wave_law"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4426ca5710741b71369d7bca699bad706c37c3853d01ce8518070b671799ee33",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:4426ca5710741b71369d7bca699bad706c37c3853d01ce8518070b671799ee33"
+  }
+}

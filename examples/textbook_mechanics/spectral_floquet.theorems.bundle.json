@@ -1,0 +1,443 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:floquet_factorization",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "floquet_factorization.universal.v1",
+        "theorem_id": "floquet_factorization"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4564588246fff375bca3ae5d7c28e2fa3c585a128b49a7e4aed1346c5e904a0c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:floquet_periodicity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "floquet_periodicity.universal.v1",
+        "theorem_id": "floquet_periodicity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0ba3695279cb726c3103ee5cb6c924c080f1c84697ff2c27aa108accc9e15896",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inverse_exponential",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inverse_exponential.universal.v1",
+        "theorem_id": "inverse_exponential"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bdf12ee5b592c1e7305fe462ffa97210a4923043f1196c95c596cca3ebfa64f3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:matrix_product_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "matrix_product_derivative.universal.v1",
+        "theorem_id": "matrix_product_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b2b313ee326428c733c6aebe8d13a39eab87c008e50c19aa305466a2031c8cb8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:monodromy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "monodromy.universal.v1",
+        "theorem_id": "monodromy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:52c25951ebb30fc53a41e6450159d4f287fdec90ec2296eba5299929fe0da277",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:periodic_multiplier",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "periodic_multiplier.universal.v1",
+        "theorem_id": "periodic_multiplier"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:baf7eb3440df34552da973bd09e39f13593be414b1dff3d989b2cf49a3d956cb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rayleigh_extremum_is_mode",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rayleigh_extremum_is_mode.universal.v1",
+        "theorem_id": "rayleigh_extremum_is_mode"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a49450de16ac0ccec54d319fdc15595ad7fda8426dc3c61ea4293923cdbdf631",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:scalar_floquet",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "scalar_floquet.universal.v1",
+        "theorem_id": "scalar_floquet"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7c5978703f7268ebae1c4eaa67fcf9191b293a3b005299f4e0d8e2a3846b98c7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:spectral_energy_bounds",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "spectral_energy_bounds.universal.v1",
+        "theorem_id": "spectral_energy_bounds"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:df9410fc8fa07de7299d7cf10439011bb94fab9402d0f14dfcb61bd8ca6368b8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:transported_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "transported_solution.universal.v1",
+        "theorem_id": "transported_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2a833dbbafc94bc5280cd33a3b4e7f3c9c867c07e372710d77c5062dea039d21",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.spectral_floquet",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "rayleigh_extremum",
+            "modal_energy_bounds",
+            "fundamental_matrix",
+            "monodromy"
+          ],
+          "laws": [
+            "periodic_linear_system"
+          ],
+          "observables": [],
+          "package_id": "mechanics.spectral_floquet",
+          "theorems": [
+            "floquet_factorization",
+            "floquet_periodicity",
+            "inverse_exponential",
+            "matrix_product_derivative",
+            "monodromy",
+            "periodic_multiplier",
+            "rayleigh_extremum_is_mode",
+            "scalar_floquet",
+            "spectral_energy_bounds",
+            "transported_solution"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:c8fd02ab4fc43414bb95241a20b3dca67a01372f8e5d3196fd810ce93919de92",
+        "templates": {
+          "floquet_factorization": "floquet_factorization.universal.v1",
+          "floquet_periodicity": "floquet_periodicity.universal.v1",
+          "inverse_exponential": "inverse_exponential.universal.v1",
+          "matrix_product_derivative": "matrix_product_derivative.universal.v1",
+          "monodromy": "monodromy.universal.v1",
+          "periodic_multiplier": "periodic_multiplier.universal.v1",
+          "rayleigh_extremum_is_mode": "rayleigh_extremum_is_mode.universal.v1",
+          "scalar_floquet": "scalar_floquet.universal.v1",
+          "spectral_energy_bounds": "spectral_energy_bounds.universal.v1",
+          "transported_solution": "transported_solution.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:4564588246fff375bca3ae5d7c28e2fa3c585a128b49a7e4aed1346c5e904a0c",
+          "id": "claim:floquet_factorization"
+        },
+        {
+          "digest": "sha256:0ba3695279cb726c3103ee5cb6c924c080f1c84697ff2c27aa108accc9e15896",
+          "id": "claim:floquet_periodicity"
+        },
+        {
+          "digest": "sha256:bdf12ee5b592c1e7305fe462ffa97210a4923043f1196c95c596cca3ebfa64f3",
+          "id": "claim:inverse_exponential"
+        },
+        {
+          "digest": "sha256:b2b313ee326428c733c6aebe8d13a39eab87c008e50c19aa305466a2031c8cb8",
+          "id": "claim:matrix_product_derivative"
+        },
+        {
+          "digest": "sha256:52c25951ebb30fc53a41e6450159d4f287fdec90ec2296eba5299929fe0da277",
+          "id": "claim:monodromy"
+        },
+        {
+          "digest": "sha256:baf7eb3440df34552da973bd09e39f13593be414b1dff3d989b2cf49a3d956cb",
+          "id": "claim:periodic_multiplier"
+        },
+        {
+          "digest": "sha256:a49450de16ac0ccec54d319fdc15595ad7fda8426dc3c61ea4293923cdbdf631",
+          "id": "claim:rayleigh_extremum_is_mode"
+        },
+        {
+          "digest": "sha256:7c5978703f7268ebae1c4eaa67fcf9191b293a3b005299f4e0d8e2a3846b98c7",
+          "id": "claim:scalar_floquet"
+        },
+        {
+          "digest": "sha256:df9410fc8fa07de7299d7cf10439011bb94fab9402d0f14dfcb61bd8ca6368b8",
+          "id": "claim:spectral_energy_bounds"
+        },
+        {
+          "digest": "sha256:2a833dbbafc94bc5280cd33a3b4e7f3c9c867c07e372710d77c5062dea039d21",
+          "id": "claim:transported_solution"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:46e5aa2bb855256ce40e0bf89814ce66b2713fd38244868fbbd9bbbf4e57d785",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:floquet_factorization",
+          "claim:floquet_periodicity",
+          "claim:inverse_exponential",
+          "claim:matrix_product_derivative",
+          "claim:monodromy",
+          "claim:periodic_multiplier",
+          "claim:rayleigh_extremum_is_mode",
+          "claim:scalar_floquet",
+          "claim:spectral_energy_bounds",
+          "claim:transported_solution"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5674b3663d41b1b913065de1dd1fabcefe50d3de6e411ef40affcc1fa12e6d4b",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:5674b3663d41b1b913065de1dd1fabcefe50d3de6e411ef40affcc1fa12e6d4b"
+  }
+}

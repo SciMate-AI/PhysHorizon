@@ -1,0 +1,510 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:differential_symplectic",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "differential_symplectic.universal.v1",
+        "theorem_id": "differential_symplectic"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9958e29c31d7dbfbe88540bdc9079a2ef1c04c76175344f727cbd52d8ecb95e8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flow_canonical",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flow_canonical.universal.v1",
+        "theorem_id": "flow_canonical"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c12fcf07ceb80ff73d6828ac3487f0ac689ac145a8d8d358617f06d199a49f8a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flow_volume",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flow_volume.universal.v1",
+        "theorem_id": "flow_volume"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4ab5cdb798acc2d69bb63f96ec618221586b00e2a883c169a63227230ceedec3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_flow_group",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_flow_group.universal.v1",
+        "theorem_id": "free_flow_group"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:96998f73f56210f6b392b9eb2b7f0fccbb2bbbad84b05307f2e05d2ff412df97",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_flow_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_flow_initial.universal.v1",
+        "theorem_id": "free_flow_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:48bf2bbbda2489bd04c02abd3fa5015ccc1c829f37213f221247c5844de9d314",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_flow_solves",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_flow_solves.universal.v1",
+        "theorem_id": "free_flow_solves"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bd2cf38f2ecd0a63768e5fdda45149266e433b0e53363438b86d6d7a1f803da4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:free_flow_volume",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "free_flow_volume.universal.v1",
+        "theorem_id": "free_flow_volume"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:794ecd772c06ef5373632879285b7c59f0cf42becffdc97dbe683d81b1a95c91",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:group_injective",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "group_injective.universal.v1",
+        "theorem_id": "group_injective"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:55d7daba02f3c35ab69fa4c256f0c94190d4665344e5e3d38812fd3b33b64ecc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:infinitesimal_symplectic",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "infinitesimal_symplectic.universal.v1",
+        "theorem_id": "infinitesimal_symplectic"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c14f03f35210f88f2171fe9cc403863955c29ad20b085a3e0c33280b07876828",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pairing_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pairing_derivative.universal.v1",
+        "theorem_id": "pairing_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9616e37bcf958ad4edbbd26365dc17ebe7685800ca0f0674c3c6f0091b894ae1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:variational_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "variational_equation.universal.v1",
+        "theorem_id": "variational_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9b358b1b2af3a3bc407f9dd93a027acbefd5f58965d2c5c93e3cdf21a89c61b5",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:vector_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "vector_derivative.universal.v1",
+        "theorem_id": "vector_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a5a558a45a9cdd77ec9c286ad147a9f4d96b7095bfc582215702974a3f81d93d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.hamilton_flow",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "differentiable_hamilton_flow",
+            "spatial_variational_equation",
+            "symplectic_differential",
+            "phase_volume"
+          ],
+          "laws": [
+            "hamilton_vector_field",
+            "initial_identity"
+          ],
+          "observables": [],
+          "package_id": "mechanics.hamilton_flow",
+          "theorems": [
+            "differential_symplectic",
+            "flow_canonical",
+            "flow_volume",
+            "free_flow_group",
+            "free_flow_initial",
+            "free_flow_solves",
+            "free_flow_volume",
+            "group_injective",
+            "infinitesimal_symplectic",
+            "pairing_derivative",
+            "variational_equation",
+            "vector_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:40463c66534aaeca97a540dedcb3e17bacdead28156e4502f12a9fdf9ae71040",
+        "templates": {
+          "differential_symplectic": "differential_symplectic.universal.v1",
+          "flow_canonical": "flow_canonical.universal.v1",
+          "flow_volume": "flow_volume.universal.v1",
+          "free_flow_group": "free_flow_group.universal.v1",
+          "free_flow_initial": "free_flow_initial.universal.v1",
+          "free_flow_solves": "free_flow_solves.universal.v1",
+          "free_flow_volume": "free_flow_volume.universal.v1",
+          "group_injective": "group_injective.universal.v1",
+          "infinitesimal_symplectic": "infinitesimal_symplectic.universal.v1",
+          "pairing_derivative": "pairing_derivative.universal.v1",
+          "variational_equation": "variational_equation.universal.v1",
+          "vector_derivative": "vector_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:9958e29c31d7dbfbe88540bdc9079a2ef1c04c76175344f727cbd52d8ecb95e8",
+          "id": "claim:differential_symplectic"
+        },
+        {
+          "digest": "sha256:c12fcf07ceb80ff73d6828ac3487f0ac689ac145a8d8d358617f06d199a49f8a",
+          "id": "claim:flow_canonical"
+        },
+        {
+          "digest": "sha256:4ab5cdb798acc2d69bb63f96ec618221586b00e2a883c169a63227230ceedec3",
+          "id": "claim:flow_volume"
+        },
+        {
+          "digest": "sha256:96998f73f56210f6b392b9eb2b7f0fccbb2bbbad84b05307f2e05d2ff412df97",
+          "id": "claim:free_flow_group"
+        },
+        {
+          "digest": "sha256:48bf2bbbda2489bd04c02abd3fa5015ccc1c829f37213f221247c5844de9d314",
+          "id": "claim:free_flow_initial"
+        },
+        {
+          "digest": "sha256:bd2cf38f2ecd0a63768e5fdda45149266e433b0e53363438b86d6d7a1f803da4",
+          "id": "claim:free_flow_solves"
+        },
+        {
+          "digest": "sha256:794ecd772c06ef5373632879285b7c59f0cf42becffdc97dbe683d81b1a95c91",
+          "id": "claim:free_flow_volume"
+        },
+        {
+          "digest": "sha256:55d7daba02f3c35ab69fa4c256f0c94190d4665344e5e3d38812fd3b33b64ecc",
+          "id": "claim:group_injective"
+        },
+        {
+          "digest": "sha256:c14f03f35210f88f2171fe9cc403863955c29ad20b085a3e0c33280b07876828",
+          "id": "claim:infinitesimal_symplectic"
+        },
+        {
+          "digest": "sha256:9616e37bcf958ad4edbbd26365dc17ebe7685800ca0f0674c3c6f0091b894ae1",
+          "id": "claim:pairing_derivative"
+        },
+        {
+          "digest": "sha256:9b358b1b2af3a3bc407f9dd93a027acbefd5f58965d2c5c93e3cdf21a89c61b5",
+          "id": "claim:variational_equation"
+        },
+        {
+          "digest": "sha256:a5a558a45a9cdd77ec9c286ad147a9f4d96b7095bfc582215702974a3f81d93d",
+          "id": "claim:vector_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d1ab1d3ff9111bb9a320cedb39bbe737c1c8195bbddb09ebd48d3e8af9d6fe7a",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:differential_symplectic",
+          "claim:flow_canonical",
+          "claim:flow_volume",
+          "claim:free_flow_group",
+          "claim:free_flow_initial",
+          "claim:free_flow_solves",
+          "claim:free_flow_volume",
+          "claim:group_injective",
+          "claim:infinitesimal_symplectic",
+          "claim:pairing_derivative",
+          "claim:variational_equation",
+          "claim:vector_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5bc33fceb88d4e8436e41601ffb47645f1b1333e57d66d0df013e0109a82f8cd",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:5bc33fceb88d4e8436e41601ffb47645f1b1333e57d66d0df013e0109a82f8cd"
+  }
+}

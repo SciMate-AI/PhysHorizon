@@ -1,0 +1,443 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:allowed_height",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "allowed_height.universal.v1",
+        "theorem_id": "allowed_height"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e4aa8c3fc82cdd6044dfa5e4e80354af9c01eac01ace450d4529aeed4aa40ffb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:branch_clock",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "branch_clock.universal.v1",
+        "theorem_id": "branch_clock"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6e81948df4d7130d2ecf0f2ea4ba7a16306526c72dbe2bd138547c9ba8bc74cf",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:cubic_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "cubic_identity.universal.v1",
+        "theorem_id": "cubic_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:168ebc7782073d7c31a323616b502b8aad65dc503974f5d7c0df3e878fd9bc32",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:cyclic_reconstruction",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "cyclic_reconstruction.universal.v1",
+        "theorem_id": "cyclic_reconstruction"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1e516ee3afb42d3ce17eceb3d8694f6e793f010db9b1e7cfedcc1e61798d8a79",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:height_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "height_derivative.universal.v1",
+        "theorem_id": "height_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:72c2ad1be621f33c1b31277ef2be207b556deb2581b3573550f69cb636754649",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nutation_clock",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nutation_clock.universal.v1",
+        "theorem_id": "nutation_clock"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:24c5fa0992d8fa79e0437b091cba3eb6b32d0e5bb615036d521333fbbf36a7a4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:nutation_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "nutation_equation.universal.v1",
+        "theorem_id": "nutation_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d14024e0407030b1801372a06d290c49c77e6739ced11939d25cdbd306b38f1d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:positive_branch",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "positive_branch.universal.v1",
+        "theorem_id": "positive_branch"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3ee4f1f7041ec1cd133d34e709c1fb4552c96d786dc707febac76801b14fce1f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:quadrature_local_inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "quadrature_local_inverse.universal.v1",
+        "theorem_id": "quadrature_local_inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:75244ffdd0b34fc9b5735b5e5abc59d15a5349b163eb7bf79fa7f446d27e877a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:turning_point_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "turning_point_iff.universal.v1",
+        "theorem_id": "turning_point_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5b47a4f9c7fa1fe8dc54ff9b73f6d9ee4feb50d647e6ce7b11d68d09c7b105e2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.top_quadrature",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "heavy_top_height_cubic",
+            "regular_nutation_branch",
+            "turning_point",
+            "integral_clock"
+          ],
+          "laws": [
+            "heavy_top_euler_lagrange"
+          ],
+          "observables": [],
+          "package_id": "mechanics.top_quadrature",
+          "theorems": [
+            "allowed_height",
+            "branch_clock",
+            "cubic_identity",
+            "cyclic_reconstruction",
+            "height_derivative",
+            "nutation_clock",
+            "nutation_equation",
+            "positive_branch",
+            "quadrature_local_inverse",
+            "turning_point_iff"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:60369437e8d45f721bc459f0a19d8219cfdb7197393f063c27880a46220901d2",
+        "templates": {
+          "allowed_height": "allowed_height.universal.v1",
+          "branch_clock": "branch_clock.universal.v1",
+          "cubic_identity": "cubic_identity.universal.v1",
+          "cyclic_reconstruction": "cyclic_reconstruction.universal.v1",
+          "height_derivative": "height_derivative.universal.v1",
+          "nutation_clock": "nutation_clock.universal.v1",
+          "nutation_equation": "nutation_equation.universal.v1",
+          "positive_branch": "positive_branch.universal.v1",
+          "quadrature_local_inverse": "quadrature_local_inverse.universal.v1",
+          "turning_point_iff": "turning_point_iff.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:e4aa8c3fc82cdd6044dfa5e4e80354af9c01eac01ace450d4529aeed4aa40ffb",
+          "id": "claim:allowed_height"
+        },
+        {
+          "digest": "sha256:6e81948df4d7130d2ecf0f2ea4ba7a16306526c72dbe2bd138547c9ba8bc74cf",
+          "id": "claim:branch_clock"
+        },
+        {
+          "digest": "sha256:168ebc7782073d7c31a323616b502b8aad65dc503974f5d7c0df3e878fd9bc32",
+          "id": "claim:cubic_identity"
+        },
+        {
+          "digest": "sha256:1e516ee3afb42d3ce17eceb3d8694f6e793f010db9b1e7cfedcc1e61798d8a79",
+          "id": "claim:cyclic_reconstruction"
+        },
+        {
+          "digest": "sha256:72c2ad1be621f33c1b31277ef2be207b556deb2581b3573550f69cb636754649",
+          "id": "claim:height_derivative"
+        },
+        {
+          "digest": "sha256:24c5fa0992d8fa79e0437b091cba3eb6b32d0e5bb615036d521333fbbf36a7a4",
+          "id": "claim:nutation_clock"
+        },
+        {
+          "digest": "sha256:d14024e0407030b1801372a06d290c49c77e6739ced11939d25cdbd306b38f1d",
+          "id": "claim:nutation_equation"
+        },
+        {
+          "digest": "sha256:3ee4f1f7041ec1cd133d34e709c1fb4552c96d786dc707febac76801b14fce1f",
+          "id": "claim:positive_branch"
+        },
+        {
+          "digest": "sha256:75244ffdd0b34fc9b5735b5e5abc59d15a5349b163eb7bf79fa7f446d27e877a",
+          "id": "claim:quadrature_local_inverse"
+        },
+        {
+          "digest": "sha256:5b47a4f9c7fa1fe8dc54ff9b73f6d9ee4feb50d647e6ce7b11d68d09c7b105e2",
+          "id": "claim:turning_point_iff"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:7457ab537087f6c02e2ebaaf71251dbf727f8b709fa02204aec6edca440c360d",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:allowed_height",
+          "claim:branch_clock",
+          "claim:cubic_identity",
+          "claim:cyclic_reconstruction",
+          "claim:height_derivative",
+          "claim:nutation_clock",
+          "claim:nutation_equation",
+          "claim:positive_branch",
+          "claim:quadrature_local_inverse",
+          "claim:turning_point_iff"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c15412140f4453345ff81a025b2164c7ba5cee0948ccc77d466697b71ff98862",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:c15412140f4453345ff81a025b2164c7ba5cee0948ccc77d466697b71ff98862"
+  }
+}

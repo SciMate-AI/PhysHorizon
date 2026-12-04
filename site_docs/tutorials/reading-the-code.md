@@ -50,9 +50,10 @@ the formal identities are in
 
 ## Physical laws are typed propositions too
 
-Here is an actual excerpt from
-[Newton.lean](https://github.com/SciMate-AI/PhysHorizon/blob/main/lean/PhysHorizon/Newton.lean),
-inside its declared Newtonian Cartesian setting:
+Here are the actual definitions from
+[Kinematics.lean](https://github.com/SciMate-AI/PhysHorizon/blob/main/lean/PhysHorizon/Kinematics.lean)
+and [Newton.lean](https://github.com/SciMate-AI/PhysHorizon/blob/main/lean/PhysHorizon/Newton.lean),
+inside the declared Newtonian Cartesian setting:
 
 ```lean
 structure Motion (n : ℕ) where

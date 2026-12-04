@@ -189,4 +189,6 @@ cross (reflectX*ᵥ(![0,1,0]:Vec 3)) (reflectX*ᵥ(![0,0,1]:Vec 3)) ≠
 
 def probes():
     from mechanics_advanced_probes import probes as advanced_probes
-    return _core_probes()+advanced_probes()
+    from mechanics_dynamics_probes import probes as dynamics_probes
+    from mechanics_completion_probes import probes as completion_probes
+    return _core_probes()+advanced_probes()+dynamics_probes()+completion_probes()

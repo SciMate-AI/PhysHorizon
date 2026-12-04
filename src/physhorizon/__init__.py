@@ -1,6 +1,6 @@
 """PhysHorizon's versioned IR and evaluation interfaces."""
 
-__version__ = "0.19.0"
+__version__ = "0.22.0"
 
 from .ir import Artifact, ArtifactRef, Bundle
 from .engine import evaluate, replay
@@ -16,3 +16,11 @@ __all__ = ["Artifact", "ArtifactRef", "Bundle", "evaluate", "replay", "policy", 
 from .discovery import ResourceDescriptor, ResourceIndex, installed_index
 from .provenance import StatementLedger
 __all__ += ["ResourceDescriptor", "ResourceIndex", "installed_index", "StatementLedger"]
+
+from .profiles import TheoryProfile, newtonian
+from .mechanical_models import MechanicalScene, MechanicalModel
+__all__ += ["TheoryProfile", "newtonian", "MechanicalScene", "MechanicalModel"]
+
+from .mechanics_components import Observer, AffineConstraint
+from .composed_mechanics import ComposedModel, RigidModel
+__all__ += ["Observer", "AffineConstraint", "ComposedModel", "RigidModel"]

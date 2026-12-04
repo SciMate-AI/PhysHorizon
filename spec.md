@@ -1,6 +1,6 @@
 # PhysHorizon 接口规格
 
-版本：0.19 / 2026-12-03。本文记录实际接口；架构与后续计划见 [architecture.md](architecture.md)。当前 Python 包为 `physhorizon==0.19.0`，运行要求 Python ≥3.9，无第三方 Python 运行依赖；形式化后端使用锁定的 Lean 4.36.0/Mathlib。交换 envelope 及原方言保持 0.1；21 个扩展力学目录现有 308 项，另有五类精确教材模型和有限粒子—矩联络方言。全系统 406 个全称模板，其中力学 370 项；19 插件／19 Lean checker、45 声明模块。新增资源发现、实际 Lean 前提匹配和建模角色账本；四球本地方言升级为 0.2。旧例子的容差仅属于其请求，不属于系统或物理定理。
+版本：0.22 / 2026-12-04。本文记录实际接口；架构与后续计划见 [architecture.md](architecture.md)。本地开发版本为 `physhorizon==0.22.0`，公开 PyPI 仍为 0.19.0。运行要求 Python ≥3.9，无第三方 Python 运行依赖；形式化后端使用锁定的 Lean 4.36.0/Mathlib。交换 envelope 及原方言保持 0.1；46 个扩展力学目录现有 504 项，另有五类精确教材模型和有限粒子—矩联络方言。全系统 602 个全称模板，其中力学 566 项；20 插件／20 Lean checker、72 声明模块、944 项可发现资源。本轮将刚体、约束、观察系及其联络接入公共力学模型入口，新方言见第 4.23 节；首批公共模型及牛顿配置见第 4.22 节。旧例子的容差仅属于其请求，不属于系统或物理定理。
 
 ## 1. 范围与维护约定
 
@@ -386,7 +386,7 @@ Context 固定 `{mode:"universal_theorems",assumptions:"quantified_in_theorem_ty
 
 [WeakComputation.lean](lean/PhysHorizon/WeakComputation.lean) 定义 `Problem V`：`form:V→L[ℝ]V→L[ℝ]ℝ`、`load:V→L[ℝ]ℝ`、`alpha`、`positive:0<alpha`、`coercive:∀v,alpha*‖v‖*‖v‖≤form v v`。`Solves p u := ∀w,form u w=load w`，`residual p v := load−form v`。Lax–Milgram 与 Riesz 给出存在性；内核证明唯一性、`‖u−v‖≤‖residual v‖/alpha` 和 `|J u−J v|≤‖J‖rho/alpha`。任意候选类型 S 的 admissible reconstruct 与单独 observable defect delta 给出 `|J u−observe s|≤‖J‖rho/alpha+delta`。
 
-这些通用命题在 [weak.bundle.json](examples/computation/weak.bundle.json) 中实际检查；实例化具体弱 PDE 仍须证明其函数空间、双线性型、强制性和残差对偶范数。当前不是任意高维 Sobolev/FEniCS 后端。Newton 定义/定律条件与命题映射见 [首章节](docs/textbooks/newton-particle.md)和[八项通用请求](examples/newton/theorems.bundle.json)。输出 theory_catalog 保留 catalog_id 及逐 Claim 结果。新增 16 项教材命题的定义／完整条件见 [续章](docs/textbooks/mechanics.md)；原核心 25、弱形式 5、力学 370 与行为集合语义 6，目前共 406 个全称模板。扩展力学目录 308 项的完整类型／证明见 [mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py)，范围见第 4.19 节。未增改的目录签名保持；扩展目录新增模板会改变相应签名。
+这些通用命题在 [weak.bundle.json](examples/computation/weak.bundle.json) 中实际检查；实例化具体弱 PDE 仍须证明其函数空间、双线性型、强制性和残差对偶范数。当前不是任意高维 Sobolev/FEniCS 后端。Newton 定义/定律条件与命题映射见 [首章节](docs/textbooks/newton-particle.md)和[八项通用请求](examples/newton/theorems.bundle.json)。输出 theory_catalog 保留 catalog_id 及逐 Claim 结果。新增 16 项教材命题的定义／完整条件见 [续章](docs/textbooks/mechanics.md)；原核心25、弱形式5、力学566与行为集合语义6，目前共 602 个全称模板。扩展力学目录 504 项的完整类型／证明见 [mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py)，范围见第 4.19 节。未增改的目录签名保持；扩展目录新增模板会改变相应签名。
 
 `inertial_motion` 的现有精确类型要求正固定质量、`Motion n`、`SecondLaw` 和全时间的合力为零，结论为每个 `[0,T]` 上速度等于初速度。这里 force 是净外力；各外力不必分别为零。它作为所选 Newton 模型的条件推论认证，不包含惯性参考系存在性或完整参考系分类。旧实例的惯性系仍由独立 Context 选择并按其适配器解释。第 4.17 节新增实际 Frame 与性质证明；`mechanics.frames.local_inertia_position` 另提供只在任意 `[a,b]` 满足定律／零合力即可推出速度恒定和位置仿射的类型。旧模板的全时间前提不变；受力切换的分段事件拼接仍未提供。
 
@@ -507,7 +507,7 @@ Claim 固定 `context_ref,package_ref,domain_ref,system_ref,base_ref,observer_re
 
 ### 4.19 扩展力学全称目录
 
-沿用第 4.13 节的 `physhorizon.theory_catalog/0.1`，[mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py) 合并 [mechanics_advanced_catalog.py](src/physhorizon/mechanics_advanced_catalog.py)，共 21 个安装目录；每个模板写出完整量词、定律／正则性／域条件和固定证明入口。输入不提供 Lean 源码。原十二目录：`mechanics.lagrangian`（10）、`mechanics.coupled_oscillations`（36）、`mechanics.rigid_dynamics`（13）、`mechanics.canonical`（29）、`mechanics.continuum`（22）、`mechanics.variational_general`（5）、`mechanics.kepler`（12）、`mechanics.hamilton_jacobi`（3）、`mechanics.nonlinear`（9）、`mechanics.textbook_instances`（15）、`mechanics.coordinates`（29）、`mechanics.nonholonomic`（25），合计 208；下面九目录新增 100 项，扩展总计 308。
+沿用第 4.13 节的 `physhorizon.theory_catalog/0.1`，[mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py) 合并 [mechanics_advanced_catalog.py](src/physhorizon/mechanics_advanced_catalog.py) 、[mechanics_dynamics_catalog.py](src/physhorizon/mechanics_dynamics_catalog.py) 、[mechanics_completion_catalog.py](src/physhorizon/mechanics_completion_catalog.py) 和 [mechanics_composition_catalog.py](src/physhorizon/mechanics_composition_catalog.py)，共 46 个安装目录；每个模板写出完整量词、定律／正则性／域条件和固定证明入口。输入不提供 Lean 源码。原十二目录：`mechanics.lagrangian`（10）、`mechanics.coupled_oscillations`（36）、`mechanics.rigid_dynamics`（13）、`mechanics.canonical`（29）、`mechanics.continuum`（22）、`mechanics.variational_general`（5）、`mechanics.kepler`（12）、`mechanics.hamilton_jacobi`（3）、`mechanics.nonlinear`（9）、`mechanics.textbook_instances`（15）、`mechanics.coordinates`（29）、`mechanics.nonholonomic`（25），合计 208；其后九目录100项、八个动力学目录72项及本轮十六目录116项，后增8项组合联络，扩展总计504。
 
 实际对象包括 `Lagrangian.Jet/Holonomic`、`RigidDynamics.Spin`、`Canonical.Observable/SecondOrder/Curve`、`Continuum.ScalarField/SmoothVelocity`、`HamiltonJacobi.Principal` 和真实作用量／支配对象。所有命名导数均有 HasDerivAt／HasFDerivAt 见证；SecondOrder 的 Hessian 对称条件显式进入对象，Jacobi 本身不是输入假设。正交主轴从实对称谱定理构造；质量白化将任意正定 M,K 化为单位质量系统，构造任意初态运动并以正定差能量证明唯一性。Noether 的无穷小恒等式由有限变换的密度准不变性推导，也保留原直接无穷小入口。变分以真实积分求导／分部积分证明充分方向，以连续函数基本引理和全部紧支撑坐标变分驻值证明开区间必要方向，支配及正则性条件完整保留。新增非线性 Jacobian 保辛和梯度 kick／逆、极坐标及 Binet／偏心率能量分类、圆轨道返回／周期律、物质导数极限／稳恒例子以及 Bernoulli／Torricelli／Venturi；均为类型中明列的范围。Hamilton 散度为零不冒充体积流的 Liouville 定理。准确源码、数学约定及未完成范围见 [教材记录](docs/textbooks/textbook-mechanics.md)。
 
@@ -515,7 +515,7 @@ Claim 固定 `context_ref,package_ref,domain_ref,system_ref,base_ref,observer_re
 
 新增 11 项：`symmetric_simultaneous_diagonalization/semidefinite_diagonalization/spectral_coordinate_initial/spectral_coordinate_law/spectral_motion_initial/spectral_motion_law/diagonal_motion_unique/spectral_motion_complete/symmetric_normal_motion/symmetric_modal_solution/symmetric_motion_unique`。只要求质量矩阵 `M.PosDef`、刚度 `K.transpose=K`；构造 S,T,λ 的同时合同与双向逆。`spectralCoordinate λ x v` 按 λ>0／λ=0／λ<0 分别构造 `x cos(√λ t)+(v/√λ) sin(√λ t)`、`x+vt`、`x cosh(√(-λ)t)+(v/√(-λ)) sinh(√(-λ)t)`，包含两级真实导数；`spectralMotion` 逐坐标组合。证明任意初态、矩阵运动律、全实时间唯一性及每条解的完整表示；唯一性使用真实线性相空间向量场的 Lipschitz 性，不依赖能量正定。`K.PosSemidef` 进一步推出全部 λ≥0。JSON 精确模型种类仍为五种；本扩展通过全称目录验收，不添加默认物理数值或容差。
 
-`mechanics.coordinates` 的 [Coordinates.lean](lean/PhysHorizon/Coordinates.lean) 提供有限维、定常非线性 `Map n r`：`value/jacobian/hessian` 加真实一、二阶 Fréchet 导数和 Hessian 对称见证；`state/motion/pullback` 实际构造状态、两级导数运动及 `Lagrangian.Jet`。加速度为 `J a+H[v,v]`，动量为 `Jᵀp`；精确能量与 EL 的正向推导适用于一般 Map，反向需要 `Jᵀ.mulVec` 单射及实际动量导数。`naturalJet m U g gradient` 对任意有真实梯度的势构造自然 L，并推出 EL↔Newton；`kineticMetric=m•(JᵀJ)`，m>0 且 J 单射时正定。`shear a` 是 `(x,y)↦(x,y+a x²)` 的真实全局非线性例子，证明双向逆、秩、Hessian 加速度、交叉动能度量和自由粒子的非线性广义坐标方程。含时非线性变换见本节新增 `mechanics.time_coordinates`；一般图册和 JSON 坐标求解器方言仍待扩展。
+`mechanics.coordinates` 的 [Coordinates.lean](lean/PhysHorizon/Coordinates.lean) 提供有限维、定常非线性 `Map n r`：`value/jacobian/hessian` 加真实一、二阶 Fréchet 导数和 Hessian 对称见证；`state/motion/pullback` 实际构造状态、两级导数运动及 `Lagrangian.Jet`。加速度为 `J a+H[v,v]`，动量为 `Jᵀp`；精确能量与 EL 的正向推导适用于一般 Map，反向需要 `Jᵀ.mulVec` 单射及实际动量导数。`naturalJet m U g gradient` 对任意有真实梯度的势构造自然 L，并推出 EL↔Newton；`kineticMetric=m•(JᵀJ)`，m>0 且 J 单射时正定。`shear a` 是 `(x,y)↦(x,y+a x²)` 的真实全局非线性例子，证明双向逆、秩、Hessian 加速度、交叉动能度量和自由粒子的非线性广义坐标方程。含时非线性变换见本节新增 `mechanics.time_coordinates`；实际流形图册／局部运动见 `mechanics.manifold_dynamics`；一般JSON坐标求解器方言仍待扩展。
 
 `mechanics.nonholonomic` 的 [Nonholonomic.lean](lean/PhysHorizon/Nonholonomic.lean) 提供 `Constraint n r` 的 `coefficients/offset`，分别定义 `Admissible`（Av=b）、`Virtual`（Aδ=0）、`reaction`（Aᵀλ）和 `DalembertOn`（约束及实际动量导数律）。`SmoothConstraint` 加入系数／偏置的真实时空导数，推出沿实际运动的 `A a=b_t+b_q v−(A_t+A_q v)v`。乘子构造显式接收 Gram 逆矩阵及质量，检验左右逆所需条件后证明加速度相容与乘子唯一；它不是任意约束 ODE 存在定理。一般能量导数为 `−L_t+λ·b`，仅在自主／齐次条件下推出守恒。完整约束给出相应速度约束；接触约束 `ż−yẋ=0` 的生成场实际 Lie 括号不属于允许分布，且有真实 `q=(t,t,t²/2)` 解、反力和守恒量；移动约束 `v=t` 的自由粒子满足 `dE/dt=m t`，并证明 m≠0 时 t=1 不可能为零功率。无 vakonomic 等价或 Frobenius 完整分类声明。
 
@@ -523,7 +523,7 @@ Claim 固定 `context_ref,package_ref,domain_ref,system_ref,base_ref,observer_re
 
 `Coordinates.translationVariation/linearVariation/boostVariation` 是实际有限变换对象。平移势不变推出动量分量守恒，正交旋转且势不变推出 `p·Aq` 守恒；`axial_rotation_group` 证明实际 `spinBasis 1` 群律，轴向电荷对应角动量。时间平移的有限不变性推出能量守恒。自由粒子 boost 使用非零 `boostGauge`，`boostBoundary` 的真实时间导数恰为此 gauge 密度，最终电荷为 `p·(tu)−(mq)·u`。有限不变性、正交性和 EL 均为量化前提，不将其默认为真。
 
-`Canonical.positionObservable/momentumObservable` 构造真实坐标／动量观测并证明基本 Poisson 关系。`canonical_derivative_bijective` 从实际 Jacobian 保辛和非退化性证明其可逆；它不宣称任意局部正则映射全局单射。`canonical_hamiltonian_vector/transport/iff` 在 `K∘f=H` 下证明 Hamilton 向量场及真实 `mapCurve` 的方程对应，`canonical_poisson_covariance` 同时要求两组观测值对应。`kickHamiltonian H S=H∘inverseGeneratingKick S` 带实际联合导数，`dq=H_q−Hess(S)H_p`、`dp=H_p`；梯度 kick 及逆的保辛、Hamilton 双向等价和 Poisson 对应均进入目录。新增含时 kick、局部逆及保辛映射的实际体积保持见 `mechanics.phase_geometry`；任意隐式母函数和从一般 Hamilton ODE 构造保辛流尚待扩展。
+`Canonical.positionObservable/momentumObservable` 构造真实坐标／动量观测并证明基本 Poisson 关系。`canonical_derivative_bijective` 从实际 Jacobian 保辛和非退化性证明其可逆；它不宣称任意局部正则映射全局单射。`canonical_hamiltonian_vector/transport/iff` 在 `K∘f=H` 下证明 Hamilton 向量场及真实 `mapCurve` 的方程对应，`canonical_poisson_covariance` 同时要求两组观测值对应。`kickHamiltonian H S=H∘inverseGeneratingKick S` 带实际联合导数，`dq=H_q−Hess(S)H_p`、`dp=H_p`；梯度 kick 及逆的保辛、Hamilton 双向等价和 Poisson 对应均进入目录。新增含时 kick、局部逆及保辛映射的实际体积保持见 `mechanics.phase_geometry`；一般type-II隐式母函数的局部逆及正则微分现由 `mechanics.implicit_generating` 覆盖；HamiltonFlow 从实际导数及方程推导保辛性，C¹向量场的局部解／唯一性见 `mechanics.hamilton_existence`，对初态的光滑依赖仍需另外证明。
 
 `RigidDynamics.oriented_principal_axes/positive_oriented_principal_axes` 从实对称谱基构造 SO(3) 主轴；正定时所有主惯量为正。`cross_cofactor` 明确叉积变换的 determinant 因子，`rotation_cross` 在 det=1 下消去此因子。`rotateSpin` 保存实际角速度导数，`euler_rotation_equivalence/principal_euler_equivalence` 将惯量、角速度和力矩一起变换并证明 Euler 方程双向对应。仅正交的反射不享有相同叉积关系，已有反例。三维旋转不改变原 JSON 刚体方言的范围；五种精确 JSON 模型保持。
 
@@ -538,12 +538,45 @@ Claim 固定 `context_ref,package_ref,domain_ref,system_ref,base_ref,observer_re
 | `mechanics.phase_geometry` | 10 | C¹ 保辛映射局部逆；非线性 kick／逆保持实际 Lebesgue 测度；含时 kick 和修正 Hamiltonian 的真实曲线运输；一般保辛导数的绝对 determinant=1 及域内单射映射的体积保持 |
 | `mechanics.action_angle` | 5 | 谐振子正作用量局部 chart、真实导数／保辛性、H=ωJ、Hamilton 轨迹以及真实积分 `∮p dq=2πJ` |
 | `mechanics.coarse_graining` | 17 | 任意有限正质量的均值／方差、非线性场闭合误差、动能分解；从微观律推导质心律与条件轨迹误差、耦合两粒子精确约化、非闭合反例、确定性／概率预测不相容 |
+| `mechanics.hamilton_flow` | 12 | `Jet` 保存时空及混合实际导数；从 Hamilton 方程推导变分方程和辛配对守恒；初始恒等条件下推出保辛流，域可测且单射时推出体积保持；自由粒子实际全局流和群律 |
+| `mechanics.euler_angles` | 8 | 固定 ZXZ 姿态、SO(3)、实际姿态导数、体角速度、动能范数和速度 Jacobian；det=−sin θ，奇点显式保留 |
+| `mechanics.heavy_top` | 7 | 固定点对称重陀螺的真实 L=T−V 及导数、体坐标动能／几何势能、EL 等价、循环动量／能量守恒、规则域的章动有效势和匀速进动充要条件 |
+| `mechanics.continuum_integral` | 7 | 真实密度积分在支配条件下求导；连续性导出固定一维控制区间边界质量通量；封闭边界质量守恒；具真实一二阶时空导数的驻波及色散／固定端点／初态 |
+| `mechanics.moment_dynamics` | 15 | 两个频率 w±d 的真实粒子解及质心投影；隐藏相对位移、方差的全时段界、保留隐藏变量的精确闭合；实际宏观轨迹的位置／速度误差、零频差极限和未解析参数反例 |
+| `mechanics.perturbation` | 8 | 小角度摆力残差与条件轨迹界；真实联合导数的平均化修正函数、二阶残差及 Grönwall 误差；正弦驱动的实际解与全时间比较界 |
+| `mechanics.resonance` | 7 | 强迫振子的共振世俗解、非共振零初态解、实际方程／初态与给定条件下唯一性；非零共振位移 |
+| `mechanics.bifurcation` | 8 | 实际叉形向量场 μx−x³，全部平衡支与分支导数、参数域、势函数和沿解的 Lyapunov 导数 |
 
-通用参数均在命题内量化，没有默认物理容差。椭圆构造不声称完成所有初态的轨道分类或最小周期；中间轴结果为线性化增长，非线性不稳定尚未收录；作用角 chart 使用局部实角 lift。体积保持定理检验真实保辛导数与单射／可测域，尚未从任意 Hamilton ODE 自动构造全流及其保辛性。
+通用参数均在命题内量化，没有默认物理容差。椭圆最小正周期现由 `mechanics.orbit_period` 覆盖，抛物线／双曲线时间解分别有独立目录；任意Cartesian初态的完备重构尚未完成。中间轴的完整非线性失稳见 `mechanics.rigid_nonlinear_escape`；作用角 chart 使用局部实角 lift。HamiltonFlow 从实际 ODE 和导数见证推导保辛性，没有将保辛性写入流对象前提；C¹场的局部存在／唯一性另有实际构造，全局延拓和对初态的光滑依赖仍是独立义务。Euler角采用ZXZ局部约定，重陀螺新增正则支求积与局部逆，但未覆盖全部转向点拼接。控制体新增多维盒面通量和移动一维区间，驻波是具体边界解；非线性稳定性新增叉形衰减及Hopf实际周期轨道／径向吸引，未宣称一般极限环分类。新内容通过全称目录接入，未扩展 JSON 模型种类或通用求解器接口。
+
+`MomentDynamics` 构造同一微观模型的两个等质量粒子 `x±=A cos((w±d)t)`，用已有 `MassDistribution.motion` 投影得 `X=A cos(wt)cos(dt)`，隐藏变量 `Y=−A sin(wt)sin(dt)`。真实动力学为 `Ẍ=−(w²+d²)X−2wdY`、`Ÿ=−(w²+d²)Y−2wdX`；方差等于 Y² 且≤A²，无须先假设一个方差上界。对宏观运动 `x₀=A cos(wt)`，证明 `|X−x₀|≤|A|(dt)²/2` 和全时间速度界；指定 T≥0 时得到所有 0≤t≤T 的统一位置界 `|A|d²T²/2`。这是实际轨迹间的联络，不是指定状态矩的替身。未解析频差 d 的两个模型在相同保留初态下可有不同加速度；这与同一固定微观定律下的隐藏状态反例分别记录。
 
 `CoarseGraining.center_dynamics` 从每个粒子的 `SecondLaw` 和成对反对称内力推出 `Ẍ−(a+bX+cX²)=c Var(x)`。`center_flow_bound` 再用实际宏观解、共同状态管、Lipschitz 证书、全时段方差上界及初态差推出 `gronwallBound δ K (|c|B) (t−t₀)` 的相空间误差；方差上界／管条件仍是显式待实例化前提。`coupled_center_exact` 对每条合法耦合振子解精确推出质心振子律。`equilibrium_cloud_laws` 构造 x=±1 在加速度场 x²−1 下的真实静止解，并反驳总质量 2 的朴素质心律 `2Ẍ=2(X²−1)`。
 
 `incompatible_predictions` 证明两预测间距大于误差和时，不存在同时落入两预测带的同一观测。`incompatible_coverage` 在同一概率空间上进一步证明，此时两个覆盖声明的失败概率之和至少为 1，无独立性假设。覆盖条件和失败概率上界须另有证据；这个通用定理不自行认证实验数据或统计方法。
+
+本轮新增目录均复用同一 `build_catalog(catalog_id, names=None)` 接口；完整预期命题冻结在源码中，以固定 Lean 声明为候选证明，逐项检查完整类型／内核／传递公理。`ResourceIndex.prepare`、`describe_theorems` 和单步前提匹配沿用既有接口。新增目录改变安装资源索引和运行时摘要；旧证书需重新执行，不能改写摘要。计数只衡量安装命题规模。
+
+| 本轮安装目录 | 模板 | 实际命题与条件 |
+|---|---:|---|
+| `mechanics.constraint_domain` | 4 | 完整行秩推出Gram正定并构造实际双边逆；质量非零时约束加速度相容；实际轨迹所经开区间内满秩即可保持约束 |
+| `mechanics.control_volumes` | 5 | 实际时空场的空间微分、多维盒面散度积分／局部连续性平衡；给出具有真实混合导数的空间原函数时，移动一维端点的质量导数及Reynolds相对通量 |
+| `mechanics.differential_forms` | 5 | 实际交替连续多线性形式、d²=0、C²拉回自然性；真实曲线的恰当形式积分，开凸域闭一形式的势函数存在 |
+| `mechanics.elastic_boundary` | 6 | 完备实Hilbert容许空间上的强制弱问题存在唯一解；强制常数／残差对偶界推出误差；固定端杆真实两级导数、应力平衡；对全实轴满足两级微分律的候选证明固定端强解唯一性 |
+| `mechanics.implicit_generating` | 6 | 一般type-II母函数的真实source／target微分；混合Hessian非退化及C¹条件推出局部逆和诱导微分保辛，未将保辛性作为前提 |
+| `mechanics.hamilton_existence` | 4 | 实际Hamilton场C¹时的局部解、局部唯一／唯一解芽和共同邻域解族；不含对初态的光滑依赖 |
+| `mechanics.manifold_dynamics` | 5 | Mathlib图册／带角模型／切空间上的实际向量场；无边界流形的局部运动存在／唯一及区间唯一性，零场定常解；未保证全局完备性 |
+| `mechanics.memory_link` | 9 | 从真实耦合Motion消元得到历史卷积；应用于两粒子质心投影，给定状态包络推出记忆界；三阶中心矩恒等式／三次力闭合及同均值方差不同偏度反例 |
+| `mechanics.rigid_nonlinear_escape` | 10 | 为任意严格递增正主惯量构造完整Euler方程的非线性解；初扰动可任意小，未来离开固定邻域。轴向角速度采用单位归一化 |
+| `mechanics.nonlinear_stability` | 8 | 实际解的指数能量界、负参数叉形系统非线性渐近衰减；Hopf标准形半径方程、真实周期轨道／周期和环带内径向吸引 |
+| `mechanics.orbit_period` | 4 | 椭圆偏近点角严格单调、排除较早位置返回，得到最小正轨道周期 |
+| `mechanics.parabolic_kepler` | 12 | Barker三次时钟的实际逆、两级时间导数；q,n>0时全实时间无碰撞平方反比运动，比能量为零，μ=2q³n² |
+| `mechanics.spectral_floquet` | 10 | 谱能量界、Rayleigh局部极值为模态；实际可逆基解矩阵的monodromy／解运输；给定实B并检查exp(TB)=F(T)后推出Floquet分解及周期因子，另有标量完整实例 |
+| `mechanics.strain_compatibility` | 3 | 位移对象具有实际三阶导数和偏导对称见证；推导应变两级导数及Saint-Venant必要相容条件，不宣称任意域全局充分性 |
+| `mechanics.top_quadrature` | 10 | 重陀螺循环量与能量→高度三次式／许可域／转向点；循环角速度重构，P(u)>0的正则支求积、实际时钟及局部逆 |
+| `mechanics.hyperbolic_kepler` | 15 | a,n>0、e>1时严格反演e sinh u−u=nt；实际两级轨迹全时间无碰撞、μ=a³n²的Kepler定律和比能量a²n²/2 |
+
+新增Lean对象的参数使用实数、有限维空间或抽象Hilbert空间；物理单位与坐标归一化由应用上下文解释，不宣称每个通用Lean定理都经过JSON单位检查。原JSON模型仍为五种；目录请求认证的是完整通用命题，不是任意新参数的数值求解器。具体强杆解、非线性失稳、轨道、盒面通量、隐式母函数、真实位移和记忆投影等在独立实例中进一步实例化。准确实现及剩余内容见[力学范围](docs/textbooks/textbook-mechanics.md)。
 
 ### 4.20 精确教材模型
 
@@ -602,6 +635,132 @@ LeanFiniteMomentChecker(backend=None)
 输出 `moment_projection` 包含 `semantics:"specified_microstate",certificate_result,moments,retained_observables,conditional_dynamics`。moments 为精确字符串：total_mass、center_position/velocity、position/velocity_variance、micro/macro_acceleration、signed closure、micro/bulk/internal_energy。实际 Lean 命题同时核对这些数值、`closure=c Var(x)`、动能分解和加速度绝对误差，不以 Python 计算或哈希替代证明。
 
 生成两个 `ErrorContract`：加速度绝对误差（m/s²）和质心表示丢失的内部动能（J）。`limits=None` 仅报告保证；传入 limits 必须显式包含 acceleration 与 kinetic_energy，严格预算 fail 保留已证明的联络 pass。缺 Lean 时独立 model_consistency／精确 numeric_enclosure 可 pass，law_instantiation／derivation／horizon_link pending。证书及重放沿用公共接口。
+
+### 4.22 公共力学模型、理论配置与独立候选
+
+实现：[profiles.py](src/physhorizon/profiles.py)、[mechanical_models.py](src/physhorizon/mechanical_models.py)、[MechanicalModels.lean](lean/PhysHorizon/MechanicalModels.lean)。新方言 `physhorizon.mechanical_model/0.1`，插件 `mechanics.core_models`、检查器 `lean4.mechanical_model`。旧构造器和方言继续可用，常力／弹簧适配器的输入语义未变；两者已复用公共配置展开及实际 `Model.realizes` 检查。
+
+```python
+from physhorizon import TheoryProfile, newtonian, MechanicalScene, MechanicalModel
+
+newtonian(**overrides) -> TheoryProfile
+TheoryProfile.from_dict(value) -> TheoryProfile
+profile.to_dict() -> dict
+profile.choices -> dict
+profile.digest -> str
+profile.derive(**overrides) -> TheoryProfile
+
+MechanicalScene.create(text, entity_ids=("body",), parameters=None) -> MechanicalScene
+MechanicalScene.from_dict(value) -> MechanicalScene
+scene.to_dict() -> dict
+scene.artifacts -> tuple[Artifact, Artifact]  # 原 source 与 scenario
+
+profile.particle(scene, entity_id, *, mass=None, position=None, velocity=None, law=None) -> MechanicalModel
+profile.particles(scene, particles) -> MechanicalModel
+MechanicalModel.from_dict(value) -> MechanicalModel
+model.to_dict() -> dict
+model.digest -> str
+model.artifacts -> tuple[Artifact, ...]       # 定义，不含候选或验收请求
+model.missing_parameters -> tuple[str, ...]
+model.request(*, duration, candidate=None) -> Bundle
+```
+
+`TheoryProfile` 固定 `profile_id=mechanics.newtonian`、`version=0.1.0`，保存 `defaults/overrides/choices/adoption`。默认展开为 `spacetime=galilean, dimension=3, frame=inertial_cartesian, reference_frame_id=laboratory, unit_system=SI`；dimension 可覆盖为 1..4，参考标识可自定。其余时空／参考／单位组合尚无此 JSON 编译器，明确拒绝；参考标识是所选惯性结构的名称，不据标签将任意观察者判为惯性。物理质量、力、速度、初态和验收容差没有默认数值。
+
+Scene 保存原始文字，不解析文字中的事实。实体为 distinct `physical_body`；默认质量、位置、速度、力槽是 Unknown。`parameters` 为 `entity_id.mass/position/velocity/force/stiffness` 等有来源的数量槽映射：值为现有 `Exact/Interval/Unknown` tagged quantity，向量用数组；本方言不接收非空关系断言，通用关系语义继续使用第 4.8 节接口。定义时按所选维数／单位检查被绑定槽；已知槽可直接采用，显式建模值与之矛盾时报 `scenario_conflict`。区间不取中点，精确值须落在所记录区间内；原 Scenario 及来源工件保留原字节和摘要。
+
+每个粒子定义保存 `entity_id,mass,position,velocity,law,binding_origins`。质量可给精确字符串／Fraction／tagged quantity，位置和速度可给同维精确分量数组，也可保留 Unknown。模型数量另支持 `{"kind":"Symbolic","name":"m","unit":"kg"}`，只保存符号定义，不增加一般符号量运行时。law 为 `{"kind":"Unknown"}`、`{"kind":"constant","force":[...]}` 或 `{"kind":"hooke","stiffness":"3"}`；Hooke 模型要求正质量／正刚度。`binding_origins` 区分 scenario、model_specification、unresolved。模型初态取所选坐标时间 0，定律域为全实时间；请求 `[0,T]` 是本次观测窗口。高级 Lean 构造器另支持任意时域和场景谓词。
+
+定义的六个工件是 `source/scenario/profile/context/horizon/model`。未给定质量、初态或定律时仍可序列化、引用这些定义；`missing_parameters` 列出 `0.mass/0.position/0.velocity/0.law` 等未能精确实例化的路径。定义自身不产生已证结果，调用 `request` 缺参数时报 `missing_parameter`。
+
+`request` 增加 `domain/candidate/claim/acceptance/request`，共 11 个工件。candidate 单独引用 model；model 不回指 candidate。省略 candidate 时用已有解析构造生成候选，仍必须实际验证；给定 candidate 时只检查形状和构造范围，不预先认定其满足定律／初态。单体常力候选为 `bodies:[{kind:"constant_acceleration",position:[...],velocity:[...],acceleration:[...]}]`；弹簧候选为 `bodies:[{kind:"harmonic",position:[...],velocity:[...],frequency_squared:"3/2"}]`，均为精确字符串分量。后者由 Lean 的实际 `sqrt` 语义处理任意正有理 `k/m`，不要求用户预给频率或把无理数近似为小数。
+
+单体完整预期命题包含：候选实现原模型、合法解非空、所有合法解在请求窗口的位置／速度唯一、同一 Context 下 Newton／Lagrange／Hamilton 模型实现双向对应、能量守恒、候选对应既有 `Bodies.PointParticle` 对象，以及所选 Cartesian 基准的实际惯性性质。证明复用原 `constantForce/harmonic`、初态、唯一性、自然 L／H 及公共构造，不从候选反写初态或定律。
+
+`particles` 允许 1..16 个不同来源实体，Lean 使用已有正质量 `MassDistribution`。JSON 请求目前仅编译各粒子的恒定外力；实际检查各运动和微观初态、质心初态、原模型实现／非空、目标质心模型实现、观测行为包含与所有合法微观运动的质心定律。其他力族可保存为有限系统定义，缺少已安装闭合时 request 报 `unsupported_closure`，不假定质心自治。
+
+公共 Lean 构造器按类型参数化：`Context.withLaws/pullback/restrict`；`Particle` 是质量、域、力函数组成的**问题规格**，`Particle.model` 以所有 `Motion` 为候选状态，`Particle.asObject` 复用既有物理对象；`naturalParticle`、`lagrangeModel`、`hamiltonModel` 及四个双向 `Refinement` 构造共享场景、初态和观测。Hamilton 表示使用真实联合导数的 `Canonical.Observable` 与实际动量曲线。`ParticleSystem` 接受依赖全部微观运动的一般力；`centerRefinement` 要求实际合力闭合证明，`certify` 另要求合法状态非空。一般力、势能、场景、观测与时域可直接在 Lean 中实例化，不要求新增 JSON 方言或目录条目。`Motion/Vec` 已下沉到独立 [Kinematics.lean](lean/PhysHorizon/Kinematics.lean)，保留原 `Newton` 命名空间和导入兼容。
+
+验收 profile 固定为无阈值的 `formal_theorems`。结构／配置通过与证明结果分开；错候选保留结构 pass，Lean 拒绝证明。证据绑定所有工件、编译源码、检查器和环境；修改配置重绑下游，使旧证据 stale。资源入口 `mechanics.core_models/adapter` 可由 `prepare` 接收 `definition,duration` 和可选 `candidate`；只构造 Bundle。`mechanics.newtonian/profile` 为配置发现条目，不是证明。
+
+完整样例与定义：[构建器](examples/mechanical_models/build_bundle.py)、[常力](examples/mechanical_models/uniform.bundle.json)、[弹簧](examples/mechanical_models/spring.bundle.json)、[有限粒子](examples/mechanical_models/particles.bundle.json)、[未知定义](examples/mechanical_models/unknown.definition.json)。实际证据见[公共模型实验](docs/experiments/core_models.md)。
+
+### 4.23 可组合物体、约束和观察系
+
+实现：[MechanicalComposition.lean](lean/PhysHorizon/MechanicalComposition.lean)、[构件](src/physhorizon/mechanics_components.py)、[模型与编译](src/physhorizon/composed_mechanics.py)。新增方言 `physhorizon.mechanical_composition/0.1`，沿用 `mechanics.core_models` 与 `lean4.mechanical_model`；原方言与样例字节保持。根包导出：
+
+```python
+Observer.cartesian(*, dimension=3, origin, velocity, acceleration, basis=None) -> Observer
+Observer.axial(*, origin, velocity, acceleration, angular_rate) -> Observer
+AffineConstraint.create(coefficients, velocity, *, position=None) -> AffineConstraint
+Observer.from_dict(value) -> Observer
+AffineConstraint.from_dict(value) -> AffineConstraint
+component.to_dict() -> dict
+component.digest -> str
+component.missing_parameters -> tuple[str, ...]
+
+profile.rigid_body(scene, entity_id, *, masses=None, points=None,
+    position=None, velocity=None, angular_velocity=None, force=None, torque=None) -> RigidModel
+model.constrained(constraint) -> ComposedModel
+model.observed_by(observer) -> ComposedModel
+RigidModel.from_dict(value) -> RigidModel
+ComposedModel.from_dict(value) -> ComposedModel
+model.to_dict() -> dict
+model.digest -> str
+model.artifacts -> tuple[Artifact, ...]
+model.missing_parameters -> tuple[str, ...]
+model.request(*, duration, candidate=None) -> Bundle
+```
+
+上述定义不可变，保留同一 `MechanicalScene` 的原 source/scenario 工件；基准仍由理论配置指定。
+observer 是相对于该基准的独立坐标选择，不把 `profile.frame` 改成非惯性标签。
+`cartesian` 明确给出原点初始位置／速度／恒加速度，basis 为1..4维精确常正交矩阵，省略只选择单位基。
+`axial` 为三维绕z轴恒角速度的可微旋转；角速度单位 `s^-1`。
+原点物理量不默认零，允许 Unknown、Interval、Symbolic；缺少精确值时保留定义，具体请求报missing。
+惯性或非惯性由实际 `Frame` 运动性质证明。
+
+仿射约束为 `A v=b`，可另给 `A q=c+t b`。`coefficients` 是无量纲常矩阵，1≤行数≤维数≤4且行独立；
+`velocity` 是m/s分量，`position` 是m分量。`position=None` 明确表示仅速度约束；显式Unknown则表示位置条件待定。
+给定位置条件时模型保留初态限制并证明全请求窗口的位置条件；不只保留求导后的速度方程。
+独立反力乘子属于 `ConstrainedMotion=Motion×(time→multipliers)` 的未知状态。
+Python当前将其与**常外力质点**组合，候选逆和乘子由精确有理算法提出，再由Lean检查Gram双边逆、
+约束与反力平衡，并对所有合法状态推出乘子及区间轨迹唯一性。
+检查Newton–d’Alembert对应、反力功率和能量平衡；移动约束不被误标为能量守恒。
+
+两种调用顺序给出同一规范定义：`particle.constrained(C).observed_by(f)` 与
+`particle.observed_by(f).constrained(C)`。约束最初写在基准系中，随后与力、反力一起变换；
+Lean证明任意合法运动的双向实现和共享基准观测下的行为相等。
+已有构件再次添加时报 `duplicate_constraint/duplicate_observer`，不默默覆盖。
+有限粒子系的组合尚走原质心接口；弹簧＋约束的具体候选编译报 `unsupported_constraint_force`。
+通用Lean构造器可独立支持任意力、一般光滑速度约束和参考系。
+
+刚体规格 `Rigid` 复用已有正质量 `MassDistribution` 和 `Bodies.RigidBody`。
+Python要求三维、1..16个正材料质量、互异且质量中心为零的参考坐标；不会偷偷重定质心。
+`position/velocity/angular_velocity` 是零时刻质心位置、速度和体坐标角速度，force 为基准系恒外力，
+torque 为恒体坐标力矩；材料、初态和定律可以未决，定义中没有解的姿态。
+`RigidMotion=Frame3×Spin`，合法状态要求SO(3)、姿态导数与角速度兼容、质心Newton及体坐标Euler方程。
+实际 `Rigid.balance_iff` 建立与基准系角动量导数的等价，`centerRefinement` 要求合力闭合。
+刚体→质心→观察系通过原 `Refinement.comp` 组合，联络观测限于质心位置／速度。
+一般刚体运动可直接在Lean中定义；Python只提出恒质心加速度及稳态轴向旋转候选，并检查其力矩与初角速度。
+不承诺任意刚体ODE求解或完整姿态唯一性。刚体接触／滚动需要姿态空间约束；直接套质点约束报
+`unsupported_rigid_constraint`。
+
+新定义有6个基本工件，每个构件另加 `constraint/observer`；请求再加5个工件，因此共11..13个。
+context 记录精确组合定义并引用独立source/scenario；model不依赖candidate。
+claim 固定 `statement_id=composed_mechanics_realization_refinements.v1`，绑定context/model/candidate/domain/profile，
+acceptance仍是无阈值的formal_theorems。独立结构检查与Lean结果分开；错误候选是completed／lean_rejected_candidate，
+不把错误模型的空状态集当作成功证明。修改任一构件改变下游绑定，旧证据stale。
+
+候选为单粒子的 `bodies:[...]` 或刚体 `body:{kind:"axial_rigid",position:[...],velocity:[...],acceleration:[...],angular_rate:"..."}`。
+约束候选另含 `multipliers:[...]` 和 `gram_inverse:[[...]]`；观察系候选另含
+`observer_acceleration_at_zero:[...]`，必须与真实变换导数一致。仅检形状和精确数格式不视作物理验证。
+`mechanics.core_models/adapter` 的prepare入口接受原MechanicalModel及新RigidModel／ComposedModel定义，不运行Agent或外部求解器。
+
+`mechanics.composition` 暴露8项**完整量化命题**：observe/lift互逆、力律联络、约束联络、反力联络、
+受约束定律联络、仿射乘子唯一性、位置约束积分及刚体角动量平衡等价。
+其余Refinement构造器可直接由Lean import复用；不把非命题构造器充作目录定理。
+样例见[构建器](examples/composable_mechanics/build_bundle.py)，实际证明、重放及10项拒绝见
+[实验](docs/experiments/composed_mechanics.md)。
 
 ## 5. 验收与状态
 
@@ -779,7 +938,7 @@ find_contract_paths(contracts, source, target, max_hops=4, limit=20) -> dict
 
 Descriptor 必填 `resource_id,kind,package:{id,digest},title,summary,tags,input_contract,output_contract,entrypoint:{mode,name}`，可选 implementation_digest。kind 为 concept／law／theorem／model_builder／horizon_link／computation；entrypoint.mode 为 semantic_declaration／lean_template／python。描述对象不可变，显式注册拒绝重复键；模板须与 statement／proof 摘要匹配。字符串入口只用于描述，不能触发任意 import 或下载。
 
-当前索引 625 项：406 定理、140 概念声明、56 定律声明、9 模型构造描述、5 联络、9 计算。概念／定律条目来自已安装包的语义签名，不因被索引而新增证明。搜索按词元和标签确定性过滤／排序；命中均标 `applicability=evidence="not_checked"`。prepare 只用显式注册的 builder 构造请求，不执行、不选择模型、不补参数或容差。当前支持全部 406 个单定理请求、五类精确教材模型和有限矩投影；其他资源可能没有 builder，此时返回 `resource_no_builder`。
+当前索引 944 项：602 定理、225 概念／配置声明、93 定律声明、10 模型构造描述、5 联络、9 计算。概念／定律／配置不因被索引而新增证明。搜索按词元和标签确定性过滤／排序；命中均标 `applicability=evidence="not_checked"`。prepare 只用显式注册的 builder 构造请求，不执行、不自动选择理论或容差。当前支持全部 602 个单定理请求、五类精确教材模型、有限矩投影及显式选定配置的公共力学模型请求；其他资源可能没有 builder，此时返回 `resource_no_builder`。
 
 describe_theorems 通过实际 Lean elaboration 导出完整类型、binder 名称／显式性／是否命题／类型、结论和传递公理，并执行内核检查。binder 名可能由 Lean 生成，不能将匿名名称当稳定语义标识。结果绑定资源／包、源码及 Lean 环境。
 
@@ -947,7 +1106,7 @@ python3 tools/check_lean.py
 
 安装仅由显式 setup 命令触发；使用 Elan 安装锁定 toolchain、获取 [lake-manifest](lean/lake-manifest.json) 固定的依赖及所需 Mathlib 缓存，然后编译库。安装器不修改 shell profile 或现有默认 toolchain。`--build-only` 要求依赖已存在。评估阶段不安装、不更新、不隐式构建。
 
-`tools/check_lean.py` 对项目的四十五个声明模块逐一运行 Lean 自带的 `leanchecker`，重查各模块声明；它是同一 Lean 内核的重放检查，不是外部验证器。当前 macOS 上 4.36.0 的整个前缀并行检查 `leanchecker PhysHorizon` 在导入阶段发生 SIGSEGV，逐模块检查通过；脚本使用各模块独立进程规避该问题。根模块仅有 imports，由 Lake 构建验收。
+`tools/check_lean.py` 对项目的 72 个声明模块逐一运行 Lean 自带的 `leanchecker`，重查各模块声明；它是同一 Lean 内核的重放检查，不是外部验证器。当前 macOS 上 4.36.0 的整个前缀并行检查 `leanchecker PhysHorizon` 在导入阶段发生 SIGSEGV，逐模块检查通过；脚本使用各模块独立进程规避该问题。根模块仅有 imports，由 Lake 构建验收。
 
 ```python
 LeanBackend(project=None, lake=None, timeout=120)
@@ -970,6 +1129,7 @@ LeanNewtonChecker(backend=None)
 LeanHarmonicChecker(backend=None)
 LeanMechanicalObjectsChecker(backend=None)
 LeanFiniteMomentChecker(backend=None)
+LeanMechanicalModelChecker(backend=None)
 default_registry(lean=True) -> Registry
 ```
 
@@ -1219,3 +1379,67 @@ The last command only typesets archived teaching data; it is explicitly not a ne
 formal verification. The public teaching summary and PDF do not replace exact
 certificate checking. These are development/documentation interfaces; Python,
 Lean, exchange dialects, and the published PyPI artifacts are unchanged.
+
+
+## 12. Mechanics dynamics extension (0.20, unreleased)
+
+The development package is 0.20.0; the public PyPI package remains 0.19.0.
+Eight catalogs add 72 full quantified propositions through the existing
+`build_catalog`, `installed_index`, `describe_theorems`, and `match_theorem`
+interfaces. Section 4.19 records their structures, premises and limits. Total:
+478 templates, 442 mechanics templates, 53 Lean declaration modules, 735 resources.
+The exchange envelope and existing dialects are unchanged. No new arbitrary ODE,
+heavy-top JSON solver, continuous-mass mesh dialect or agent is introduced.
+
+The new catalogs passed expected-type, actual kernel, transitive-axiom and
+replay checks. All 478 full types were exported and checked, and all 53 modules
+passed independent leanchecker replay. The eight experiment matrices were
+actually rerun under the current runtime: 142 experiments, 171 rejection checks,
+and 33 extra concrete Lean kernel instances. Contest certificates, refutation,
+rejection cases and fresh replay were also regenerated. Fourteen actual-backend
+tutorial blocks, the strict bilingual build (20 pairs / 40 pages), and design
+checks passed. Local wheel/sdist source-content checks passed; an isolated wheel
+import outside the checkout checked and replayed new dynamic-link propositions
+using an explicitly selected existing pinned Lean project. This is not a cold
+toolchain installation or a new public release.
+
+The final stable-runtime command
+`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v`
+passed all 229 tests with no skips in 1962.954 seconds. The regression includes
+the new catalog and concrete dynamics subtests. Design checks passed for 83
+rebuildable bundles and 496 local links. Changed runtime and Lean sources
+invalidate older assessments; archives were re-executed rather than relabelled.
+
+
+### 2026-12-04 development: mechanics gap expansion
+
+Sixteen additional catalogs freeze 116 complete expected propositions, bringing
+the checkout to 594 theorem templates (558 mechanics), 69 Lean declaration
+modules and 927 discoverable resources. The new Lean objects, premises and
+catalog identifiers are specified in section 4.19. The envelope, existing JSON
+dialects, 19 plugins/checkers and caller-selected tolerance semantics are unchanged.
+All 16 catalogs passed actual type/kernel/transitive-axiom checks and a fresh
+backend's proof re-execution and replay; all 69 modules passed independent
+leanchecker replay. All 594 complete types, premises, conclusions and axioms
+were actually exported and checked. Eight experiment matrices were regenerated
+under the current runtime: 158 experiments, 178 rejection checks and 51 extra
+concrete Lean instances. The contest certificates, independent refutation,
+six rejection cases and fresh replay were also regenerated. Design checks
+passed for 99 rebuildable bundles and 501 local links. Fourteen bilingual
+tutorial blocks, strict builds and language-switch checks passed; an isolated
+wheel installation proved and replayed the particle-memory theorem using an
+explicitly selected existing pinned Lean project. The final command
+`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v`
+passed all 229 tests with no skips in 2569.612 seconds. The new catalogs and
+concrete positive/negative probes are included as subtests; the top-level test
+method count is unchanged. The public PyPI 0.19.0 artifacts have not been changed.
+
+2026-12-04 / v0.21.0：新增第4.22节公共力学模型方言与配置接口；六工件定义独立于候选，具体请求共11工件。单体常力／Hooke模型与恒外力有限粒子系共用检查入口，实际证明模型实现、合法解非空、表示对应或质心闭合；Unknown／简单符号量只保留定义，不伪造完成证据。20插件／checker、71声明模块、929可发现资源，原594目录模板和旧bundle语义保持。首批17项真实Lean测试及3项模型／4项错误候选实验通过；完整回归与最终集成验证另记，不沿用旧轮结果。
+
+本轮最终验证：要求真实Lean的完整unittest共246项全部通过、无跳过，2373.584秒；Lake构建6468 jobs及71模块逐一leanchecker通过。八组历史矩阵158项实验／178项拒绝／51项具体实例、594项实际类型导出、四球证书／反证与新后端重放均按最终运行时重新执行。设计检查通过102个可重建bundle与526个本地链接；16段双语教程实际后端与缺后端运行、21对／42页严格构建及翻译检查通过。0.21.0本地wheel／sdist检查及隔离wheel的弹簧／粒子系实际证明和新后端重放通过。公开PyPI仍为0.19.0；未新增Agent或全库适配器迁移。最终摘要与日志见architecture本轮记录。
+
+2026-12-04 / v0.22.0：第4.23节增加不可变的Observer、AffineConstraint、RigidModel与ComposedModel，以及独立组合方言；复用mechanics.core_models适配器和lean4.mechanical_model检查器。定义不依赖候选，约束乘子／刚体姿态属于待求状态；检查合法解非空、约束反力与位置保持、能量平衡、坐标运输及刚体—质心—观察系联络。mechanics.composition目录公开8个完整量化命题，全系统602模板／72声明模块／944资源；一般构造器范围与有限Python候选编译范围分别记录，不增加默认容差或Agent运行时。
+
+本阶段已完成Lake构建6470 jobs及72模块独立leanchecker重查；12项新增真实后端测试、6项组合实例与重放、10项完成后的Lean候选拒绝均通过。另以全称命题检查任意上下文中的观察系行为等价、受约束观察系行为等价，以及带合力闭合前提的刚体—质心—观察系组合，三项均通过实际内核。18段双语教程实际后端运行、22对／44页严格构建与语言切换，以及0.22.0隔离wheel中的弹簧／粒子系／观察系组合证明与新后端重放均完成。完整回归与历史归档正在执行，最终结果完成后追加；不将前一阶段结果计作本轮重跑。
+
+本阶段最终验证：要求真实Lean的完整unittest **258项全部通过、无跳过，2500.696秒**。八组历史矩阵159项实验／178项拒绝／51项具体Lean实例、602项完整类型导出及内核检查、四球证书与新后端重放全部按最终实现重执行；公共模型3项／4项拒绝、本轮组合6项／10项拒绝亦归档。新增联络经原match_theorem及replay_application接口实际应用和新后端重放通过。设计检查通过109个可重建bundle、546个本地链接及精确工件／源码／证书绑定；最终双语构建、翻译、Python3.9语法与git diff --check均通过。运行时摘要及日志见architecture本轮收尾记录。此开发版尚未推送或发布。

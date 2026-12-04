@@ -21,6 +21,10 @@ clear tutorial. A complete textbook is never a prerequisite.
 Read the [English tutorials and documentation](https://scimate-ai.github.io/PhysHorizon/)
 or the [简体中文 documentation](https://scimate-ai.github.io/PhysHorizon/zh/).
 
+The 0.22 development checkout adds [composable bodies, constraints and observers](https://scimate-ai.github.io/PhysHorizon/tutorials/composable-mechanics/).
+Its principle is to keep core definitions small and grow models and theorems through composition.
+The public PyPI package remains 0.19.0.
+
 ## Install
 
 ```sh
@@ -121,12 +125,27 @@ Continue with [your first theorem](https://scimate-ai.github.io/PhysHorizon/tuto
 - Exact rational inputs and explicit units; unknown values stay unknown.
 - Multi-step Horizon links with checked domains, observations, and error contracts.
 - Actual Lean type, kernel, and transitive-axiom checks for supported statements.
-- 406 universal theorem templates, including 370 mechanics templates.
+- Development checkout: 594 universal theorem templates, including 558 mechanics
+  templates; the published 0.19.0 package contains 406 and 370, respectively.
 - Newtonian particles, frames, rigid bodies, analytical mechanics, finite-particle
   moment projection, and several exact model builders.
 - Supported Poisson candidates, meshes, residual estimates, and stored ReLU
   candidates with continuous error guarantees.
 - Explicit resource discovery and premise matching for programmatic reuse.
+
+The development library adds actual Hamilton-flow proofs, nonlinear
+middle-axis escape, orbital time solutions, elastic boundary problems, and
+microscopic-to-macroscopic trajectory bounds and exact memory laws. Try the
+[dynamic Horizon example](https://github.com/SciMate-AI/PhysHorizon/blob/main/examples/tutorials/dynamic_horizon.py)
+with a built development checkout. The public PyPI release remains 0.19.0.
+
+The 0.21.0 checkout also provides a [shared model interface](site_docs/tutorials/mechanical-models.md):
+choose `newtonian(dimension=2)`, define a particle with mass, initial conditions
+and a force law, then call `model.request(duration="3")` to create a separate
+candidate. The worked spring example checks an exact irrational frequency,
+existence, every lawful trajectory, energy, and Newton/Lagrange/Hamilton
+representation equivalence. Partial definitions retain unknowns and need no
+candidate. Constant-force and finite-particle models reuse the same core.
 
 These are bounded capabilities. General relativity, all of physics, arbitrary
 natural-language problem solving, and universal solver certification are not

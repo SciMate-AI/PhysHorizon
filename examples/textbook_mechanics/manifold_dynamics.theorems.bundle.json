@@ -1,0 +1,278 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:exists_unique_germ",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5f0aab9bab1ae3caebe98e7e0609385ae8c42d660e896b7d8c697fefd590f616",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exists_unique_germ.universal.v1",
+        "theorem_id": "exists_unique_germ"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fb3e0fe12a65e082f93d4bb084fb353abfbe8425403f264766b8c077c9700a6c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:interval_uniqueness",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5f0aab9bab1ae3caebe98e7e0609385ae8c42d660e896b7d8c697fefd590f616",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "interval_uniqueness.universal.v1",
+        "theorem_id": "interval_uniqueness"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cdebbdf9c98d1f38ffbe8f76a6cedd5e4b5ef9b3cdc476167c511f0e4f40b128",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:local_motion",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5f0aab9bab1ae3caebe98e7e0609385ae8c42d660e896b7d8c697fefd590f616",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "local_motion.universal.v1",
+        "theorem_id": "local_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1919a90948e59cf29189d36740e771f130fc93ad15df76157a9f3e0251b1b953",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:local_uniqueness",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5f0aab9bab1ae3caebe98e7e0609385ae8c42d660e896b7d8c697fefd590f616",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "local_uniqueness.universal.v1",
+        "theorem_id": "local_uniqueness"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f337ede46af8b03f6bb9d05b942433fc948b3b7ae9bc1472f603c0e3a5e13789",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:stationary_motion",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5f0aab9bab1ae3caebe98e7e0609385ae8c42d660e896b7d8c697fefd590f616",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "stationary_motion.universal.v1",
+        "theorem_id": "stationary_motion"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3daa37674f498974f5784509dc0c98e156c85805783e25f1414b06bb6f5c892d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.manifold_dynamics",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "charted_configuration_manifold",
+            "tangent_vector_field",
+            "integral_curve"
+          ],
+          "laws": [
+            "local_motion",
+            "local_uniqueness"
+          ],
+          "observables": [],
+          "package_id": "mechanics.manifold_dynamics",
+          "theorems": [
+            "exists_unique_germ",
+            "interval_uniqueness",
+            "local_motion",
+            "local_uniqueness",
+            "stationary_motion"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:2339b50f46b237290f2a5e35fbb304dcae59e372eedbab1693b5e37ae95d2a9a",
+        "templates": {
+          "exists_unique_germ": "exists_unique_germ.universal.v1",
+          "interval_uniqueness": "interval_uniqueness.universal.v1",
+          "local_motion": "local_motion.universal.v1",
+          "local_uniqueness": "local_uniqueness.universal.v1",
+          "stationary_motion": "stationary_motion.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5f0aab9bab1ae3caebe98e7e0609385ae8c42d660e896b7d8c697fefd590f616",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:fb3e0fe12a65e082f93d4bb084fb353abfbe8425403f264766b8c077c9700a6c",
+          "id": "claim:exists_unique_germ"
+        },
+        {
+          "digest": "sha256:cdebbdf9c98d1f38ffbe8f76a6cedd5e4b5ef9b3cdc476167c511f0e4f40b128",
+          "id": "claim:interval_uniqueness"
+        },
+        {
+          "digest": "sha256:1919a90948e59cf29189d36740e771f130fc93ad15df76157a9f3e0251b1b953",
+          "id": "claim:local_motion"
+        },
+        {
+          "digest": "sha256:f337ede46af8b03f6bb9d05b942433fc948b3b7ae9bc1472f603c0e3a5e13789",
+          "id": "claim:local_uniqueness"
+        },
+        {
+          "digest": "sha256:3daa37674f498974f5784509dc0c98e156c85805783e25f1414b06bb6f5c892d",
+          "id": "claim:stationary_motion"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5f0aab9bab1ae3caebe98e7e0609385ae8c42d660e896b7d8c697fefd590f616",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:exists_unique_germ",
+          "claim:interval_uniqueness",
+          "claim:local_motion",
+          "claim:local_uniqueness",
+          "claim:stationary_motion"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f6a9bbb1c611d9245f6d7f02d11f656e2bf8d90808d29b7a19d1825df052d90a",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:f6a9bbb1c611d9245f6d7f02d11f656e2bf8d90808d29b7a19d1825df052d90a"
+  }
+}

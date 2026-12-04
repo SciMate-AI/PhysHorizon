@@ -1,0 +1,278 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:box_divergence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cd8aa5a1e84308a832ad9a0f74078804967dd46ac5d82bef66d0dca699f14bca",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "box_divergence.universal.v1",
+        "theorem_id": "box_divergence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:32779e45c65e253ab26c1f0f76508a5815d21764ab33c634321c9e2e7f06cddb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:local_to_box_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cd8aa5a1e84308a832ad9a0f74078804967dd46ac5d82bef66d0dca699f14bca",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "local_to_box_balance.universal.v1",
+        "theorem_id": "local_to_box_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:82bb37d8a4a5e7cb85a61292f69af7d3fb4f3f48891288a1d2e92d1ac515bc16",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:moving_mass",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cd8aa5a1e84308a832ad9a0f74078804967dd46ac5d82bef66d0dca699f14bca",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "moving_mass.universal.v1",
+        "theorem_id": "moving_mass"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c68d3132f848aaf45cc2c0d4cedec3553b7019d75641248f989c3791211251ac",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reynolds_balance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cd8aa5a1e84308a832ad9a0f74078804967dd46ac5d82bef66d0dca699f14bca",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reynolds_balance.universal.v1",
+        "theorem_id": "reynolds_balance"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9cc954aeef7a4a2f1f7dbb94b8e864bafbd3c36cfb552640a7240c351c276a92",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:spatial_differential",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cd8aa5a1e84308a832ad9a0f74078804967dd46ac5d82bef66d0dca699f14bca",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "spatial_differential.universal.v1",
+        "theorem_id": "spatial_differential"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3609b5629af7251bf2bbdfbbdc8b0bd2cdf7de552087fd040e591c970aeb3fdd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.control_volumes",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "box_boundary_flux",
+            "moving_interval",
+            "spatial_primitive"
+          ],
+          "laws": [
+            "continuity",
+            "reynolds_transport"
+          ],
+          "observables": [],
+          "package_id": "mechanics.control_volumes",
+          "theorems": [
+            "box_divergence",
+            "local_to_box_balance",
+            "moving_mass",
+            "reynolds_balance",
+            "spatial_differential"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:fbd1415d0114a607c7e0eeed8e14f9ef95c92b5b02ffacd31b86d7bace8951d5",
+        "templates": {
+          "box_divergence": "box_divergence.universal.v1",
+          "local_to_box_balance": "local_to_box_balance.universal.v1",
+          "moving_mass": "moving_mass.universal.v1",
+          "reynolds_balance": "reynolds_balance.universal.v1",
+          "spatial_differential": "spatial_differential.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cd8aa5a1e84308a832ad9a0f74078804967dd46ac5d82bef66d0dca699f14bca",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:32779e45c65e253ab26c1f0f76508a5815d21764ab33c634321c9e2e7f06cddb",
+          "id": "claim:box_divergence"
+        },
+        {
+          "digest": "sha256:82bb37d8a4a5e7cb85a61292f69af7d3fb4f3f48891288a1d2e92d1ac515bc16",
+          "id": "claim:local_to_box_balance"
+        },
+        {
+          "digest": "sha256:c68d3132f848aaf45cc2c0d4cedec3553b7019d75641248f989c3791211251ac",
+          "id": "claim:moving_mass"
+        },
+        {
+          "digest": "sha256:9cc954aeef7a4a2f1f7dbb94b8e864bafbd3c36cfb552640a7240c351c276a92",
+          "id": "claim:reynolds_balance"
+        },
+        {
+          "digest": "sha256:3609b5629af7251bf2bbdfbbdc8b0bd2cdf7de552087fd040e591c970aeb3fdd",
+          "id": "claim:spatial_differential"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:cd8aa5a1e84308a832ad9a0f74078804967dd46ac5d82bef66d0dca699f14bca",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:box_divergence",
+          "claim:local_to_box_balance",
+          "claim:moving_mass",
+          "claim:reynolds_balance",
+          "claim:spatial_differential"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6f0bddf9f8563048f143a2d3834300c41b48e0d68798c0e92663b16f45c2cda0",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:6f0bddf9f8563048f143a2d3834300c41b48e0d68798c0e92663b16f45c2cda0"
+  }
+}

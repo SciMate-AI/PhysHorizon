@@ -1,7 +1,8 @@
 module
 
 public import PhysHorizon.Geometry
-public import PhysHorizon.FreeFall
+public import PhysHorizon.Kinematics
+public import Mathlib.Analysis.Calculus.MeanValue
 
 /-! First textbook package: fixed-mass point particles in an explicitly chosen
 inertial Cartesian frame. Physical laws are predicates/hypotheses, never axioms. -/
@@ -11,15 +12,6 @@ inertial Cartesian frame. Physical laws are predicates/hypotheses, never axioms.
 namespace PhysHorizon.Newton
 noncomputable section
 open Finset
-
-abbrev Vec (n : ℕ) := Fin n → ℝ
-
-structure Motion (n : ℕ) where
-  position : ℝ → Vec n
-  velocity : ℝ → Vec n
-  acceleration : ℝ → Vec n
-  position_derivative : ∀ t i, HasDerivAt (fun s => position s i) (velocity t i) t
-  velocity_derivative : ∀ t i, HasDerivAt (fun s => velocity s i) (acceleration t i) t
 
 def SecondLaw {n} (m : ℝ) (q : Motion n) (force : ℝ → Vec n) : Prop :=
   ∀ t i, m*q.acceleration t i = force t i

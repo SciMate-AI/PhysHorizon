@@ -1,6 +1,6 @@
 # 力学理论库：实际覆盖与后续工作
 
-参考教材为梁昆淼《力学 下册 理论力学》第4版、阿诺尔德《经典力学的数学方法》第4版，朗道《力学》第5版用于核对和补充。现有理论库共 370 个力学全称模板，21 个扩展目录共 308 项。它们都通过同一 `theory_catalog` 入口检查完整命题、实际证明及公理依赖；全系统共 400 个全称模板。
+参考教材为梁昆淼《力学 下册 理论力学》第4版、阿诺尔德《经典力学的数学方法》第4版，朗道《力学》第5版用于核对和补充。现有理论库共 558 个力学全称模板，45 个扩展目录共 496 项。它们都通过同一 `theory_catalog` 入口检查完整命题、实际证明及公理依赖；全系统共 594 个全称模板。
 
 验收按物理定义、定律、完整前提、实际 Lean 证明及可重放证书进行。书名、页码和目录索引均为可选参考，不进行整书 OCR；历史书页和逐节证据不属于默认检查，旧证据也不会自动变为当前源码的证明。整套力学尚未全部完成，下面按物理内容列出范围。
 
@@ -33,10 +33,38 @@
 | `mechanics.phase_geometry` | 10 | 保辛 Jacobian 导出 C¹ 局部逆；非线性 kick／逆实际测度保持；含时 kick、修正 H 和真实曲线；绝对 determinant=1、单射保辛映射保持可测域体积 |
 | `mechanics.action_angle` | 5 | 谐振子正作用量局部 chart、实际导数／保辛、H=ωJ、真实 Hamilton 轨迹与作用积分 |
 | `mechanics.coarse_graining` | 17 | 有限质量加权矩／方差、非线性场闭合／动能分解、微观律→质心律→条件轨迹误差、两粒子精确联络、真实非闭合反例、确定性／概率预测不相容 |
+| `mechanics.hamilton_flow` | 12 | 真正时空及混合导数的流对象；Hamilton 方程→变分方程→辛配对守恒→保辛及体积保持；自由粒子实际全局流、群律和体积 |
+| `mechanics.euler_angles` | 8 | ZXZ 的实际 SO(3) 姿态、姿态微分→体角速度；速度 Jacobian 与 det=−sin θ，极点奇异 |
+| `mechanics.heavy_top` | 7 | 固定点对称重陀螺的真实 L=T−V，体坐标动能／几何高度；EL、两个循环动量及能量守恒、章动有效势、匀速进动充要条件 |
+| `mechanics.continuum_integral` | 7 | 真实质量积分求导、连续性→一维控制区间边界通量、封闭边界守恒；实际驻波的时空导数、色散、固定端点及初态 |
+| `mechanics.moment_dynamics` | 15 | 微观双振子实际解→质心／内部变量的精确闭合，方差全时间界；位置／速度近似、有限时段统一界、精确极限和未解析频差的反例 |
+| `mechanics.perturbation` | 8 | 摆的小角度力残差和轨迹 Grönwall 界；平均化的真实修正导数、二阶残差、条件轨迹界，实际正弦驱动解 |
+| `mechanics.resonance` | 7 | 强迫振子的共振世俗运动、非共振解、零初态、条件唯一性及非零响应 |
+| `mechanics.bifurcation` | 8 | μx−x³ 的平衡支完整分类及实际分支导数；势函数、沿实际解的 Lyapunov 导数与外部指向条件 |
+| `mechanics.constraint_domain` | 4 | 满行秩→Gram正定与双边逆、约束加速度；仅要求实际轨迹所经域满秩的约束保持 |
+| `mechanics.control_volumes` | 5 | 真实空间微分、多维盒面散度／连续性积分；实际空间原函数下移动端点质量及Reynolds相对通量 |
+| `mechanics.differential_forms` | 5 | 实际交替连续多线性形式、d²=0、拉回自然性、恰当形式路径积分；开凸域闭一形式有势 |
+| `mechanics.elastic_boundary` | 6 | 强制Hilbert弱问题存在唯一及残差误差界；真实固定端杆位移／应力导数；全实轴两级微分律候选的固定端强解唯一性 |
+| `mechanics.implicit_generating` | 6 | 一般type-II母函数source／target真实导数；混合Hessian非退化→局部逆／诱导微分保辛 |
+| `mechanics.hamilton_existence` | 4 | C¹实际Hamilton场→局部解、局部唯一／唯一解芽及共同邻域解族，不含光滑初态依赖 |
+| `mechanics.manifold_dynamics` | 5 | 实际图册／切空间的向量场；无边界流形的局部运动存在／唯一／区间唯一，定常解 |
+| `mechanics.memory_link` | 9 | 真实耦合Motion消去隐藏自由度→历史卷积，实际粒子投影与记忆界；三阶矩闭合及反例 |
+| `mechanics.rigid_nonlinear_escape` | 10 | 任意严格递增正主惯量的完整Euler非线性解；任意小初扰动在未来离开固定邻域 |
+| `mechanics.nonlinear_stability` | 8 | 实际解的能量指数界、叉形非线性渐近衰减；Hopf真实周期轨道、周期／半径与径向吸引 |
+| `mechanics.orbit_period` | 4 | 椭圆偏近点角单调、排除更早位置返回，最小正轨道周期 |
+| `mechanics.parabolic_kepler` | 12 | Barker时钟的真实逆及两级时间导数；全实时间无碰撞Kepler运动、零比能量 |
+| `mechanics.spectral_floquet` | 10 | 谱能量／Rayleigh极值模态；实际基解矩阵monodromy与解运输，检查exp(TB)=F(T)后的Floquet分解／周期因子，标量完整实例 |
+| `mechanics.strain_compatibility` | 3 | 真实三阶位移导数→应变两级导数／Saint-Venant必要相容，不含一般全局充分性 |
+| `mechanics.top_quadrature` | 10 | 实际重陀螺守恒量→高度三次式、许可域／转向点、循环速度重构；正则支求积／时钟／局部逆 |
+| `mechanics.hyperbolic_kepler` | 15 | e>1的双曲时钟逆、真实两级运动；全实时间无碰撞平方反比律和正比能量 |
+
+
 
 源码是 [Coordinates](../../lean/PhysHorizon/Coordinates.lean)、[Nonholonomic](../../lean/PhysHorizon/Nonholonomic.lean)、[Lagrangian](../../lean/PhysHorizon/Lagrangian.lean)、[Variational](../../lean/PhysHorizon/Variational.lean)、[Oscillations](../../lean/PhysHorizon/Oscillations.lean)、[RigidDynamics](../../lean/PhysHorizon/RigidDynamics.lean)、[Canonical](../../lean/PhysHorizon/Canonical.lean)、[Orbits](../../lean/PhysHorizon/Orbits.lean)、[HamiltonJacobi](../../lean/PhysHorizon/HamiltonJacobi.lean)、[Continuum](../../lean/PhysHorizon/Continuum.lean)、[Nonlinear](../../lean/PhysHorizon/Nonlinear.lean)、[MechanicsInstances](../../lean/PhysHorizon/MechanicsInstances.lean)。新增模块为 [KeplerTime](../../lean/PhysHorizon/KeplerTime.lean)、[TimeCoordinates](../../lean/PhysHorizon/TimeCoordinates.lean)、[ConstrainedFlow](../../lean/PhysHorizon/ConstrainedFlow.lean)、[Impacts](../../lean/PhysHorizon/Impacts.lean)、[OpenSystems](../../lean/PhysHorizon/OpenSystems.lean)、[RigidStability](../../lean/PhysHorizon/RigidStability.lean)、[PhaseGeometry](../../lean/PhysHorizon/PhaseGeometry.lean)、[ActionAngle](../../lean/PhysHorizon/ActionAngle.lean) 和 [CoarseGraining](../../lean/PhysHorizon/CoarseGraining.lean)。完整量词／前提和固定证明入口见 [mechanics_extended_catalog.py](../../src/physhorizon/mechanics_extended_catalog.py) 及 [mechanics_advanced_catalog.py](../../src/physhorizon/mechanics_advanced_catalog.py)。
 
 `SecondOrder` 的 Hessian 分量有真实导数见证，qq/pp 对称、qp 混合偏导对应进入对象条件；没有把 Jacobi 恒等式本身作为前提。谱基由 Mathlib 的实对称谱定理构造，再证明初态恢复及动力学。一般正定质量矩阵白化由谱基和正特征值平方根实际构造；一般谱基属于 O(n)；三维刚体已构造 det=1 的 SO(3) 主轴，并证明它将实际 Euler 方程及力矩双向转换到对角主轴律。
+
+上一阶段动态命题保存在 [mechanics_dynamics_catalog.py](../../src/physhorizon/mechanics_dynamics_catalog.py)。实际证明分别位于 [HamiltonFlow](../../lean/PhysHorizon/HamiltonFlow.lean)、[EulerAngles](../../lean/PhysHorizon/EulerAngles.lean)、[HeavyTop](../../lean/PhysHorizon/HeavyTop.lean)、[ContinuumIntegral](../../lean/PhysHorizon/ContinuumIntegral.lean)、[MomentDynamics](../../lean/PhysHorizon/MomentDynamics.lean)、[Perturbation](../../lean/PhysHorizon/Perturbation.lean)、[Resonance](../../lean/PhysHorizon/Resonance.lean) 与 [Bifurcation](../../lean/PhysHorizon/Bifurcation.lean)。[独立实例和拒绝检查](../../tools/mechanics_dynamics_probes.py)包含错误符号、必要前提、奇异参数、实际边界及非空运动见证。
 
 ## 可执行精确模型
 
@@ -71,8 +99,8 @@ python3 tools/experiment_textbooks.py
 ## 本轮实际推导链
 
 - **作用量必要方向**：对每个光滑紧支撑坐标变化计算真实作用量导数，用分部积分得到测试函数与 `L_q−dp/dt` 的积分；连续性和变分基本引理给出每个坐标的 EL，结论域为开区间。充分方向保留固定端点与支配条件。
-- **一般小振动**：构造可逆 W,V 使 `WᵀMW=1`，再构造 S,T 使 `ST=TS=1`、`SᵀMS=1`、`SᵀKS=diag(λ)`。真实二次 `quadraticJet` 的联合导数推出 EL↔矩阵运动律，代入 `q=Sξ` 将 L 化为独立振子之和；可逆变换的运动律等价给出解耦。构造不同频率的二阶 Motion，恢复任意位置／速度初态，并以差能量证明全局唯一性，因而所有解均有 `Cᵢ cos(√λᵢ t+φᵢ)` 表示，含零振幅。随后扩展到任意对称 K：正模使用三角函数、零模保留 `x+vt`、负模使用双曲函数；构造任意初态并由相空间线性场的 Lipschitz 性证明全局唯一性和全部解表示。半正定 K 的所有模态非负也已证明；Taylor 截断与 Floquet 另行处理。
-- **轨道**：PolarPath 的两级真实导数构造 Cartesian Motion；将 Kepler 方程换为径向／切向方程，再用 `r=1/u(θ)` 与角动量关系推导 Binet。新增 `KeplerTime.Ellipse` 实际反演 `E−e sin E=nt`，构造椭圆两级 Motion 和平方反比律；证明正周期返回、第三定律和真实面积积分。候选 E 的残差给出 `|E候选−E(t)|≤|E候选−e sin E候选−nt|/(1−e)`。尚未覆盖所有初态的轨道完备性或最小周期。
+- **一般小振动**：构造可逆 W,V 使 `WᵀMW=1`，再构造 S,T 使 `ST=TS=1`、`SᵀMS=1`、`SᵀKS=diag(λ)`。真实二次 `quadraticJet` 的联合导数推出 EL↔矩阵运动律，代入 `q=Sξ` 将 L 化为独立振子之和；可逆变换的运动律等价给出解耦。构造不同频率的二阶 Motion，恢复任意位置／速度初态，并以差能量证明全局唯一性，因而所有解均有 `Cᵢ cos(√λᵢ t+φᵢ)` 表示，含零振幅。随后扩展到任意对称 K：正模使用三角函数、零模保留 `x+vt`、负模使用双曲函数；构造任意初态并由相空间线性场的 Lipschitz 性证明全局唯一性和全部解表示。半正定 K 的所有模态非负也已证明；Taylor截断另行处理；谱极值和带明确矩阵指数条件的Floquet另有 `mechanics.spectral_floquet` 目录。
+- **轨道**：PolarPath 的两级真实导数构造 Cartesian Motion；将 Kepler 方程换为径向／切向方程，再用 `r=1/u(θ)` 与角动量关系推导 Binet。新增 `KeplerTime.Ellipse` 实际反演 `E−e sin E=nt`，构造椭圆两级 Motion 和平方反比律；证明正周期返回、第三定律和真实面积积分。候选 E 的残差给出 `|E候选−E(t)|≤|E候选−e sin E候选−nt|/(1−e)`。`OrbitPeriod`已排除较早返回并证明最小正周期；`ParabolicKepler`和`HyperbolicKepler`另构造零／正比能量的全时间无碰撞运动。任意Cartesian初态的完备轨道重构仍是独立工作。
 - **正则变换与流体**：实际微分证明 `(q,p+∇S(q))` 保持标准辛形式；Bernoulli 从实际 Euler 动量方程沿路径求导，Torricelli 与 Venturi 则从显式截面能量／流量条件消元。
 
 这些全称定理无需物理容差；参数、域和正则性是命题的一部分。精确运动 JSON 实例仍为上述五种模型；另有独立有限粒子—矩投影方言，通用场和非线性母函数通过全称目录审核。
@@ -116,18 +144,88 @@ L' - L=εm v\cdot u+\frac m2 ε^2|u|^2
 
 实际 [指定状态投影插件](../../examples/coarse_graining/README.md)审核具体矩、闭合数值和动能；[实验](../experiments/coarse_graining.md)保存阈值分离、精确极限、负二次系数以及语义／数值伪造拒绝。确定性／概率预测带不相容是另外两个通用定理；尚无热统／动理学到流体或 RG 的联络实例。
 
-## 仍需完成的物理内容
+## 从真实微观运动取得时间一致误差界
 
-按下面的物理依赖继续补全定义、定律、推导和代表性实例；不以逐页转录或逐书目录关闭为前置任务。
+`MomentDynamics.particles A w d` 构造两条满足 Hooke 定律的等质量轨迹：
 
-| 范围 | 明确剩余内容 |
-|---|---|
-| 广义坐标与变分 | 一般流形图册；约束 ODE 的局部 Gram 逆／域条件更一般化及全局延拓；更多完整／非完整例题、变分正则性类别与一般群作用／局部对称性 |
-| 小振动与刚体 | 谱极值原理／Floquet；Euler 角、非对称刚体完整解、重陀螺；中间轴的非线性不稳定。已收录最小／最大轴横向稳定界与中间轴线性增长 |
-| 中心力与轨道 | 所有初态的轨道完备分类、最小周期／一般散射截面、多体连续碰撞事件和更一般变质量控制体。椭圆实际时间解、双体冲量和理想火箭积分已收录 |
-| Hamilton 与几何 | 一般隐式母函数可逆性、HJ 完全积分可逆性、从一般 Hamilton ODE 推导全流保辛和测度保持；一般作用角、微分形式／Stokes／接触几何。局部正则逆、含时 kick、保辛映射体积与谐振子作用角已收录 |
-| 非线性与附录 | 平均化、微扰级数、共振、极限环、KAM、分岔和混沌；阿诺尔德 16 个附录的完整命题与证明 |
-| 连续介质 | 连续质量和控制体积分、应变相容性、弹性平衡和波动／边界解、控制体到截面流量的全局桥接、涡旋、自由表面和可压缩／黏性边界流 |
-| 跨理论／尺度 | 微观到宏观的时间一致闭合证书实例、更高矩／记忆与涨落、连续质量／动理学极限；相对论低速／弱场、EFT/RG；实验测量模型与统计覆盖证书 |
+\[
+x_\pm(t)=A\cos((w\pm d)t),\qquad
+X(t)=\tfrac12(x_++x_-)=A\cos(wt)\cos(dt),\quad
+Y(t)=\tfrac12(x_+-x_-)=-A\sin(wt)\sin(dt).
+\]
 
-新增证明和实例详见[实际实验](../experiments/textbooks.md)，运行时和文档进度分别记录于 [spec.md](../../spec.md) 与 [architecture.md](../../architecture.md)。
+`center` 是已有 `MassDistribution.motion` 的真实投影；`separation` 是带两级导数证明的运动对象。保留 X,Y 时精确闭合为
+
+\[
+\ddot X=-(w^2+d^2)X-2wdY,\qquad
+\ddot Y=-(w^2+d^2)Y-2wdX.
+\]
+
+把它约为宏观振子 \(x_0=A\cos(wt)\) 时，Lean 从实际公式证明
+
+\[
+\mathrm{Var}(x)=Y^2\le A^2,\qquad
+|X-x_0|\le\tfrac12|A|(dt)^2,
+\]
+
+\[
+|\dot X-\dot x_0|\le |A|\left(\tfrac12|w|(dt)^2+|d|^2|t|\right).
+\]
+
+这里的方差界本身已经证明。对任意 T≥0，所有 0≤t≤T 的位置误差统一≤\(|A|d^2T^2/2\)；d=0 时精确一致。实例 A=3、w=2、d=1/10、T=4 的界为 6/25，这是问题参数的结果，没有系统默认容差。未解析频差 d 的两个模型可以共享保留的位置／速度初态而有不同加速度；这个反例改变的是未解析模型参数，与上节同一场中不同微观状态的反例区分。
+
+## Hamilton 流、刚体和连续介质的新增闭环
+
+`HamiltonFlow.Jet` 保存真实时间、空间、混合导数，`Solves` 另行陈述 Hamilton 方程。将方程对初态微分得到变分方程，Hessian 对称给出无穷小保辛，再证明辛配对时间导数为零。初始映射为恒等才推出整个流的保辛性；可测域和单射条件下复用已有变量代换定理得到体积保持。`freeFlow` 构造了实际全局例子；`HamiltonExistence`已在C¹实际向量场条件下构造局部解／唯一性及共同邻域解族；全局完备性和光滑初态依赖仍是独立证明。
+
+Euler 角固定为 \(R_z(\psi)R_x(\theta)R_z(\phi)\)。姿态导数实际推出 \(\dot R x=R(\omega\times x)\)，Jacobian determinant 为 −sin θ，极点不作为合法局部参数逆使用。重陀螺从体惯量动能与质心高度构造 L，推出循环动量、能量与章动有效势；水平进动 a=2、c=1、d=6、ν=2、σ=3 是一个实际 EL 解，改变重力符号则不满足。
+
+连续性从局部方程真正积分到控制区间 \(d\int_a^b\rho dx/dt=j(a)-j(b)\)，交换导数与积分所需的支配／可积条件进入命题。实例 ρ=5−t+x、v=1，在 0≤t≤1、0≤x≤3 密度为正，质量导数为 −3，故不能无视边界而声称守恒。驻波 \(3\sin x\cos(2t)\) 满足密度2、刚度8的波动方程和端点0、π的固定边界；错误色散与错误端点有实际反例。
+
+## 消去自由度后的精确记忆联络
+
+本轮116项的完整类型保存在 [mechanics_completion_catalog.py](../../src/physhorizon/mechanics_completion_catalog.py)，与前面目录使用同一发现、请求、类型／内核／公理检查及重放接口。[独立具体实例](../../tools/mechanics_completion_probes.py)另外检查真实非线性位移、盒面通量、隐式母函数、轨道、边界解和反例。
+
+对上面的实际粒子模型，令 Ω=√(w²+d²)>0、c=2wd，`MemoryLink`从隐藏变量的实际微分方程和积分基本定理推导
+
+\[
+Y(t)=Y(0)\cos(Ωt)+\frac{\dot Y(0)}{Ω}\sin(Ωt)
+-c\int_0^t\frac{\sin(Ω(t-s))}{Ω}X(s)\,ds.
+\]
+
+代入保留变量的方程，得到
+
+\[
+\ddot X(t)=-Ω^2X(t)-cY_{\rm free}(t)
++c^2\int_0^t\frac{\sin(Ω(t-s))}{Ω}X(s)\,ds.
+\]
+
+这条联络保留同一对象的投影；宏观律带有初始隐藏态和历史依赖，不能悄悄替换为只依赖当前X的定律。如果调用者给出0≤s≤T内的状态包络|X(s)|≤B，则记忆积分的绝对值≤BT/|Ω|，无需预设容差。此界是保证，是否达到所需精度由请求另行判断。
+
+三次力场的精确闭合也已扩展。令均值为X、方差为V、三阶中心矩为M₃，则
+
+\[
+\langle a+bx+cx^2+ex^3\rangle-(a+bX+cX^2+eX^3)
+=(c+3eX)V+eM_3.
+\]
+
+三个相同质量粒子的位置(1,1,−2)和(−1,−1,2)均值均为0、方差均为2，但平均x³分别为−2和2。该具体反例及通用恒等式均由Lean检查；它说明只有均值和方差不足以关闭三次力。
+
+## 当前收录边界与后续工作
+
+本轮补上了旧清单中16组可独立验收的缺项。每项的对象、方程、域条件和结论在完整类型中说明，目录不提供任意ODE／PDE输入的自动求解服务。下面保留更广的物理内容；不以一个特例或模板数量认定整个分支完成。
+
+| 范围 | 这轮补齐 | 尚未完成 |
+|---|---|---|
+| 广义坐标与约束 | 真实图册／切空间的局部流；满秩Gram逆构造、轨迹局部秩域内约束保持 | 最大流延拓／全局完备性；更多正则性类别、约束奇异点与全局非完整实例 |
+| 小振动与刚体 | 谱极值／能量界；基解矩阵monodromy及显式指数条件下Floquet；完整Euler中间轴非线性失稳；重陀螺高度三次式、转向条件和正则支求积 | 非对称刚体一般椭圆函数积分；重陀螺全部转向点拼接／章动分类；一般复Floquet存在及实对数条件分类 |
+| 中心力与轨道 | 椭圆最小正周期；抛物线与双曲线的真实时钟逆、两级轨迹和全时间Newton定律 | 任意Cartesian初态的完备重构／径向碰撞／散射截面；多体连续碰撞事件 |
+| Hamilton与几何 | C¹实际场的局部解／唯一解芽／共同邻域解族；一般type-II隐式母函数局部逆及正则微分；微分形式／闭一形式局部势 | 光滑初态依赖与全局Hamilton流；HJ完全积分／一般作用角；一般流形Stokes／接触结构 |
+| 非线性 | 指数能量界、叉形非线性渐近衰减；Hopf标准形真实周期轨道／径向吸引 | 一般极限环、非线性共振、平均化级数、KAM／混沌及阿诺尔德附录的完整命题 |
+| 连续介质 | 多维盒面散度／局部连续性积分、移动一维Reynolds；真实位移的Saint-Venant必要条件；强制Hilbert弱问题存在唯一／残差界；固定端杆强解／唯一 | 一般移动多维体的质量求导；具体Sobolev弹性／Korn条件与相容充分性；涡旋、自由表面、可压缩／黏性边界流 |
+| 跨理论／尺度 | 真实消元的历史记忆联络及包络界；三次力／三阶矩闭合及同均值方差反例 | 连续概率／动理学极限、统计涨落与耗散；相对论低速／弱场、EFT/RG；实际测量模型和统计覆盖证书 |
+
+当前开发库为72个Lean声明模块、566个力学／602个全系统模板、944项可发现资源。
+公共模型已将刚体、约束与观察系通过实际Refinement联络组合，见[组合实验](../experiments/composed_mechanics.md)。公开0.19.0发行版不含本轮内容。新增目录的完整类型、实际内核、公理审计、重放和具体反例检查按当前源码执行；最终回归和实验存档的实际结果写入 [architecture.md](../../architecture.md)，不沿用之前环境的pass。
+
+新增证明和实例详见[实际实验](../experiments/textbooks.md)，接口记录于 [spec.md](../../spec.md)。教材仍是选材参考，不要求整书OCR或逐页出处。

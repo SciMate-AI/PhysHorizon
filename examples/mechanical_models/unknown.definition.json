@@ -1,0 +1,103 @@
+{
+  "particles": [
+    {
+      "binding_origins": {
+        "mass": "model_specification",
+        "position": "unresolved",
+        "velocity": "unresolved"
+      },
+      "entity_id": "body",
+      "law": {
+        "kind": "Unknown"
+      },
+      "mass": {
+        "kind": "Symbolic",
+        "name": "m",
+        "unit": "kg"
+      },
+      "position": {
+        "kind": "Unknown"
+      },
+      "velocity": {
+        "kind": "Unknown"
+      }
+    }
+  ],
+  "profile": {
+    "adoption": "explicit_modeling_choice",
+    "choices": {
+      "dimension": 3,
+      "frame": "inertial_cartesian",
+      "reference_frame_id": "laboratory",
+      "spacetime": "galilean",
+      "unit_system": "SI"
+    },
+    "defaults": {
+      "dimension": 3,
+      "frame": "inertial_cartesian",
+      "reference_frame_id": "laboratory",
+      "spacetime": "galilean",
+      "unit_system": "SI"
+    },
+    "overrides": {},
+    "profile_id": "mechanics.newtonian",
+    "version": "0.1.0"
+  },
+  "representation": "particle",
+  "scene": {
+    "scenario": {
+      "dialect": "physhorizon.mechanical_model/0.1",
+      "digest": "sha256:89d4f83fa2bb391b60fbc8888986825e24e312dd2592837a261feccb9cc825bc",
+      "id": "scenario",
+      "input_refs": [
+        {
+          "digest": "sha256:5c275ea5ee38e50f57476c3d7aab23df954ab8bb3efa33522727531033a6877e",
+          "id": "source"
+        }
+      ],
+      "kind": "scenario",
+      "metadata": {},
+      "payload": {
+        "assertions": [],
+        "entities": [
+          {
+            "id": "body",
+            "sort": "physical_body"
+          }
+        ],
+        "parameter_slots": {
+          "body.force": {
+            "kind": "Unknown"
+          },
+          "body.mass": {
+            "kind": "Unknown"
+          },
+          "body.position": {
+            "kind": "Unknown"
+          },
+          "body.velocity": {
+            "kind": "Unknown"
+          }
+        },
+        "source_refs": [
+          "source"
+        ]
+      },
+      "schema_version": "0.1"
+    },
+    "source": {
+      "dialect": "physhorizon.mechanical_model/0.1",
+      "digest": "sha256:5c275ea5ee38e50f57476c3d7aab23df954ab8bb3efa33522727531033a6877e",
+      "id": "source",
+      "input_refs": [],
+      "kind": "source",
+      "metadata": {},
+      "payload": {
+        "source_type": "user_description",
+        "text": "The mass, initial state and force are not specified."
+      },
+      "schema_version": "0.1"
+    }
+  },
+  "schema_version": "0.1"
+}

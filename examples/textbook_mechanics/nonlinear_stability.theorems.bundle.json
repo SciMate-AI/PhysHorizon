@@ -1,0 +1,378 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:exponential_energy_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "exponential_energy_bound.universal.v1",
+        "theorem_id": "exponential_energy_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:247993ba3bf836fdc2c97c4eed653b068e01a7e2ae4e9823fc1f349716fcca81",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:hopf_periodic_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "hopf_periodic_solution.universal.v1",
+        "theorem_id": "hopf_periodic_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e9cdb6c2c431ca8d08e54ab77c5e3868de350c7cee2a58e944ffdce0ceab4ac6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:orbit_period",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "orbit_period.universal.v1",
+        "theorem_id": "orbit_period"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a4ebc1484ab23a621362af9bc78e4ec50428069ff7cbfc064328cdb14b4d87f1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:orbit_radius",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "orbit_radius.universal.v1",
+        "theorem_id": "orbit_radius"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:67415820e4d9a2719b5b803f10aced1b45838507bfb1f8f39ce1714a3560c9ec",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pitchfork_asymptotic",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pitchfork_asymptotic.universal.v1",
+        "theorem_id": "pitchfork_asymptotic"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b6990fbba03b001d303bdb9d06c6d49bad36b674a823cf91512fc8606dc4ec24",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pitchfork_nonlinear_decay",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pitchfork_nonlinear_decay.universal.v1",
+        "theorem_id": "pitchfork_nonlinear_decay"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:91c2cbb00631ef0be57501200b1fc0d0d611b8db8f748fae10f3223f8028817d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:radial_attraction",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "radial_attraction.universal.v1",
+        "theorem_id": "radial_attraction"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3dfabd4aa6c3c6e7e669b5ad5492970b552a6b255d8269a11cfa1def6cdbfd30",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:radial_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "radial_equation.universal.v1",
+        "theorem_id": "radial_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5c73559bb163fc42f1339651377eaef144d9ffc149dbc18cc4a647cafa9b50e6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.nonlinear_stability",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "nonlinear_lyapunov_function",
+            "exponential_energy",
+            "hopf_cycle",
+            "radial_attraction"
+          ],
+          "laws": [
+            "pitchfork_flow",
+            "hopf_normal_form"
+          ],
+          "observables": [],
+          "package_id": "mechanics.nonlinear_stability",
+          "theorems": [
+            "exponential_energy_bound",
+            "hopf_periodic_solution",
+            "orbit_period",
+            "orbit_radius",
+            "pitchfork_asymptotic",
+            "pitchfork_nonlinear_decay",
+            "radial_attraction",
+            "radial_equation"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:43c2b17707b17f46aaba166b8ea71178179ae6a235ace041cfccc13cc1e38545",
+        "templates": {
+          "exponential_energy_bound": "exponential_energy_bound.universal.v1",
+          "hopf_periodic_solution": "hopf_periodic_solution.universal.v1",
+          "orbit_period": "orbit_period.universal.v1",
+          "orbit_radius": "orbit_radius.universal.v1",
+          "pitchfork_asymptotic": "pitchfork_asymptotic.universal.v1",
+          "pitchfork_nonlinear_decay": "pitchfork_nonlinear_decay.universal.v1",
+          "radial_attraction": "radial_attraction.universal.v1",
+          "radial_equation": "radial_equation.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:247993ba3bf836fdc2c97c4eed653b068e01a7e2ae4e9823fc1f349716fcca81",
+          "id": "claim:exponential_energy_bound"
+        },
+        {
+          "digest": "sha256:e9cdb6c2c431ca8d08e54ab77c5e3868de350c7cee2a58e944ffdce0ceab4ac6",
+          "id": "claim:hopf_periodic_solution"
+        },
+        {
+          "digest": "sha256:a4ebc1484ab23a621362af9bc78e4ec50428069ff7cbfc064328cdb14b4d87f1",
+          "id": "claim:orbit_period"
+        },
+        {
+          "digest": "sha256:67415820e4d9a2719b5b803f10aced1b45838507bfb1f8f39ce1714a3560c9ec",
+          "id": "claim:orbit_radius"
+        },
+        {
+          "digest": "sha256:b6990fbba03b001d303bdb9d06c6d49bad36b674a823cf91512fc8606dc4ec24",
+          "id": "claim:pitchfork_asymptotic"
+        },
+        {
+          "digest": "sha256:91c2cbb00631ef0be57501200b1fc0d0d611b8db8f748fae10f3223f8028817d",
+          "id": "claim:pitchfork_nonlinear_decay"
+        },
+        {
+          "digest": "sha256:3dfabd4aa6c3c6e7e669b5ad5492970b552a6b255d8269a11cfa1def6cdbfd30",
+          "id": "claim:radial_attraction"
+        },
+        {
+          "digest": "sha256:5c73559bb163fc42f1339651377eaef144d9ffc149dbc18cc4a647cafa9b50e6",
+          "id": "claim:radial_equation"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3b578a5615baab4636aeeb563df6bc56e5d43ea90a303f3be75136ecc51da274",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:exponential_energy_bound",
+          "claim:hopf_periodic_solution",
+          "claim:orbit_period",
+          "claim:orbit_radius",
+          "claim:pitchfork_asymptotic",
+          "claim:pitchfork_nonlinear_decay",
+          "claim:radial_attraction",
+          "claim:radial_equation"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6b6230cbb43a11449e32962b2eb123495032654b887cfa9dda7325269d93b8f0",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:6b6230cbb43a11449e32962b2eb123495032654b887cfa9dda7325269d93b8f0"
+  }
+}

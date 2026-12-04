@@ -1,0 +1,312 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:fixed_rod",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "fixed_rod.universal.v1",
+        "theorem_id": "fixed_rod"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8c60558284e7bab366ff83035f17309e26d8dbaf8681e15cdb19a3f0a59f77b9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rod_derivatives",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rod_derivatives.universal.v1",
+        "theorem_id": "rod_derivatives"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4f078aba81cc9bb89999e30d46146c3efaf17ab9fd4b457e32983ec84ec30325",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rod_strong_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rod_strong_equation.universal.v1",
+        "theorem_id": "rod_strong_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:adc3ec3504db694e466d2b199beb967e34f4f0a63210e061bc4cca63b5c4b0ce",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rod_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rod_unique.universal.v1",
+        "theorem_id": "rod_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dc389d71d7071cde0e810b9767637d16adef8a8a7f53e745f30374240344119e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:weak_residual_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "weak_residual_bound.universal.v1",
+        "theorem_id": "weak_residual_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:052057cfc77dd0c8d5ac2f69a0aee8e78ef0561a6805a5e65efb80e43fbf912e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:weak_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "weak_solution.universal.v1",
+        "theorem_id": "weak_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:350eadfc1f916fece158ba9a51d7d8bfbb2dc8eac9ff556d5af57952d89a3afb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.elastic_boundary",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "admissible_hilbert_space",
+            "weak_stiffness",
+            "coercivity",
+            "fixed_end_rod"
+          ],
+          "laws": [
+            "weak_elastic_balance",
+            "residual_error_bound"
+          ],
+          "observables": [],
+          "package_id": "mechanics.elastic_boundary",
+          "theorems": [
+            "fixed_rod",
+            "rod_derivatives",
+            "rod_strong_equation",
+            "rod_unique",
+            "weak_residual_bound",
+            "weak_solution"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:c38272a258811cf76e18a7609a28c908195ec5a3f07d7ae69ac88069a4379e0c",
+        "templates": {
+          "fixed_rod": "fixed_rod.universal.v1",
+          "rod_derivatives": "rod_derivatives.universal.v1",
+          "rod_strong_equation": "rod_strong_equation.universal.v1",
+          "rod_unique": "rod_unique.universal.v1",
+          "weak_residual_bound": "weak_residual_bound.universal.v1",
+          "weak_solution": "weak_solution.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:8c60558284e7bab366ff83035f17309e26d8dbaf8681e15cdb19a3f0a59f77b9",
+          "id": "claim:fixed_rod"
+        },
+        {
+          "digest": "sha256:4f078aba81cc9bb89999e30d46146c3efaf17ab9fd4b457e32983ec84ec30325",
+          "id": "claim:rod_derivatives"
+        },
+        {
+          "digest": "sha256:adc3ec3504db694e466d2b199beb967e34f4f0a63210e061bc4cca63b5c4b0ce",
+          "id": "claim:rod_strong_equation"
+        },
+        {
+          "digest": "sha256:dc389d71d7071cde0e810b9767637d16adef8a8a7f53e745f30374240344119e",
+          "id": "claim:rod_unique"
+        },
+        {
+          "digest": "sha256:052057cfc77dd0c8d5ac2f69a0aee8e78ef0561a6805a5e65efb80e43fbf912e",
+          "id": "claim:weak_residual_bound"
+        },
+        {
+          "digest": "sha256:350eadfc1f916fece158ba9a51d7d8bfbb2dc8eac9ff556d5af57952d89a3afb",
+          "id": "claim:weak_solution"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:e73e9b8769776de13411f727cc5837ef3e03b5befa900b68f6c36d27d3518d5f",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:fixed_rod",
+          "claim:rod_derivatives",
+          "claim:rod_strong_equation",
+          "claim:rod_unique",
+          "claim:weak_residual_bound",
+          "claim:weak_solution"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5a99abbdb106ec95573bc508362f45ace0e1b7c884bbbf80d61fdab993a40396",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:5a99abbdb106ec95573bc508362f45ace0e1b7c884bbbf80d61fdab993a40396"
+  }
+}

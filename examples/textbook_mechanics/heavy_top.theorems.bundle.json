@@ -1,0 +1,344 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:conserved_quantities",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "conserved_quantities.universal.v1",
+        "theorem_id": "conserved_quantities"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bc20804c847eee97069fc2fd3b42b10a2fc378fabe78ba70e45c9f723efd4cb1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:energy_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "energy_formula.universal.v1",
+        "theorem_id": "energy_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6a2d446beaea99bc21187dd35b7d07378e6e1faf105c162d294b2be0b09c340f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_lagrange_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_lagrange_iff.universal.v1",
+        "theorem_id": "euler_lagrange_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c61f662aef8ab6ae9b09ff497ea2345de9e65656a3801359341a6660f7df1ad4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kinetic_body_frame",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kinetic_body_frame.universal.v1",
+        "theorem_id": "kinetic_body_frame"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e5b15a1255d68db4b75e99de37621ba210fc7cb6fe22b0a5b44112068f33604",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:potential_orientation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "potential_orientation.universal.v1",
+        "theorem_id": "potential_orientation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:93d96b5cdc7ed9839af6044e54a70f1b0d4a5399b84b19a71edebbb5e62b229a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:precession_law",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "precession_law.universal.v1",
+        "theorem_id": "precession_law"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:87b1d68584681a4c9bed55f37700f0163cce69015f1e1f789282b5f95baf62e8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reduced_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reduced_energy.universal.v1",
+        "theorem_id": "reduced_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:50012a6dbfc5fbfaabd4acd9793cdffb6f285d4bfbe2a14626b3050723249257",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.heavy_top",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "fixed_point_symmetric_top",
+            "cyclic_momenta",
+            "nutation_potential",
+            "steady_precession"
+          ],
+          "laws": [
+            "heavy_top_euler_lagrange"
+          ],
+          "observables": [],
+          "package_id": "mechanics.heavy_top",
+          "theorems": [
+            "conserved_quantities",
+            "energy_formula",
+            "euler_lagrange_iff",
+            "kinetic_body_frame",
+            "potential_orientation",
+            "precession_law",
+            "reduced_energy"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:72ab5b16a4b89f030f253834faadfa9d18bfb0c1c75095bdc1d3af3f2761151e",
+        "templates": {
+          "conserved_quantities": "conserved_quantities.universal.v1",
+          "energy_formula": "energy_formula.universal.v1",
+          "euler_lagrange_iff": "euler_lagrange_iff.universal.v1",
+          "kinetic_body_frame": "kinetic_body_frame.universal.v1",
+          "potential_orientation": "potential_orientation.universal.v1",
+          "precession_law": "precession_law.universal.v1",
+          "reduced_energy": "reduced_energy.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:bc20804c847eee97069fc2fd3b42b10a2fc378fabe78ba70e45c9f723efd4cb1",
+          "id": "claim:conserved_quantities"
+        },
+        {
+          "digest": "sha256:6a2d446beaea99bc21187dd35b7d07378e6e1faf105c162d294b2be0b09c340f",
+          "id": "claim:energy_formula"
+        },
+        {
+          "digest": "sha256:c61f662aef8ab6ae9b09ff497ea2345de9e65656a3801359341a6660f7df1ad4",
+          "id": "claim:euler_lagrange_iff"
+        },
+        {
+          "digest": "sha256:8e5b15a1255d68db4b75e99de37621ba210fc7cb6fe22b0a5b44112068f33604",
+          "id": "claim:kinetic_body_frame"
+        },
+        {
+          "digest": "sha256:93d96b5cdc7ed9839af6044e54a70f1b0d4a5399b84b19a71edebbb5e62b229a",
+          "id": "claim:potential_orientation"
+        },
+        {
+          "digest": "sha256:87b1d68584681a4c9bed55f37700f0163cce69015f1e1f789282b5f95baf62e8",
+          "id": "claim:precession_law"
+        },
+        {
+          "digest": "sha256:50012a6dbfc5fbfaabd4acd9793cdffb6f285d4bfbe2a14626b3050723249257",
+          "id": "claim:reduced_energy"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:d21b46388f97d2c8174e3fa4dd7de3cba341082b6a5732461d675c427a7794f4",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:conserved_quantities",
+          "claim:energy_formula",
+          "claim:euler_lagrange_iff",
+          "claim:kinetic_body_frame",
+          "claim:potential_orientation",
+          "claim:precession_law",
+          "claim:reduced_energy"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:68fbde49ca25e8ab47d8a403678e766d75111947c114d1bb0680b544694b42fa",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:68fbde49ca25e8ab47d8a403678e766d75111947c114d1bb0680b544694b42fa"
+  }
+}

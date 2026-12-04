@@ -115,6 +115,9 @@ it does not overwrite the original evidence or change the physical state.
 
 ## What about time evolution?
 
+For a complete dynamic example in the 0.20.0 development library, see
+[two actual motions and their error bound](dynamic-horizon.md).
+
 This JSON dialect checks a specified state. The separate general theorems
 `center_dynamics` and `center_flow_bound` concern actual motion, with individual
 Newton laws, internal-force cancellation, and explicit all-time hypotheses.

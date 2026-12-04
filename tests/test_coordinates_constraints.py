@@ -13,6 +13,8 @@ from physhorizon.lean_scalar import HEADER, audit
 from physhorizon.theory_catalog import CATALOGS, build_catalog
 sys.path.insert(0, str(ROOT / "tools"))
 from mechanics_probes import probes
+from physhorizon.mechanics_dynamics_catalog import CATALOGS as DYNAMICS_CATALOGS
+from physhorizon.mechanics_completion_catalog import CATALOGS as COMPLETION_CATALOGS
 
 
 class ActualCoordinateConstraintTests(unittest.TestCase):
@@ -41,7 +43,8 @@ class ActualCoordinateConstraintTests(unittest.TestCase):
 
     def test_coordinate_and_nonholonomic_catalogs_have_actual_proofs_and_replay(self):
         for catalog in ("mechanics.coordinates", "mechanics.nonholonomic",
-                        "mechanics.lagrangian", "mechanics.canonical", "mechanics.rigid_dynamics"):
+                        "mechanics.lagrangian", "mechanics.canonical", "mechanics.rigid_dynamics",
+                        *DYNAMICS_CATALOGS, *COMPLETION_CATALOGS):
             with self.subTest(catalog=catalog):
                 b = build_catalog(catalog)
                 a = evaluate(b, self.registry)

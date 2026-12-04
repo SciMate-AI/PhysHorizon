@@ -1,12 +1,12 @@
 {
   "schema_version": "0.1",
   "runtime": {
-    "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+    "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
     "capabilities": [
       {
         "plugin_id": "certificate.affine_program",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.certificate_program/0.1"
         ],
@@ -25,7 +25,7 @@
       {
         "plugin_id": "computation.relu_poisson",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.relu_candidate/0.1"
         ],
@@ -44,7 +44,7 @@
       {
         "plugin_id": "geometry.affine_tensor",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.affine_tensor/0.1"
         ],
@@ -61,7 +61,7 @@
       {
         "plugin_id": "horizon.scalar_triangle_chain",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.link_chain/0.1"
         ],
@@ -79,7 +79,7 @@
       {
         "plugin_id": "lean4.affine_tensor",
         "version": "0.1.0",
-        "implementation_digest": "sha256:1f8eb32ea89aa04b2804b3155ac25023bfb4f6cb57fd842dec3faa9cadc7cefa",
+        "implementation_digest": "sha256:a2dfab911f942198af7e2540cf7343089598f3df407dfb89c66718700d42f6c9",
         "dialects": [
           "physhorizon.affine_tensor/0.1"
         ],
@@ -95,7 +95,7 @@
       {
         "plugin_id": "lean4.certificate_program",
         "version": "0.1.0",
-        "implementation_digest": "sha256:99c5721c0195c7e72cca2a48c30664fc1a567fc609e97ee33acab8b6d32bbcb8",
+        "implementation_digest": "sha256:bcfc97b99c40d3bac129f7cbbdeb8d3b8ee03b6ca877e4543e47469b232507fb",
         "dialects": [
           "physhorizon.certificate_program/0.1"
         ],
@@ -111,7 +111,7 @@
       {
         "plugin_id": "lean4.finite_moment_projection",
         "version": "0.1.0",
-        "implementation_digest": "sha256:873848b967b317abca82ac6a7a9c3b804752812e76c7f18abb1a4cdea72a653e",
+        "implementation_digest": "sha256:57385dd141790820006e14b3588482772dc36b79ba2b241e776fa2fae16ba0e4",
         "dialects": [
           "physhorizon.finite_moment_projection/0.1"
         ],
@@ -127,7 +127,7 @@
       {
         "plugin_id": "lean4.finite_probability",
         "version": "0.1.0",
-        "implementation_digest": "sha256:d61ffbbfec5f84400a488247b9d62bbd32748830b6ef4c0feedcb3d1e3ffe2e7",
+        "implementation_digest": "sha256:b9e01ae95779479d9291145e723607c24b5ad95038cd94ee3982895a92d98ab8",
         "dialects": [
           "physhorizon.finite_probability/0.1"
         ],
@@ -142,7 +142,7 @@
       {
         "plugin_id": "lean4.free_fall",
         "version": "0.3.0",
-        "implementation_digest": "sha256:292c2dfc36d65aae7a4580ac7635a926c09776adc50c5af8de989fdb95e03d20",
+        "implementation_digest": "sha256:76014aee1c7f9e7825ec721518e32bce1dcf83b51fbf31ec334f7ac12540ace3",
         "dialects": [
           "physhorizon.free_fall/0.1"
         ],
@@ -159,7 +159,7 @@
       {
         "plugin_id": "lean4.harmonic_motion",
         "version": "0.1.0",
-        "implementation_digest": "sha256:05fa2a239799ae7f50d4bc113df2b02062022f345a991a025e1006c32656aaed",
+        "implementation_digest": "sha256:a477d7095c6e682014f4e3366d9e9873c5c6aca5e4b3446fef13ccb30bc87b5d",
         "dialects": [
           "physhorizon.harmonic_motion/0.1"
         ],
@@ -176,7 +176,7 @@
       {
         "plugin_id": "lean4.installed_theory",
         "version": "0.1.0",
-        "implementation_digest": "sha256:d3577378dcffe4b061e731e20507f27bf57dd2137883e631adf4b18395a7c132",
+        "implementation_digest": "sha256:763d92b25292922b5656750ca9283ac8950d93a67329e0c30351c202a9b61403",
         "dialects": [
           "physhorizon.theory_catalog/0.1"
         ],
@@ -191,7 +191,7 @@
       {
         "plugin_id": "lean4.library_theorems",
         "version": "0.1.0",
-        "implementation_digest": "sha256:42413217ff2d501b384ec6950c478276af893aac7ff78b493cfa523fc1b1c007",
+        "implementation_digest": "sha256:f9e28034f80db00942cf807329a983cdbc5cc6385934485d16c41a8a361c0238",
         "dialects": [
           "physhorizon.theorem_query/0.1"
         ],
@@ -204,9 +204,25 @@
         ]
       },
       {
+        "plugin_id": "lean4.mechanical_model",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:2837499f178e370a2cb0a878aee85ee3d07d43625bb538da4c8a0c1b37cd00ef",
+        "dialects": [
+          "physhorizon.mechanical_model/0.1",
+          "physhorizon.mechanical_composition/0.1"
+        ],
+        "produces": [
+          "formal_proof"
+        ],
+        "trust_dependencies": [
+          "lean_kernel",
+          "shared_model_builders"
+        ]
+      },
+      {
         "plugin_id": "lean4.mechanical_objects",
         "version": "0.1.0",
-        "implementation_digest": "sha256:db67dfb7dda3db90cf106744b9bbc69311283b71318cffba2d1c90ed9f253b9d",
+        "implementation_digest": "sha256:d687815917b9dfb8e1bdf41161b2d8866b06edba898081bad7b246ba0067a1ca",
         "dialects": [
           "physhorizon.mechanical_objects/0.1"
         ],
@@ -223,7 +239,7 @@
       {
         "plugin_id": "lean4.newton_particle",
         "version": "0.1.0",
-        "implementation_digest": "sha256:f448d0db4a345f03cef90a2a3066dcdd61bbd4adde019fc87cda78a5fcf15037",
+        "implementation_digest": "sha256:66dd688385ca34e4034fcfd3637fec119a06c8b60a7fe46acca24a22d3eed18f",
         "dialects": [
           "physhorizon.newton_particle/0.1"
         ],
@@ -238,7 +254,7 @@
       {
         "plugin_id": "lean4.poisson1d",
         "version": "0.1.0",
-        "implementation_digest": "sha256:43900aecb6e02902741d1ae446fb35ef1a1d5d17524c458d23e7c94a66323547",
+        "implementation_digest": "sha256:3f7f87cbab913d549f9d6b423f21f27301b4362460f9a19a92b7d6552e9ec185",
         "dialects": [
           "physhorizon.poisson1d/0.1"
         ],
@@ -254,7 +270,7 @@
       {
         "plugin_id": "lean4.poisson_mesh",
         "version": "0.1.0",
-        "implementation_digest": "sha256:0d15a4200233b48181ba22bb8f6f2d84ade8a70ddce1087fdb40a2207c7cb78a",
+        "implementation_digest": "sha256:61a6e07c17876a9f034a73470190ebe95ce687cdf8b08b1a7a01e235cedc8d0a",
         "dialects": [
           "physhorizon.interval_mesh/0.1"
         ],
@@ -270,7 +286,7 @@
       {
         "plugin_id": "lean4.poisson_residual",
         "version": "0.1.0",
-        "implementation_digest": "sha256:e63b8bdc7a56339ab0bf0e4aefbde7d122f57f8258db33f5b95681cd5652a6f9",
+        "implementation_digest": "sha256:6574b1c0a2df91aec5a1cf9eb5681ab62c0b2e4aefd762578ab2d81e90b1c56b",
         "dialects": [
           "physhorizon.poisson_residual/0.1"
         ],
@@ -286,7 +302,7 @@
       {
         "plugin_id": "lean4.relu_poisson",
         "version": "0.1.0",
-        "implementation_digest": "sha256:697d42683fa58a929f37c301936a358dd9cd29e85c9c24837c7d0ea62137ab65",
+        "implementation_digest": "sha256:6a49f9f17254f04b784a983c98ea6eeed1db1fa318013929a8f08198a2778352",
         "dialects": [
           "physhorizon.relu_candidate/0.1"
         ],
@@ -302,7 +318,7 @@
       {
         "plugin_id": "lean4.scalar_chain",
         "version": "0.1.0",
-        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "implementation_digest": "sha256:e9c31933d6b0b34a4e6358e7d84a696461b6b25871b6372c2ac20b39f5bdd89d",
         "dialects": [
           "physhorizon.link_chain/0.1"
         ],
@@ -319,7 +335,7 @@
       {
         "plugin_id": "lean4.scalar_polynomial",
         "version": "0.1.0",
-        "implementation_digest": "sha256:f3d6f7d44b80bd775fc892088c124a249dfeb2053b061a6a79d42c5427a85a2c",
+        "implementation_digest": "sha256:16a050f816731e6169f4d2e7711bc49d22ea8e78d8f473104e3433783e52d628",
         "dialects": [
           "physhorizon.scalar_polynomial/0.1"
         ],
@@ -335,7 +351,7 @@
       {
         "plugin_id": "lean4.textbook_models",
         "version": "0.1.0",
-        "implementation_digest": "sha256:796e4775e0218a237fc6ba99879670e475c7d402490eef4f64329f0b5c56496e",
+        "implementation_digest": "sha256:b9fc26477528c43f640c90c189ad0e60d276e5058d6f9560e3c2f0ae32740287",
         "dialects": [
           "physhorizon.textbook_models/0.1"
         ],
@@ -350,7 +366,7 @@
       {
         "plugin_id": "lean4.typed_model",
         "version": "0.1.0",
-        "implementation_digest": "sha256:7392d5f471936a6b69608915597b999054ff01cbcd7b40cdbc062600f124de78",
+        "implementation_digest": "sha256:f360fa3230ad8671fff172c8ef9c1979594877829bd7356140c572d567d91d39",
         "dialects": [
           "physhorizon.modeling/0.1"
         ],
@@ -366,7 +382,7 @@
       {
         "plugin_id": "lean4.uniform_parameter_change",
         "version": "0.1.0",
-        "implementation_digest": "sha256:cf2f0c14b6b9907fc68ebdad877c035678cc5c79f58b6d24980bbb2df13b0bc0",
+        "implementation_digest": "sha256:e9c31933d6b0b34a4e6358e7d84a696461b6b25871b6372c2ac20b39f5bdd89d",
         "dialects": [
           "physhorizon.uniform_gravity/0.1"
         ],
@@ -382,7 +398,7 @@
       {
         "plugin_id": "library.installed_theory",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.theory_catalog/0.1"
         ],
@@ -397,7 +413,7 @@
       {
         "plugin_id": "library.universal_theorems",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.theorem_query/0.1"
         ],
@@ -410,9 +426,29 @@
         ]
       },
       {
+        "plugin_id": "mechanics.core_models",
+        "version": "0.1.0",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
+        "dialects": [
+          "physhorizon.mechanical_model/0.1",
+          "physhorizon.mechanical_composition/0.1"
+        ],
+        "produces": [
+          "physical_model_construction",
+          "shared_model_semantics",
+          "exact_model_views",
+          "representation_bridge"
+        ],
+        "trust_dependencies": [
+          "explicit_theory_profile",
+          "shared_mechanics_builders",
+          "lean_kernel"
+        ]
+      },
+      {
         "plugin_id": "mechanics.finite_moment_projection",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.finite_moment_projection/0.1"
         ],
@@ -429,7 +465,7 @@
       {
         "plugin_id": "mechanics.harmonic_motion",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.harmonic_motion/0.1"
         ],
@@ -448,7 +484,7 @@
       {
         "plugin_id": "mechanics.newton_constant_force",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.newton_particle/0.1"
         ],
@@ -465,7 +501,7 @@
       {
         "plugin_id": "mechanics.objects",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.mechanical_objects/0.1"
         ],
@@ -483,7 +519,7 @@
       {
         "plugin_id": "mechanics.textbook_models",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.textbook_models/0.1"
         ],
@@ -504,7 +540,7 @@
       {
         "plugin_id": "model.typed_constructor",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.modeling/0.1"
         ],
@@ -523,7 +559,7 @@
       {
         "plugin_id": "newtonian.radial.inverse_to_constant",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.free_fall/0.1"
         ],
@@ -542,7 +578,7 @@
       {
         "plugin_id": "newtonian.uniform.parameter_change",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.uniform_gravity/0.1"
         ],
@@ -560,7 +596,7 @@
       {
         "plugin_id": "pde.poisson1d.mesh_certificate",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.interval_mesh/0.1"
         ],
@@ -579,7 +615,7 @@
       {
         "plugin_id": "pde.poisson1d.polynomial_candidate",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.poisson1d/0.1"
         ],
@@ -598,7 +634,7 @@
       {
         "plugin_id": "pde.poisson1d.residual_certificate",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.poisson_residual/0.1"
         ],
@@ -616,7 +652,7 @@
       {
         "plugin_id": "probability.finite_error_path",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.finite_probability/0.1"
         ],
@@ -635,7 +671,7 @@
       {
         "plugin_id": "scalar.polynomial_pipeline",
         "version": "0.1.0",
-        "implementation_digest": "sha256:574f7106e87ea5849bf09bfec2a53340fffd6d1cb31610a995faa36669cf0a90",
+        "implementation_digest": "sha256:aec2d6542860ef5d98c6e3d02f546aa1ba397b6a25187ba13f9a3f86748b9193",
         "dialects": [
           "physhorizon.scalar_polynomial/0.1"
         ],
@@ -660,7 +696,7 @@
     "lean_version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
     "toolchain": "leanprover/lean4:v4.36.0",
     "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-    "environment_digest": "sha256:81724d0dc5aab9304ee2eb201be6b45d339c031a44eaced7dbd00712f7a31068"
+    "environment_digest": "sha256:a1d5d61cbea998988ab9dc71605e0716e4eb204e0a73211e91158bd14379face"
   },
   "experiments": [
     {
@@ -675,13 +711,13 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:16f6cd893bf02e4409173908cda349c37ee8b19653161b623807ceba98f5243d",
+      "assessment_digest": "sha256:06074c309010c7ac914b49662aaa480192cb6adb2b875e209ecb5aed06649175",
       "theorem_certificate_digests": [
-        "sha256:b5c2918489e293ee1588003e50356f8eb12008c640a23223f6893be1384d1824",
-        "sha256:9db384f7d9975398af838a3d5020bdc2ee47309c00ca850fef1d0651f1549ee0",
-        "sha256:cc156b724d68ef002f2cb1f676641faa78f5176b69c0f7967fce345000dcce4c",
-        "sha256:5992658e7ba8dda9abaeb11639c81a51ec7616528a85f48f34ce5248b624d2dd",
-        "sha256:e9ab813dfaaa5277a89ebda11d405350f63b43c7914c49af8b4ed9c1e6ec9bca"
+        "sha256:6223986982f911db974e0a751eaad11a41e253e6b43e50e3dd94707c080aaa18",
+        "sha256:6c33b342d9b1e4746977288a6b89ec6bba5c9e03c0802c9ae5d57b1d8b01a896",
+        "sha256:1abe6c64876e09368c64e67935bdd98b533dfbcac3b9010ee1107ed774d775c3",
+        "sha256:3d6724f356271aaddb6c95ee847c643d528b43d6ef1001bb227a67efbc075176",
+        "sha256:ef4c5f4a6be79e46da0c5428b73a292a0cd03c97cb9add93b3919e2ff433ddb8"
       ],
       "bounds": []
     },
@@ -697,9 +733,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:c6cc97da75a7689b6c8270465ec94f51fb9b09c168265f8e2a1efed501ded87e",
+      "assessment_digest": "sha256:d3d9994840b60bfff86b8e65a0ca8a9d0f2961b4b19e87d77359cec77dba3752",
       "theorem_certificate_digests": [
-        "sha256:cc62e9f733129402663af44b5f4b355e9f4c3cb5ab670aa594f6140ef826af5a"
+        "sha256:2251fb56366af4ebcadf5abf18075bdc79b6b7062a2ebd335a377b06b8e88b4d"
       ],
       "bounds": [
         {
@@ -780,7 +816,7 @@
           "execution_state": "completed",
           "verdict": "pass",
           "evidence_refs": [
-            "sha256:cc62e9f733129402663af44b5f4b355e9f4c3cb5ab670aa594f6140ef826af5a"
+            "sha256:2251fb56366af4ebcadf5abf18075bdc79b6b7062a2ebd335a377b06b8e88b4d"
           ]
         }
       },
@@ -829,9 +865,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:f51aef94fec65880283c703f117541300d2a860352eee66b5a103bdbae698dee",
+      "assessment_digest": "sha256:d097abf265cab591444e33308b6db8cd7480c59672a2302eaca8547543854c22",
       "theorem_certificate_digests": [
-        "sha256:4aea9985b680ea0bb853b0aa42792a93dd334d202de76e2fdab13cdf06dcca90"
+        "sha256:b23234012da9277cfab276489ab417b39a8018c8fefca3e873e30fe2a4bd5eb7"
       ],
       "bounds": [
         {
@@ -936,7 +972,7 @@
           "execution_state": "completed",
           "verdict": "pass",
           "evidence_refs": [
-            "sha256:4aea9985b680ea0bb853b0aa42792a93dd334d202de76e2fdab13cdf06dcca90"
+            "sha256:b23234012da9277cfab276489ab417b39a8018c8fefca3e873e30fe2a4bd5eb7"
           ]
         }
       },
@@ -985,9 +1021,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:c7406194f990813577009929443aa515ddd9771ee5123b514876032189f41d90",
+      "assessment_digest": "sha256:62de9bd510a806921da8af1e24d4487effc16a8d9ead6b95640eba3ad471b9a7",
       "theorem_certificate_digests": [
-        "sha256:307e858685b529c6ef853c1869c22a0c710acdbd9a0dcb94f19325084b2445a3"
+        "sha256:c0b13e1152d4f704be06f4d3a9944a24de52393f878769eb86c9706d20514fce"
       ],
       "bounds": [
         {
@@ -1093,7 +1129,7 @@
           "execution_state": "completed",
           "verdict": "pass",
           "evidence_refs": [
-            "sha256:307e858685b529c6ef853c1869c22a0c710acdbd9a0dcb94f19325084b2445a3"
+            "sha256:c0b13e1152d4f704be06f4d3a9944a24de52393f878769eb86c9706d20514fce"
           ]
         }
       },
@@ -1142,9 +1178,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:c3e471a53289a28081d330720d2dd5ff048138bd9b7e2066a6ba236c52f5f24e",
+      "assessment_digest": "sha256:c72e07992c36aa781e78370428edb2f9712c09c516fbfb534097e44171fa1c45",
       "theorem_certificate_digests": [
-        "sha256:3082860412de616404e3adc5fa78113518ab5511e1de4be16ed00e16604467db"
+        "sha256:5a404bb44cff46be804cec9b74e07ad25684d44f7144f2c813c5f144d95dddd6"
       ],
       "bounds": [
         {
@@ -1321,7 +1357,7 @@
           "execution_state": "completed",
           "verdict": "pass",
           "evidence_refs": [
-            "sha256:3082860412de616404e3adc5fa78113518ab5511e1de4be16ed00e16604467db"
+            "sha256:5a404bb44cff46be804cec9b74e07ad25684d44f7144f2c813c5f144d95dddd6"
           ]
         }
       },
@@ -1380,9 +1416,9 @@
       },
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:8e45c036975b21089c28a8f5867d7eaea29ca8e59e12d21e4741a8d265a76b25",
+      "assessment_digest": "sha256:1db293037a97fb6f5b7c07966923d422c31ec18cd6df9f1a75829aa18b927d32",
       "theorem_certificate_digests": [
-        "sha256:4aea9985b680ea0bb853b0aa42792a93dd334d202de76e2fdab13cdf06dcca90"
+        "sha256:b23234012da9277cfab276489ab417b39a8018c8fefca3e873e30fe2a4bd5eb7"
       ],
       "bounds": [
         {
@@ -1487,7 +1523,7 @@
           "execution_state": "completed",
           "verdict": "pass",
           "evidence_refs": [
-            "sha256:4aea9985b680ea0bb853b0aa42792a93dd334d202de76e2fdab13cdf06dcca90"
+            "sha256:b23234012da9277cfab276489ab417b39a8018c8fefca3e873e30fe2a4bd5eb7"
           ]
         }
       },
@@ -1536,16 +1572,16 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:2b97147374335d56bffc92552340bbed9a52d9ca0af90aa79a803e0e8b2fb0dc",
+      "assessment_digest": "sha256:2a73685ebd477b31a21bd3cc6eaf3b2ca9a9a611a5be36cbcd0a7612f58220d0",
       "theorem_certificate_digests": [
-        "sha256:e1fd710b71f5ef2fbf2700d96d1648303939ade56529103e55146f252233366c",
-        "sha256:401a1690214e42c356b284aa0607af579cecf93e6178bb9627ab11bf90a65c51",
-        "sha256:990ec73ed3f7c026d278fb31d42d506fa8eb199369ee4d259e815250e1572a28",
-        "sha256:e8dbecb7d1e7b29f3e6f20b678292b86815b637cbe62985e8cdb1d83bb88d93c",
-        "sha256:3ed8789c2dc178f4309e11357d818dd784443d9df57fdf44dce504dd59c44b46",
-        "sha256:1b2947fd62de74b8439370018f75b747f2fcaa4639cd276bfbc0460bcc389d68",
-        "sha256:7e9c2fbec712990ed127ca42152e960ac43935552749c408b1718fb7d2c24857",
-        "sha256:4f56cbb025dba6c521ab0cc016b1aafb5fa9eb205db8a351c1946b332bc950dc"
+        "sha256:f37c75d3f68dd485b3fc27f6fd278681b6379ffd86303a075b00ed0b53ad2ba5",
+        "sha256:2d49075007ae29a92051d7ab69ccd4a52e1b0e28643ca111429900fe524966ed",
+        "sha256:cb9a4e2d8d152b36b43220f44d092407647dcfb05aa360f9f2b214ec3ee3677d",
+        "sha256:e821c29a89537270cc6e1d98ef51ff58781cb67a325dc84fc28ebb27e7754736",
+        "sha256:29fe45bcd8df0f25a30c0a5baad50fbdef246a42b9609618f69921545043be97",
+        "sha256:b973ef936af0c28052fd4cc2f0e8b8a1ec130b358911840e9b9631a6eee44ca2",
+        "sha256:d51f4486c8d38d003cf42351d090c0a678c64ae1c054867ecd1876b3399498af",
+        "sha256:f62cd4c7bfb0e7d696c8614250a1a30031e547d9ff289371d8585f822d45860f"
       ],
       "bounds": []
     },
@@ -1561,9 +1597,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:9e99b387be6ad11d640c801f7275efda47187240349ebf10684811fb081032c2",
+      "assessment_digest": "sha256:3d088e17f80f27c4c50441464123a4000b3bac5032fc58ee62d34089b3bff0d5",
       "theorem_certificate_digests": [
-        "sha256:298f18666b6ba7224d595fec2f2ff560bbfe114f7336b6aa53acd9fc0a36613e"
+        "sha256:c5db43348813de91c6c1c0dff06334f03b36e135fa148aa9ec6fd8ca74a40ae6"
       ],
       "bounds": []
     },
@@ -1579,9 +1615,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:e0e8f0b10d9b225ffaeb7603813c6956df3d6fc2288208420755fda863e687f6",
+      "assessment_digest": "sha256:5af675ff6fbedc41416ca58f49f2e8770cf6f397d2c6c3c33c710e1ea709d7ff",
       "theorem_certificate_digests": [
-        "sha256:42dc38d2048e1b573da58eb9561e2b50fefa17594ab86b05aa9381ab54c38690"
+        "sha256:21f8b8f9ec6f1eeb18246f58649537c85b0713adf65896ebee851ccc818d5703"
       ],
       "bounds": []
     },
@@ -1597,9 +1633,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:c7182830bf5452713fd2e8894cc30feff3cc0d1f19506a92e1dca5bbcd047d5c",
+      "assessment_digest": "sha256:59eb0c4edd885c5d7fb3a598a722742452ac65df9154320441ca9aecf4b99f8b",
       "theorem_certificate_digests": [
-        "sha256:13d4787539d526ed203b45b19befee2492b51faad30625d9af19e499eab54de9"
+        "sha256:b835071b5da0cee61701ba418f21db427437377296a609970f4492275d9dba06"
       ],
       "bounds": []
     },
@@ -1615,9 +1651,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:a8d651de22918df916261d92b487868c318b47d8a6ef3fa666fa9ed24450386c",
+      "assessment_digest": "sha256:1a25ff5fbc12bd85e937b906e925042752ddc3b50608529b2ebd324978e3fa55",
       "theorem_certificate_digests": [
-        "sha256:a68e976f8255f32eb9dc73329fde2db3fbe1c5da20a956c02f93204d15dd047a"
+        "sha256:8f3e02321abd263c04fd532b5ef94797454e9d8e05e4723d5c6c64e160248c96"
       ],
       "bounds": []
     },
@@ -1633,9 +1669,9 @@
       "acceptance": null,
       "kernel_checked": true,
       "replay": "pass",
-      "assessment_digest": "sha256:00902d4dd0ac65bf9ebeff4d9a04866358d13ad6e21bcabd6c078afbfc6845f1",
+      "assessment_digest": "sha256:c0cf20b0b0a3668c3afea5b26d66248513e13418c10b552a6b02d0b79d5793d0",
       "theorem_certificate_digests": [
-        "sha256:2fb6f266ae1ff704c2b05500fc009f693c63815afc5bb179021288fd3af379a2"
+        "sha256:14b034faef679cc3ece22217e8ca7fc5e10e0cc14d00056be8afb79b7b4ee18d"
       ],
       "bounds": []
     }
@@ -1691,5 +1727,5 @@
     }
   ],
   "scope": "Actual captured independent training, all-cell stored network proof, conditional Hilbert theorems, first Newton chapter; no reference solver in certification",
-  "experiment_digest": "sha256:86f61ad13248701c212b8e3aad57c3023497a94473b54a911514711959a862fb"
+  "experiment_digest": "sha256:c494c8bc733e6789ec11f929cabf323c5d9652e08bee2d8a10264baf64b00dd2"
 }

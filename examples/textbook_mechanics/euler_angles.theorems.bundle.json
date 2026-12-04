@@ -1,0 +1,376 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:angular_velocity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "angular_velocity.universal.v1",
+        "theorem_id": "angular_velocity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:69c4f203b4a18117a08a1821fb084a3501487307b26cdf527fa6dd9b7619d3fc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:chart_determinant",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "chart_determinant.universal.v1",
+        "theorem_id": "chart_determinant"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d91567f5a7dd102316a46856bcfa54313d5bcfdd1df5fe82d2621bd2de27c3bc",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:chart_regular",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "chart_regular.universal.v1",
+        "theorem_id": "chart_regular"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6b843a7b237973faeefd39c3ad843ec7774a04bdd516a2ea90db0a21eb21560d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:omega_square",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "omega_square.universal.v1",
+        "theorem_id": "omega_square"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e5eb165ab1851f06b38952ba8172abb54f3d9e0899e1340dcaaad0ce6d2c5ae7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:orientation_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "orientation_derivative.universal.v1",
+        "theorem_id": "orientation_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:28c93616acc9f6652f3625c0aa2260a79ef1de125fb1d642b69df4624298401d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:orientation_proper",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "orientation_proper.universal.v1",
+        "theorem_id": "orientation_proper"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9023d8e59d88f2000b65845dc6ea1a86f10872deca5da5e5bdf0b247377bcab0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rotX_proper",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rotX_proper.universal.v1",
+        "theorem_id": "rotX_proper"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:803496e1683460859eb27feb2c5ec9f50ed31fc81ea0c0e65bccbf107dea7ff2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_jacobian",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_jacobian.universal.v1",
+        "theorem_id": "velocity_jacobian"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e22dfae2e4ea0710986c6e31021ed8b0289c7af9824d817c023d6e8d16c359bb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.euler_angles",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "zxz_orientation",
+            "body_angular_velocity",
+            "euler_chart_singularity"
+          ],
+          "laws": [
+            "orientation_derivative"
+          ],
+          "observables": [],
+          "package_id": "mechanics.euler_angles",
+          "theorems": [
+            "angular_velocity",
+            "chart_determinant",
+            "chart_regular",
+            "omega_square",
+            "orientation_derivative",
+            "orientation_proper",
+            "rotX_proper",
+            "velocity_jacobian"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:4d90a0a2cd20adca565198bcc6546405ab3ab3fdbf5f21541575d824159e1c20",
+        "templates": {
+          "angular_velocity": "angular_velocity.universal.v1",
+          "chart_determinant": "chart_determinant.universal.v1",
+          "chart_regular": "chart_regular.universal.v1",
+          "omega_square": "omega_square.universal.v1",
+          "orientation_derivative": "orientation_derivative.universal.v1",
+          "orientation_proper": "orientation_proper.universal.v1",
+          "rotX_proper": "rotX_proper.universal.v1",
+          "velocity_jacobian": "velocity_jacobian.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:69c4f203b4a18117a08a1821fb084a3501487307b26cdf527fa6dd9b7619d3fc",
+          "id": "claim:angular_velocity"
+        },
+        {
+          "digest": "sha256:d91567f5a7dd102316a46856bcfa54313d5bcfdd1df5fe82d2621bd2de27c3bc",
+          "id": "claim:chart_determinant"
+        },
+        {
+          "digest": "sha256:6b843a7b237973faeefd39c3ad843ec7774a04bdd516a2ea90db0a21eb21560d",
+          "id": "claim:chart_regular"
+        },
+        {
+          "digest": "sha256:e5eb165ab1851f06b38952ba8172abb54f3d9e0899e1340dcaaad0ce6d2c5ae7",
+          "id": "claim:omega_square"
+        },
+        {
+          "digest": "sha256:28c93616acc9f6652f3625c0aa2260a79ef1de125fb1d642b69df4624298401d",
+          "id": "claim:orientation_derivative"
+        },
+        {
+          "digest": "sha256:9023d8e59d88f2000b65845dc6ea1a86f10872deca5da5e5bdf0b247377bcab0",
+          "id": "claim:orientation_proper"
+        },
+        {
+          "digest": "sha256:803496e1683460859eb27feb2c5ec9f50ed31fc81ea0c0e65bccbf107dea7ff2",
+          "id": "claim:rotX_proper"
+        },
+        {
+          "digest": "sha256:e22dfae2e4ea0710986c6e31021ed8b0289c7af9824d817c023d6e8d16c359bb",
+          "id": "claim:velocity_jacobian"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:542665a8ee426044f04517614c993da784f35ed7dda262518e321e46842d156f",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:angular_velocity",
+          "claim:chart_determinant",
+          "claim:chart_regular",
+          "claim:omega_square",
+          "claim:orientation_derivative",
+          "claim:orientation_proper",
+          "claim:rotX_proper",
+          "claim:velocity_jacobian"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:700e98dcaecc6a51026616e93007b37c337cf1ca41ef5f6c81f8ad10df62392e",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:700e98dcaecc6a51026616e93007b37c337cf1ca41ef5f6c81f8ad10df62392e"
+  }
+}

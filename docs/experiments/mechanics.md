@@ -24,4 +24,4 @@
 
 [完整实验记录](mechanics.json) · [章节语义](../textbooks/mechanics.md) · [教材 PDF 清单](../textbooks/materials.md)
 
-实验摘要：`sha256:37f830fba8cf71f3d90d1ddef4340a77f6502b3718488331d2905f77124c01b4`
+实验摘要：`sha256:88d02abfd0e45eceac032de53965901de521e308952b103c937930dafdfa6a14`

@@ -19,6 +19,7 @@ from .newton import quantities
 from .plugins import Capability, check_claims
 from .quantities import QuantityValue, unit_dimension
 from .theory_catalog import package_payload as catalog_package
+from .profiles import newtonian_conventions
 
 DIALECT = "physhorizon.harmonic_motion/0.1"
 PLUGIN_ID = "mechanics.harmonic_motion"
@@ -38,6 +39,7 @@ def package_payload():
 
 def build_oscillator(mass="2", stiffness="8", frequency="2", position=("1",), velocity=("0",), duration="3"):
     """A sample builder; the validator never supplies absent physical parameters."""
+    conventions = newtonian_conventions(len(position))
     items = {}
     def add(key, kind, p, refs=()):
         items[key] = Artifact.create(key, kind, DIALECT, p, [items[r].ref for r in refs]); return items[key]
@@ -45,7 +47,7 @@ def build_oscillator(mass="2", stiffness="8", frequency="2", position=("1",), ve
     add("scenario", "scenario", dict(source_refs=["source"], entities=[dict(id="particle", sort="point_particle")],
         parameter_slots={k:dict(kind="Unknown") for k in ("mass", "stiffness", "initial_state")}), ["source"])
     add("context", "model_context", dict(scenario_ref="scenario", source_refs=["source"], dimension=len(position),
-        frame="inertial_cartesian", unit_system="SI", assumptions=["point_particle", "fixed_positive_mass", "isotropic_positive_hooke_stiffness", "fixed_force_center"],
+        frame=conventions["frame"], unit_system=conventions["unit_system"], assumptions=["point_particle", "fixed_positive_mass", "isotropic_positive_hooke_stiffness", "fixed_force_center"],
         mass=quantities([mass],"kg")[0], stiffness=quantities([stiffness],"N/m")[0], frequency=quantities([frequency],"s^-1")[0],
         initial_position=quantities(position,"m"), initial_velocity=quantities(velocity,"m/s")), ["scenario","source"])
     add("package", "theory_package", package_payload())
@@ -202,6 +204,9 @@ def harmonic_source(o,binding):
             "∀ x v : ℝ, (mass*v)*v-lagrangian mass U x v=hamiltonian mass U x (mass*v)"]
         proofs+=["(newton_euler_lagrange mass motion dU).mp naturalLaw","(newton_hamilton mass massPos.ne' motion dU).mp naturalLaw",
             "lagrangian_partials mass U dU UDerivative","hamiltonian_partials mass massPos.ne' U dU UDerivative","legendre_energy mass massPos.ne' U"]
+    source+="def sharedProblem : PhysHorizon.MechanicalModels.Particle "+str(n)+" := ⟨mass,massPos,Set.univ,fun q t i => -spring*q.position t i⟩\ndef sharedContext := PhysHorizon.MechanicalModels.initialContext q0 v0\n"
+    expected.append("(sharedProblem.model sharedContext).realizes motion")
+    proofs.append("⟨trivial,initial,trivial,fun t _ i => law t i⟩")
     return audit(source," ∧ ".join("("+x+")"for x in expected),"⟨"+",".join(proofs)+"⟩",binding)
 
 
