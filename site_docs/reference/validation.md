@@ -305,3 +305,18 @@ An isolated wheel installation discovered 944 resources and 72 Lean modules,
 proved the spring, particle-system and observer-composition examples, and replayed
 them with fresh backends. This used an explicitly selected existing pinned Lean
 project; these development artifacts remain local.
+
+## Public development source, December 4
+
+The mechanics extension and shared model interfaces were pushed in commit
+[`3dc1705`](https://github.com/SciMate-AI/PhysHorizon/commit/3dc17056e2d3413216c6920625a4407c5d523db1).
+Its [Linux Python 3.9/3.12/3.13 and documentation CI](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47260859861)
+passed, and the [bilingual Pages deployment](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47260859874)
+succeeded. These CI jobs run without Lean; the actual formal verification is the
+local 258-test and 72-module result recorded above.
+
+Independent public HTTPS requests returned 200 for both homepages, both new
+composition tutorials, and the committed architecture and specification sources.
+The two source documents matched the checked files byte for byte. Version 0.22.0
+source is public; its built distribution files have not been uploaded to PyPI,
+where the published version remains 0.19.0.

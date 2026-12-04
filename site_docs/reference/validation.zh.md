@@ -226,3 +226,15 @@ Lake构建 **6470 jobs** 通过，**72个声明模块**全部独立通过 `leanc
 0.22.0本地wheel／源码包通过元数据、许可证、源码内容和twine检查；隔离安装发现944项资源、
 72个Lean模块，实际证明弹簧、粒子系和观察系组合，并用新后端重放。
 工具链使用显式选定的已有锁定Lean项目；开发版工件仍保存在本地。
+
+## 12月4日：开发源码公开
+
+力学扩展与公共模型接口已随提交
+[`3dc1705`](https://github.com/SciMate-AI/PhysHorizon/commit/3dc17056e2d3413216c6920625a4407c5d523db1)推送。
+该提交的[Linux Python3.9／3.12／3.13及文档CI](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47260859861)
+全部通过，[双语Pages部署](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47260859874)成功。
+这些CI未安装Lean；实际形式化验证对应前文的本地258项测试与72模块结果。
+
+独立访问公开HTTPS地址，中英文首页、中英文组合教程，以及已提交的架构和接口规格共6个地址
+均返回200。两份设计文件与已检查文件逐字节一致。0.22.0源码已经公开，其构建发行包尚未上传
+PyPI；公开安装版本仍为0.19.0。

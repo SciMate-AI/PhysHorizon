@@ -1491,3 +1491,5 @@ Python新入口沿用同一adapter／checker，通过独立方言支持常力下
 - 按用户要求将已完成的力学扩展、公共模型及组合接口连同样例、实际证据归档和中英文教程提交至 `SciMate-AI/PhysHorizon` 的 `main`。推送前已fetch核对远端无分叉；私人教材、工具链缓存、本地日志和发行包保持在忽略目录中。
 - 本轮无接口或运行时代码修改；核对运行时摘要仍与前轮258项真实Lean测试一致，不将该测试记为本轮重新运行。重新执行 `python3 tools/check_design.py` 通过109个可重建bundle／546个本地链接；刻意缺后端的兼容性回归为154项、16项预期跳过、无失败，14.569秒。`git diff --check`通过。日志为 `.physhorizon/composable-mechanics/pre-push-design.log` 与 `pre-push-backend-free-tests.log`。
 - GitHub CI与Pages部署的实际结果在推送后核对并追加；开发版0.22.0未发布到PyPI，公开包仍为0.19.0。
+- 源码已推送，提交为 [`3dc17056e2d3413216c6920625a4407c5d523db1`](https://github.com/SciMate-AI/PhysHorizon/commit/3dc17056e2d3413216c6920625a4407c5d523db1)。该提交的[Python3.9／3.12／3.13与文档CI](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47260859861)全部通过；[双语Pages构建与部署](https://github.com/SciMate-AI/PhysHorizon/actions/runs/47260859874)成功。远程CI未安装Lean，实际形式化回归仍指前轮本地258项／72模块记录，不将普通CI称为内核证明。
+- 独立未登录HTTPS核对中英文首页、中英文组合教程，以及该提交的architecture／spec源码共6个地址，全部返回200；两份设计文件与本地已提交文件逐字节一致，教程包含0.22接口及组合原则。结果保存在 `.physhorizon/composable-mechanics/hosted-publication.json`。本次收尾只追加发布记录，不改变运行时、Lean源码、历史证书或PyPI工件。
