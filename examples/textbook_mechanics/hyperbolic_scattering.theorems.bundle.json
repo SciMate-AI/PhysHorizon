@@ -1,0 +1,543 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:angular_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "angular_momentum.universal.v1",
+        "theorem_id": "angular_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:69bd89331434249e76899fda59b65adc483d0c19b012f35625755c406458ccf6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:anomaly_forward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "anomaly_forward.universal.v1",
+        "theorem_id": "anomaly_forward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f042facca07e1d327bdc50fdd8399399ab2c86cff5b4060dc9cb7178d61833e8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:anomaly_odd",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "anomaly_odd.universal.v1",
+        "theorem_id": "anomaly_odd"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bed66183147ce67e49e18fde5d60fb0625b615e212678702015895b37adbd2b8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:asymptotic_speed",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "asymptotic_speed.universal.v1",
+        "theorem_id": "asymptotic_speed"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e40b4f96437ec2479787328bb5e0ef28306426803c3a83274e367a56ae44051d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:deflection_cosine",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "deflection_cosine.universal.v1",
+        "theorem_id": "deflection_cosine"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e20b7c191308467b39997b64dc8dd0a3187d879bf5edc953693196e64b598918",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:deflection_formula",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "deflection_formula.universal.v1",
+        "theorem_id": "deflection_formula"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:06a275be65b47a9d690a8675a2389960e43e5f2634c15bf9db73446ca00fbdb8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:half_angle",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "half_angle.universal.v1",
+        "theorem_id": "half_angle"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bc38aac1b964bbdd1119dc0b4d88f09a08ecaa792542b29507998aefbcd47d30",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:impact_parameter_relation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "impact_parameter_relation.universal.v1",
+        "theorem_id": "impact_parameter_relation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2f90b49e4554247c641213128fc072e53f0501c8229eecd9b2d2b24ce863c508",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kepler_scattering_scale",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kepler_scattering_scale.universal.v1",
+        "theorem_id": "kepler_scattering_scale"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:669ba9ebc11c5bfad6de1f4798b01bcb0419df10655f6e2d295fb3ddb9814b80",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:physical_impact",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "physical_impact.universal.v1",
+        "theorem_id": "physical_impact"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6f9fac1eaa9dbebc2597ff54850adc851e8662223b8e2c4c0d5a539b21c5a31a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rutherford_from_trajectory",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rutherford_from_trajectory.universal.v1",
+        "theorem_id": "rutherford_from_trajectory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:81eb2005b46048141e9ae50fa9075a7d9f36ffcf1817886cdd666b1a913ad43b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_backward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_backward.universal.v1",
+        "theorem_id": "velocity_backward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:31e9d907ecea81a16f8780acfc42c4408905f1a3dd1133b4ea8ef9dad8aba5d7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:velocity_forward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "velocity_forward.universal.v1",
+        "theorem_id": "velocity_forward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:12e22cb0d5123ebd162548ffe40d01440a4495eabcdafb53437189806b8996fd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.hyperbolic_scattering",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "actual_kepler_asymptotes",
+            "incoming_outgoing_velocities",
+            "observed_deflection",
+            "physical_impact_parameter"
+          ],
+          "laws": [
+            "kepler",
+            "rutherford_cross_section"
+          ],
+          "observables": [],
+          "package_id": "mechanics.hyperbolic_scattering",
+          "theorems": [
+            "angular_momentum",
+            "anomaly_forward",
+            "anomaly_odd",
+            "asymptotic_speed",
+            "deflection_cosine",
+            "deflection_formula",
+            "half_angle",
+            "impact_parameter_relation",
+            "kepler_scattering_scale",
+            "physical_impact",
+            "rutherford_from_trajectory",
+            "velocity_backward",
+            "velocity_forward"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:0a5d77f68940ce56495f0754609d644c50ec3eaae103112f67a43912c75b7a25",
+        "templates": {
+          "angular_momentum": "angular_momentum.universal.v1",
+          "anomaly_forward": "anomaly_forward.universal.v1",
+          "anomaly_odd": "anomaly_odd.universal.v1",
+          "asymptotic_speed": "asymptotic_speed.universal.v1",
+          "deflection_cosine": "deflection_cosine.universal.v1",
+          "deflection_formula": "deflection_formula.universal.v1",
+          "half_angle": "half_angle.universal.v1",
+          "impact_parameter_relation": "impact_parameter_relation.universal.v1",
+          "kepler_scattering_scale": "kepler_scattering_scale.universal.v1",
+          "physical_impact": "physical_impact.universal.v1",
+          "rutherford_from_trajectory": "rutherford_from_trajectory.universal.v1",
+          "velocity_backward": "velocity_backward.universal.v1",
+          "velocity_forward": "velocity_forward.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:69bd89331434249e76899fda59b65adc483d0c19b012f35625755c406458ccf6",
+          "id": "claim:angular_momentum"
+        },
+        {
+          "digest": "sha256:f042facca07e1d327bdc50fdd8399399ab2c86cff5b4060dc9cb7178d61833e8",
+          "id": "claim:anomaly_forward"
+        },
+        {
+          "digest": "sha256:bed66183147ce67e49e18fde5d60fb0625b615e212678702015895b37adbd2b8",
+          "id": "claim:anomaly_odd"
+        },
+        {
+          "digest": "sha256:e40b4f96437ec2479787328bb5e0ef28306426803c3a83274e367a56ae44051d",
+          "id": "claim:asymptotic_speed"
+        },
+        {
+          "digest": "sha256:e20b7c191308467b39997b64dc8dd0a3187d879bf5edc953693196e64b598918",
+          "id": "claim:deflection_cosine"
+        },
+        {
+          "digest": "sha256:06a275be65b47a9d690a8675a2389960e43e5f2634c15bf9db73446ca00fbdb8",
+          "id": "claim:deflection_formula"
+        },
+        {
+          "digest": "sha256:bc38aac1b964bbdd1119dc0b4d88f09a08ecaa792542b29507998aefbcd47d30",
+          "id": "claim:half_angle"
+        },
+        {
+          "digest": "sha256:2f90b49e4554247c641213128fc072e53f0501c8229eecd9b2d2b24ce863c508",
+          "id": "claim:impact_parameter_relation"
+        },
+        {
+          "digest": "sha256:669ba9ebc11c5bfad6de1f4798b01bcb0419df10655f6e2d295fb3ddb9814b80",
+          "id": "claim:kepler_scattering_scale"
+        },
+        {
+          "digest": "sha256:6f9fac1eaa9dbebc2597ff54850adc851e8662223b8e2c4c0d5a539b21c5a31a",
+          "id": "claim:physical_impact"
+        },
+        {
+          "digest": "sha256:81eb2005b46048141e9ae50fa9075a7d9f36ffcf1817886cdd666b1a913ad43b",
+          "id": "claim:rutherford_from_trajectory"
+        },
+        {
+          "digest": "sha256:31e9d907ecea81a16f8780acfc42c4408905f1a3dd1133b4ea8ef9dad8aba5d7",
+          "id": "claim:velocity_backward"
+        },
+        {
+          "digest": "sha256:12e22cb0d5123ebd162548ffe40d01440a4495eabcdafb53437189806b8996fd",
+          "id": "claim:velocity_forward"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8a7bc4017ebdd6e6f5d9090c17b99807c192cea47e1f9de17d50df1b21cf9d9e",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:angular_momentum",
+          "claim:anomaly_forward",
+          "claim:anomaly_odd",
+          "claim:asymptotic_speed",
+          "claim:deflection_cosine",
+          "claim:deflection_formula",
+          "claim:half_angle",
+          "claim:impact_parameter_relation",
+          "claim:kepler_scattering_scale",
+          "claim:physical_impact",
+          "claim:rutherford_from_trajectory",
+          "claim:velocity_backward",
+          "claim:velocity_forward"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:72b41c6b9ce63e928fa99072966249a769ddb100c5be7e0db55a0aef82122536",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:72b41c6b9ce63e928fa99072966249a769ddb100c5be7e0db55a0aef82122536"
+  }
+}

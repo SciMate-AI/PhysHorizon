@@ -1,12 +1,12 @@
 # PhysHorizon 接口规格
 
-版本：0.22 / 2026-12-04。本文记录实际接口；架构与后续计划见 [architecture.md](architecture.md)。本地开发版本为 `physhorizon==0.22.0`，公开 PyPI 仍为 0.19.0。运行要求 Python ≥3.9，无第三方 Python 运行依赖；形式化后端使用锁定的 Lean 4.36.0/Mathlib。交换 envelope 及原方言保持 0.1；46 个扩展力学目录现有 504 项，另有五类精确教材模型和有限粒子—矩联络方言。全系统 602 个全称模板，其中力学 566 项；20 插件／20 Lean checker、72 声明模块、944 项可发现资源。本轮将刚体、约束、观察系及其联络接入公共力学模型入口，新方言见第 4.23 节；首批公共模型及牛顿配置见第 4.22 节。旧例子的容差仅属于其请求，不属于系统或物理定理。
+版本：0.23 / 2026-12-04。本文记录实际接口；架构与后续计划见 [architecture.md](architecture.md)。本地开发版本为 `physhorizon==0.23.0`，公开 PyPI 仍为 0.19.0。运行要求 Python ≥3.9，无第三方 Python 运行依赖；形式化后端使用锁定的 Lean 4.36.0/Mathlib。交换 envelope 及原方言保持 0.1；70 个扩展力学目录现有 679 项，另有五类精确教材模型和有限粒子—矩联络方言。全系统 777 个全称模板，其中力学 741 项；20 插件／20 Lean checker、96 声明模块、1228 项可发现资源。前批新增22个目录／149个完整命题，见第4.24节；本批新增2个目录／26个分析命题，见第4.25节；公共模型与组合入口见第4.22–4.23节。旧例子的容差仅属于其请求，不属于系统或物理定理。
 
 ## 1. 范围与维护约定
 
 当前实现：不可变 IR、固定版本依赖 DAG、SI 七维标量类型；多类型关系场景的语法/指称/类型判定与保语义实体解释；模型实现/行为、构造和精确/非精确关系元定理；统一证书演算与可靠性、标量多项式运行时、有限步动力学及概率传播；实仿射空间坐标图与有限维张量；参考解/残差 Poisson、P1 网格和真实训练 ReLU 的全域认证；一般强制弱形式定理；Newton、参考系／刚体与质心联络、自然 L/H、多维含时 Lagrangian／有限与无穷小 Noether、真实非线性坐标与动能度量、非完整速度约束／d’Alembert、一般作用量驻值充分及必要方向、非线性完整约束、耦合振子及正定质量／任意对称刚度的完整谱模态、SO(3) 主轴／Euler 刚体动力学、正则动力学对应、Kepler／HJ／Poisson Jacobi、连续介质及非线性证书；无容差保证、显式验收和重放。方言及实际边界见第 4 节。
 
-后续接口：自然语言候选 IR 输入适配、量词/高阶张量/一般光滑流形/一般 ODE 方言、连续概率输入、高维网格/具体 Sobolev 弱解/CFD/DFT、多层或其它激活网络、持久化索引。自然语言适配器只提交保留来源/未知值的候选形式化对象，由同一确定性检查入口验收；本项目当前不开发 Agent、规划器或自主工具循环。Lean 中模型状态/观测与度量空间参数化，不表示 JSON 已支持全部这些对象。力学按概念与定理依赖持续扩展，完整理论／例题／附录尚未完成；教材仅作参考，书名、页码、目录或整书 OCR 均不是形式化验收条件，见 [力学范围](docs/textbooks/textbook-mechanics.md)。
+后续接口：自然语言候选 IR 输入适配、量词/高阶张量/一般光滑流形/一般 ODE 方言、连续概率输入、高维网格/具体 Sobolev 弱解/CFD/DFT、多层或其它激活网络、持久化索引。自然语言适配器只提交保留来源/未知值的候选形式化对象，由同一确定性检查入口验收；本项目当前不开发 Agent、规划器或自主工具循环。Lean 中模型状态/观测与度量空间参数化，不表示 JSON 已支持全部这些对象。力学覆盖对象、定律和推导主线；一般KAM、带边界的Sobolev弹性边值理论及每条教材命题的完整收录未完成；Korn现有全空间光滑与梯度L²闭包定理，具体范围见 [力学范围](docs/textbooks/textbook-mechanics.md)。教材仅作参考，书名、页码、目录或整书 OCR 均不是形式化验收条件。
 
 领域对象现已提供独立 `Frame/PointParticle/RigidBody/Entity/System/Interaction` 及惯性／非惯性／自由粒子性质、同一 Scenario 实体到刚体／质点的实际构造与质心联络。通用关系解释仍保持 sort，跨表示使用专用构造证明；旧 Newton 适配器不自动迁移。JSON 当前限三维有限正质量、恒加速度候选与静态／轴向旋转实例；通用对象／定理参数化范围更广。准确字段、未知清单行为及可选教材参考记录见第 4.17–4.18 节。
 
@@ -386,7 +386,7 @@ Context 固定 `{mode:"universal_theorems",assumptions:"quantified_in_theorem_ty
 
 [WeakComputation.lean](lean/PhysHorizon/WeakComputation.lean) 定义 `Problem V`：`form:V→L[ℝ]V→L[ℝ]ℝ`、`load:V→L[ℝ]ℝ`、`alpha`、`positive:0<alpha`、`coercive:∀v,alpha*‖v‖*‖v‖≤form v v`。`Solves p u := ∀w,form u w=load w`，`residual p v := load−form v`。Lax–Milgram 与 Riesz 给出存在性；内核证明唯一性、`‖u−v‖≤‖residual v‖/alpha` 和 `|J u−J v|≤‖J‖rho/alpha`。任意候选类型 S 的 admissible reconstruct 与单独 observable defect delta 给出 `|J u−observe s|≤‖J‖rho/alpha+delta`。
 
-这些通用命题在 [weak.bundle.json](examples/computation/weak.bundle.json) 中实际检查；实例化具体弱 PDE 仍须证明其函数空间、双线性型、强制性和残差对偶范数。当前不是任意高维 Sobolev/FEniCS 后端。Newton 定义/定律条件与命题映射见 [首章节](docs/textbooks/newton-particle.md)和[八项通用请求](examples/newton/theorems.bundle.json)。输出 theory_catalog 保留 catalog_id 及逐 Claim 结果。新增 16 项教材命题的定义／完整条件见 [续章](docs/textbooks/mechanics.md)；原核心25、弱形式5、力学566与行为集合语义6，目前共 602 个全称模板。扩展力学目录 504 项的完整类型／证明见 [mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py)，范围见第 4.19 节。未增改的目录签名保持；扩展目录新增模板会改变相应签名。
+这些通用命题在 [weak.bundle.json](examples/computation/weak.bundle.json) 中实际检查；实例化具体弱 PDE 仍须证明其函数空间、双线性型、强制性和残差对偶范数。当前不是任意高维 Sobolev/FEniCS 后端。Newton 定义/定律条件与命题映射见 [首章节](docs/textbooks/newton-particle.md)和[八项通用请求](examples/newton/theorems.bundle.json)。输出 theory_catalog 保留 catalog_id 及逐 Claim 结果。新增 16 项教材命题的定义／完整条件见 [续章](docs/textbooks/mechanics.md)；原核心25、弱形式5、力学715与行为集合语义6，目前共751个全称模板。扩展力学目录653项的完整类型／证明见 [mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py)，范围见第 4.19 节。未增改的目录签名保持；扩展目录新增模板会改变相应签名。
 
 `inertial_motion` 的现有精确类型要求正固定质量、`Motion n`、`SecondLaw` 和全时间的合力为零，结论为每个 `[0,T]` 上速度等于初速度。这里 force 是净外力；各外力不必分别为零。它作为所选 Newton 模型的条件推论认证，不包含惯性参考系存在性或完整参考系分类。旧实例的惯性系仍由独立 Context 选择并按其适配器解释。第 4.17 节新增实际 Frame 与性质证明；`mechanics.frames.local_inertia_position` 另提供只在任意 `[a,b]` 满足定律／零合力即可推出速度恒定和位置仿射的类型。旧模板的全时间前提不变；受力切换的分段事件拼接仍未提供。
 
@@ -507,7 +507,7 @@ Claim 固定 `context_ref,package_ref,domain_ref,system_ref,base_ref,observer_re
 
 ### 4.19 扩展力学全称目录
 
-沿用第 4.13 节的 `physhorizon.theory_catalog/0.1`，[mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py) 合并 [mechanics_advanced_catalog.py](src/physhorizon/mechanics_advanced_catalog.py) 、[mechanics_dynamics_catalog.py](src/physhorizon/mechanics_dynamics_catalog.py) 、[mechanics_completion_catalog.py](src/physhorizon/mechanics_completion_catalog.py) 和 [mechanics_composition_catalog.py](src/physhorizon/mechanics_composition_catalog.py)，共 46 个安装目录；每个模板写出完整量词、定律／正则性／域条件和固定证明入口。输入不提供 Lean 源码。原十二目录：`mechanics.lagrangian`（10）、`mechanics.coupled_oscillations`（36）、`mechanics.rigid_dynamics`（13）、`mechanics.canonical`（29）、`mechanics.continuum`（22）、`mechanics.variational_general`（5）、`mechanics.kepler`（12）、`mechanics.hamilton_jacobi`（3）、`mechanics.nonlinear`（9）、`mechanics.textbook_instances`（15）、`mechanics.coordinates`（29）、`mechanics.nonholonomic`（25），合计 208；其后九目录100项、八个动力学目录72项及本轮十六目录116项，后增8项组合联络，扩展总计504。
+沿用第 4.13 节的 `physhorizon.theory_catalog/0.1`，[mechanics_extended_catalog.py](src/physhorizon/mechanics_extended_catalog.py) 合并 [mechanics_advanced_catalog.py](src/physhorizon/mechanics_advanced_catalog.py) 、[mechanics_dynamics_catalog.py](src/physhorizon/mechanics_dynamics_catalog.py) 、[mechanics_completion_catalog.py](src/physhorizon/mechanics_completion_catalog.py)、[mechanics_composition_catalog.py](src/physhorizon/mechanics_composition_catalog.py) 和 [mechanics_transport_catalog.py](src/physhorizon/mechanics_transport_catalog.py)，共 68 个安装目录；每个模板写出完整量词、定律／正则性／域条件和固定证明入口。输入不提供 Lean 源码。原十二目录：`mechanics.lagrangian`（10）、`mechanics.coupled_oscillations`（36）、`mechanics.rigid_dynamics`（13）、`mechanics.canonical`（29）、`mechanics.continuum`（22）、`mechanics.variational_general`（5）、`mechanics.kepler`（12）、`mechanics.hamilton_jacobi`（3）、`mechanics.nonlinear`（9）、`mechanics.textbook_instances`（15）、`mechanics.coordinates`（29）、`mechanics.nonholonomic`（25），合计 208；其后九目录100项、八个动力学目录72项、十六目录116项、8项组合联络和本轮22目录149项，扩展总计653。
 
 实际对象包括 `Lagrangian.Jet/Holonomic`、`RigidDynamics.Spin`、`Canonical.Observable/SecondOrder/Curve`、`Continuum.ScalarField/SmoothVelocity`、`HamiltonJacobi.Principal` 和真实作用量／支配对象。所有命名导数均有 HasDerivAt／HasFDerivAt 见证；SecondOrder 的 Hessian 对称条件显式进入对象，Jacobi 本身不是输入假设。正交主轴从实对称谱定理构造；质量白化将任意正定 M,K 化为单位质量系统，构造任意初态运动并以正定差能量证明唯一性。Noether 的无穷小恒等式由有限变换的密度准不变性推导，也保留原直接无穷小入口。变分以真实积分求导／分部积分证明充分方向，以连续函数基本引理和全部紧支撑坐标变分驻值证明开区间必要方向，支配及正则性条件完整保留。新增非线性 Jacobian 保辛和梯度 kick／逆、极坐标及 Binet／偏心率能量分类、圆轨道返回／周期律、物质导数极限／稳恒例子以及 Bernoulli／Torricelli／Venturi；均为类型中明列的范围。Hamilton 散度为零不冒充体积流的 Liouville 定理。准确源码、数学约定及未完成范围见 [教材记录](docs/textbooks/textbook-mechanics.md)。
 
@@ -762,6 +762,87 @@ acceptance仍是无阈值的formal_theorems。独立结构检查与Lean结果分
 样例见[构建器](examples/composable_mechanics/build_bundle.py)，实际证明、重放及10项拒绝见
 [实验](docs/experiments/composed_mechanics.md)。
 
+### 4.24 力学全局运动、事件、几何与连续体输运
+
+开发版0.23.0新增 [mechanics_transport_catalog.py](src/physhorizon/mechanics_transport_catalog.py)
+中的22个目录、149个完整命题。复用 `physhorizon.theory_catalog/0.1`、
+`library.installed_theory` 和 `lean4.installed_theory`，不增加 JSON 执行源码入口或默认容差。
+
+| 目录（均以 `mechanics.` 为前缀） | 模板数 | 实际对象和结论 |
+|---|---:|---|
+| `linear_dynamics` | 9 | 实Banach空间上连续线性算子的指数流、全时间存在唯一、群律／逆、初态导数与稳定界、局部解延拓 |
+| `linear_hamilton` | 6 | 由真实算子指数构造HamiltonFlow.Jet及混合导数，检查实际场等于线性算子后推导保辛、体积保持及所有解表示 |
+| `global_dynamics` | 3 | 真实无边界流形上C¹场的区间拼接；统一正局部寿命前提下全局存在唯一及局部运动延拓 |
+| `rolling_disk` | 6 | 位置相关滚动约束、全域秩；非零偏航的圆周运动与零偏航直线运动、d’Alembert和理想反力零功率 |
+| `rigid_quadrature` | 7 | 一般非对称自由Euler运动的两守恒量、四次约化方程、符号分支重构、许可域／转向及正则椭圆积分时钟 |
+| `kepler_initial` | 6 | 任意非碰撞Cartesian初态的局部存在／唯一、初态不变量与圆锥分类、轨道平面 |
+| `radial_collision` | 6 | `r=a(T−t)^(2/3)` 在t<T的真实两级导数、平方反比律、向内运动和有限碰撞极限；不在奇点声称运动光滑 |
+| `scattering` | 3 | 真实碰撞参数（impact parameter）导数与立体角Jacobian推出Rutherford公式；偏心率／半散射角关系作为显式前提，前向奇点排除 |
+| `collision_history` | 10 | 复用Impacts双体律，定义有全区间排序检查的弹道飞行／接触／事件；有限历史的动量与耗能组合、首次接触及碰后分离 |
+| `hj_complete` | 7 | 主函数参数族、参数导数与混合微分；HJ PDE推出参数化方程、β守恒；β常量及混合微分单射推出速度与Hamilton提升，构造自由粒子完全积分实例 |
+| `integrable_dynamics` | 5 | 任意有限维H(J)及实际梯度，构造全局运动／群律、作用量守恒和所有解表示；角坐标为实数lift |
+| `invariant_torus` | 10 | 参数化映射的真实导数／不变轨道、残差到实际轨迹界、有限Fourier同调方程及小除数界／共振障碍；周期／嵌入另需证明 |
+| `contact_geometry` | 7 | 标准T*Q×ℝ的真实一形式微分、接触平面Levi非退化、Reeb存在唯一和正则kick的严格接触提升 |
+| `nonlinear_orbits` | 14 | Duffing真实同宿轨道／零能量、位置与速度在正负无穷趋零；logistic倍角迭代及零点附近任意小初扰动分离 |
+| `compatible_strain` | 5 | 与旧位移导出的同一应变接口；开凸域Saint-Venant相容条件实际构造旋转势、位移及指定对称梯度，必要方向也复用旧结构 |
+| `fluid_transport` | 8 | 可压缩动量守恒形式、真实二阶速度的动能输运／黏性耗散、二维矩形Stokes及材料水平集条件 |
+| `viscous_channel` | 3 | 一般Couette–Poiseuille速度／压强及真实NS，两个无滑移墙面、精确积分流量 |
+| `material_transport` | 9 | 三维Deformation的真实时空／混合导数、det求导及连续性；参考域质量、积分换元、物理移动域质量守恒和Reynolds积分求导 |
+| `dilation_transport` | 7 | 非零膨胀体、指数密度、实际正Jacobian、单射与连续性，证明物理像域上的质量积分不变 |
+| `rotating_fluid` | 5 | 旋转液体真实NS、抛物自由表面的运动学／动力学条件、涡量2ω与高度公式 |
+| `conjugate_dynamics` | 6 | 复用正则kick／逆和H(J)构造非线性全局运动、初态／群／逆、双向解对应和观测的Poisson演化运输 |
+| `cauchy_transport` | 7 | 一般可微Cauchy应力、本构未定的动量／内能对象，真实应力功率分解和可压缩总能量守恒形式，压力应力到Euler律的等价 |
+
+通用调用签名保持：
+
+```python
+build_catalog(catalog_id, names=None) -> Bundle
+index = installed_index()
+index.prepare("mechanics.viscous_channel/flux", {}) -> Bundle
+describe_theorems(index, resource_ids, backend=None) -> dict
+evaluate(bundle, registry=None) -> dict
+replay(bundle, assessment, registry=None) -> dict
+```
+
+具体可运行实例见 [mechanics_library.py](examples/tutorials/mechanics_library.py) 和配对的
+[英文](site_docs/tutorials/mechanics-library.md)／[中文教程](site_docs/tutorials/mechanics-library.zh.md)。
+目录请求证明完整参数化命题；具体实例由本地Lean代码代入并消解前提。
+`ResourceIndex.prepare` 不求解未知条件，`match_theorem` 保留未消解义务。
+缺后端时 `theory_catalog.claims` 保留pending结果，`theorem_certificates=[]`，不生成未检查证书。
+
+单位与坐标的解释属于应用上下文；通用Lean目录不暗含每个实数参数都经过JSON单位检查。
+本轮不扩展 `MechanicalModel.request` 的有限候选编译范围，滚动／连续碰撞／连续体实例
+通过上述目录和本地Lean组合使用。KAM迭代存在、完整Cartesian圆锥重构、全部陀螺转向拼接、
+一般流形Stokes及有界域Sobolev弱弹性并未由这些较窄定理代替；全空间Korn补证见第4.25节。
+
+### 4.25 真实散射渐近与Korn分析
+
+开发版0.23.0继续增加两个目录、26个完整命题，冻结于
+[mechanics_analysis_catalog.py](src/physhorizon/mechanics_analysis_catalog.py)。
+调用仍使用第4.24节的build_catalog／installed_index／describe_theorems／evaluate／replay，
+没有新JSON方言、求解器、默认误差或Agent。所有量词与必要前提由独立完整类型检查。
+
+- `mechanics.hyperbolic_scattering`（13项）复用HyperbolicKepler.Data的a>0、e>1、n>0，
+  对同一真实Kepler运动证明t→±∞的速度极限、极限速率an和角动量。散射角定义为
+  两个极限速度的归一化内积之arccos；证明θ=2arcsin(1/e)、sin(θ/2)=1/e及正余弦。
+  碰撞参数由|h|/v∞恢复为a√(e²−1)，进一步证明b=a cot(θ/2)、μ/v∞²=a和Rutherford截面。
+  半角关系和极限本身都不是输入前提。当前使用已构造的吸引型平面双曲线分支；
+  任意Cartesian初态到该标准支的全局坐标重构、排斥势轨道和量子截面不是本命题。
+- `mechanics.korn`（13项）使用任意有限维Rⁿ上的Schwartz位移分量及真实方向导数，
+  以二阶导数交换和两次分部积分证明交叉积分恒等式，推导
+  2∫|sym∇u|²=∫|∇u|²+∫|div u|²及∫|∇u|²≤2∫|sym∇u|²。
+  gradientL2把真实光滑梯度映射到有限L²矩阵；AdmissibleGradient是其像的拓扑闭包，
+  没有把Korn估计写进定义。连续性将恒等式及不等式延拓至此闭包。
+  μ>0、λ≥0下进一步导出Lamé能量≥μ∫|∇u|²，光滑与闭包版本分别公开。
+  这是全空间齐次梯度完成空间的结论，不等同于任意有界域的迹／Poincaré／弱位移边值存在。
+
+源码：[HyperbolicScattering.lean](lean/PhysHorizon/HyperbolicScattering.lean)和
+[Korn.lean](lean/PhysHorizon/Korn.lean)。两个可重建请求位于examples/textbook_mechanics/。
+回归额外检查a=2、e=5/4、n=3时的入射速度(24/5,18/5,0)、出射速度(−24/5,18/5,0)、
+半角正弦4/5、碰撞参数3/2，以及三维Korn／Lamé和L²闭包。
+错误速度方向、错误半角、负Lamé系数冒充正系数、任意L²矩阵冒充位移梯度及删除必要前提均独立提交检查。
+错误证明被拒绝的状态为completed／inconclusive，不解释为反命题已证。
+
 ## 5. 验收与状态
 
 ```text
@@ -938,7 +1019,7 @@ find_contract_paths(contracts, source, target, max_hops=4, limit=20) -> dict
 
 Descriptor 必填 `resource_id,kind,package:{id,digest},title,summary,tags,input_contract,output_contract,entrypoint:{mode,name}`，可选 implementation_digest。kind 为 concept／law／theorem／model_builder／horizon_link／computation；entrypoint.mode 为 semantic_declaration／lean_template／python。描述对象不可变，显式注册拒绝重复键；模板须与 statement／proof 摘要匹配。字符串入口只用于描述，不能触发任意 import 或下载。
 
-当前索引 944 项：602 定理、225 概念／配置声明、93 定律声明、10 模型构造描述、5 联络、9 计算。概念／定律／配置不因被索引而新增证明。搜索按词元和标签确定性过滤／排序；命中均标 `applicability=evidence="not_checked"`。prepare 只用显式注册的 builder 构造请求，不执行、不自动选择理论或容差。当前支持全部 602 个单定理请求、五类精确教材模型、有限矩投影及显式选定配置的公共力学模型请求；其他资源可能没有 builder，此时返回 `resource_no_builder`。
+当前索引1190项：751定理、290概念／配置声明、125定律声明、10模型构造描述、5联络、9计算。概念／定律／配置不因被索引而新增证明。搜索按词元和标签确定性过滤／排序；命中均标 `applicability=evidence="not_checked"`。prepare 只用显式注册的 builder 构造请求，不执行、不自动选择理论或容差。当前支持全部751个单定理请求、五类精确教材模型、有限矩投影及显式选定配置的公共力学模型请求；其他资源可能没有 builder，此时返回 `resource_no_builder`。
 
 describe_theorems 通过实际 Lean elaboration 导出完整类型、binder 名称／显式性／是否命题／类型、结论和传递公理，并执行内核检查。binder 名可能由 Lean 生成，不能将匿名名称当稳定语义标识。结果绑定资源／包、源码及 Lean 环境。
 
@@ -1106,7 +1187,7 @@ python3 tools/check_lean.py
 
 安装仅由显式 setup 命令触发；使用 Elan 安装锁定 toolchain、获取 [lake-manifest](lean/lake-manifest.json) 固定的依赖及所需 Mathlib 缓存，然后编译库。安装器不修改 shell profile 或现有默认 toolchain。`--build-only` 要求依赖已存在。评估阶段不安装、不更新、不隐式构建。
 
-`tools/check_lean.py` 对项目的 72 个声明模块逐一运行 Lean 自带的 `leanchecker`，重查各模块声明；它是同一 Lean 内核的重放检查，不是外部验证器。当前 macOS 上 4.36.0 的整个前缀并行检查 `leanchecker PhysHorizon` 在导入阶段发生 SIGSEGV，逐模块检查通过；脚本使用各模块独立进程规避该问题。根模块仅有 imports，由 Lake 构建验收。
+`tools/check_lean.py` 对项目的 94 个声明模块逐一运行 Lean 自带的 `leanchecker`，重查各模块声明；它是同一 Lean 内核的重放检查，不是外部验证器。当前 macOS 上 4.36.0 的整个前缀并行检查 `leanchecker PhysHorizon` 在导入阶段发生 SIGSEGV，脚本使用各模块独立进程规避该问题。根模块仅有 imports，由 Lake 构建验收。本轮实际运行状态见architecture末尾。
 
 ```python
 LeanBackend(project=None, lake=None, timeout=120)
@@ -1443,3 +1524,26 @@ method count is unchanged. The public PyPI 0.19.0 artifacts have not been change
 本阶段已完成Lake构建6470 jobs及72模块独立leanchecker重查；12项新增真实后端测试、6项组合实例与重放、10项完成后的Lean候选拒绝均通过。另以全称命题检查任意上下文中的观察系行为等价、受约束观察系行为等价，以及带合力闭合前提的刚体—质心—观察系组合，三项均通过实际内核。18段双语教程实际后端运行、22对／44页严格构建与语言切换，以及0.22.0隔离wheel中的弹簧／粒子系／观察系组合证明与新后端重放均完成。完整回归与历史归档正在执行，最终结果完成后追加；不将前一阶段结果计作本轮重跑。
 
 本阶段最终验证：要求真实Lean的完整unittest **258项全部通过、无跳过，2500.696秒**。八组历史矩阵159项实验／178项拒绝／51项具体Lean实例、602项完整类型导出及内核检查、四球证书与新后端重放全部按最终实现重执行；公共模型3项／4项拒绝、本轮组合6项／10项拒绝亦归档。新增联络经原match_theorem及replay_application接口实际应用和新后端重放通过。设计检查通过109个可重建bundle、546个本地链接及精确工件／源码／证书绑定；最终双语构建、翻译、Python3.9语法与git diff --check均通过。运行时摘要及日志见architecture本轮收尾记录。此开发版尚未推送或发布。
+
+
+2026-12-04 / v0.23.0：第4.24节增加22个目录／149个完整命题，保持原theory_catalog及20个插件／checker。现有751个全称模板（力学715）、94声明模块、1190资源；通用对象可由Lean组合，有限Python候选语言没有扩张。新目录完整类型／内核及新后端重放已实际通过；具体轨迹／场／边界／事件与必要前提删除均实际检查。完整回归及归档收尾结果见architecture本轮记录，不复用前轮pass。
+
+教材实际矩阵已重新生成82项实验、72项具体Lean实例和114项拒绝检查；使用本轮运行时与形式化环境，未修改旧证书摘要冒充重跑。接口与交换方言在该收尾阶段没有变化。
+
+最终验收完成：要求真实Lean的完整回归 **262项全部通过，无跳过，3577.089秒**；Lake构建6516 jobs、94模块独立leanchecker及751项完整类型／传递公理导出检查通过。八组历史矩阵181项实验／194项拒绝／72项额外具体实例、四球主证书／独立反证／六项拒绝与新后端重放均按当前实现重执行并归档。设计检查通过131个可重建bundle和566个本地链接；20段双语教程实际运行／重放、23对／46页严格构建及本地wheel／sdist验收通过。完整范围、环境摘要和日志见architecture本轮收尾记录。
+
+
+2026-12-04 / 分析证明补充：第4.25节增加HyperbolicScattering与Korn两模块、26个完整命题，
+合计777模板／力学741／96模块／1228资源。Lake构建7862 jobs通过；实际内核、公理、全库重放与回归
+正在按当前源码执行，完成后记录最终结果。Korn不等式已从真实导数与积分推导，并延拓至实际光滑梯度的L²闭包；
+一般非线性KAM、任意初态全局刚体／圆锥坐标重构和一般带边界弹性仍有独立未完成命题。
+
+分析补证阶段验收：4项实际专项测试通过（271.038秒），777项完整类型与公理导出通过，
+96模块独立leanchecker通过。两个新增资源均经原match_theorem应用及新后端replay_application重放；
+新增目录缺后端测试独立核对结构pass、推导pending及空证书数组。20段配对教程实际运行与缺后端运行、
+23对／46页严格构建、96模块安装包源码及隔离wheel证明／重放均通过。最终回归与教材归档结果后记。
+教材矩阵已重新执行84项实验、76项具体Lean命题与118项拒绝检查；八组历史矩阵合计183项实验／198项拒绝。
+设计检查已通过133个可重建bundle、570个本地链接及当前运行时／环境／源码／证书绑定。无额外接口变更。
+最终要求真实Lean的完整发现集合266项全部通过、无跳过：79项标准discovery完成记录与187项分模块并行续跑
+逐项核对完整方法集合一致；5个进程全部成功，续跑1039.200秒，不称为单次串行总耗时。
+新增目录缺后端检查另按最终测试源码复跑通过。此前运行中状态到此关闭，验证及剩余数学义务见architecture本轮记录。

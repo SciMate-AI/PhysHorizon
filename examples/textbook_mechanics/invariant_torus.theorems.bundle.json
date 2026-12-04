@@ -1,0 +1,444 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:angle_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "angle_derivative.universal.v1",
+        "theorem_id": "angle_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:75e4f3591b1f22c371f42e985ec2700d8ec2ebb0456c747b8e0f46f45dff028a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:corrector_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "corrector_bound.universal.v1",
+        "theorem_id": "corrector_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7cc69243669f25333f5735e60946cc915a6a8269ad04a51d5691ce72ebad2743",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:embedded_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "embedded_derivative.universal.v1",
+        "theorem_id": "embedded_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:38d4fe6d0dd368ec49a8f36ee4cecfc4cb0116639d291f1caf6cf6134d10aa0d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:finite_corrector_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "finite_corrector_bound.universal.v1",
+        "theorem_id": "finite_corrector_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5efbef71681be6d0d02467b10ddd95a7873ffb91491a1845f9b6c1750f3a51f3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:finite_homological",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "finite_homological.universal.v1",
+        "theorem_id": "finite_homological"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f713a53c36c017a1fcd3baad99475200486e4404ccbb2858edddf1b5ea4eea61",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:invariant_trajectory",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "invariant_trajectory.universal.v1",
+        "theorem_id": "invariant_trajectory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:740b3f083a2d6594161411b9a7d17824b7b31a2b3db46ffb6ef0cf4b1baabc58",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:mode_primitive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "mode_primitive.universal.v1",
+        "theorem_id": "mode_primitive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8e706779cf90c3064c48cc971ed158764dab5e7e8e556a79fe44f6df26b64df3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:residual_trajectory_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "residual_trajectory_bound.universal.v1",
+        "theorem_id": "residual_trajectory_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:81800d56185e7507731cd93cc869f32b4e28452e9b1124d989f28a9682c63728",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:resonance_obstruction",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "resonance_obstruction.universal.v1",
+        "theorem_id": "resonance_obstruction"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5408a77023d5660738535547e2e0ee99649e0aa1e75c8aa74bb75e3d3db01138",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:small_divisor_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "small_divisor_bound.universal.v1",
+        "theorem_id": "small_divisor_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:672d0c8fcd100ab5f8dfa85d5c5483b795364e2492369722067f03da85808017",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.invariant_torus",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "invariant_embedding",
+            "fourier_homological_equation",
+            "small_divisor",
+            "resonance_obstruction"
+          ],
+          "laws": [
+            "embedding_equation",
+            "residual_error_bound"
+          ],
+          "observables": [],
+          "package_id": "mechanics.invariant_torus",
+          "theorems": [
+            "angle_derivative",
+            "corrector_bound",
+            "embedded_derivative",
+            "finite_corrector_bound",
+            "finite_homological",
+            "invariant_trajectory",
+            "mode_primitive",
+            "residual_trajectory_bound",
+            "resonance_obstruction",
+            "small_divisor_bound"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:12a874cb89e4e0d82615b353c6a916ffc0beae72eb34d5349baee9a96965444d",
+        "templates": {
+          "angle_derivative": "angle_derivative.universal.v1",
+          "corrector_bound": "corrector_bound.universal.v1",
+          "embedded_derivative": "embedded_derivative.universal.v1",
+          "finite_corrector_bound": "finite_corrector_bound.universal.v1",
+          "finite_homological": "finite_homological.universal.v1",
+          "invariant_trajectory": "invariant_trajectory.universal.v1",
+          "mode_primitive": "mode_primitive.universal.v1",
+          "residual_trajectory_bound": "residual_trajectory_bound.universal.v1",
+          "resonance_obstruction": "resonance_obstruction.universal.v1",
+          "small_divisor_bound": "small_divisor_bound.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:75e4f3591b1f22c371f42e985ec2700d8ec2ebb0456c747b8e0f46f45dff028a",
+          "id": "claim:angle_derivative"
+        },
+        {
+          "digest": "sha256:7cc69243669f25333f5735e60946cc915a6a8269ad04a51d5691ce72ebad2743",
+          "id": "claim:corrector_bound"
+        },
+        {
+          "digest": "sha256:38d4fe6d0dd368ec49a8f36ee4cecfc4cb0116639d291f1caf6cf6134d10aa0d",
+          "id": "claim:embedded_derivative"
+        },
+        {
+          "digest": "sha256:5efbef71681be6d0d02467b10ddd95a7873ffb91491a1845f9b6c1750f3a51f3",
+          "id": "claim:finite_corrector_bound"
+        },
+        {
+          "digest": "sha256:f713a53c36c017a1fcd3baad99475200486e4404ccbb2858edddf1b5ea4eea61",
+          "id": "claim:finite_homological"
+        },
+        {
+          "digest": "sha256:740b3f083a2d6594161411b9a7d17824b7b31a2b3db46ffb6ef0cf4b1baabc58",
+          "id": "claim:invariant_trajectory"
+        },
+        {
+          "digest": "sha256:8e706779cf90c3064c48cc971ed158764dab5e7e8e556a79fe44f6df26b64df3",
+          "id": "claim:mode_primitive"
+        },
+        {
+          "digest": "sha256:81800d56185e7507731cd93cc869f32b4e28452e9b1124d989f28a9682c63728",
+          "id": "claim:residual_trajectory_bound"
+        },
+        {
+          "digest": "sha256:5408a77023d5660738535547e2e0ee99649e0aa1e75c8aa74bb75e3d3db01138",
+          "id": "claim:resonance_obstruction"
+        },
+        {
+          "digest": "sha256:672d0c8fcd100ab5f8dfa85d5c5483b795364e2492369722067f03da85808017",
+          "id": "claim:small_divisor_bound"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:83d7fe8043198085c9c56caa35305aa98872c5ad9c346742faba39ec98f541b2",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:angle_derivative",
+          "claim:corrector_bound",
+          "claim:embedded_derivative",
+          "claim:finite_corrector_bound",
+          "claim:finite_homological",
+          "claim:invariant_trajectory",
+          "claim:mode_primitive",
+          "claim:residual_trajectory_bound",
+          "claim:resonance_obstruction",
+          "claim:small_divisor_bound"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5aeb01e202d1dee0073b1d092a7e47317b89031961cf025f71df909ceeba8953",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:5aeb01e202d1dee0073b1d092a7e47317b89031961cf025f71df909ceeba8953"
+  }
+}

@@ -159,7 +159,13 @@ class ActualObjectProofTests(unittest.TestCase):
         self.assertEqual(replay(b,a,self.registry)["verdict"],"pass")
 
     def test_all_four_new_catalogues_have_actual_proofs(self):
-        for c in CATALOGS:self.assert_checked(build_catalog(c))
+        # CATALOGS also merges later extensions. Keep this object-layer test
+        # on its four catalogs; extension suites and the textbook experiment
+        # check their own complete propositions separately.
+        for c in ("mechanics.frames", "mechanics.bodies", "mechanics.analytical_nd",
+                  "mechanics.variational_quadratic"):
+            with self.subTest(catalog=c):
+                self.assert_checked(build_catalog(c))
 
     def test_wrong_inertia_and_missing_dynamical_premise_rejected(self):
         b=build_bodies();o=MechanicalObjectsLink("test").validate(b);o["inertia"]=((F(0),)*3,)*3

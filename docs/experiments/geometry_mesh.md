@@ -29,4 +29,4 @@
 
 [完整实验数据](geometry_mesh.json) · [外部网格候选生成器](../../tools/candidates/sympy_mesh.py)
 
-实验摘要：`sha256:d80b575f1b6c35ab64f5002191037d72a404778d9c6d87f7fbb25208288d2ae8`
+实验摘要：`sha256:dff686c9b5a04653282bfc256feacc510ccc1abcf7e72b6fd2823c7300add37f`

@@ -1,0 +1,277 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:actions_constant",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1cb1e1203a439ff6ec00a7ed4370e892412dba0e1dd23440dd10a28f2c3d97a7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "actions_constant.universal.v1",
+        "theorem_id": "actions_constant"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8d967359f82f88abfcf849a8219325f56df1a623a9960ce2bce7746ae61d3608",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:all_solutions",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1cb1e1203a439ff6ec00a7ed4370e892412dba0e1dd23440dd10a28f2c3d97a7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "all_solutions.universal.v1",
+        "theorem_id": "all_solutions"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e6c356362922822b5c11496cbb24f9ab688cdf6555d3564f8ef81332205bb78e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flow_group",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1cb1e1203a439ff6ec00a7ed4370e892412dba0e1dd23440dd10a28f2c3d97a7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flow_group.universal.v1",
+        "theorem_id": "flow_group"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fd973cf041a5647d36a066dedcf49bbdf0980ef1853b00cd13ef84c4d3d2bf62",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flow_hamilton",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1cb1e1203a439ff6ec00a7ed4370e892412dba0e1dd23440dd10a28f2c3d97a7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flow_hamilton.universal.v1",
+        "theorem_id": "flow_hamilton"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6f9b87fd6214e7c413791ceb72f792c44d1bfd1e820afa01eca8fc6ec1cee2c3",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flow_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1cb1e1203a439ff6ec00a7ed4370e892412dba0e1dd23440dd10a28f2c3d97a7",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flow_initial.universal.v1",
+        "theorem_id": "flow_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3fb8ef773b9f9632e1e2369062f8d90a529a314103aa7b82d5a2ad1aaf7ae8d1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.integrable_dynamics",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "action_energy",
+            "angle_universal_cover",
+            "complete_integrable_flow"
+          ],
+          "laws": [
+            "hamilton_equations"
+          ],
+          "observables": [],
+          "package_id": "mechanics.integrable_dynamics",
+          "theorems": [
+            "actions_constant",
+            "all_solutions",
+            "flow_group",
+            "flow_hamilton",
+            "flow_initial"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:8ac65cfa9b654f378ee011babf230e3a5ec801f2b38791ed600ef613c9a1db63",
+        "templates": {
+          "actions_constant": "actions_constant.universal.v1",
+          "all_solutions": "all_solutions.universal.v1",
+          "flow_group": "flow_group.universal.v1",
+          "flow_hamilton": "flow_hamilton.universal.v1",
+          "flow_initial": "flow_initial.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1cb1e1203a439ff6ec00a7ed4370e892412dba0e1dd23440dd10a28f2c3d97a7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:8d967359f82f88abfcf849a8219325f56df1a623a9960ce2bce7746ae61d3608",
+          "id": "claim:actions_constant"
+        },
+        {
+          "digest": "sha256:e6c356362922822b5c11496cbb24f9ab688cdf6555d3564f8ef81332205bb78e",
+          "id": "claim:all_solutions"
+        },
+        {
+          "digest": "sha256:fd973cf041a5647d36a066dedcf49bbdf0980ef1853b00cd13ef84c4d3d2bf62",
+          "id": "claim:flow_group"
+        },
+        {
+          "digest": "sha256:6f9b87fd6214e7c413791ceb72f792c44d1bfd1e820afa01eca8fc6ec1cee2c3",
+          "id": "claim:flow_hamilton"
+        },
+        {
+          "digest": "sha256:3fb8ef773b9f9632e1e2369062f8d90a529a314103aa7b82d5a2ad1aaf7ae8d1",
+          "id": "claim:flow_initial"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:1cb1e1203a439ff6ec00a7ed4370e892412dba0e1dd23440dd10a28f2c3d97a7",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:actions_constant",
+          "claim:all_solutions",
+          "claim:flow_group",
+          "claim:flow_hamilton",
+          "claim:flow_initial"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7dbcdf14124703783f1b477fad678dc1fc7e5f6090e6a78d5e53218c5047a2ad",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:7dbcdf14124703783f1b477fad678dc1fc7e5f6090e6a78d5e53218c5047a2ad"
+  }
+}

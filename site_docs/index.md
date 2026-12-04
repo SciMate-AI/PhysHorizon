@@ -50,10 +50,10 @@ explicit registration, stable resource IDs, versioned contracts, and actual
 checker results. Independent packages can use the Python and Lean interfaces.
 
 The public 0.19.0 distribution contains 406 universal theorem templates,
-19 built-in adapters and checkers, and 45 Lean declaration modules. The 0.22.0
-development checkout contains 602 templates and 72 declaration modules,
+19 built-in adapters and checkers, and 45 Lean declaration modules. The 0.23.0
+development checkout contains 777 templates and 96 declaration modules,
 including [dynamic Horizon links](tutorials/dynamic-horizon.md) and
 [shared mechanics models and profiles](tutorials/mechanical-models.md), and
-[composable bodies, constraints and observers](tutorials/composable-mechanics.md). These counts
+[composable bodies, constraints and observers](tutorials/composable-mechanics.md). The [mechanics library tutorial](tutorials/mechanics-library.md) checks a viscous flow with both walls and exact flux. These counts
 do not mean every mechanics topic or solver is supported. See the
 [architecture](reference/architecture.md) and [trust model](reference/evidence.md).

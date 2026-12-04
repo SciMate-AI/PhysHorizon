@@ -50,6 +50,30 @@
 | universal_mechanics.top_quadrature | pass | pass |
 | universal_mechanics.hyperbolic_kepler | pass | pass |
 | universal_mechanics.composition | pass | pass |
+| universal_mechanics.linear_dynamics | pass | pass |
+| universal_mechanics.linear_hamilton | pass | pass |
+| universal_mechanics.global_dynamics | pass | pass |
+| universal_mechanics.rolling_disk | pass | pass |
+| universal_mechanics.rigid_quadrature | pass | pass |
+| universal_mechanics.kepler_initial | pass | pass |
+| universal_mechanics.radial_collision | pass | pass |
+| universal_mechanics.scattering | pass | pass |
+| universal_mechanics.collision_history | pass | pass |
+| universal_mechanics.hj_complete | pass | pass |
+| universal_mechanics.integrable_dynamics | pass | pass |
+| universal_mechanics.invariant_torus | pass | pass |
+| universal_mechanics.contact_geometry | pass | pass |
+| universal_mechanics.nonlinear_orbits | pass | pass |
+| universal_mechanics.compatible_strain | pass | pass |
+| universal_mechanics.fluid_transport | pass | pass |
+| universal_mechanics.viscous_channel | pass | pass |
+| universal_mechanics.material_transport | pass | pass |
+| universal_mechanics.dilation_transport | pass | pass |
+| universal_mechanics.rotating_fluid | pass | pass |
+| universal_mechanics.conjugate_dynamics | pass | pass |
+| universal_mechanics.cauchy_transport | pass | pass |
+| universal_mechanics.hyperbolic_scattering | pass | pass |
+| universal_mechanics.korn | pass | pass |
 | coupled_pair | pass | pass |
 | symmetric_top | pass | pass |
 | circular_kepler | pass | pass |
@@ -65,9 +89,11 @@
 | principal_inertia_triangle_endpoint | pass | pass |
 | fractional_time_interval | pass | pass |
 
-60 项实际实验，98 项错误模型或错误证明被拒绝。
+84 项实际实验，118 项错误模型或错误证明被拒绝。
 
-另有 51 项完整命题的实际 Lean 实例，覆盖非线性正则变换／Galilei boost／SO(3) 主轴、椭圆时间律、含时坐标、碰撞、真实作用积分和预测不相容，以及Hamilton流、Euler角／重陀螺、控制区间／驻波、动态闭合误差、平均化、共振和叉形分岔。新增一般流形局部运动、Hamilton非零初态解、隐式母函数、真实非线性中间轴失稳、椭圆最小周期、抛物线／双曲线全时间运动、Hopf周期轨道、移动边界质量、多维边界通量、真实位移应变相容、固定端杆强解、精确粒子记忆联络和三阶矩非闭合。
+另有 76 项完整命题的实际 Lean 实例，覆盖非线性正则变换／Galilei boost／SO(3) 主轴、椭圆时间律、含时坐标、碰撞、真实作用积分和预测不相容，以及Hamilton流、Euler角／重陀螺、控制区间／驻波、动态闭合误差、平均化、共振和叉形分岔。新增一般流形局部运动、Hamilton非零初态解、隐式母函数、真实非线性中间轴失稳、椭圆最小周期、抛物线／双曲线全时间运动、Hopf周期轨道、移动边界质量、多维边界通量、真实位移应变相容、固定端杆强解、精确粒子记忆联络和三阶矩非闭合。
+
+本批继续检查全局流形运动的非空实例、非线性正则共轭的全局运动、非恒定相容应变的位移构造、零偏航与非零偏航的滚动、三粒子两次连续碰撞及更早接触反例、HJ完全积分恢复自由运动、Couette–Poiseuille墙面／通量、旋转液体自由表面／涡量、膨胀三维材料体的物理域质量守恒、Rutherford截面、小除数／共振障碍、接触一形式，以及Duffing同宿轨道在正负无穷的位置和速度极限。
 
 零耦合、球形惯量、反向自转／公转、零动量和零振幅均实际证明；单时刻域与分数时间域保留精确语义。
 
@@ -79,4 +105,4 @@
 
 [完整记录](textbooks.json) · [收录范围](../textbooks/textbook-mechanics.md)
 
-实验摘要：`sha256:321411d425e137cbb79c408359ffc25aded883104c60db808f92525a5d0ac7a9`
+实验摘要：`sha256:05339c8c395f2e83576baa4804276e6ce4f227ac2102e3c9e241f41613decb80`

@@ -1,0 +1,310 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:conic_classification",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "conic_classification.universal.v1",
+        "theorem_id": "conic_classification"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3a3fbe930862f720bce72f8685aa2846f8f849f5f9963608bfc5e774fc9f0c3e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:field_regular",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "field_regular.universal.v1",
+        "theorem_id": "field_regular"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9bbf5f944d921f84f223089ebe4dda848c2080ddf19ab4c962ad062b8dc4030f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:invariant_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "invariant_identity.universal.v1",
+        "theorem_id": "invariant_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cd58b669b30038bedf438612c8ed0b8efcb0591aef9d1d33cb603686d1682d2f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:local_cartesian_solution",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "local_cartesian_solution.universal.v1",
+        "theorem_id": "local_cartesian_solution"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8209dcb59e66ffdac0fc6be09de893d791df80d3c7b6300f0583f9b852402424",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:local_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "local_unique.universal.v1",
+        "theorem_id": "local_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ec8eb04173388d3df1e6f457caf0a02968cd1a2b1142af754b834bf238e64e38",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:orbital_plane",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "orbital_plane.universal.v1",
+        "theorem_id": "orbital_plane"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:7abf6e3c3f352f67ac06b747b154606c91ca43789271f3bdf891e4f56b922e11",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.kepler_initial",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "cartesian_initial_data",
+            "eccentricity_classification",
+            "collision_free_domain"
+          ],
+          "laws": [
+            "inverse_square_acceleration"
+          ],
+          "observables": [],
+          "package_id": "mechanics.kepler_initial",
+          "theorems": [
+            "conic_classification",
+            "field_regular",
+            "invariant_identity",
+            "local_cartesian_solution",
+            "local_unique",
+            "orbital_plane"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:f83989cc711bad0a2147c88da22ee2092b3f019a94551fabadc06f157a2e48b4",
+        "templates": {
+          "conic_classification": "conic_classification.universal.v1",
+          "field_regular": "field_regular.universal.v1",
+          "invariant_identity": "invariant_identity.universal.v1",
+          "local_cartesian_solution": "local_cartesian_solution.universal.v1",
+          "local_unique": "local_unique.universal.v1",
+          "orbital_plane": "orbital_plane.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:3a3fbe930862f720bce72f8685aa2846f8f849f5f9963608bfc5e774fc9f0c3e",
+          "id": "claim:conic_classification"
+        },
+        {
+          "digest": "sha256:9bbf5f944d921f84f223089ebe4dda848c2080ddf19ab4c962ad062b8dc4030f",
+          "id": "claim:field_regular"
+        },
+        {
+          "digest": "sha256:cd58b669b30038bedf438612c8ed0b8efcb0591aef9d1d33cb603686d1682d2f",
+          "id": "claim:invariant_identity"
+        },
+        {
+          "digest": "sha256:8209dcb59e66ffdac0fc6be09de893d791df80d3c7b6300f0583f9b852402424",
+          "id": "claim:local_cartesian_solution"
+        },
+        {
+          "digest": "sha256:ec8eb04173388d3df1e6f457caf0a02968cd1a2b1142af754b834bf238e64e38",
+          "id": "claim:local_unique"
+        },
+        {
+          "digest": "sha256:7abf6e3c3f352f67ac06b747b154606c91ca43789271f3bdf891e4f56b922e11",
+          "id": "claim:orbital_plane"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:fd712e0a2013d2cf66a7b286d40b73dcf707a5f29c344c55ae3887a5e33213c9",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:conic_classification",
+          "claim:field_regular",
+          "claim:invariant_identity",
+          "claim:local_cartesian_solution",
+          "claim:local_unique",
+          "claim:orbital_plane"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e1712d021fee2ccfebde4d270089e6ac10f07f80d7f3ccc4b8d90d93bebe9d9a",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e1712d021fee2ccfebde4d270089e6ac10f07f80d7f3ccc4b8d90d93bebe9d9a"
+  }
+}

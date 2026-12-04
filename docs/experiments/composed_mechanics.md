@@ -8,4 +8,4 @@
 - 十个反例均在结构检查通过后，由实际Lean拒绝。篡改观察系令原证据失效；另以新后端重放组合证据。
 - 通用构造支持更一般的Lean定律；此JSON编译器不声明支持一般刚体接触约束或任意转动的求解。
 
-[完整工件与证书](composed_mechanics.json)。实验摘要：`sha256:b002007e85d3d1e6250cbee60ba058348e294aeef39ed9c0aabb3a33d8ccabe3`。
+[完整工件与证书](composed_mechanics.json)。实验摘要：`sha256:367d963dc0d823d9ba1b4b14f7c31e1af64f1d94db3376b2eadb6d2c1011dcc0`。

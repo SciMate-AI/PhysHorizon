@@ -1,0 +1,309 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:actual_hamilton",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "actual_hamilton.universal.v1",
+        "theorem_id": "actual_hamilton"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f46825ceacb13808dbf8b6da88cf13e97e34b5dbfb13dfc1c4c2fcdb3064875c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:group",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "group.universal.v1",
+        "theorem_id": "group"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a1a31c76634afbdf75a80dedbf8e10a3e2a56606edd1d320bc61855c82de0f02",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "initial.universal.v1",
+        "theorem_id": "initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e1802689d0075a711732cfeed6b665159bfc31c29ca010996d68da3cc0c24ad2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inverse",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inverse.universal.v1",
+        "theorem_id": "inverse"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1a0f0d67e9560271397389e0d80eaa66b8e6e2a3eaf2b1d6e8d3033d8573166c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:observable_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "observable_transport.universal.v1",
+        "theorem_id": "observable_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6493c750530b6083d7bcf7ab0dbfc3df14f2ca0d6139d4f4f6860cbce8eeddb4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:solution_correspondence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "solution_correspondence.universal.v1",
+        "theorem_id": "solution_correspondence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d6254652a1ac5f49fb794b1e3dc59a0bbdfd3e25e992427cf6ff8e1faff06dcd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.conjugate_dynamics",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "canonical_conjugacy",
+            "constructed_nonlinear_flow"
+          ],
+          "laws": [
+            "hamilton_equations"
+          ],
+          "observables": [],
+          "package_id": "mechanics.conjugate_dynamics",
+          "theorems": [
+            "actual_hamilton",
+            "group",
+            "initial",
+            "inverse",
+            "observable_transport",
+            "solution_correspondence"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:539f6664a8ae30962c88e45640e828370f43eb66f63b4c3ee9c8a36bbdac140c",
+        "templates": {
+          "actual_hamilton": "actual_hamilton.universal.v1",
+          "group": "group.universal.v1",
+          "initial": "initial.universal.v1",
+          "inverse": "inverse.universal.v1",
+          "observable_transport": "observable_transport.universal.v1",
+          "solution_correspondence": "solution_correspondence.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:f46825ceacb13808dbf8b6da88cf13e97e34b5dbfb13dfc1c4c2fcdb3064875c",
+          "id": "claim:actual_hamilton"
+        },
+        {
+          "digest": "sha256:a1a31c76634afbdf75a80dedbf8e10a3e2a56606edd1d320bc61855c82de0f02",
+          "id": "claim:group"
+        },
+        {
+          "digest": "sha256:e1802689d0075a711732cfeed6b665159bfc31c29ca010996d68da3cc0c24ad2",
+          "id": "claim:initial"
+        },
+        {
+          "digest": "sha256:1a0f0d67e9560271397389e0d80eaa66b8e6e2a3eaf2b1d6e8d3033d8573166c",
+          "id": "claim:inverse"
+        },
+        {
+          "digest": "sha256:6493c750530b6083d7bcf7ab0dbfc3df14f2ca0d6139d4f4f6860cbce8eeddb4",
+          "id": "claim:observable_transport"
+        },
+        {
+          "digest": "sha256:d6254652a1ac5f49fb794b1e3dc59a0bbdfd3e25e992427cf6ff8e1faff06dcd",
+          "id": "claim:solution_correspondence"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4ed48e4ca6ae17e02c9f8c8bf8740c49abe0301af817f89fa1a9b599cf9e2ff4",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:actual_hamilton",
+          "claim:group",
+          "claim:initial",
+          "claim:inverse",
+          "claim:observable_transport",
+          "claim:solution_correspondence"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:01849fa84e0072cdb5ba8c867bd88903dc60e68c0cd92807bcb84a366f8899a2",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:01849fa84e0072cdb5ba8c867bd88903dc60e68c0cd92807bcb84a366f8899a2"
+  }
+}

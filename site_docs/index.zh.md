@@ -43,7 +43,8 @@ PhysHorizon 将物理场景、模型选择、定律、推导和近似契约表�
 接入。独立包也可以使用 Python 与 Lean 接口。
 
 公开0.19.0发行版包含406个全称定理模板、19个内置适配器和检查器，以及45个Lean声明模块。
-0.22.0开发版源码含602个模板和72个声明模块，包括[动态视域联络](tutorials/dynamic-horizon.md)和
+0.23.0开发版源码含777个模板和96个声明模块，包括[动态视域联络](tutorials/dynamic-horizon.md)和
 [公共力学模型与配置](tutorials/mechanical-models.md)，以及[物体、约束和观察系组合](tutorials/composable-mechanics.md)。
+[力学库教程](tutorials/mechanics-library.md)检查带双墙面的黏性流和精确通量。
 这些数量不表示全部力学主题或求解器均已支持。
 具体范围见[架构](reference/architecture.md)和[证据与信任](reference/evidence.md)。

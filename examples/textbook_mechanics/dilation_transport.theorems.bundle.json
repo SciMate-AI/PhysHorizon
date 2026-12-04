@@ -1,0 +1,344 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:advected",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "advected.universal.v1",
+        "theorem_id": "advected"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:91a76fd42c59b53bd0ff48001969df737c17651ac727eab75d434e809dd9d64b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:continuity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "continuity.universal.v1",
+        "theorem_id": "continuity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cb37badd75311e21bddd4b294a5411f522ac514c80fa78c5addd1dd50ca4cf5a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:gradient_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "gradient_transport.universal.v1",
+        "theorem_id": "gradient_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:be003dd7489c8ec2ffbfc0fefecc258c6e596969201ef6f523f34a3e4873d869",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:injective",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "injective.universal.v1",
+        "theorem_id": "injective"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:326e01b1313efacc4ebd55e2c5bce62e20a7394d639f25082a67024555104052",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:physical_mass",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "physical_mass.universal.v1",
+        "theorem_id": "physical_mass"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:eee631fb03ea15ed9c7a9a34c0840ea9639674f1f5dfda570f568f205ae55131",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:positive_volume",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "positive_volume.universal.v1",
+        "theorem_id": "positive_volume"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3d9fa431635d2474985cd74dcb85ca823eb3ac216d6da717e3bf088a6c9525a0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulled_density",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulled_density.universal.v1",
+        "theorem_id": "pulled_density"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a8448d9f141b0baaf5897a5210ca900b6eb9519da6f5c3d64deda74ab82df30f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.dilation_transport",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "expanding_material_body",
+            "advected_density",
+            "physical_image_mass"
+          ],
+          "laws": [
+            "continuity",
+            "mass_conservation"
+          ],
+          "observables": [],
+          "package_id": "mechanics.dilation_transport",
+          "theorems": [
+            "advected",
+            "continuity",
+            "gradient_transport",
+            "injective",
+            "physical_mass",
+            "positive_volume",
+            "pulled_density"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:e8608a5bc4c0ec8f9c599664ed50595640a0c51f4a72d8d2c3f10b7242abc457",
+        "templates": {
+          "advected": "advected.universal.v1",
+          "continuity": "continuity.universal.v1",
+          "gradient_transport": "gradient_transport.universal.v1",
+          "injective": "injective.universal.v1",
+          "physical_mass": "physical_mass.universal.v1",
+          "positive_volume": "positive_volume.universal.v1",
+          "pulled_density": "pulled_density.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:91a76fd42c59b53bd0ff48001969df737c17651ac727eab75d434e809dd9d64b",
+          "id": "claim:advected"
+        },
+        {
+          "digest": "sha256:cb37badd75311e21bddd4b294a5411f522ac514c80fa78c5addd1dd50ca4cf5a",
+          "id": "claim:continuity"
+        },
+        {
+          "digest": "sha256:be003dd7489c8ec2ffbfc0fefecc258c6e596969201ef6f523f34a3e4873d869",
+          "id": "claim:gradient_transport"
+        },
+        {
+          "digest": "sha256:326e01b1313efacc4ebd55e2c5bce62e20a7394d639f25082a67024555104052",
+          "id": "claim:injective"
+        },
+        {
+          "digest": "sha256:eee631fb03ea15ed9c7a9a34c0840ea9639674f1f5dfda570f568f205ae55131",
+          "id": "claim:physical_mass"
+        },
+        {
+          "digest": "sha256:3d9fa431635d2474985cd74dcb85ca823eb3ac216d6da717e3bf088a6c9525a0",
+          "id": "claim:positive_volume"
+        },
+        {
+          "digest": "sha256:a8448d9f141b0baaf5897a5210ca900b6eb9519da6f5c3d64deda74ab82df30f",
+          "id": "claim:pulled_density"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:4a84684cdc72491fb3eecc41a95e11ff20d27d320ea77b8d676d8a6070e4134e",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:advected",
+          "claim:continuity",
+          "claim:gradient_transport",
+          "claim:injective",
+          "claim:physical_mass",
+          "claim:positive_volume",
+          "claim:pulled_density"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f9155bb10000b42792132cc4af433f9a9049e1ac05da0e261c730e54b2d74b73",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:f9155bb10000b42792132cc4af433f9a9049e1ac05da0e261c730e54b2d74b73"
+  }
+}

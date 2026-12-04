@@ -41,7 +41,7 @@ t_*=\frac{\sqrt3\,l}{4v_0},\qquad d_{\min}=\frac l6,
 
 完整存档：[实际实验与反证证书](contest_collision.json)、[正确交卷 Assessment](../../examples/contest_collision/assessment.json)、[错误答案 Assessment](../../examples/contest_collision/wrong-answer.assessment.json)。实际重放会重做 Lean 检查，存档的摘要仅用于检查内容和版本一致。
 
-实验摘要：`sha256:4188b727c9637c59bc78c5ea6096e343a2f2df61d74933b7413be29e4b441408`。
+实验摘要：`sha256:f6871cb1974deb5e2bee3d473dc4ecd0e9e0e0637524871c1130ae9354c1a3dd`。
 
 首次交卷阶段完整回归（历史记录）：`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v` 的 **194 项全部通过、无跳过**（1287.494 秒），其中新增 8 项。`python3 tools/check_design.py` 通过，覆盖 62 个可重建 bundle 和本题存档的源码／输入／证据绑定；原自由落体样例重新构建后摘要不变。完整回归日志保存在本地 `.physhorizon/contest-collision/full-regression.log`。
 
@@ -52,3 +52,7 @@ t_*=\frac{\sqrt3\,l}{4v_0},\qquad d_{\min}=\frac l6,
 2026-12-03 / 0.20.0 development mechanics expansion: actually regenerated both certificates, the independent refutation, six rejection checks and fresh-backend replay under the 69-module environment. The question, laws, proposed submission and acceptance statement are unchanged.
 
 2026-12-04 / 0.21.0 公共力学核心：实际重跑两项主证书、独立反证、六项拒绝检查及新后端重放，并归档本次原始输出。采用71模块环境，题目和交卷语义保持。
+
+2026-12-04 / 0.23.0 力学扩展：在94模块环境与当前运行时下重新执行两项主证书、独立反证、三项语义拒绝、三项证明拒绝及新后端重放，并原样归档输出。错误答案的碰撞定律pass和答案推导inconclusive分别保留。
+
+2026-12-04 / 分析补证：在96模块环境与当前运行时下，再次实际执行两项主证书、独立反证、三项语义拒绝、三项证明拒绝和新后端重放。上方实验摘要对应本次原始输出；题目与交卷语义未改。

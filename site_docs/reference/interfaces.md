@@ -16,13 +16,30 @@ Use explicit `registry=` arguments for independently registered extensions.
 `ResourceIndex.prepare` builds a Bundle; it does not execute it. Builders must
 be registered explicitly. A resource without one returns `resource_no_builder`.
 
-In the 0.22 development checkout, `model.constrained(constraint)` and
+In the development checkout, `model.constrained(constraint)` and
 `model.observed_by(observer)` compose immutable definitions. Newtonian profiles
 also expose `rigid_body(...)`. The existing `mechanics.core_models/adapter`
 accepts these definitions through `prepare`; it creates a request, and the same
 checker verifies supported candidates and actual refinement links. See the
 [composition tutorial](../tutorials/composable-mechanics.md) for parameters,
 meaning and supported families.
+
+## Mechanics theorem catalogs (development 0.23.0)
+
+The same `build_catalog(catalog_id, names=None)` and resource APIs now expose
+22 additional catalogs for complete linear flows, collision histories, rolling,
+HJ complete integrals, compatible strain and continuum/material transport.
+No additional plugin or JSON executable-source field is needed. See the
+[worked mechanics tutorial](../tutorials/mechanics-library.md) for a complete
+Navier–Stokes, boundary and flux check. The finite mechanical-model candidate
+compiler retains its documented supported families.
+
+Two further catalogs, `mechanics.hyperbolic_scattering` and `mechanics.korn`,
+add 26 full statements. They expose actual orbit asymptotes and observed
+deflection, plus the Korn identity and Lamé gradient bound on smooth fields
+and their L² gradient closure. Existing resource preparation, expected-type
+checking and fresh replay apply unchanged. The full development index has
+777 theorem templates and 1228 resources.
 
 ## CLI
 

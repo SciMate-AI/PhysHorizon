@@ -1,0 +1,344 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:euler_cauchy_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "euler_cauchy_iff.universal.v1",
+        "theorem_id": "euler_cauchy_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cc855207ea016af6687ebc8c8a7ed0f66bac3272a3d42fe76bc9bfa07609b7e7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:kinetic_power",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "kinetic_power.universal.v1",
+        "theorem_id": "kinetic_power"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:36d38b74d53c640543720378a9367c663cb560c50a1be12982e4370a1ba5ec01",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:momentum_conservative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "momentum_conservative.universal.v1",
+        "theorem_id": "momentum_conservative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:05204fa04b3121c17c9e8fb8ef86577005bf1c823157d60c5b59bbf924f8b6f0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pressure_divergence",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pressure_divergence.universal.v1",
+        "theorem_id": "pressure_divergence"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9f74bcdab88ba65335a87db12f2fa9e1449e0c87e9ca5540bdd17833c4ccb08a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pressure_power",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pressure_power.universal.v1",
+        "theorem_id": "pressure_power"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c8562b118c92f0a2bcbbb2153c14927bc10ead787abe5e6d4e60abd2386b6c26",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:stress_power_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "stress_power_identity.universal.v1",
+        "theorem_id": "stress_power_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:feecc9516fa89bc66a9c32dc05be5660fb200226d3145f9fcaa768521eafa14d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:total_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "total_energy.universal.v1",
+        "theorem_id": "total_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f120193c93f3e70a0ebcf8753f4f962cb232f1eedcfa930c816b9d7062970956",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.cauchy_transport",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "cauchy_stress",
+            "stress_power",
+            "compressible_total_energy"
+          ],
+          "laws": [
+            "cauchy_momentum",
+            "internal_energy"
+          ],
+          "observables": [],
+          "package_id": "mechanics.cauchy_transport",
+          "theorems": [
+            "euler_cauchy_iff",
+            "kinetic_power",
+            "momentum_conservative",
+            "pressure_divergence",
+            "pressure_power",
+            "stress_power_identity",
+            "total_energy"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:35e3cf4713849f1fe72506d498a382cebe5c133386201920f1b7751693abd4e9",
+        "templates": {
+          "euler_cauchy_iff": "euler_cauchy_iff.universal.v1",
+          "kinetic_power": "kinetic_power.universal.v1",
+          "momentum_conservative": "momentum_conservative.universal.v1",
+          "pressure_divergence": "pressure_divergence.universal.v1",
+          "pressure_power": "pressure_power.universal.v1",
+          "stress_power_identity": "stress_power_identity.universal.v1",
+          "total_energy": "total_energy.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:cc855207ea016af6687ebc8c8a7ed0f66bac3272a3d42fe76bc9bfa07609b7e7",
+          "id": "claim:euler_cauchy_iff"
+        },
+        {
+          "digest": "sha256:36d38b74d53c640543720378a9367c663cb560c50a1be12982e4370a1ba5ec01",
+          "id": "claim:kinetic_power"
+        },
+        {
+          "digest": "sha256:05204fa04b3121c17c9e8fb8ef86577005bf1c823157d60c5b59bbf924f8b6f0",
+          "id": "claim:momentum_conservative"
+        },
+        {
+          "digest": "sha256:9f74bcdab88ba65335a87db12f2fa9e1449e0c87e9ca5540bdd17833c4ccb08a",
+          "id": "claim:pressure_divergence"
+        },
+        {
+          "digest": "sha256:c8562b118c92f0a2bcbbb2153c14927bc10ead787abe5e6d4e60abd2386b6c26",
+          "id": "claim:pressure_power"
+        },
+        {
+          "digest": "sha256:feecc9516fa89bc66a9c32dc05be5660fb200226d3145f9fcaa768521eafa14d",
+          "id": "claim:stress_power_identity"
+        },
+        {
+          "digest": "sha256:f120193c93f3e70a0ebcf8753f4f962cb232f1eedcfa930c816b9d7062970956",
+          "id": "claim:total_energy"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:43cc97710f4f9cfea4e34b7dafdcbe5bb9c6b4ffc83ef4fe53d00cd92986b94a",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:euler_cauchy_iff",
+          "claim:kinetic_power",
+          "claim:momentum_conservative",
+          "claim:pressure_divergence",
+          "claim:pressure_power",
+          "claim:stress_power_identity",
+          "claim:total_energy"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e67f56a3d286f291f44f7eaf59f268e75575680ec3adafab4c728fbb08cf582b",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:e67f56a3d286f291f44f7eaf59f268e75575680ec3adafab4c728fbb08cf582b"
+  }
+}

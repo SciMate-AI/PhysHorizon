@@ -1,0 +1,378 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:compressible_momentum_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "compressible_momentum_identity.universal.v1",
+        "theorem_id": "compressible_momentum_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fa7f99b9eb77f3d7aeeff30b352e0332017d7a7ad6ffdf9604d3ecab4c7b9f9c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:conservative_momentum_iff",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "conservative_momentum_iff.universal.v1",
+        "theorem_id": "conservative_momentum_iff"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2948401dd14db2293a6aad36bfb6debad39f19f4d3e0e9206b1ce1c037807f9e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:diffusion_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "diffusion_identity.universal.v1",
+        "theorem_id": "diffusion_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:331ddf6a681d043593f6984378e2fe93e5cb2393f2aa901223de861f4a848732",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:material_kinetic",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "material_kinetic.universal.v1",
+        "theorem_id": "material_kinetic"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:281402cb7b97847bd21bdfd0a80d345b229744bc69ea6ccaa2af9fb65b62f266",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:material_surface",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "material_surface.universal.v1",
+        "theorem_id": "material_surface"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:71bd5aab8835be479b9ad870f6004a0c2f4d09c5e6fddc4d915b15fbe526193e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:navier_stokes_kinetic",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "navier_stokes_kinetic.universal.v1",
+        "theorem_id": "navier_stokes_kinetic"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:081960faa2ed96b5af55db855035faf78cd910c3db7dd9c55c5e70a2f5ee6776",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:planar_stokes",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "planar_stokes.universal.v1",
+        "theorem_id": "planar_stokes"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:86fc69755d401f89f282573d7baace8aef47c2625cc2a434c915203028dd6212",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:viscous_dissipation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "viscous_dissipation.universal.v1",
+        "theorem_id": "viscous_dissipation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6b11fef4995ba281dfc4fe7b9727944408aca3a9f3457dd8992f731364930935",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.fluid_transport",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "conservative_momentum_flux",
+            "viscous_kinetic_balance",
+            "material_surface"
+          ],
+          "laws": [
+            "continuity",
+            "navier_stokes",
+            "planar_stokes"
+          ],
+          "observables": [],
+          "package_id": "mechanics.fluid_transport",
+          "theorems": [
+            "compressible_momentum_identity",
+            "conservative_momentum_iff",
+            "diffusion_identity",
+            "material_kinetic",
+            "material_surface",
+            "navier_stokes_kinetic",
+            "planar_stokes",
+            "viscous_dissipation"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:b63cf63d4c929c651cd290eea3d2c1f94f9498bf8edfe733caeb683c11fdd5b7",
+        "templates": {
+          "compressible_momentum_identity": "compressible_momentum_identity.universal.v1",
+          "conservative_momentum_iff": "conservative_momentum_iff.universal.v1",
+          "diffusion_identity": "diffusion_identity.universal.v1",
+          "material_kinetic": "material_kinetic.universal.v1",
+          "material_surface": "material_surface.universal.v1",
+          "navier_stokes_kinetic": "navier_stokes_kinetic.universal.v1",
+          "planar_stokes": "planar_stokes.universal.v1",
+          "viscous_dissipation": "viscous_dissipation.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:fa7f99b9eb77f3d7aeeff30b352e0332017d7a7ad6ffdf9604d3ecab4c7b9f9c",
+          "id": "claim:compressible_momentum_identity"
+        },
+        {
+          "digest": "sha256:2948401dd14db2293a6aad36bfb6debad39f19f4d3e0e9206b1ce1c037807f9e",
+          "id": "claim:conservative_momentum_iff"
+        },
+        {
+          "digest": "sha256:331ddf6a681d043593f6984378e2fe93e5cb2393f2aa901223de861f4a848732",
+          "id": "claim:diffusion_identity"
+        },
+        {
+          "digest": "sha256:281402cb7b97847bd21bdfd0a80d345b229744bc69ea6ccaa2af9fb65b62f266",
+          "id": "claim:material_kinetic"
+        },
+        {
+          "digest": "sha256:71bd5aab8835be479b9ad870f6004a0c2f4d09c5e6fddc4d915b15fbe526193e",
+          "id": "claim:material_surface"
+        },
+        {
+          "digest": "sha256:081960faa2ed96b5af55db855035faf78cd910c3db7dd9c55c5e70a2f5ee6776",
+          "id": "claim:navier_stokes_kinetic"
+        },
+        {
+          "digest": "sha256:86fc69755d401f89f282573d7baace8aef47c2625cc2a434c915203028dd6212",
+          "id": "claim:planar_stokes"
+        },
+        {
+          "digest": "sha256:6b11fef4995ba281dfc4fe7b9727944408aca3a9f3457dd8992f731364930935",
+          "id": "claim:viscous_dissipation"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:53c55cbe5ab118625cd091cebf8767a53c74411230a854b31df9c77ff446ef53",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:compressible_momentum_identity",
+          "claim:conservative_momentum_iff",
+          "claim:diffusion_identity",
+          "claim:material_kinetic",
+          "claim:material_surface",
+          "claim:navier_stokes_kinetic",
+          "claim:planar_stokes",
+          "claim:viscous_dissipation"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:81d6ff821cbb06c65c2d34eef8f3c3aa8c1eeb08f36fa1e27fa1f5a7cca3830f",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:81d6ff821cbb06c65c2d34eef8f3c3aa8c1eeb08f36fa1e27fa1f5a7cca3830f"
+  }
+}

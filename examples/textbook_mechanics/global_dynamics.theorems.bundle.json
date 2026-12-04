@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:extend_local",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed17b1fa5a97fd2ae415e8c15e29917d26e0e41ed5226bb5db1c03e8d6774c7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "extend_local.universal.v1",
+        "theorem_id": "extend_local"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0c515d8a3790872cd13204a9a107ef1b315d74af32843bbf508d5ab838303cec",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:global_exists_unique",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed17b1fa5a97fd2ae415e8c15e29917d26e0e41ed5226bb5db1c03e8d6774c7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "global_exists_unique.universal.v1",
+        "theorem_id": "global_exists_unique"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:de7f0100102d0cf0904dbbd21996ba5b1b1018435c4fb1371eb02539a0039396",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:glue_intervals",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed17b1fa5a97fd2ae415e8c15e29917d26e0e41ed5226bb5db1c03e8d6774c7a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "glue_intervals.universal.v1",
+        "theorem_id": "glue_intervals"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d9256545f00676f95ef7e1c7c7af91b26e6f0c4c93aa9f0f40694ac6aa628d64",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.global_dynamics",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "uniform_lifespan",
+            "manifold_continuation",
+            "overlapping_integral_curves"
+          ],
+          "laws": [
+            "integral_curve_gluing"
+          ],
+          "observables": [],
+          "package_id": "mechanics.global_dynamics",
+          "theorems": [
+            "extend_local",
+            "global_exists_unique",
+            "glue_intervals"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:00adf0207073ff42e986bbb26874d708d735457e80a630d428da135349dc25bd",
+        "templates": {
+          "extend_local": "extend_local.universal.v1",
+          "global_exists_unique": "global_exists_unique.universal.v1",
+          "glue_intervals": "glue_intervals.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ed17b1fa5a97fd2ae415e8c15e29917d26e0e41ed5226bb5db1c03e8d6774c7a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:0c515d8a3790872cd13204a9a107ef1b315d74af32843bbf508d5ab838303cec",
+          "id": "claim:extend_local"
+        },
+        {
+          "digest": "sha256:de7f0100102d0cf0904dbbd21996ba5b1b1018435c4fb1371eb02539a0039396",
+          "id": "claim:global_exists_unique"
+        },
+        {
+          "digest": "sha256:d9256545f00676f95ef7e1c7c7af91b26e6f0c4c93aa9f0f40694ac6aa628d64",
+          "id": "claim:glue_intervals"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:ed17b1fa5a97fd2ae415e8c15e29917d26e0e41ed5226bb5db1c03e8d6774c7a",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:extend_local",
+          "claim:global_exists_unique",
+          "claim:glue_intervals"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d8454e46184098d892a028b3de55828e881d64e2d7082a72dbb7fb87dd1bb758",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:d8454e46184098d892a028b3de55828e881d64e2d7082a72dbb7fb87dd1bb758"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:displacement_compatible",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5fc41948a7d00604e13bd152a08950fd8b769ca48ad5ea9372290c6b98bc977a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "displacement_compatible.universal.v1",
+        "theorem_id": "displacement_compatible"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:568f1e4f205c18a4f4e5c15c34330d5c58dacf0b1164833efb2e3842d9f2af47",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:displacement_exists",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5fc41948a7d00604e13bd152a08950fd8b769ca48ad5ea9372290c6b98bc977a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "displacement_exists.universal.v1",
+        "theorem_id": "displacement_exists"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0257f89be12d3a4fed2242a2cb81622491aeed33c9e769cb317762ca585b97bd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:first_symmetric",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5fc41948a7d00604e13bd152a08950fd8b769ca48ad5ea9372290c6b98bc977a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "first_symmetric.universal.v1",
+        "theorem_id": "first_symmetric"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:49f0bcd3af41c44fdcf04459b1a8c57a0cf72b7a5b601e65dea847b0a9c467aa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:vector_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5fc41948a7d00604e13bd152a08950fd8b769ca48ad5ea9372290c6b98bc977a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "vector_derivative.universal.v1",
+        "theorem_id": "vector_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4a0423432e2b0bd05f17caa955cd3d5cef95b17d571fd8761b044c495572e39f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:vector_potential",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5fc41948a7d00604e13bd152a08950fd8b769ca48ad5ea9372290c6b98bc977a",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "vector_potential.universal.v1",
+        "theorem_id": "vector_potential"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dc85a900a78e6dee2b8d9eb48bc5d5a9fdfcd50b025c5dd3c24cfd8784bc7e4d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.compatible_strain",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "saint_venant_sufficiency",
+            "open_convex_chart",
+            "constructed_displacement"
+          ],
+          "laws": [
+            "strain_compatibility"
+          ],
+          "observables": [],
+          "package_id": "mechanics.compatible_strain",
+          "theorems": [
+            "displacement_compatible",
+            "displacement_exists",
+            "first_symmetric",
+            "vector_derivative",
+            "vector_potential"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:ef25f5cd8365fd4ee29dc5e51645f411a5ecf30840f5f8318a29ebb1e72e8d3a",
+        "templates": {
+          "displacement_compatible": "displacement_compatible.universal.v1",
+          "displacement_exists": "displacement_exists.universal.v1",
+          "first_symmetric": "first_symmetric.universal.v1",
+          "vector_derivative": "vector_derivative.universal.v1",
+          "vector_potential": "vector_potential.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5fc41948a7d00604e13bd152a08950fd8b769ca48ad5ea9372290c6b98bc977a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:568f1e4f205c18a4f4e5c15c34330d5c58dacf0b1164833efb2e3842d9f2af47",
+          "id": "claim:displacement_compatible"
+        },
+        {
+          "digest": "sha256:0257f89be12d3a4fed2242a2cb81622491aeed33c9e769cb317762ca585b97bd",
+          "id": "claim:displacement_exists"
+        },
+        {
+          "digest": "sha256:49f0bcd3af41c44fdcf04459b1a8c57a0cf72b7a5b601e65dea847b0a9c467aa",
+          "id": "claim:first_symmetric"
+        },
+        {
+          "digest": "sha256:4a0423432e2b0bd05f17caa955cd3d5cef95b17d571fd8761b044c495572e39f",
+          "id": "claim:vector_derivative"
+        },
+        {
+          "digest": "sha256:dc85a900a78e6dee2b8d9eb48bc5d5a9fdfcd50b025c5dd3c24cfd8784bc7e4d",
+          "id": "claim:vector_potential"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5fc41948a7d00604e13bd152a08950fd8b769ca48ad5ea9372290c6b98bc977a",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:displacement_compatible",
+          "claim:displacement_exists",
+          "claim:first_symmetric",
+          "claim:vector_derivative",
+          "claim:vector_potential"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:83274e87244a5fada119acc621b63d7946d1fc9a24ed0b8ec1f451eba1db38cf",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:83274e87244a5fada119acc621b63d7946d1fc9a24ed0b8ec1f451eba1db38cf"
+  }
+}

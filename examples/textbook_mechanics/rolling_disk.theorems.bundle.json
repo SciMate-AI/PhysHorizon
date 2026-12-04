@@ -1,0 +1,310 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:admissible",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "admissible.universal.v1",
+        "theorem_id": "admissible"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:bc40e3c199ffee8df7bec817ced5fd8d1e33195788abc29be0d7da33910495c6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:global_dalembert",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "global_dalembert.universal.v1",
+        "theorem_id": "global_dalembert"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:074a3ffbc3f1128fb34a0bdbda5b1218e9aad434cc73aba1ec1ef1f062f04a45",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:global_rank",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "global_rank.universal.v1",
+        "theorem_id": "global_rank"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ca41e3ba7097cc3f6fa758523a81b053c453ea3c25cf1f1e1f7c4c096aa514ed",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reaction_no_work",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reaction_no_work.universal.v1",
+        "theorem_id": "reaction_no_work"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:74ced9354673ba3ddeb789dc657b882bcce7cfddfbe57fbf1f939dde1a219cc9",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:straight_admissible",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "straight_admissible.universal.v1",
+        "theorem_id": "straight_admissible"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:404aceaa93a055723d5f61d9ccad86aa77469c7cf733574ced6fd2490f3c6760",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:straight_dalembert",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "straight_dalembert.universal.v1",
+        "theorem_id": "straight_dalembert"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e7b3826078f08f505622df600a21122487f4eb6c8df440be85d59ee102d2a856",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.rolling_disk",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "rolling_disk",
+            "no_slip_constraint",
+            "ideal_reaction"
+          ],
+          "laws": [
+            "lagrange_dalembert"
+          ],
+          "observables": [],
+          "package_id": "mechanics.rolling_disk",
+          "theorems": [
+            "admissible",
+            "global_dalembert",
+            "global_rank",
+            "reaction_no_work",
+            "straight_admissible",
+            "straight_dalembert"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:70fa7ca7e939a4fa2e1fb4785b692da91c7e5443f991926e95ddd9c771020009",
+        "templates": {
+          "admissible": "admissible.universal.v1",
+          "global_dalembert": "global_dalembert.universal.v1",
+          "global_rank": "global_rank.universal.v1",
+          "reaction_no_work": "reaction_no_work.universal.v1",
+          "straight_admissible": "straight_admissible.universal.v1",
+          "straight_dalembert": "straight_dalembert.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:bc40e3c199ffee8df7bec817ced5fd8d1e33195788abc29be0d7da33910495c6",
+          "id": "claim:admissible"
+        },
+        {
+          "digest": "sha256:074a3ffbc3f1128fb34a0bdbda5b1218e9aad434cc73aba1ec1ef1f062f04a45",
+          "id": "claim:global_dalembert"
+        },
+        {
+          "digest": "sha256:ca41e3ba7097cc3f6fa758523a81b053c453ea3c25cf1f1e1f7c4c096aa514ed",
+          "id": "claim:global_rank"
+        },
+        {
+          "digest": "sha256:74ced9354673ba3ddeb789dc657b882bcce7cfddfbe57fbf1f939dde1a219cc9",
+          "id": "claim:reaction_no_work"
+        },
+        {
+          "digest": "sha256:404aceaa93a055723d5f61d9ccad86aa77469c7cf733574ced6fd2490f3c6760",
+          "id": "claim:straight_admissible"
+        },
+        {
+          "digest": "sha256:e7b3826078f08f505622df600a21122487f4eb6c8df440be85d59ee102d2a856",
+          "id": "claim:straight_dalembert"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:a0b1feb8289161f22a44fde9025c3351f612e14720ba56930dd29abeed28a5de",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:admissible",
+          "claim:global_dalembert",
+          "claim:global_rank",
+          "claim:reaction_no_work",
+          "claim:straight_admissible",
+          "claim:straight_dalembert"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d169df95eacdcc31c946e574e03bc5f747e1ec656aa2bce31cfbb93f82a2d8ab",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:d169df95eacdcc31c946e574e03bc5f747e1ec656aa2bce31cfbb93f82a2d8ab"
+  }
+}

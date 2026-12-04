@@ -320,3 +320,127 @@ composition tutorials, and the committed architecture and specification sources.
 The two source documents matched the checked files byte for byte. Version 0.22.0
 source is public; its built distribution files have not been uploaded to PyPI,
 where the published version remains 0.19.0.
+
+## Development 0.23.0: mechanics flows and transport
+
+This stage adds **22 Lean modules and 149 complete propositions**. The checkout
+contains **715 mechanics templates, 751 total templates, 94 declaration modules
+and 1190 discoverable resources**. The existing theorem, resource and replay
+interfaces handle the additions; no agent runtime or default physical tolerance
+was introduced. The public package remains 0.19.0.
+
+The new library constructs global linear flows and nonlinear canonical
+conjugate flows, combines finite collision histories, recovers Hamilton motion
+from complete HJ integrals, constructs displacement from compatible strain,
+and checks mass/Reynolds integrals over actual moving material images. Fluid
+examples include both Couette–Poiseuille walls and exact flux, and a rotating
+free surface. Each theorem retains its domain and analytic hypotheses.
+
+The Lake build passed **6516 jobs**, and all **94 declaration modules** passed
+independent `leanchecker` replay. All **149 new full propositions** passed
+expected-type, kernel and transitive-axiom checks, followed by fresh-backend
+replay. The concrete checks passed **21 valid propositions, eight completed
+candidate-proof rejections and eight deleted-premise rejections**. A rejected
+proof is not itself a proof of the proposition's negation; independent
+counterexamples have their own checked statements.
+
+The [mechanics library tutorial](../tutorials/mechanics-library.md) checks a
+viscous flow, both wall values and flux **39/4**. The completed regression,
+historical certificate regeneration, resource-type exports and documentation
+results are recorded below. General KAM existence, bounded-domain weak
+elasticity and every theorem in the reference books are not implied by these
+catalogue counts.
+
+Three new universal resources passed actual `match_theorem` application and
+fresh-backend `replay_application`: collision-history conservation, complete-HJ
+recovery of Hamilton motion, and Cauchy total energy. Removing the nonzero
+viscosity premise retained an explicit obligation without a certificate.
+
+With the backend deliberately unavailable, the suite ran **155 tests with 17
+expected skips and no failures** in 51.638 seconds. The strict bilingual build
+and language-switch checks passed for **23 pairs / 46 pages**. Local 0.23.0 wheel
+and source-distribution checks passed, including all 94 Lean source modules;
+an isolated wheel discovered all 1190 resources and actually proved and replayed
+three shared-model examples and the new viscous-flow resource. An independent
+wheel rebuild from the source archive matched all 154 verification/runtime
+source files. Those wheel checks explicitly selected the existing
+pinned local Lean project and do not claim a cold toolchain installation.
+
+All **20 English/Chinese tutorial blocks** ran outside the checkout and passed
+their actual-backend assertions and replay, including the new wall-flow
+calculation. All 20 also ran with the backend deliberately unavailable. The
+checker compares displayed code with its versioned runnable source.
+
+The complete textbook matrix has now finished: **82 experiments, 72 concrete
+Lean kernel instances and 114 rejection checks**, all with the current runtime
+and formal environment. The report stores the actual checked propositions and
+results in the repository.
+
+All **751 full theorem types, premises, conclusions and transitive axioms**
+have now been exported and kernel-checked, with a matching 1190-resource index.
+The eight historical matrices were actually re-executed: **181 experiments,
+194 rejection checks and 72 extra concrete Lean instances**. The shared-model
+matrix adds three checked models and four rejections; composition adds six
+checked models and ten rejections. Contest certificates, the independent
+refutation, six rejection cases and fresh-backend replay were also regenerated
+and archived from their actual outputs.
+
+On the final stable sources,
+`PHYSHORIZON_REQUIRE_LEAN=1 python3 -m unittest discover -s tests -v`
+passed **all 262 tests, with no skips, in 3577.089 seconds**. This run includes
+the new complete propositions and fresh-backend replay, concrete accepted and
+rejected candidates, deleted necessary premises and independent missing-backend
+results. Design checks passed for **131 rebuildable bundles and 566 local
+links**, including current input, generated-source and certificate bindings.
+Python 3.9 syntax checks covered 106 files. These are local 0.23.0 development
+results; this change has not been pushed or released.
+
+
+## Analytic proof follow-up
+
+The follow-up adds two Lean modules and 26 complete propositions. The current
+checkout contains 777 theorem templates, including 741 mechanics templates,
+96 declaration modules and 1228 discoverable resources. Hyperbolic scattering
+is derived from the actual all-time Kepler orbit and its velocity limits. Korn
+is proved using mixed derivatives and integration by parts, then extended to
+the L² closure of actual smooth gradients. General bounded-domain weak
+elasticity and nonlinear KAM remain separate unproved obligations.
+
+All four targeted analytic tests passed without skips in 271.038 seconds:
+complete expected types, actual kernel and transitive axioms, fresh-backend
+replay, four concrete valid statements, four completed proof rejections, and
+three deleted-premise rejections. Rejection of a candidate proof does not prove
+the negation of its statement. No physical tolerance was introduced.
+
+All 777 actual theorem types, premises, conclusions and transitive axioms were
+exported and kernel-checked, with a matching 1228-resource index. The local
+0.23.0 wheel/source archive passed source-content checks for all 96 Lean modules.
+Outside the checkout, an isolated wheel installation discovered all resources
+and proved and replayed three shared models and the viscous-flow resource. This
+check explicitly selected the existing pinned Lean project. Rebuilding a wheel
+from the source archive matched all 157 packaged verification/runtime files.
+
+All 96 declaration modules passed independent leanchecker replay. All 20
+English/Chinese tutorial blocks passed their actual-backend assertions and
+replay outside the checkout; all 20 also ran with the backend deliberately
+unavailable. The strict bilingual build and language-switch checks passed for
+23 pairs / 46 pages.
+
+With the backend deliberately unavailable, 156 tests completed in 28.438 seconds
+with 18 expected skips and no failures. The textbook matrix completed 84
+experiments, 76 concrete Lean statements and 118 rejection checks. Across the
+eight historical matrices, actual re-execution completed 183 experiments and
+198 rejections, plus those 76 concrete statements. Three shared models/four
+rejections and six composed models/ten rejections are recorded separately.
+Contest certificates, an independent refutation, six rejection checks and
+fresh replay were also regenerated. Design checks passed for 133 rebuildable
+bundles and 570 local links, including the current runtime, expected sources
+and certificate bindings. All 266 methods in the current unittest discovery
+set passed with the real backend required and no skips: 79 completed in the
+standard discovery run, then the remaining 187 continued in five independent
+processes. All five succeeded; the continuation took 1039.200 seconds. Exact
+method-ID comparison confirmed complete coverage without omissions or
+duplicates. This is a complete regression assembled from those runs, not a
+single uninterrupted serial invocation. The final missing-backend test for
+both analytic catalogs was also rerun successfully. These are development
+validations, not a PyPI release.

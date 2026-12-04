@@ -1,0 +1,575 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:homoclinic_duffing",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "homoclinic_duffing.universal.v1",
+        "theorem_id": "homoclinic_duffing"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:626cf3ba52b6f2dc53321a356a45920cbbc15880819795b0061f52a88e30c88e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:homoclinic_zero_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "homoclinic_zero_energy.universal.v1",
+        "theorem_id": "homoclinic_zero_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1c844f1a4d4a87ded28d5250c8a80ff7caae9290cf22dd6fc595486e4e7af3ce",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:logistic_iterates",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "logistic_iterates.universal.v1",
+        "theorem_id": "logistic_iterates"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6efd270763d51f775d45732fd907ec0f646be5554b24339dd54868adae138ea2",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:logistic_sensitivity_at_zero",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "logistic_sensitivity_at_zero.universal.v1",
+        "theorem_id": "logistic_sensitivity_at_zero"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:d856356ef124d6949c2bb7baddaf6297781ebea689b1cb59ac5f43aebdcd57bf",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:logistic_separating_initial",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "logistic_separating_initial.universal.v1",
+        "theorem_id": "logistic_separating_initial"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:cdce84f71499ae52fd211a9ce6ca49b704e986c103b205149e9215e30d4ac255",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:logistic_sine",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "logistic_sine.universal.v1",
+        "theorem_id": "logistic_sine"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ca8092478cd275a2fe12df0d6bc563f5466b337559fbb2450b484a9c6d64bdb7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulse_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulse_bound.universal.v1",
+        "theorem_id": "pulse_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2cf8692b7ab75fae4da874214005ef604682827481fb14bfe412b864f35a557f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulse_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulse_derivative.universal.v1",
+        "theorem_id": "pulse_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:441a6fd6c66cd6ace2369dca74a5aab1d8df284c94f00d8eb08a9c952524bd04",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulse_limit_backward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulse_limit_backward.universal.v1",
+        "theorem_id": "pulse_limit_backward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a30d7677e6b6a88ec1fff97a2e092cd0e650da9b0eefe2ce20809c56374075a0",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulse_limit_forward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulse_limit_forward.universal.v1",
+        "theorem_id": "pulse_limit_forward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:987bb8539f6e78ee8d321279e498464f675bd7a18c82c872b02e88cac2bff53b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:pulse_rate_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "pulse_rate_derivative.universal.v1",
+        "theorem_id": "pulse_rate_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:588a6927958e32f37bbca5cec39ace94112e5b4561444a157a083012136a2220",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rate_bound",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rate_bound.universal.v1",
+        "theorem_id": "rate_bound"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ea79806716ec73322364d8f5dce8b5228dca58c659f69c0f69f51285cc671a62",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rate_limit_backward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rate_limit_backward.universal.v1",
+        "theorem_id": "rate_limit_backward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:741b8ab02e4cf1d4c98abbc4369b26a340e486820ba958b10055827e2a34e31e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:rate_limit_forward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "rate_limit_forward.universal.v1",
+        "theorem_id": "rate_limit_forward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1913018ef63b1cca8047894896e9e24ba7e0b499c78307a6d3c23935bda163ad",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.nonlinear_orbits",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "duffing_separatrix",
+            "logistic_iterates",
+            "sensitivity_at_zero"
+          ],
+          "laws": [
+            "nonlinear_duffing",
+            "logistic_map"
+          ],
+          "observables": [],
+          "package_id": "mechanics.nonlinear_orbits",
+          "theorems": [
+            "homoclinic_duffing",
+            "homoclinic_zero_energy",
+            "logistic_iterates",
+            "logistic_sensitivity_at_zero",
+            "logistic_separating_initial",
+            "logistic_sine",
+            "pulse_bound",
+            "pulse_derivative",
+            "pulse_limit_backward",
+            "pulse_limit_forward",
+            "pulse_rate_derivative",
+            "rate_bound",
+            "rate_limit_backward",
+            "rate_limit_forward"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:1811e0cbf82883ac3f62079e98d3c4efe898891a939e6a039667f136ef492483",
+        "templates": {
+          "homoclinic_duffing": "homoclinic_duffing.universal.v1",
+          "homoclinic_zero_energy": "homoclinic_zero_energy.universal.v1",
+          "logistic_iterates": "logistic_iterates.universal.v1",
+          "logistic_sensitivity_at_zero": "logistic_sensitivity_at_zero.universal.v1",
+          "logistic_separating_initial": "logistic_separating_initial.universal.v1",
+          "logistic_sine": "logistic_sine.universal.v1",
+          "pulse_bound": "pulse_bound.universal.v1",
+          "pulse_derivative": "pulse_derivative.universal.v1",
+          "pulse_limit_backward": "pulse_limit_backward.universal.v1",
+          "pulse_limit_forward": "pulse_limit_forward.universal.v1",
+          "pulse_rate_derivative": "pulse_rate_derivative.universal.v1",
+          "rate_bound": "rate_bound.universal.v1",
+          "rate_limit_backward": "rate_limit_backward.universal.v1",
+          "rate_limit_forward": "rate_limit_forward.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:626cf3ba52b6f2dc53321a356a45920cbbc15880819795b0061f52a88e30c88e",
+          "id": "claim:homoclinic_duffing"
+        },
+        {
+          "digest": "sha256:1c844f1a4d4a87ded28d5250c8a80ff7caae9290cf22dd6fc595486e4e7af3ce",
+          "id": "claim:homoclinic_zero_energy"
+        },
+        {
+          "digest": "sha256:6efd270763d51f775d45732fd907ec0f646be5554b24339dd54868adae138ea2",
+          "id": "claim:logistic_iterates"
+        },
+        {
+          "digest": "sha256:d856356ef124d6949c2bb7baddaf6297781ebea689b1cb59ac5f43aebdcd57bf",
+          "id": "claim:logistic_sensitivity_at_zero"
+        },
+        {
+          "digest": "sha256:cdce84f71499ae52fd211a9ce6ca49b704e986c103b205149e9215e30d4ac255",
+          "id": "claim:logistic_separating_initial"
+        },
+        {
+          "digest": "sha256:ca8092478cd275a2fe12df0d6bc563f5466b337559fbb2450b484a9c6d64bdb7",
+          "id": "claim:logistic_sine"
+        },
+        {
+          "digest": "sha256:2cf8692b7ab75fae4da874214005ef604682827481fb14bfe412b864f35a557f",
+          "id": "claim:pulse_bound"
+        },
+        {
+          "digest": "sha256:441a6fd6c66cd6ace2369dca74a5aab1d8df284c94f00d8eb08a9c952524bd04",
+          "id": "claim:pulse_derivative"
+        },
+        {
+          "digest": "sha256:a30d7677e6b6a88ec1fff97a2e092cd0e650da9b0eefe2ce20809c56374075a0",
+          "id": "claim:pulse_limit_backward"
+        },
+        {
+          "digest": "sha256:987bb8539f6e78ee8d321279e498464f675bd7a18c82c872b02e88cac2bff53b",
+          "id": "claim:pulse_limit_forward"
+        },
+        {
+          "digest": "sha256:588a6927958e32f37bbca5cec39ace94112e5b4561444a157a083012136a2220",
+          "id": "claim:pulse_rate_derivative"
+        },
+        {
+          "digest": "sha256:ea79806716ec73322364d8f5dce8b5228dca58c659f69c0f69f51285cc671a62",
+          "id": "claim:rate_bound"
+        },
+        {
+          "digest": "sha256:741b8ab02e4cf1d4c98abbc4369b26a340e486820ba958b10055827e2a34e31e",
+          "id": "claim:rate_limit_backward"
+        },
+        {
+          "digest": "sha256:1913018ef63b1cca8047894896e9e24ba7e0b499c78307a6d3c23935bda163ad",
+          "id": "claim:rate_limit_forward"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:39149d68dddf322b6961cb53395edda23bed76d5b4fcc8eba4ad7a3232feb478",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:homoclinic_duffing",
+          "claim:homoclinic_zero_energy",
+          "claim:logistic_iterates",
+          "claim:logistic_sensitivity_at_zero",
+          "claim:logistic_separating_initial",
+          "claim:logistic_sine",
+          "claim:pulse_bound",
+          "claim:pulse_derivative",
+          "claim:pulse_limit_backward",
+          "claim:pulse_limit_forward",
+          "claim:pulse_rate_derivative",
+          "claim:rate_bound",
+          "claim:rate_limit_backward",
+          "claim:rate_limit_forward"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a6d5413ba13baff6a1509ee560e4ebcb2a407daa4bf0f3b3d294608b84ef6f9a",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:a6d5413ba13baff6a1509ee560e4ebcb2a407daa4bf0f3b3d294608b84ef6f9a"
+  }
+}

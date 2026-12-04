@@ -154,6 +154,16 @@ def main():
         ("mechanics.continuum","torricelli","0≤b.speed → "),
         ("mechanics.continuum","venturi",f"{D}.SteadyFluxBalance a b → "),
         ("mechanics.continuum","steady_streamline","(∀ z i, (v i).dt z=0) → "),
+        ("mechanics.rolling_disk", "global_dalembert", "omega ≠ 0 →"),
+        ("mechanics.kepler_initial", "local_cartesian_solution", "0 < PhysHorizon.Frames.squared x →"),
+        ("mechanics.scattering", "rutherford", "0 < Real.sin (theta / 2) →"),
+        ("mechanics.viscous_channel", "actual_navier_stokes", "mu ≠ 0 →"),
+        ("mechanics.viscous_channel", "no_slip_walls", "H ≠ 0 →"),
+        ("mechanics.compatible_strain", "displacement_exists", "PhysHorizon.CompatibleStrain.Compatible E D →"),
+        ("mechanics.hj_complete", "complete_integral_hamilton",
+            "(∀ t ∈ D, Function.Injective fun v => (PhysHorizon.HJComplete.mixed S a (t, q.position t)).mulVec v) →"),
+        ("mechanics.cauchy_transport", "total_energy",
+            "PhysHorizon.CauchyTransport.InternalEnergy rho e v T heat supply D →"),
     ]
     for i,(catalog,name,premise) in enumerate(premises):
         statement,proof=CATALOGS[catalog][0][name];assert premise in statement
@@ -181,7 +191,7 @@ def main():
     body=dict(schema_version="0.1",runtime=dict(implementation_digest=implementation_digest(),capabilities=registry.capabilities()),
         lean=backend.status(),experiments=rows,rejections=rejections,kernel_instances=kernel_instances,
         missing_checker_dimensions=no_checker["dimensions"],stale_source_replay="stale",
-        scope="Real-kernel checks of explicitly scoped statements and exact models; bibliographic references are optional; whole mechanics library remains incomplete")
+        scope="Real-kernel checks of the installed mechanics propositions and exact models, including global linear flows, event histories, complete HJ integrals, compatible strains and material transport; exact hypotheses remain in each theorem type; bibliographic references are optional")
     report=dict(body,experiment_digest=digest(body))
     (ROOT/"docs/experiments/textbooks.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
     md=["# 教材扩展实际实验","","由 `python3 tools/experiment_textbooks.py` 执行真实 Lean 检查及重放。",
@@ -189,6 +199,7 @@ def main():
     md.extend("| "+r["name"]+" | pass | pass |"for r in rows)
     md.extend(["",f"{len(rows)} 项实际实验，{len(rejections)} 项错误模型或错误证明被拒绝。",
         "",f"另有 {len(kernel_instances)} 项完整命题的实际 Lean 实例，覆盖非线性正则变换／Galilei boost／SO(3) 主轴、椭圆时间律、含时坐标、碰撞、真实作用积分和预测不相容，以及Hamilton流、Euler角／重陀螺、控制区间／驻波、动态闭合误差、平均化、共振和叉形分岔。新增一般流形局部运动、Hamilton非零初态解、隐式母函数、真实非线性中间轴失稳、椭圆最小周期、抛物线／双曲线全时间运动、Hopf周期轨道、移动边界质量、多维边界通量、真实位移应变相容、固定端杆强解、精确粒子记忆联络和三阶矩非闭合。",
+        "","本批继续检查全局流形运动的非空实例、非线性正则共轭的全局运动、非恒定相容应变的位移构造、零偏航与非零偏航的滚动、三粒子两次连续碰撞及更早接触反例、HJ完全积分恢复自由运动、Couette–Poiseuille墙面／通量、旋转液体自由表面／涡量、膨胀三维材料体的物理域质量守恒、Rutherford截面、小除数／共振障碍、接触一形式，以及Duffing同宿轨道在正负无穷的位置和速度极限。",
         "","零耦合、球形惯量、反向自转／公转、零动量和零振幅均实际证明；单时刻域与分数时间域保留精确语义。",
         "","删除 Noether 对称／运动定律、积分支配／固定端点、真实驻值、HJ PDE、正密度／正定质量与刚度、同初速度、矩阵对称、Kepler／非零角动量、Bernoulli 保守力／稳恒压强、出流非负速度或 Venturi 流量条件均被 Lean 拒绝。删除Hamilton运动律／初始恒等、章动规则域、波动色散、非共振频差和分岔参数域也被拒绝；新增检查奇异Gram逆、转向点冒充正则章动支、正能量双曲线冒充零能量、忽略移动边界通量、错误杆端点和仅用均值／方差关闭三次力。错误候选证明的执行状态为 completed，判定为 inconclusive；独立反例另有实际命题证明。",
         "","按正式定义、模型定律、完整前提、实际证明和重放验收；不依赖 PDF、页码或目录台账。",

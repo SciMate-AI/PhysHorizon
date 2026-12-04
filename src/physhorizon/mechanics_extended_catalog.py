@@ -291,3 +291,9 @@ CATALOGS.update(COMPLETION_CATALOGS)
 
 from .mechanics_composition_catalog import CATALOGS as COMPOSITION_CATALOGS
 CATALOGS.update(COMPOSITION_CATALOGS)
+
+from .mechanics_transport_catalog import CATALOGS as TRANSPORT_CATALOGS
+CATALOGS.update(TRANSPORT_CATALOGS)
+
+from .mechanics_analysis_catalog import CATALOGS as ANALYSIS_CATALOGS
+CATALOGS.update(ANALYSIS_CATALOGS)

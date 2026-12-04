@@ -1,0 +1,343 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:allowed_component",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "allowed_component.universal.v1",
+        "theorem_id": "allowed_component"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ff281ef30bba817e8a40d92946e487cc2c06df61ecfd261006af92aaf94a0f95",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:elliptic_clock",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "elliptic_clock.universal.v1",
+        "theorem_id": "elliptic_clock"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:49a26f81ee53dbc854d17a0c4a72880043ec4c66c2856b03381dacb5dd380526",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:invariant_levels",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "invariant_levels.universal.v1",
+        "theorem_id": "invariant_levels"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e249139ce731812698d695fc7d3bcd565a5423629de40d23bfd5d1fdbf1b0823",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reduced_equation",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reduced_equation.universal.v1",
+        "theorem_id": "reduced_equation"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3c84c5858d82671ee9c8f4aa90990db837cfa35a64a25632db329aa23fc3b596",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:signed_reconstruction",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "signed_reconstruction.universal.v1",
+        "theorem_id": "signed_reconstruction"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ffbd0a053b017229c497624b785f666b65269926dd7a13221ef0f466b3bf5fce",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:square_reconstruction",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "square_reconstruction.universal.v1",
+        "theorem_id": "square_reconstruction"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:0af28583103aa875d25f96cca95ef02934f4c490b83007c1a3247c75eadb92f8",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:turning_component",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "turning_component.universal.v1",
+        "theorem_id": "turning_component"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f2f8c297ec7b2ea48f3569dd6dfce9b47b8c614a494da7a5fd3ba489a50ab2fb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.rigid_quadrature",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "asymmetric_rigid_body",
+            "invariant_intersection",
+            "elliptic_quadrature"
+          ],
+          "laws": [
+            "euler_body_dynamics"
+          ],
+          "observables": [],
+          "package_id": "mechanics.rigid_quadrature",
+          "theorems": [
+            "allowed_component",
+            "elliptic_clock",
+            "invariant_levels",
+            "reduced_equation",
+            "signed_reconstruction",
+            "square_reconstruction",
+            "turning_component"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:74973116591174dd130aca9c273e08a3a7cdea5c3d5512c6b36fefeecebbae13",
+        "templates": {
+          "allowed_component": "allowed_component.universal.v1",
+          "elliptic_clock": "elliptic_clock.universal.v1",
+          "invariant_levels": "invariant_levels.universal.v1",
+          "reduced_equation": "reduced_equation.universal.v1",
+          "signed_reconstruction": "signed_reconstruction.universal.v1",
+          "square_reconstruction": "square_reconstruction.universal.v1",
+          "turning_component": "turning_component.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:ff281ef30bba817e8a40d92946e487cc2c06df61ecfd261006af92aaf94a0f95",
+          "id": "claim:allowed_component"
+        },
+        {
+          "digest": "sha256:49a26f81ee53dbc854d17a0c4a72880043ec4c66c2856b03381dacb5dd380526",
+          "id": "claim:elliptic_clock"
+        },
+        {
+          "digest": "sha256:e249139ce731812698d695fc7d3bcd565a5423629de40d23bfd5d1fdbf1b0823",
+          "id": "claim:invariant_levels"
+        },
+        {
+          "digest": "sha256:3c84c5858d82671ee9c8f4aa90990db837cfa35a64a25632db329aa23fc3b596",
+          "id": "claim:reduced_equation"
+        },
+        {
+          "digest": "sha256:ffbd0a053b017229c497624b785f666b65269926dd7a13221ef0f466b3bf5fce",
+          "id": "claim:signed_reconstruction"
+        },
+        {
+          "digest": "sha256:0af28583103aa875d25f96cca95ef02934f4c490b83007c1a3247c75eadb92f8",
+          "id": "claim:square_reconstruction"
+        },
+        {
+          "digest": "sha256:f2f8c297ec7b2ea48f3569dd6dfce9b47b8c614a494da7a5fd3ba489a50ab2fb",
+          "id": "claim:turning_component"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:61b8c4d8637df6665062a2007c5aefdfdf0d353aac7d2fe258329b10e4177a42",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:allowed_component",
+          "claim:elliptic_clock",
+          "claim:invariant_levels",
+          "claim:reduced_equation",
+          "claim:signed_reconstruction",
+          "claim:square_reconstruction",
+          "claim:turning_component"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4a9241392298dcf6471fed120bc44c92ee7c98526e2af27501df13102c7c6792",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:4a9241392298dcf6471fed120bc44c92ee7c98526e2af27501df13102c7c6792"
+  }
+}

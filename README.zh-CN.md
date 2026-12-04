@@ -19,7 +19,7 @@ PhysHorizon 是一个面向物理建模、物理定律、模型联络与计算�
 阅读[中文教程与文档](https://scimate-ai.github.io/PhysHorizon/zh/)，
 或切换到 [English documentation](https://scimate-ai.github.io/PhysHorizon/)。
 
-0.22开发源码新增[物体、约束与观察系的组合](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/composable-mechanics/)。
+开发源码新增[物体、约束与观察系的组合](https://scimate-ai.github.io/PhysHorizon/zh/tutorials/composable-mechanics/)。
 项目遵循“核心定义尽量少一点，模型和定理通过组合不断生长”的原则。公开PyPI包仍为0.19.0。
 
 ## 安装
@@ -115,7 +115,7 @@ physhorizon describe mechanics.newton_particle/inertial_motion
 - 精确有理数输入与显式单位；未知值保持未知。
 - 带有适用域、观测量和误差契约检查的多步视域联络。
 - 对受支持命题进行实际 Lean 类型检查、内核检查和传递公理审计。
-- 开发版源码包含 594 个全称定理模板，其中 558 个属于力学；公开 0.19.0 包分别为406和370个。
+- 开发版源码包含 777 个全称定理模板，其中 741 个属于力学；公开 0.19.0 包分别为406和370个。
 - 牛顿质点、参考系、刚体、分析力学、有限粒子矩投影，以及多种精确模型构造器。
 - 对受支持的 Poisson 候选解、网格、残差估计和已存储 ReLU 候选提供连续误差保证。
 - 面向程序复用的显式资源发现与前提匹配。
@@ -150,6 +150,12 @@ physhorizon describe mechanics.newton_particle/inertial_motion
 [九页中文长文《物理，为什么不能形式化？》](https://scimate-ai.github.io/PhysHorizon/assets/PhysHorizon-zh.pdf)
 从现实与模型的区分、视域联络和一个经过验证的建模反例，谈到 AI 时代的科学判断与开源共同体。仓库同时提供
 [可编辑源码与构建说明](https://github.com/SciMate-AI/PhysHorizon/tree/main/docs/brief/zh)。
+
+0.23.0开发源码继续增加全局线性流、连续碰撞事件、滚动约束、HJ完全积分、
+应变相容充分性和移动材料体／连续体输运。[力学库教程](site_docs/tutorials/mechanics-library.zh.md)
+实际检查黏性流方程、两个墙面和精确通量。这些内容复用已有定律和运动对象，
+通过同一定理与重放接口使用。分析补证从真实Kepler速度极限推导观测散射角，
+并从导数与积分证明Korn不等式，再延拓至光滑梯度的L²闭包。
 
 ## 开发与测试
 

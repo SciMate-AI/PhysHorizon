@@ -1,0 +1,410 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:density_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "density_transport.universal.v1",
+        "theorem_id": "density_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:36043307ef4774e2429f12e377b2619eaa16235b84c63849452bcc425f625de7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:determinant_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "determinant_derivative.universal.v1",
+        "theorem_id": "determinant_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b902fd835cabf5be1a5e873d2f94b1e0341da01e9543e8b3874f0385e271d75a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:determinant_transport",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "determinant_transport.universal.v1",
+        "theorem_id": "determinant_transport"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3afe2165576e24c958fe23087b2655e1712b3a12bbba888666cf3d7d788401f4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:material_mass_density",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "material_mass_density.universal.v1",
+        "theorem_id": "material_mass_density"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c8fa0d7cdf11e6ab7fe169686a7de9d3c7376542f5738e13ba91bce8638901bd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:moving_domain_integral",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "moving_domain_integral.universal.v1",
+        "theorem_id": "moving_domain_integral"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:125bab657f8a3f3d10085592a5ad5b53e61bb7efadc6c74aa69acad8213dd88e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:moving_mass_conserved",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "moving_mass_conserved.universal.v1",
+        "theorem_id": "moving_mass_conserved"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2d2d3127c279afc60e4c28ec6cf6238b5b03e53ccbda3d904385c1038f92d1e6",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:physical_mass_conserved",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "physical_mass_conserved.universal.v1",
+        "theorem_id": "physical_mass_conserved"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:07e2d7498922651e28fd55734235f1796a95eb2c394db695a849389c09aa1bee",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:physical_reynolds",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "physical_reynolds.universal.v1",
+        "theorem_id": "physical_reynolds"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:29f0df62a3411d773d4dd42d67eee53971d6e9f677486974b44a132cbaf77f45",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:reynolds_integral",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "reynolds_integral.universal.v1",
+        "theorem_id": "reynolds_integral"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6a2e88bfc7dade9041829174ccfd02a5cc0fa8257f43a58daccc09156baadc6c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.material_transport",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "spatial_deformation_jacobian",
+            "moving_physical_domain",
+            "reynolds_integral"
+          ],
+          "laws": [
+            "continuity",
+            "mass_conservation"
+          ],
+          "observables": [],
+          "package_id": "mechanics.material_transport",
+          "theorems": [
+            "density_transport",
+            "determinant_derivative",
+            "determinant_transport",
+            "material_mass_density",
+            "moving_domain_integral",
+            "moving_mass_conserved",
+            "physical_mass_conserved",
+            "physical_reynolds",
+            "reynolds_integral"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:325a08b891629d02a84477a0f48b0c0b8ce1abeeee8738a557b522a51506fe0a",
+        "templates": {
+          "density_transport": "density_transport.universal.v1",
+          "determinant_derivative": "determinant_derivative.universal.v1",
+          "determinant_transport": "determinant_transport.universal.v1",
+          "material_mass_density": "material_mass_density.universal.v1",
+          "moving_domain_integral": "moving_domain_integral.universal.v1",
+          "moving_mass_conserved": "moving_mass_conserved.universal.v1",
+          "physical_mass_conserved": "physical_mass_conserved.universal.v1",
+          "physical_reynolds": "physical_reynolds.universal.v1",
+          "reynolds_integral": "reynolds_integral.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:36043307ef4774e2429f12e377b2619eaa16235b84c63849452bcc425f625de7",
+          "id": "claim:density_transport"
+        },
+        {
+          "digest": "sha256:b902fd835cabf5be1a5e873d2f94b1e0341da01e9543e8b3874f0385e271d75a",
+          "id": "claim:determinant_derivative"
+        },
+        {
+          "digest": "sha256:3afe2165576e24c958fe23087b2655e1712b3a12bbba888666cf3d7d788401f4",
+          "id": "claim:determinant_transport"
+        },
+        {
+          "digest": "sha256:c8fa0d7cdf11e6ab7fe169686a7de9d3c7376542f5738e13ba91bce8638901bd",
+          "id": "claim:material_mass_density"
+        },
+        {
+          "digest": "sha256:125bab657f8a3f3d10085592a5ad5b53e61bb7efadc6c74aa69acad8213dd88e",
+          "id": "claim:moving_domain_integral"
+        },
+        {
+          "digest": "sha256:2d2d3127c279afc60e4c28ec6cf6238b5b03e53ccbda3d904385c1038f92d1e6",
+          "id": "claim:moving_mass_conserved"
+        },
+        {
+          "digest": "sha256:07e2d7498922651e28fd55734235f1796a95eb2c394db695a849389c09aa1bee",
+          "id": "claim:physical_mass_conserved"
+        },
+        {
+          "digest": "sha256:29f0df62a3411d773d4dd42d67eee53971d6e9f677486974b44a132cbaf77f45",
+          "id": "claim:physical_reynolds"
+        },
+        {
+          "digest": "sha256:6a2e88bfc7dade9041829174ccfd02a5cc0fa8257f43a58daccc09156baadc6c",
+          "id": "claim:reynolds_integral"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:8ac13163d51779fbe624da8b26b5ead3c085d983fad52da467f3c431ad5b3522",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:density_transport",
+          "claim:determinant_derivative",
+          "claim:determinant_transport",
+          "claim:material_mass_density",
+          "claim:moving_domain_integral",
+          "claim:moving_mass_conserved",
+          "claim:physical_mass_conserved",
+          "claim:physical_reynolds",
+          "claim:reynolds_integral"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f6aea42f1044de7914a1988b44b38865ef08719275b0b146d72adb8c7587fe8d",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:f6aea42f1044de7914a1988b44b38865ef08719275b0b146d72adb8c7587fe8d"
+  }
+}

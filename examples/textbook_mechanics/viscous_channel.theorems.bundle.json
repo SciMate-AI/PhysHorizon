@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:actual_navier_stokes",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9016e72d5b5bcc1fc4c9a756ef28af5588e3a82f203e5b913a7e89b71d6f20df",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "actual_navier_stokes.universal.v1",
+        "theorem_id": "actual_navier_stokes"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6f3920789cbb2692aceb2e819d2b34ceb5a5340a5bc3f828854b00beccf67c5c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:flux",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9016e72d5b5bcc1fc4c9a756ef28af5588e3a82f203e5b913a7e89b71d6f20df",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "flux.universal.v1",
+        "theorem_id": "flux"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:45d1b031533e92aaa05f5d390ce4c4040f4f0c57ab612adaefd306c981831f9b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:no_slip_walls",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9016e72d5b5bcc1fc4c9a756ef28af5588e3a82f203e5b913a7e89b71d6f20df",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "no_slip_walls.universal.v1",
+        "theorem_id": "no_slip_walls"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e22d70e637c4f512e87be2d86ab1f2d6dac54f782d24226c7a6fd710f825f1cb",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.viscous_channel",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "couette_poiseuille_family",
+            "no_slip_walls",
+            "integrated_volume_flux"
+          ],
+          "laws": [
+            "steady_navier_stokes"
+          ],
+          "observables": [],
+          "package_id": "mechanics.viscous_channel",
+          "theorems": [
+            "actual_navier_stokes",
+            "flux",
+            "no_slip_walls"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:da14eeb7ca68498266c656e3fcdbf6670884a773c7657c7f889e831f6c95f2af",
+        "templates": {
+          "actual_navier_stokes": "actual_navier_stokes.universal.v1",
+          "flux": "flux.universal.v1",
+          "no_slip_walls": "no_slip_walls.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9016e72d5b5bcc1fc4c9a756ef28af5588e3a82f203e5b913a7e89b71d6f20df",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:6f3920789cbb2692aceb2e819d2b34ceb5a5340a5bc3f828854b00beccf67c5c",
+          "id": "claim:actual_navier_stokes"
+        },
+        {
+          "digest": "sha256:45d1b031533e92aaa05f5d390ce4c4040f4f0c57ab612adaefd306c981831f9b",
+          "id": "claim:flux"
+        },
+        {
+          "digest": "sha256:e22d70e637c4f512e87be2d86ab1f2d6dac54f782d24226c7a6fd710f825f1cb",
+          "id": "claim:no_slip_walls"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:9016e72d5b5bcc1fc4c9a756ef28af5588e3a82f203e5b913a7e89b71d6f20df",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:actual_navier_stokes",
+          "claim:flux",
+          "claim:no_slip_walls"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:951ace7687e1ac5f478cee2b8d843a40564385608da55447f0b9503370a79bad",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:951ace7687e1ac5f478cee2b8d843a40564385608da55447f0b9503370a79bad"
+  }
+}

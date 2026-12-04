@@ -29,4 +29,4 @@
 
 [完整实验数据](computation.json) · [独立训练器](../../tools/candidates/train_relu.py) · [教材章节](../textbooks/newton-particle.md)
 
-实验摘要：`sha256:c494c8bc733e6789ec11f929cabf323c5d9652e08bee2d8a10264baf64b00dd2`
+实验摘要：`sha256:87faf0335c7ab6fdf209e69d323f61a67caaaa278b30bf0f215c096107219b4d`

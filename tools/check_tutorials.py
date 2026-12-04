@@ -23,7 +23,7 @@ def main():
                'tutorials/model-and-horizon.md','tutorials/reuse.md',
                'tutorials/free-fall.md','tutorials/micro-macro.md',
                'tutorials/dynamic-horizon.md','tutorials/mechanical-models.md',
-               'tutorials/composable-mechanics.md')
+               'tutorials/composable-mechanics.md','tutorials/mechanics-library.md')
     for relative, localized in ((relative, relative.replace('.md', suffix))
                                 for suffix in ('.md', '.zh.md') for relative in tutorials):
         path=ROOT/'site_docs'/localized
@@ -32,7 +32,8 @@ def main():
                      'tutorials/micro-macro.md':'micro_macro.py',
                      'tutorials/dynamic-horizon.md':'dynamic_horizon.py',
                      'tutorials/mechanical-models.md':'mechanical_models.py',
-                     'tutorials/composable-mechanics.md':'composable_mechanics.py'}.get(relative)
+                     'tutorials/composable-mechanics.md':'composable_mechanics.py',
+                     'tutorials/mechanics-library.md':'mechanics_library.py'}.get(relative)
         if source_name:
             source=(ROOT/'examples/tutorials'/source_name).read_text()
             source='\n'.join(line for line in source.splitlines() if not re.match(r'# \[(?:start|end):',line))
@@ -56,6 +57,8 @@ def main():
                 if relative.endswith('dynamic-horizon.md'):
                     checks += 'assert concrete.verdict == "pass"\nassert concrete.details["audit"]["kernel_checked"]\nassert concrete_replay.verdict == "pass"\n'
                     checks += 'assert memory_assessment["guarantee"]["verdict"] == "pass"\nassert memory_assessment["acceptance"] is None\nassert len(memory_assessment["theorem_certificates"]) == 4\nassert memory_replayed["verdict"] == "pass"\n'
+                if relative.endswith('mechanics-library.md'):
+                    checks += 'assert description["reason"] == "checked"\nassert all(row["kernel_checked"] for row in description["rows"])\nassert len(assessment["theorem_certificates"]) == 3\nassert concrete.verdict == "pass"\nassert concrete.details["audit"]["kernel_checked"]\nassert concrete_replay.verdict == "pass"\n'
             if relative.endswith('micro-macro.md'):
                 checks += '\nassert assessment["moment_projection"]["moments"]["closure"] == "9/4"\nassert assessment["moment_projection"]["moments"]["internal_energy"] == "6"\n'
             with tempfile.TemporaryDirectory(prefix='physhorizon-tutorial-') as temp:

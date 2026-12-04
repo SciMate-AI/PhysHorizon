@@ -1,0 +1,443 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:collision_energy_loss",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "collision_energy_loss.universal.v1",
+        "theorem_id": "collision_energy_loss"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:11d88734245902468d4eee653dc59d29eeda1a7e59613a6af883d5fc04ed3f86",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:collision_momentum",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "collision_momentum.universal.v1",
+        "theorem_id": "collision_momentum"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f83aa4033b4bddf98f4d44a476978f717ae0590aa1f39ac7ae1987e02e017005",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:collision_passive",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "collision_passive.universal.v1",
+        "theorem_id": "collision_passive"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:791dec8b7ff3266d3aa239d2f2f40cc54949fdf36af72fb158f19a41e7c5f15f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:equal_mass_exchange",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "equal_mass_exchange.universal.v1",
+        "theorem_id": "equal_mass_exchange"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6ed934867fe2ba2808177d2581f2cfbbbf4ec8034b9f54393db0b858e4f589fa",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:first_contact",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "first_contact.universal.v1",
+        "theorem_id": "first_contact"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f153d2c0a985b00fba3fe0204d83797a90210cfe840fba07d56b5a3f0aa87d6a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:history_conserves",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "history_conserves.universal.v1",
+        "theorem_id": "history_conserves"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:fe3b4ef47523a7ae71ecb0949298b058ad080a05daa36265f548fed1025a50bd",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:post_contact_separates",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "post_contact_separates.universal.v1",
+        "theorem_id": "post_contact_separates"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a09380e3343a12fd42c175ced843da7e42f4a9741e6cd356c577397c222eda96",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:safe_of_endpoints",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "safe_of_endpoints.universal.v1",
+        "theorem_id": "safe_of_endpoints"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:b342bc16d25d26b9cd12f3e538f65d046d49fc2a8f6162fdf8ebf951495b4647",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:step_conserves",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "step_conserves.universal.v1",
+        "theorem_id": "step_conserves"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:6e11b1d0909838ed5cd31cb75e9adb4c37fdcf47cb4574094d21bea476795f68",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:sum_pair_change",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "sum_pair_change.universal.v1",
+        "theorem_id": "sum_pair_change"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:dd95ef36480017f2acc333d5fe6d1e38c280cc3b5284d70a2fc9c92eeed5ea0b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.collision_history",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "finite_collision_history",
+            "safe_flight",
+            "contact_geometry"
+          ],
+          "laws": [
+            "momentum_conservation",
+            "restitution_law"
+          ],
+          "observables": [],
+          "package_id": "mechanics.collision_history",
+          "theorems": [
+            "collision_energy_loss",
+            "collision_momentum",
+            "collision_passive",
+            "equal_mass_exchange",
+            "first_contact",
+            "history_conserves",
+            "post_contact_separates",
+            "safe_of_endpoints",
+            "step_conserves",
+            "sum_pair_change"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:a2f2979b6098578bb6dec1216aa948bfe1f1def4e1e20f80d9782caf7649e99b",
+        "templates": {
+          "collision_energy_loss": "collision_energy_loss.universal.v1",
+          "collision_momentum": "collision_momentum.universal.v1",
+          "collision_passive": "collision_passive.universal.v1",
+          "equal_mass_exchange": "equal_mass_exchange.universal.v1",
+          "first_contact": "first_contact.universal.v1",
+          "history_conserves": "history_conserves.universal.v1",
+          "post_contact_separates": "post_contact_separates.universal.v1",
+          "safe_of_endpoints": "safe_of_endpoints.universal.v1",
+          "step_conserves": "step_conserves.universal.v1",
+          "sum_pair_change": "sum_pair_change.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:11d88734245902468d4eee653dc59d29eeda1a7e59613a6af883d5fc04ed3f86",
+          "id": "claim:collision_energy_loss"
+        },
+        {
+          "digest": "sha256:f83aa4033b4bddf98f4d44a476978f717ae0590aa1f39ac7ae1987e02e017005",
+          "id": "claim:collision_momentum"
+        },
+        {
+          "digest": "sha256:791dec8b7ff3266d3aa239d2f2f40cc54949fdf36af72fb158f19a41e7c5f15f",
+          "id": "claim:collision_passive"
+        },
+        {
+          "digest": "sha256:6ed934867fe2ba2808177d2581f2cfbbbf4ec8034b9f54393db0b858e4f589fa",
+          "id": "claim:equal_mass_exchange"
+        },
+        {
+          "digest": "sha256:f153d2c0a985b00fba3fe0204d83797a90210cfe840fba07d56b5a3f0aa87d6a",
+          "id": "claim:first_contact"
+        },
+        {
+          "digest": "sha256:fe3b4ef47523a7ae71ecb0949298b058ad080a05daa36265f548fed1025a50bd",
+          "id": "claim:history_conserves"
+        },
+        {
+          "digest": "sha256:a09380e3343a12fd42c175ced843da7e42f4a9741e6cd356c577397c222eda96",
+          "id": "claim:post_contact_separates"
+        },
+        {
+          "digest": "sha256:b342bc16d25d26b9cd12f3e538f65d046d49fc2a8f6162fdf8ebf951495b4647",
+          "id": "claim:safe_of_endpoints"
+        },
+        {
+          "digest": "sha256:6e11b1d0909838ed5cd31cb75e9adb4c37fdcf47cb4574094d21bea476795f68",
+          "id": "claim:step_conserves"
+        },
+        {
+          "digest": "sha256:dd95ef36480017f2acc333d5fe6d1e38c280cc3b5284d70a2fc9c92eeed5ea0b",
+          "id": "claim:sum_pair_change"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:3191b674f59e550ec45873671ce4f9e0393ba04e406434979ff1105b6bd9fa0e",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:collision_energy_loss",
+          "claim:collision_momentum",
+          "claim:collision_passive",
+          "claim:equal_mass_exchange",
+          "claim:first_contact",
+          "claim:history_conserves",
+          "claim:post_contact_separates",
+          "claim:safe_of_endpoints",
+          "claim:step_conserves",
+          "claim:sum_pair_change"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1d52d9ca355524298d46645e0407194140eb8b93f03ec62ca62436ae7aa99b40",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:1d52d9ca355524298d46645e0407194140eb8b93f03ec62ca62436ae7aa99b40"
+  }
+}

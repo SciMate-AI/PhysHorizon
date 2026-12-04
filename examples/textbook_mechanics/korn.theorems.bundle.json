@@ -1,0 +1,543 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:cross_integral",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "cross_integral.universal.v1",
+        "theorem_id": "cross_integral"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:8292527bc5b1ee71863a44fbd0482d89a41ef512f43ae9a269d5c92afe8216a7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:divergence_energy",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "divergence_energy.universal.v1",
+        "theorem_id": "divergence_energy"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:25983ff6cf11d693f500685399ddb645c4cbacb0dc06aae3bd1f5c0e3a26f77c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:divergence_energy_l2",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "divergence_energy_l2.universal.v1",
+        "theorem_id": "divergence_energy_l2"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:e986a561d56bedac6a4d267fab6948953206fee6cad909cd355716a02d06809c",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:gradient_energy_l2",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "gradient_energy_l2.universal.v1",
+        "theorem_id": "gradient_energy_l2"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4732e430fe7bf7dd5e8dcdddc79d969c0a86244d1ff839642eb823febc860abf",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:korn_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "korn_identity.universal.v1",
+        "theorem_id": "korn_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:261bcdf2d44d52b7a18728b2af59522ede81c77401d0c798ccd5d5aa7679c646",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:korn_inequality",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "korn_inequality.universal.v1",
+        "theorem_id": "korn_inequality"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:f168977d64f5e95f05b4c7bee61ef19fdd7e5d200343835b8729525e8991d3b4",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:korn_l2_identity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "korn_l2_identity.universal.v1",
+        "theorem_id": "korn_l2_identity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4f8d8b89a834f689c92aba54c6e9f5302a66a44c7dd24dfb2c9f4afa3a5159c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:korn_l2_inequality",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "korn_l2_inequality.universal.v1",
+        "theorem_id": "korn_l2_inequality"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5c2758c735bf67c76c90c35f89338c68261e709c08ad425e96e6e7e3403bd04b",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:l2_norm_square",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "l2_norm_square.universal.v1",
+        "theorem_id": "l2_norm_square"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:c84c1a6eaa137ee77c903417f09d4974c0cb8182ba451dbc818aac00e71ed393",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lame_coercivity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lame_coercivity.universal.v1",
+        "theorem_id": "lame_coercivity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1e79dd69603e62dc016c4f0728499d8cffff74f03e1616abdc16533ac389a996",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:lame_l2_coercivity",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "lame_l2_coercivity.universal.v1",
+        "theorem_id": "lame_l2_coercivity"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:9f7189ec3942781fec79cef488835ef308e629358a43b6ba5a44de8a2ea88ff7",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:partial_commute",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "partial_commute.universal.v1",
+        "theorem_id": "partial_commute"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2e729fcd03f2378bf762c8a7460914ab2c911db9d0cefcd34d6b7eddbe1fcd48",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:strain_energy_l2",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "strain_energy_l2.universal.v1",
+        "theorem_id": "strain_energy_l2"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1b89df5ccaf2555388baa092894ed2e10f3424fe258f0ed4ebd5b8be423a5376",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.korn",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "schwartz_displacement",
+            "actual_mixed_derivatives",
+            "korn_identity",
+            "gradient_coercivity"
+          ],
+          "laws": [
+            "linear_elasticity",
+            "integration_by_parts"
+          ],
+          "observables": [],
+          "package_id": "mechanics.korn",
+          "theorems": [
+            "cross_integral",
+            "divergence_energy",
+            "divergence_energy_l2",
+            "gradient_energy_l2",
+            "korn_identity",
+            "korn_inequality",
+            "korn_l2_identity",
+            "korn_l2_inequality",
+            "l2_norm_square",
+            "lame_coercivity",
+            "lame_l2_coercivity",
+            "partial_commute",
+            "strain_energy_l2"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:b191401a6fb64f7869759d5af446db271d18476dc47dfd9d082d4556b7356810",
+        "templates": {
+          "cross_integral": "cross_integral.universal.v1",
+          "divergence_energy": "divergence_energy.universal.v1",
+          "divergence_energy_l2": "divergence_energy_l2.universal.v1",
+          "gradient_energy_l2": "gradient_energy_l2.universal.v1",
+          "korn_identity": "korn_identity.universal.v1",
+          "korn_inequality": "korn_inequality.universal.v1",
+          "korn_l2_identity": "korn_l2_identity.universal.v1",
+          "korn_l2_inequality": "korn_l2_inequality.universal.v1",
+          "l2_norm_square": "l2_norm_square.universal.v1",
+          "lame_coercivity": "lame_coercivity.universal.v1",
+          "lame_l2_coercivity": "lame_l2_coercivity.universal.v1",
+          "partial_commute": "partial_commute.universal.v1",
+          "strain_energy_l2": "strain_energy_l2.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:8292527bc5b1ee71863a44fbd0482d89a41ef512f43ae9a269d5c92afe8216a7",
+          "id": "claim:cross_integral"
+        },
+        {
+          "digest": "sha256:25983ff6cf11d693f500685399ddb645c4cbacb0dc06aae3bd1f5c0e3a26f77c",
+          "id": "claim:divergence_energy"
+        },
+        {
+          "digest": "sha256:e986a561d56bedac6a4d267fab6948953206fee6cad909cd355716a02d06809c",
+          "id": "claim:divergence_energy_l2"
+        },
+        {
+          "digest": "sha256:4732e430fe7bf7dd5e8dcdddc79d969c0a86244d1ff839642eb823febc860abf",
+          "id": "claim:gradient_energy_l2"
+        },
+        {
+          "digest": "sha256:261bcdf2d44d52b7a18728b2af59522ede81c77401d0c798ccd5d5aa7679c646",
+          "id": "claim:korn_identity"
+        },
+        {
+          "digest": "sha256:f168977d64f5e95f05b4c7bee61ef19fdd7e5d200343835b8729525e8991d3b4",
+          "id": "claim:korn_inequality"
+        },
+        {
+          "digest": "sha256:4f8d8b89a834f689c92aba54c6e9f5302a66a44c7dd24dfb2c9f4afa3a5159c1",
+          "id": "claim:korn_l2_identity"
+        },
+        {
+          "digest": "sha256:5c2758c735bf67c76c90c35f89338c68261e709c08ad425e96e6e7e3403bd04b",
+          "id": "claim:korn_l2_inequality"
+        },
+        {
+          "digest": "sha256:c84c1a6eaa137ee77c903417f09d4974c0cb8182ba451dbc818aac00e71ed393",
+          "id": "claim:l2_norm_square"
+        },
+        {
+          "digest": "sha256:1e79dd69603e62dc016c4f0728499d8cffff74f03e1616abdc16533ac389a996",
+          "id": "claim:lame_coercivity"
+        },
+        {
+          "digest": "sha256:9f7189ec3942781fec79cef488835ef308e629358a43b6ba5a44de8a2ea88ff7",
+          "id": "claim:lame_l2_coercivity"
+        },
+        {
+          "digest": "sha256:2e729fcd03f2378bf762c8a7460914ab2c911db9d0cefcd34d6b7eddbe1fcd48",
+          "id": "claim:partial_commute"
+        },
+        {
+          "digest": "sha256:1b89df5ccaf2555388baa092894ed2e10f3424fe258f0ed4ebd5b8be423a5376",
+          "id": "claim:strain_energy_l2"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:065c79502a8b47513b2340283c85c21125dafe3f5ee3820e4a8312206aebd621",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:cross_integral",
+          "claim:divergence_energy",
+          "claim:divergence_energy_l2",
+          "claim:gradient_energy_l2",
+          "claim:korn_identity",
+          "claim:korn_inequality",
+          "claim:korn_l2_identity",
+          "claim:korn_l2_inequality",
+          "claim:l2_norm_square",
+          "claim:lame_coercivity",
+          "claim:lame_l2_coercivity",
+          "claim:partial_commute",
+          "claim:strain_energy_l2"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:1600cd386726f8b1f6efdc887d64c516388f82dcf1715e27cb61682e026e2203",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:1600cd386726f8b1f6efdc887d64c516388f82dcf1715e27cb61682e026e2203"
+  }
+}

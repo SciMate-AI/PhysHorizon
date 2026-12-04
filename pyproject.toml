@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "physhorizon"
-version = "0.22.0"
+version = "0.23.0"
 description = "Formal physical modeling, verified horizon links, and composable evidence"
 readme = "README.md"
 license = "Apache-2.0"

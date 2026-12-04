@@ -121,7 +121,11 @@ class LeanBackend:
                            "ConstraintDomain", "ControlVolumes", "DifferentialGeometry", "ElasticBoundary", "GeneratingImplicit",
                            "HamiltonExistence", "ManifoldDynamics", "MemoryLink", "NonlinearEscape", "NonlinearStability",
                            "OrbitPeriod", "ParabolicKepler", "SpectralFloquet", "StrainCompatibility", "TopQuadrature", "HyperbolicKepler",
-                           "Kinematics", "MechanicalModels", "MechanicalComposition"):
+                           "Kinematics", "MechanicalModels", "MechanicalComposition",
+                           "LinearDynamics", "LinearHamilton", "GlobalDynamics", "RollingDisk", "RigidQuadrature",
+                           "KeplerInitial", "RadialCollision", "Scattering", "CollisionHistory", "HJComplete",
+                           "IntegrableDynamics", "InvariantTorus", "ContactGeometry", "NonlinearOrbits",
+                           "CompatibleStrain", "FluidTransport", "ViscousChannel", "MaterialTransport", "DilationTransport", "RotatingFluid", "ConjugateDynamics", "CauchyTransport", "HyperbolicScattering", "Korn"):
                 if not (self.project / f".lake/build/lib/lean/PhysHorizon/{module}.olean").is_file():
                     status["reason"] = "lean_project_not_built"
                     return status

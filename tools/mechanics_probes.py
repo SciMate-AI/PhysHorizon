@@ -191,4 +191,6 @@ def probes():
     from mechanics_advanced_probes import probes as advanced_probes
     from mechanics_dynamics_probes import probes as dynamics_probes
     from mechanics_completion_probes import probes as completion_probes
-    return _core_probes()+advanced_probes()+dynamics_probes()+completion_probes()
+    from mechanics_transport_probes import probes as transport_probes
+    from mechanics_analysis_probes import probes as analysis_probes
+    return _core_probes()+advanced_probes()+dynamics_probes()+completion_probes()+transport_probes()+analysis_probes()

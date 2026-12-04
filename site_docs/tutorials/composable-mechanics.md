@@ -1,6 +1,6 @@
 # Compose bodies, constraints, and observers
 
-This example requires the **0.22.0 development checkout** and its built pinned
+This example requires the **0.22.0 or later development checkout** and its built pinned
 Lean backend. The public PyPI package remains 0.19.0.
 
 **Keep core definitions small; grow models and theorems through composition.**

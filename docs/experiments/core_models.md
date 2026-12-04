@@ -7,4 +7,4 @@
 - 四个错误候选均由Lean完成后拒绝，分别改变加速度、初态、弹簧频率和单个粒子加速度；结构检查的pass仍保留。
 - 未知／符号模型只保存定义，不生成候选或完成证据；改参考配置令旧证据stale。
 
-[完整输入与证书](core_models.json)。实验摘要：`sha256:97e6ea7994caca06ae86a2bede43f53ed1eccb3bc145b20f52bf09fd22c83f6b`。
+[完整输入与证书](core_models.json)。实验摘要：`sha256:2993e02944094aab9f66da431b13ced4dfb2967da1736adb45d1ea0aa8edda0b`。

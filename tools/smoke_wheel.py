@@ -56,6 +56,7 @@ assert pending["dimensions"]["model_consistency"]["verdict"] == "pass"
 assert pending["overall"]["execution_state"] == "pending"
 ready = LeanBackend().status()["available"]
 models_checked = 0
+library_checked = False
 if ready:
     from physhorizon import replay
     checked = evaluate(b)
@@ -75,10 +76,19 @@ if ready:
         assert assessment["theorem_certificates"][0]["result"]["details"]["audit"]["kernel_checked"]
         assert replay(bundle,assessment,default_registry())["verdict"] == "pass"
         models_checked += 1
+    library = index.prepare("mechanics.viscous_channel/actual_navier_stokes",{})
+    assessment = evaluate(library,registry)
+    assert assessment["overall"]["verdict"] == "pass", assessment["overall"]
+    assert assessment["acceptance"] is None
+    assert len(assessment["theorem_certificates"]) == 1
+    assert assessment["theorem_certificates"][0]["result"]["details"]["audit"]["kernel_checked"]
+    assert replay(library,assessment,default_registry())["verdict"] == "pass"
+    library_checked = True
 elif os.environ.get("PHYSHORIZON_SMOKE_REQUIRE_LEAN") == "1":
     raise AssertionError(doctor())
 print(json.dumps(dict(result="isolated_wheel_passed",resources=len(index.snapshot()["resources"]),
-    source_modules=module_count,actual_lean_checked=ready,shared_models_checked=models_checked,doctor=doctor())))
+    source_modules=module_count,actual_lean_checked=ready,shared_models_checked=models_checked,
+    mechanics_library_checked=library_checked,doctor=doctor())))
 '''
         # Selecting the source project's backend is explicit and never implicit setup.
         if args.require_lean and "PHYSHORIZON_LEAN_PROJECT" not in env:

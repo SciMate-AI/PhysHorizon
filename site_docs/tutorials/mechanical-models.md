@@ -1,6 +1,6 @@
 # Build models from shared mechanics
 
-This tutorial requires the **0.22.0 development checkout** and its built pinned
+This tutorial requires the **0.22.0 or later development checkout** and its built pinned
 Lean project. The public PyPI release remains 0.19.0.
 
 A model describes all permitted motions before a solution has been found.

@@ -1,0 +1,309 @@
+{
+  "schema_version": "0.1",
+  "artifacts": [
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "acceptance",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        }
+      ],
+      "kind": "acceptance_spec",
+      "payload": {
+        "aggregation_rule": "all_required_pass",
+        "context_ref": "context",
+        "error_limits": {},
+        "evidence_profile": "formal_theorems",
+        "interval_rule": "contained_disjoint_overlap",
+        "required_dimensions": [
+          "derivation",
+          "law_instantiation",
+          "model_consistency"
+        ]
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:collapse_at",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "collapse_at.universal.v1",
+        "theorem_id": "collapse_at"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:93fa0262a6a52e21fc949806d97dcaa9ecbff29cbdb17e586d7b3dba4981965d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:finite_collision_limit",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "finite_collision_limit.universal.v1",
+        "theorem_id": "finite_collision_limit"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ee3a21a45e633ceb0af85e6999f63135d39047661d9255d01c108f1a7650a117",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inverse_square",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inverse_square.universal.v1",
+        "theorem_id": "inverse_square"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:212f003e20f3107a805d8686c97f753f1cb459eded2725b4016fdfd26e2d3506",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:inward",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "inward.universal.v1",
+        "theorem_id": "inward"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:a357541f672ccbbdf7a2b4fbeb1ad65ad7caae230e0528d63255348f2a48a030",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:radius_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "radius_derivative.universal.v1",
+        "theorem_id": "radius_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:2f7c0e13f164c04a0f53d12689f42360989b954bc5802e08c34264a5e27a4b1f",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "claim:speed_derivative",
+      "input_refs": [
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+          "id": "package"
+        }
+      ],
+      "kind": "claim",
+      "payload": {
+        "checker_id": "lean4.installed_theory",
+        "context_ref": "context",
+        "package_ref": "package",
+        "premise_refs": [],
+        "statement_id": "speed_derivative.universal.v1",
+        "theorem_id": "speed_derivative"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:4e2fb4d9493021e34ae0f46e2984dd627651f10cb321fdfeb3572e40d6e05f2d",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "context",
+      "input_refs": [],
+      "kind": "model_context",
+      "payload": {
+        "assumptions": "quantified_in_theorem_types",
+        "mode": "universal_theorems"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "package",
+      "input_refs": [],
+      "kind": "theory_package",
+      "payload": {
+        "catalog_id": "mechanics.radial_collision",
+        "compatible_ir_versions": [
+          "0.1"
+        ],
+        "signature": {
+          "concepts": [
+            "finite_time_radial_collision",
+            "precollision_domain"
+          ],
+          "laws": [
+            "inverse_square_radial_motion"
+          ],
+          "observables": [],
+          "package_id": "mechanics.radial_collision",
+          "theorems": [
+            "collapse_at",
+            "finite_collision_limit",
+            "inverse_square",
+            "inward",
+            "radius_derivative",
+            "speed_derivative"
+          ],
+          "version": "0.1.0"
+        },
+        "signature_digest": "sha256:0bc56c0440f06cc5c0e3b1ebc78fc213c669218cdec12def866b0dbd0af1255b",
+        "templates": {
+          "collapse_at": "collapse_at.universal.v1",
+          "finite_collision_limit": "finite_collision_limit.universal.v1",
+          "inverse_square": "inverse_square.universal.v1",
+          "inward": "inward.universal.v1",
+          "radius_derivative": "radius_derivative.universal.v1",
+          "speed_derivative": "speed_derivative.universal.v1"
+        }
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+      "metadata": {}
+    },
+    {
+      "dialect": "physhorizon.theory_catalog/0.1",
+      "id": "request",
+      "input_refs": [
+        {
+          "digest": "sha256:2ba02bbb52ff15a214acd891a92e3690403ea3ce2e8c3f02d9b5cf286aa0c41a",
+          "id": "acceptance"
+        },
+        {
+          "digest": "sha256:93fa0262a6a52e21fc949806d97dcaa9ecbff29cbdb17e586d7b3dba4981965d",
+          "id": "claim:collapse_at"
+        },
+        {
+          "digest": "sha256:ee3a21a45e633ceb0af85e6999f63135d39047661d9255d01c108f1a7650a117",
+          "id": "claim:finite_collision_limit"
+        },
+        {
+          "digest": "sha256:212f003e20f3107a805d8686c97f753f1cb459eded2725b4016fdfd26e2d3506",
+          "id": "claim:inverse_square"
+        },
+        {
+          "digest": "sha256:a357541f672ccbbdf7a2b4fbeb1ad65ad7caae230e0528d63255348f2a48a030",
+          "id": "claim:inward"
+        },
+        {
+          "digest": "sha256:2f7c0e13f164c04a0f53d12689f42360989b954bc5802e08c34264a5e27a4b1f",
+          "id": "claim:radius_derivative"
+        },
+        {
+          "digest": "sha256:4e2fb4d9493021e34ae0f46e2984dd627651f10cb321fdfeb3572e40d6e05f2d",
+          "id": "claim:speed_derivative"
+        },
+        {
+          "digest": "sha256:269d400e75a5583dfe763d4d46536aeb237d5849e2d615b7e37bc15527bf79c1",
+          "id": "context"
+        },
+        {
+          "digest": "sha256:5458660a89a7912c40731b8ff103e6d355dd5e9580047f0a327edefefc3ea413",
+          "id": "package"
+        }
+      ],
+      "kind": "evaluation_request",
+      "payload": {
+        "acceptance_ref": "acceptance",
+        "claim_refs": [
+          "claim:collapse_at",
+          "claim:finite_collision_limit",
+          "claim:inverse_square",
+          "claim:inward",
+          "claim:radius_derivative",
+          "claim:speed_derivative"
+        ],
+        "context_ref": "context",
+        "observables": [],
+        "package_ref": "package",
+        "plugin_id": "library.installed_theory"
+      },
+      "schema_version": "0.1",
+      "digest": "sha256:ed14ea9ecf123cd5b69e04fef516d366b3a8d80aa39c4f97e8d10fb67db14c6f",
+      "metadata": {}
+    }
+  ],
+  "request_ref": {
+    "id": "request",
+    "digest": "sha256:ed14ea9ecf123cd5b69e04fef516d366b3a8d80aa39c4f97e8d10fb67db14c6f"
+  }
+}

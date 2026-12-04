@@ -16,11 +16,23 @@ from physhorizon.plugins import Registry, HorizonLinkPlugin, TheoremChecker
 `ResourceIndex.prepare` 只构造 Bundle，不执行它。
 构造器必须显式注册；没有构造器的资源返回 `resource_no_builder`。
 
-0.22开发源码通过 `model.constrained(constraint)` 和 `model.observed_by(observer)`
+开发源码通过 `model.constrained(constraint)` 和 `model.observed_by(observer)`
 组合不可变定义，牛顿配置还提供 `rigid_body(...)`。
 已有 `mechanics.core_models/adapter` 的 `prepare` 接受这些定义并构造请求，
 同一检查器验证受支持候选及实际联络。参数、含义和支持范围见
 [组合教程](../tutorials/composable-mechanics.md)。
+
+## 力学定理目录（开发版0.23.0）
+
+同一 `build_catalog(catalog_id, names=None)` 和资源接口新增22个目录，覆盖完整线性流、
+碰撞历史、滚动、HJ完全积分、相容应变及连续体／材料输运。
+无需新增插件或JSON可执行源码字段。[力学教程](../tutorials/mechanics-library.md)
+实际检查完整NS、边界与通量。有限公共模型候选编译器保持原有明确范围。
+
+后续两个目录 `mechanics.hyperbolic_scattering` 与 `mechanics.korn` 增加26个完整命题，
+公开真实轨道渐近与观测散射角，以及光滑位移／梯度L²闭包上的Korn恒等式与Lamé梯度下界。
+继续使用原资源构造、完整期望类型检查和新后端重放。
+当前开发索引共有777个定理模板、1228项资源。
 
 ## 命令行
 

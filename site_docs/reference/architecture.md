@@ -75,3 +75,20 @@ observer descriptions; rigid-to-center and center-to-observer refinements
 compose while preserving the declared observation. The finite Python compiler
 and the general Lean constructors have different supported ranges, detailed in
 the [composition tutorial](../tutorials/composable-mechanics.md).
+
+The 0.23 extension uses these existing interfaces for global flows, rolling and
+collision histories, complete HJ integrals and continuum transport. The new
+modules import the existing law and derivative structures. For example,
+`CollisionHistory` combines `Impacts` events, while `MaterialTransport` connects
+the continuity law to mass in a moving physical domain. The
+[mechanics library tutorial](../tutorials/mechanics-library.md) follows these
+dependencies through a checked boundary-flow calculation. These theorem
+extensions do not widen the finite Python candidate compiler into an arbitrary
+ODE/PDE solver.
+
+The analytic follow-up proves actual Kepler velocity limits and defines the
+scattering observation from them. It derives the half-angle and physical impact
+parameter before reusing the cross-section Jacobian. A separate Korn module
+derives the energy identity from actual smooth derivatives and integration by
+parts, then extends it to the L² closure of smooth gradients. Neither step
+changes the candidate language or adds a numerical tolerance.

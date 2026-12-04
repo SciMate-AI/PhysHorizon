@@ -1,6 +1,6 @@
 """PhysHorizon's versioned IR and evaluation interfaces."""
 
-__version__ = "0.22.0"
+__version__ = "0.23.0"
 
 from .ir import Artifact, ArtifactRef, Bundle
 from .engine import evaluate, replay

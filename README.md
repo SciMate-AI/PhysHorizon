@@ -21,7 +21,7 @@ clear tutorial. A complete textbook is never a prerequisite.
 Read the [English tutorials and documentation](https://scimate-ai.github.io/PhysHorizon/)
 or the [简体中文 documentation](https://scimate-ai.github.io/PhysHorizon/zh/).
 
-The 0.22 development checkout adds [composable bodies, constraints and observers](https://scimate-ai.github.io/PhysHorizon/tutorials/composable-mechanics/).
+The development checkout adds [composable bodies, constraints and observers](https://scimate-ai.github.io/PhysHorizon/tutorials/composable-mechanics/).
 Its principle is to keep core definitions small and grow models and theorems through composition.
 The public PyPI package remains 0.19.0.
 
@@ -125,7 +125,7 @@ Continue with [your first theorem](https://scimate-ai.github.io/PhysHorizon/tuto
 - Exact rational inputs and explicit units; unknown values stay unknown.
 - Multi-step Horizon links with checked domains, observations, and error contracts.
 - Actual Lean type, kernel, and transitive-axiom checks for supported statements.
-- Development checkout: 594 universal theorem templates, including 558 mechanics
+- Development checkout: 777 universal theorem templates, including 741 mechanics
   templates; the published 0.19.0 package contains 406 and 370, respectively.
 - Newtonian particles, frames, rigid bodies, analytical mechanics, finite-particle
   moment projection, and several exact model builders.
@@ -171,6 +171,15 @@ develops the philosophy, observable-based Horizon links, a certified modeling
 counterexample, and why AI makes openly checked scientific knowledge matter;
 its [editable source and build instructions](https://github.com/SciMate-AI/PhysHorizon/tree/main/docs/brief/zh)
 are included in the repository.
+
+Version 0.23.0 development sources add global linear flows, finite collision
+histories, rolling constraints, complete Hamilton–Jacobi integrals, compatible
+strains and moving-body/continuum transport. The [mechanics library tutorial](site_docs/tutorials/mechanics-library.md)
+checks a viscous flow, both wall conditions and its exact flux. These additions
+reuse existing law and motion objects through the same theorem/replay interface.
+The analytic follow-up derives observed scattering from actual Kepler velocity
+limits and proves the Korn inequality from derivatives and integration, extending
+it to the L² closure of smooth gradients.
 
 ## Develop and test
 
