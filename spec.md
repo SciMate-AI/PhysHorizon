@@ -1547,3 +1547,5 @@ method count is unchanged. The public PyPI 0.19.0 artifacts have not been change
 最终要求真实Lean的完整发现集合266项全部通过、无跳过：79项标准discovery完成记录与187项分模块并行续跑
 逐项核对完整方法集合一致；5个进程全部成功，续跑1039.200秒，不称为单次串行总耗时。
 新增目录缺后端检查另按最终测试源码复跑通过。此前运行中状态到此关闭，验证及剩余数学义务见architecture本轮记录。
+已验证源码提交711f2c6060f82a4d1cad36c116376179e86b0bce已推送main，Python多版本／文档CI及双语Pages部署成功；
+普通CI不替代本地真实Lean验收。公开PyPI工件仍为0.19.0。

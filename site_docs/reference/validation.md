@@ -444,3 +444,9 @@ duplicates. This is a complete regression assembled from those runs, not a
 single uninterrupted serial invocation. The final missing-backend test for
 both analytic catalogs was also rerun successfully. These are development
 validations, not a PyPI release.
+
+Verified sources were pushed as commit 711f2c6060f82a4d1cad36c116376179e86b0bce.
+GitHub run 47317175966 passed Python 3.9/3.12/3.13 and documentation CI; run
+47317176081 successfully deployed the bilingual Pages site. Those ordinary CI
+jobs do not install Lean; actual formal verification is the local evidence
+described above. The public PyPI package remains 0.19.0.
